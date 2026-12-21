@@ -1,6 +1,6 @@
-# Quad Quest
+# UIUC Krillion
 
-An unofficial UIUC trivia UI prototype. Open `index.html` in a modern browser. All assets are local and there is no package install or build step.
+An unofficial UIUC trivia game with one playable practice round. Open `index.html` in a modern browser. All assets are local and there is no package install or build step.
 
 For local development with Python 3, run this from the checkout and visit http://127.0.0.1:8000/.
 
@@ -8,11 +8,20 @@ For local development with Python 3, run this from the checkout and visit http:/
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Preview
+## Main Quad round
 
-Type a building name and press Enter or **Preview result**. Every nonblank entry gets the same example score. **Try again** clears the field. **How to play** explains the proposed format and **Leaderboard** shows fictional players.
+Select **Start round** to reveal the prompt and start 25 seconds. Submit one building with Enter or **Submit answer**. The timer continues in menus. Only submitted answers count. **Play again** starts a fresh attempt at the same question.
 
-The working title, seven daily prompts, 25 seconds per prompt and rarity scoring are proposals. Only one screen is mocked up. The clock stays paused. There is no answer matching, actual scoring, daily rotation, storage, authentication, backend, analytics or advertising.
+We use the 13 buildings in the [Main Quad listing](https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign#Main_Quad), including corners and excluding monuments. See also the [Quad Day map](https://studentengagement.illinois.edu/quadday/maps). Both [FLB and LCLB](https://slcl.illinois.edu/news/2023-03-23t160809/foreign-languages-building-renamed-literatures-cultures-linguistics-building) count. Matching ignores case, spacing, common punctuation and a leading “the”. Only listed variants count.
+
+| Estimated rarity | Points | Buildings |
+| --- | ---: | --- |
+| Campus classic | 25 | Illini Union, Foellinger |
+| Quad regular | 50 | Altgeld, Lincoln, English, Noyes |
+| Campus insider | 75 | Gregory, Davenport, Natural History, Henry Administration |
+| Hidden gem | 100 | Harker, Chemistry Annex, Literatures, Cultures & Linguistics |
+
+Timeouts and unrecognized guesses score zero. These tiers are editorial estimates. The leaderboard is fictional. Scores are local to the current attempt. No backend, tracking, ads or accounts.
 
 ## Design notes
 
@@ -20,13 +29,11 @@ The fun is comparing different correct answers to the same question. [Berkrillio
 
 ## Editing and checks
 
-- Edit the sample content and native dialogs in `index.html`, responsive layout in `style.css`, and temporary transitions in `preview.js`.
+- Edit the names, aliases and tiers in `round.js`. The page uses `index.html`, `style.css` and `game.js`.
 - Original pixel artwork lives in `assets/`. Jersey 10 is bundled under the [SIL Open Font License](assets/OFL.txt).
-- Run `node --check preview.js` with Node.js for syntax. No lint or automated test suite is configured.
-- On desktop and a narrow phone, check empty input, answer preview, reset focus, and opening and dismissing both dialogs.
+- With Node 20+ run `node --test`, `node --check round.js` and `node --check game.js`. No build or linter is configured.
+- On desktop and mobile try a nickname, a wrong answer, an unanswered round and a replay.
 
-## Next steps
+## Next playtest
 
-1. Each teammate writes two campus prompts with acceptable names, aliases and proposed rarity tiers. Swap lists and answer blind.
-2. Agree on one question with an unambiguous answer set. Test it with a few students and revise disputed examples.
-3. Build that one playable round with local data and tests for aliases, invalid answers and timeout before expanding to a daily set.
+Ask each teammate to collect five independent first guesses without showing the list. Record exact spellings, rejected guesses and which buildings repeat. Resolve boundary disputes and adjust tiers before adding prompts.

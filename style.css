@@ -86,9 +86,12 @@ section, dialog {
   padding-bottom: 16px;
 }
 .status b { gap: 5px; font: 23px Jersey, monospace; }
-.steps { gap: 5px; }
-i { width: 15px; height: 10px; background: #e1d6bd; border-radius: 2px; }
-i:first-child { background: var(--orange); }
+.steps { width: 37%; background: #e1d6bd; border-radius: 3px; overflow: hidden; }
+#meter { height: 10px; width: 100%; background: var(--orange); }
+#clock { min-width: 57px; justify-content: end; }
+.urgent { color: #ae300a; }
+#welcome p { max-width: 310px; margin: 0 auto 10px; line-height: 1.5; }
+#response:focus { outline: none; }
 label, h2 {
   display: block;
   font: 40px/.98 Jersey, monospace;
@@ -144,12 +147,11 @@ li b { float: right; }
   nav { gap: 7px; }
   nav button { padding: 10px 8px; font-size: 12px; gap: 4px; }
   main { padding-top: 4vh; padding-bottom: 142px; }
-  h1 { font-size: min(18.5vw, 106px); }
+  h1 { font-size: min(16.5vw, 106px); }
   section, dialog { padding: 18px 16px; }
   label, h2 { font-size: 34px; }
   .status b { font-size: 20px; }
-  .steps { gap: 3px; }
-  i { width: 10px; }
+  .steps { width: 29%; }
   img { bottom: 14px; left: 9%; width: 126px; }
   small { font-size: 12px; }
 }

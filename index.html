@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quad Quest • UIUC daily trivia</title>
+  <title>UIUC Krillion • Campus trivia</title>
   <link rel="icon" href="assets/squirrel.png">
   <link rel="stylesheet" href="style.css">
-  <script defer src="preview.js"></script>
+  <script defer src="round.js"></script>
+  <script defer src="game.js"></script>
 </head>
 <body>
   <header>
@@ -17,42 +18,47 @@
     </nav>
   </header>
   <main>
-    <h1>Quad <span>Quest</span></h1>
+    <h1>UIUC <span>Krillion</span></h1>
     <p class="tagline">Think like an Illini. Pick what others miss.</p>
-    <section aria-label="Sample round">
+    <section aria-label="Main Quad round">
       <div class="status">
-        <b>ROUND 1 / 7</b>
-        <span class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <b><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M9 2h6m-3 3V2m0 11V8m6-1 2-2"/></svg>25s</b>
+        <b>ROUND 1 / 1</b>
+        <span class="steps" aria-hidden="true"><i id="meter"></i></span>
+        <b id="clock"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M9 2h6m-3 3V2m0 11V8m6-1 2-2"/></svg><span id="seconds" role="timer">25s</span></b>
       </div>
-      <form id="entry">
+      <div id="welcome">
+        <h2>Know the Main Quad?</h2>
+        <p>One question. One guess. Rarer buildings earn more points.</p>
+        <button class="primary" id="start">Start round <span aria-hidden="true">→</span></button>
+      </div>
+      <form id="entry" hidden>
         <label for="answer">Name a UIUC building on the Main Quad.</label>
         <input id="answer" maxlength="64" required pattern=".*\S.*" placeholder="Type your answer…" autocomplete="off">
-        <button class="primary">Preview result <span aria-hidden="true">→</span></button>
+        <button class="primary">Submit answer <span aria-hidden="true">→</span></button>
       </form>
       <div id="result" hidden>
-        <h2 id="response"></h2>
-        <p><strong>Campus insider · +75 pts</strong><br>Sample only. Your answer wasn’t checked.</p>
-        <button class="primary" id="reset">Try again</button>
+        <h2 id="response" tabindex="-1" aria-describedby="score detail"></h2>
+        <p><strong id="score"></strong><br><span id="detail"></span></p>
+        <button class="primary" id="reset">Play again</button>
       </div>
-      <small>UI preview · Sample data · Timer paused</small>
+      <small>Practice round · Handpicked rarity tiers</small>
     </section>
     <img src="assets/squirrel.png" alt="Pixel squirrel in a blue scarf holding an acorn">
   </main>
   <dialog id="rules" aria-labelledby="guide">
     <h2 id="guide">How to play</h2>
-    <p>Seven questions about life at Illinois. You’ll have 25 seconds each to name something that fits.</p>
-    <p>Rarer correct answers will earn more points. Think of the building your friends might forget.</p>
-    <p>This preview shows one round with a fixed example score. Nothing is saved.</p>
+    <p>Press Start round to reveal the question. Submit one building in 25 seconds. The clock keeps running in menus.</p>
+    <p>We count buildings around the Main Quad, including the corners. Common nicknames and abbreviations count.</p>
+    <p>Correct answers earn 25, 50, 75 or 100 points based on estimated rarity. Unrecognized answers and timeouts earn zero. Scores stay on this screen.</p>
     <form method="dialog"><button class="primary">Got it</button></form>
   </dialog>
   <dialog id="leaders" aria-labelledby="ranking">
     <h2 id="ranking">Leaderboard</h2>
     <small>Sample data · Fictional players</small>
     <ol>
-      <li>QuadSquirrel <b>580 pts</b></li>
-      <li>GreenStreetGuy <b>545 pts</b></li>
-      <li>MorrowPlots <b>510 pts</b></li>
+      <li>QuadSquirrel <b>100 pts</b></li>
+      <li>GreenStreetGuy <b>75 pts</b></li>
+      <li>MorrowPlots <b>50 pts</b></li>
     </ol>
     <form method="dialog"><button class="primary">Close</button></form>
   </dialog>
