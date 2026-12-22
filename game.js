@@ -337,7 +337,6 @@
     el.choices.innerHTML = ''
     el.clock.lastChild.textContent = `${SECONDS}s`
     el.clock.classList.remove('low')
-    el.bar.style.transition = 'none'
     el.bar.style.transform = 'scaleX(1)'
     // Read the prompt first; the clock starts after a short countdown.
     el.answer.disabled = true; el.submit.disabled = true
@@ -357,17 +356,16 @@
     roundStart = performance.now()
     Sound.go()
     deadline = performance.now() + SECONDS * 1000
-    requestAnimationFrame(() => {
-      el.bar.style.transition = `transform ${SECONDS}s linear`
-      el.bar.style.transform = 'scaleX(0)'
-    })
     tick()
     clearInterval(timer)
     timer = setInterval(tick, 100)
   }
 
   function tick() {
-    const left = Math.max(0, Math.ceil((deadline - performance.now()) / 1000))
+    // A separate CSS transition can resume at the previous round's width.
+    const remainingMs = Math.max(0, deadline - performance.now())
+    const left = Math.ceil(remainingMs / 1000)
+    el.bar.style.transform = `scaleX(${remainingMs / (SECONDS * 1000)})`
     el.clock.lastChild.textContent = `${left}s`
     el.clock.classList.toggle('low', left <= 5)
     if (left !== lastLeft && left <= 5 && left > 0 && live) Sound.tick(left === 1)
