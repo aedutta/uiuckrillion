@@ -220,6 +220,29 @@ html.xmas .field { background: linear-gradient(transparent calc(100% - 30px), #f
 html.xmas.dark .field { background: linear-gradient(transparent calc(100% - 30px), #9fb0d8 calc(100% - 30px), #7d8fbd calc(100% - 24px), #4f331c calc(100% - 22px)), linear-gradient(#141f45, #5c76ad 85%); }
 @media (prefers-reduced-motion: reduce) { .lights i { animation: none; } }
 
+/* share preview + calendar */
+.share-preview { margin: 4px auto 12px; padding: 10px 14px; width: fit-content; min-width: 60%; text-align: left; font: 15px/1.35 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; background: var(--field-bg); border: 2px dashed var(--rule); border-radius: 8px; }
+.share-btn { background: var(--orange); color: #142447 !important; }
+#calendar { width: min(100% - 32px, 380px); }
+.cal-head { display: flex; align-items: center; justify-content: space-between; }
+.cal-head h2 { margin: 4px 0 8px; font-size: 32px; }
+.cal-head .icon { font: bold 20px/1 Arial, sans-serif; padding: 6px 12px; }
+.cal-week, .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+.cal-week span { font-weight: bold; font-size: 12px; color: var(--muted); }
+.cal-grid .day { flex-direction: column; gap: 0; padding: 4px 0; min-height: 46px; border-width: 2px; box-shadow: 0 2px var(--ink); }
+.cal-grid .day b { font: 18px/1 Jersey, monospace; float: none; }
+.cal-grid .day small { font: bold 10px/1.2 Arial, sans-serif; color: var(--muted); }
+.cal-grid .day.played { background: var(--t-plankton); }
+.cal-grid .day.played b, .cal-grid .day.played small { color: #fff; }
+.cal-grid .day.today { outline: 3px solid var(--orange); outline-offset: 1px; }
+.cal-grid .day.locked { opacity: .35; box-shadow: none; }
+.cal-key { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 12px; color: var(--muted); margin: 12px 0 0; }
+.cal-key .k { display: inline-block; width: 12px; height: 12px; border-radius: 3px; border: 2px solid var(--ink); margin-left: 8px; }
+.cal-key .k.played { background: var(--t-plankton); }
+.cal-key .k.today { background: var(--paper); outline: 2px solid var(--orange); }
+.cal-key .k.open { background: var(--paper); }
+@media (max-width: 560px) { nav .label { display: none; } nav { gap: 6px; } }
+
 /* how to play */
 #rules { text-align: left; line-height: 1.4; }
 #rules h2 { text-align: center; }

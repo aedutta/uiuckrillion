@@ -68,7 +68,7 @@
     reveal: $('reveal'), rvTier: $('rv-tier'), rvAnswer: $('rv-answer'), rvPts: $('rv-pts'), rvNote: $('rv-note'),
     rvReport: $('rv-report'), next: $('next'),
     summary: $('summary'), total: $('total'), rating: $('rating'), dug: $('dug'), field: $('field'), log: $('log'),
-    share: $('share'), reportAll: $('report-all'), again: $('again'),
+    share: $('share'), sharePreview: $('share-preview'), reportAll: $('report-all'), again: $('again'),
     rate: $('rate'), rateMore: $('rate-more'), rateNote: $('rate-note'),
     suggest: $('suggest'), suggestForm: $('suggest-form'), suggestMsg: $('suggest-msg'),
   }
@@ -109,6 +109,23 @@
   const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
   const DAY = Math.round(Date.UTC(+TODAY.slice(0, 4), +TODAY.slice(5, 7) - 1, +TODAY.slice(8, 10)) / 864e5)
   let mode = 'daily', roundStart = 0, attempts = [], vote = ''
+  // Day numbers are days since 1970 (UTC dates). Game #1 is launch day; archive games replay a past day.
+  const dayOf = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5)
+  const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
+  const LAUNCH_DAY = Math.min(dayOf(CFG.launch || '2026-12-22'), DAY)
+  const gameNo = day => day - LAUNCH_DAY + 1
+  let playDay = DAY
+  function history() {
+    let h = {}
+    try { h = JSON.parse(store.get('history') || '{}') || {} } catch (_) {}
+    try { const old = JSON.parse(store.get('daily') || 'null'); if (old && old.day && !h[old.day]) h[old.day] = old } catch (_) {}
+    return h
+  }
+  function savePlayed(day, pts, grid) {
+    const h = history()
+    if (!h[isoOf(day)]) h[isoOf(day)] = { day: isoOf(day), pts, grid }   // first play of a day counts
+    store.set('history', JSON.stringify(h))
+  }
 
   function seeded(seed) {
     let a = seed >>> 0
@@ -128,21 +145,19 @@
   // Everyone gets the same prompts each day. They're dealt from a shuffled deck, so no prompt
   // repeats until the deck runs out (30 prompts = a new deck every 4 days).
   // Adding prompts to the manifest reshuffles future days.
-  function dailySet(list) {
+  function dailySet(list, day = DAY) {
     const sorted = list.slice().sort((a, b) => (a.key < b.key ? -1 : 1))
     const days = Math.max(1, Math.floor(sorted.length / ROUNDS))
-    const deck = shuffle(sorted, seeded(Math.floor(DAY / days) * 7919 + 13))
-    const start = (DAY % days) * ROUNDS
+    const deck = shuffle(sorted, seeded(Math.floor(day / days) * 7919 + 13))
+    const start = (day % days) * ROUNDS
     return deck.slice(start, start + ROUNDS)
   }
-  function dailyDone() {
-    try { const d = JSON.parse(store.get('daily') || 'null'); return d && d.day === TODAY ? d : null } catch (_) { return null }
-  }
+  function dailyDone() { return history()[TODAY] || null }
 
   // Anonymous play log: every round's guesses and final answer, so tiers can come from real answers.
   function track(type, data) {
     if (!CFG.feedbackUrl) return
-    const item = { type, player: PLAYER, mode, day: TODAY, build: CFG.build || 'dev', at: new Date().toISOString(), ...data }
+    const item = { type, player: PLAYER, mode, day: mode === 'archive' ? isoOf(playDay) : TODAY, build: CFG.build || 'dev', at: new Date().toISOString(), ...data }
     for (const k of Object.keys(item)) if (typeof item[k] === 'string') item[k] = item[k].slice(0, 400)
     fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) }).catch(() => {})
   }
@@ -198,16 +213,17 @@
     const done = mode !== 'single' && dailyDone()
     if (done) mode = 'practice'
     const n = Math.min(ROUNDS, bank.length)
-    el.count.textContent = done ? `You played today’s field: ${done.pts} pts. New one at midnight!`
+    el.count.textContent = done ? `You played #${gameNo(DAY)}: ${done.pts} pts. New field at midnight!`
       : mode === 'single' ? `1 prompt · ${SECONDS} seconds`
-      : `Today’s field · ${n} prompts · ${SECONDS} seconds each`
+      : `Field #${gameNo(DAY)} · ${n} prompts · ${SECONDS} seconds each`
     el.begin.firstChild.textContent = done ? 'Practice with random prompts ' : 'Begin '
     el.begin.disabled = !bank.length
   }
 
   function begin() {
     Sound.unlock()
-    rounds = mode === 'daily' ? dailySet(bank) : shuffle(bank, Math.random).slice(0, ROUNDS)
+    if (mode === 'daily') playDay = DAY
+    rounds = mode === 'daily' || mode === 'archive' ? dailySet(bank, playDay) : shuffle(bank, Math.random).slice(0, ROUNDS)
     results = []; misses = []; i = 0; totalFt = 0; totalPts = 0
     el.score.textContent = '0 pts'
     document.body.classList.add('playing')
@@ -533,9 +549,10 @@
     }
     updateReportAll()
     const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
-    if (mode === 'daily') store.set('daily', JSON.stringify({ day: TODAY, pts: totalPts, grid }))
+    if (mode === 'daily' || mode === 'archive') savePlayed(playDay, totalPts, grid)
     track('game', { pts: totalPts, note: grid })
-    el.again.textContent = mode === 'single' ? 'Play again' : mode === 'daily' ? 'Practice with random prompts' : 'Another practice round'
+    el.sharePreview.textContent = shareText()
+    el.again.textContent = mode === 'single' ? 'Play again' : mode === 'practice' ? 'Another practice round' : 'Practice with random prompts'
     vote = ''
     el.rate.hidden = false
     el.rate.querySelectorAll('button').forEach(b => b.classList.remove('picked'))
@@ -602,12 +619,69 @@
   el.begin.addEventListener('click', begin)
   el.entry.addEventListener('submit', submit)
   el.next.addEventListener('click', next)
-  el.again.addEventListener('click', () => { if (mode === 'daily') mode = 'practice'; begin() })
-  el.share.addEventListener('click', () => {
+  el.again.addEventListener('click', () => { if (mode !== 'single') mode = 'practice'; begin() })
+
+  // ---------- share ----------
+  // Same shape as other daily games:  "UIUC Krillion #3 🌽 / 385 / emoji grid"
+  function shareText() {
     const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
-    const label = (mode === 'daily' ? TODAY : 'practice') + (XMAS ? ' 🎄' : '')
-    copy(`UIUC Krillion (beta) ${label}\n${totalPts} pts · ${fmtFt(totalFt)} of corn\n${grid}`, el.share)
+    const icon = XMAS ? '🌽🎄' : '🌽'
+    const title = mode === 'daily' || mode === 'archive' ? `UIUC Krillion #${gameNo(playDay)} ${icon}` : `UIUC Krillion practice ${icon}`
+    return `${title}\n${totalPts}\n\n${grid}`
+  }
+  el.share.addEventListener('click', async () => {
+    const text = shareText()
+    // Phones get the system share sheet (Messages, Instagram, GroupMe…); computers copy to the clipboard.
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+      try { await navigator.share({ text }); return } catch (e) { if (e && e.name === 'AbortError') return }
+    }
+    copy(text, el.share)
   })
+
+  // ---------- calendar: past fields ----------
+  const cal = { dialog: $('calendar'), grid: $('cal-grid'), title: $('cal-title'), prev: $('cal-prev'), next: $('cal-next') }
+  let calMonth = 0   // months since year 0, for paging
+  const monthIdx = iso => +iso.slice(0, 4) * 12 + (+iso.slice(5, 7) - 1)
+  function openCalendar() {
+    calMonth = monthIdx(TODAY)
+    paintCalendar()
+    cal.dialog.showModal()
+  }
+  function paintCalendar() {
+    const y = Math.floor(calMonth / 12), m = calMonth % 12
+    cal.title.textContent = new Date(Date.UTC(y, m, 1)).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })
+    cal.prev.disabled = calMonth <= monthIdx(isoOf(LAUNCH_DAY))
+    cal.next.disabled = calMonth >= monthIdx(TODAY)
+    const first = Math.round(Date.UTC(y, m, 1) / 864e5)
+    const days = new Date(Date.UTC(y, m + 1, 0)).getUTCDate()
+    const lead = new Date(Date.UTC(y, m, 1)).getUTCDay()
+    const h = history()
+    const cells = []
+    for (let k = 0; k < lead; k++) cells.push('<span></span>')
+    for (let d = 1; d <= days; d++) {
+      const day = first + d - 1, iso = isoOf(day), played = h[iso]
+      const open = day >= LAUNCH_DAY && day <= DAY
+      const cls = ['day', played ? 'played' : '', day === DAY ? 'today' : '', open ? '' : 'locked'].join(' ').trim()
+      const label = open ? `#${gameNo(day)}, ${iso}${played ? `, played: ${played.pts} points` : ', not played yet'}` : `${iso}, not available`
+      cells.push(`<button type="button" class="${cls}" data-day="${day}" ${open ? '' : 'disabled'} aria-label="${label}">` +
+        `<b>${d}</b>${played ? `<small>${played.pts}</small>` : open ? `<small>#${gameNo(day)}</small>` : ''}</button>`)
+    }
+    cal.grid.innerHTML = cells.join('')
+  }
+  function playArchive(day) {
+    cal.dialog.close()
+    clearInterval(timer); clearTimeout(readyTimer); live = false
+    mode = day === DAY && !dailyDone() ? 'daily' : 'archive'
+    playDay = day
+    begin()
+  }
+  cal.grid.addEventListener('click', e => {
+    const b = e.target.closest('button[data-day]')
+    if (b && !b.disabled) playArchive(+b.dataset.day)
+  })
+  cal.prev.addEventListener('click', () => { calMonth--; paintCalendar() })
+  cal.next.addEventListener('click', () => { calMonth++; paintCalendar() })
+  document.querySelectorAll('[data-calendar]').forEach(b => b.addEventListener('click', openCalendar))
   // One-tap "was this fun?" with an optional comment.
   el.rate.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
     vote = b.dataset.vote
