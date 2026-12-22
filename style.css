@@ -21,7 +21,7 @@ html.dark {
   --good: #7bd35f; --danger: #ff6b6b; --gold-card: #3b2514;
   --t-plankton: #7bd35f; --t-schooler: #6fcf86; --t-rare: #e6c25a; --t-deep: #8cc0ea;
 }
-html.dark body::before { background-image: url("assets/quad-night.png?v=union"); }  /* scripts/make_night_art.py */
+html.dark body::before { background-image: url("assets/quad-night.png?v=2"); }  /* scripts/make_night_art.py */
 html.dark .field { background: linear-gradient(transparent calc(100% - 30px), #3f7f30 calc(100% - 30px), #3f7f30 calc(100% - 24px), #4f331c calc(100% - 24px)), linear-gradient(#141f45, #5c76ad 85%); }
 html.dark button:not(.primary):not(.link) { color: var(--text); }
 body {
@@ -38,7 +38,7 @@ body::before {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url("assets/quad.png?v=union") center / 100% 100% no-repeat;
+  background: url("assets/quad.png?v=2") center / 100% 100% no-repeat;
   image-rendering: pixelated;
 }
 header, nav, button, .status, .steps, .status b {
@@ -203,8 +203,8 @@ button.icon { padding: 9px 10px; }
 #theme .sun, html.dark #theme .moon { display: none; }
 
 /* Christmas edition: html.xmas (Dec 1 – Jan 6, see index.html). Art from scripts/make_snow_art.py */
-html.xmas body::before { background-image: url("assets/quad-snow.png?v=union"); }
-html.xmas.dark body::before { background-image: url("assets/quad-night-snow.png?v=union"); }
+html.xmas body::before { background-image: url("assets/quad-snow.png?v=2"); }
+html.xmas.dark body::before { background-image: url("assets/quad-night-snow.png?v=2"); }
 html.xmas header, html.xmas main { position: relative; z-index: 1; }
 .snowfall { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
 html.xmas section { position: relative; }
@@ -423,17 +423,17 @@ li b { float: right; }
    scene full-width at the bottom (Altgeld left, Foellinger right) and extend its sky upward. */
 @media (max-width: 760px) {
   body::before {
-    background-image: url("assets/quad.png?v=union"), radial-gradient(#ffffff8c 1px, transparent 1.6px), linear-gradient(#2f4b90, #5a85ce);
+    background-image: url("assets/quad.png?v=2"), radial-gradient(#ffffff8c 1px, transparent 1.6px), linear-gradient(#2f4b90, #5a85ce);
     background-size: 100% auto, 37px 43px, 100% calc(100% - 60vw + 2px);
     background-position: center bottom, 0 0, top;
     background-repeat: no-repeat, repeat, no-repeat;
     background-color: #5a85ce;
   }
-  html.xmas body::before { background-image: url("assets/quad-snow.png?v=union"), radial-gradient(#ffffff8c 1px, transparent 1.6px), linear-gradient(#2f4b90, #5a85ce); }
-  html.dark body::before { background-image: url("assets/quad-night.png?v=union"), radial-gradient(#ffffffa6 1px, transparent 1.6px), linear-gradient(#04061a, #090d25); background-color: #090d25; }
-  html.xmas.dark body::before { background-image: url("assets/quad-night-snow.png?v=union"), radial-gradient(#ffffffa6 1px, transparent 1.6px), linear-gradient(#04061a, #090d25); }
+  html.xmas body::before { background-image: url("assets/quad-snow.png?v=2"), radial-gradient(#ffffff8c 1px, transparent 1.6px), linear-gradient(#2f4b90, #5a85ce); }
+  html.dark body::before { background-image: url("assets/quad-night.png?v=2"), radial-gradient(#ffffffa6 1px, transparent 1.6px), linear-gradient(#04061a, #090d25); background-color: #090d25; }
+  html.xmas.dark body::before { background-image: url("assets/quad-night-snow.png?v=2"), radial-gradient(#ffffffa6 1px, transparent 1.6px), linear-gradient(#04061a, #090d25); }
   main { padding-bottom: calc(48vw + 12px); }
-  img { left: 5%; right: auto; bottom: 4px; width: 68px; margin-left: 0; }
+  img { left: 50%; right: auto; bottom: 6px; width: 84px; margin-left: -42px; }
 }
 
 /* Start screen: a compact dock instead of a big card, so the quad stays in view

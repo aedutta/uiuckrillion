@@ -24,11 +24,8 @@ snow = day.copy()
 sp = snow.load()
 
 HORIZON = 160
-# The Illini Union stands in the middle (scripts/add_union_art.py): skip its cupola, and take the
-# per-row sky color from beside it.
-SKY = {dp[x, y] for x in range(140, 300) for y in range(0, 120) if not (196 <= x < 244 and y >= 90)}
-SKY_COLS = list(range(120, 156)) + list(range(286, 346))
-row_sky = {y: Counter(dp[x, y] for x in SKY_COLS).most_common(1)[0][0] for y in range(HORIZON)}
+SKY = {dp[x, y] for x in range(140, 300) for y in range(0, 120)}
+row_sky = {y: Counter(dp[x, y] for x in range(140, 300)).most_common(1)[0][0] for y in range(HORIZON)}
 
 # Lawn colors: sampled from open lawn left of the path, minus anything that also appears on the path.
 lawn = Counter(dp[x, y] for x in range(150, 250) for y in range(206, 250))
