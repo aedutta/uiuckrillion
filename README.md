@@ -32,7 +32,7 @@ The fun is comparing different correct answers to the same question. [Berkrillio
 
 - Markup and dialogs live in `index.html`, layout in `style.css`, the game loop in `game.js`, answer matching in `matcher.js`, sounds in `sound.js` and team settings in `config.js`.
 - Each prompt is a JSON file in `prompts/` and must be listed in `prompts/manifest.json`. `scripts/build_classes.py` regenerates `prompts/classes.json`.
-- Original pixel artwork lives in `assets/`. Dark mode uses `assets/quad-night.png`, generated from `quad.png` by `python scripts/make_night_art.py`; rerun it after editing the day art. Jersey 10 is bundled under the [SIL Open Font License](assets/OFL.txt).
+- Original pixel artwork lives in `assets/`. The Illini Union (its Quad side) is painted into the middle by `python scripts/add_union_art.py`, run on the original art; then rerun the night and snow scripts. Dark mode uses `assets/quad-night.png`, generated from `quad.png` by `python scripts/make_night_art.py`; rerun it after editing the day art. Jersey 10 is bundled under the [SIL Open Font License](assets/OFL.txt).
 - Run `node --test tests/` for matcher tests and `node scripts/eval_matcher.js` for the typo stress test across every prompt.
 - On desktop and a narrow phone, play a full game: typo matching, the "did you mean" choices, timeout, results, and both dialogs.
 

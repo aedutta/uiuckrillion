@@ -27,7 +27,9 @@ def darken(c):
 
 # --- what is sky: the per-row background color across the open middle of the picture
 HORIZON = 160
-row_sky = {y: Counter(dp[x, y] for x in range(140, 300)).most_common(1)[0][0] for y in range(HORIZON)}
+# Sampled beside the Illini Union (x 159-281), which stands in the middle of the picture.
+SKY_COLS = list(range(120, 156)) + list(range(286, 346))
+row_sky = {y: Counter(dp[x, y] for x in SKY_COLS).most_common(1)[0][0] for y in range(HORIZON)}
 sky_colors = set(row_sky.values())
 TOP, LOW = (9, 13, 36), (46, 40, 92)   # night gradient, top → horizon
 
@@ -63,6 +65,8 @@ TOWER = (40, 95, 110, 210)
 WINDOW = (60, 41, 70)
 PORTICO = (350, 160, 442, 206)
 GAP = (81, 39, 65)
+UNION = (150, 95, 292, 210)              # scripts/add_union_art.py
+UNION_PANE, UNION_PORTICO = (58, 57, 86), (196, 189, 246, 206)   # the lounge under the balustrade
 inside = lambda b, x, y: b[0] <= x < b[2] and b[1] <= y < b[3]
 
 for y in range(H):
@@ -78,6 +82,10 @@ for y in range(H):
             out = c                                     # lamp glass stays lit
         elif inside(TOWER, x, y) and c == WINDOW:
             out = (255, 196, 110) if (y % 6) else (236, 160, 84)
+        elif inside(UNION, x, y) and c == UNION_PANE:
+            out = (255, 204, 120) if (x + y) % 5 else (236, 166, 88)   # lit Union windows
+        elif inside(UNION_PORTICO, x, y):
+            out = tuple(clamp(v * 1.3) for v in darken(c))   # lit lounge front
         elif inside(PORTICO, x, y) and c == GAP:
             out = (196, 122, 70)                        # lit lobby between the columns
         elif inside(PORTICO, x, y):
