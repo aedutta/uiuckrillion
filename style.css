@@ -511,3 +511,35 @@ body:not(.playing) main { flex: 1; }
   body[data-panel="entry"] #hint { min-height: 1.3em; margin: 8px 0 4px; }
   body[data-panel="entry"] #choices { margin-bottom: 8px; }
 }
+
+/* Phone question screen: same idea as desktop, but the answer bar sits right under the question
+   (near the top) because the keyboard covers the bottom half while typing. */
+@media (max-width: 760px) {
+  body[data-panel="entry"] { display: flex; flex-direction: column; }
+  body[data-panel="entry"] main { flex: 1; }
+  body[data-panel="entry"] main section { background: none; border: 0; box-shadow: none; padding: 0; }
+  body[data-panel="entry"] section > small, body[data-panel="entry"] .lights { display: none; }
+  body[data-panel="entry"] .status {
+    width: fit-content; margin: 0 auto; gap: 12px; padding: 5px 12px; border: 3px solid var(--ink); border-radius: 12px;
+    background: var(--paper); box-shadow: 0 3px var(--ink);
+  }
+  body[data-panel="entry"] .status b { font-size: 18px; }
+  body[data-panel="entry"] #q {
+    margin: 14px auto 8px; font-size: clamp(30px, 9vw, 40px); line-height: .98;
+    color: #fff7df; -webkit-text-stroke: .07em var(--ink); paint-order: stroke fill;
+    text-shadow: 0 .06em var(--ink), .03em .06em var(--ink);
+  }
+  body[data-panel="entry"] #ready { color: #fff7df; text-shadow: 2px 2px var(--ink); margin: 0 0 8px; }
+  body[data-panel="entry"] .answer-bar {
+    display: grid; grid-template-columns: 1fr auto; column-gap: 8px; align-items: center;
+    padding: 10px 10px 4px; border: 3px solid var(--ink); border-radius: 14px;
+    background: var(--paper); box-shadow: 0 5px var(--ink), inset 0 -4px var(--card-edge);
+  }
+  body[data-panel="entry"] .answer-bar > :not(#answer):not(#submit) { grid-column: 1 / -1; }
+  body[data-panel="entry"] .answer-bar #answer { padding: 12px; font-size: 16px; }
+  body[data-panel="entry"] .answer-bar #submit { order: 0; width: auto; margin: 0; padding: 10px 14px; font-size: 22px; }
+  body[data-panel="entry"] .answer-bar #submit span { font-size: 18px; }
+  body[data-panel="entry"] .answer-bar .timebar { margin-top: 10px; }
+  body[data-panel="entry"] #hint { min-height: 1.3em; margin: 6px 0 2px; font-size: 14px; }
+  body[data-panel="entry"] #choices { margin-bottom: 6px; }
+}
