@@ -166,7 +166,7 @@
   const DAY = Math.round(Date.UTC(+TODAY.slice(0, 4), +TODAY.slice(5, 7) - 1, +TODAY.slice(8, 10)) / 864e5)
   const DAILY = CFG.daily === true
   if (!DAILY) document.documentElement.classList.add('no-daily')
-  let mode = DAILY ? 'daily' : 'practice', roundStart = 0, attempts = [], vote = ''
+  let mode = DAILY ? 'daily' : 'practice', roundStart = 0, attempts = [], vote = '', pending = null
   // Day numbers are days since 1970 (UTC dates). Game #1 is launch day; archive games replay a past day.
   const dayOf = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5)
   const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
@@ -329,6 +329,7 @@
     ;[...el.steps.children].forEach((x, k) => { x.className = k < i ? 'done' : k === i ? 'now' : '' })
     el.q.textContent = p.prompt
     attempts = []
+    pending = null
     el.answer.value = ''
     el.hint.textContent = ''
     el.reportNow.hidden = true
@@ -370,7 +371,8 @@
     el.clock.classList.toggle('low', left <= 5)
     if (left !== lastLeft && left <= 5 && left > 0 && live) Sound.tick(left === 1)
     lastLeft = left
-    if (left === 0 && live) finishRound(null, '')
+    // A spelling fix still waiting for its confirm counts: the player did name it.
+    if (left === 0 && live) pending ? finishRound(pending.answer, pending.typed) : finishRound(null, '')
   }
 
   // Where else do we know this guess from? Only confident matches (exact name/alias or one typo).
@@ -403,8 +405,14 @@
     if (!live) return
     const typed = el.answer.value.trim()
     if (!typed) return
+    // Second Enter on the same text confirms a spelling fix.
+    if (pending && typed.toLowerCase() === pending.typed.toLowerCase()) return finishRound(pending.answer, typed)
+    pending = null
     attempts.push(typed)
     const r = rounds[i].matcher.match(typed)
+    // Typos are fixed before anything is planted: show what it will count as and let the player
+    // confirm (Enter again or tap) or edit. Exact names, aliases and shortened names plant right away.
+    if (r.status === 'match' && r.method === 'fuzzy') return askConfirm(r.answer, typed)
     if (r.status === 'match') return finishRound(r.answer, typed)
     const elsewhere = r.status === 'none' ? knownElsewhere(rounds[i], typed) : null
     let miss = misses.find(m => m.round === i && m.text.toLowerCase() === typed.toLowerCase())
@@ -458,6 +466,23 @@
   function missPayload(m) {
     const r = results.find(x => x.key === m.key)
     return { type: 'missing_answer', prompt_key: m.key, prompt: m.prompt, typed: m.text, final_answer: r && r.answer ? r.answer.name : '', note: m.known_in ? `known in: ${m.known_in}` : '' }
+  }
+
+  function askConfirm(answer, typed) {
+    pending = { answer, typed }
+    Sound.maybe()
+    el.reportNow.hidden = true
+    el.hint.textContent = 'Did you mean…'
+    el.choices.innerHTML = ''
+    const b = document.createElement('button')
+    b.type = 'button'
+    b.className = 'confirm'
+    b.textContent = `${answer.name} ✓`
+    b.addEventListener('click', () => finishRound(answer, typed))
+    const note = document.createElement('small')
+    note.textContent = 'Enter again to plant it, or fix your spelling'
+    el.choices.append(b, note)
+    el.answer.focus()
   }
 
   function finishRound(answer, typed) {
@@ -753,11 +778,11 @@
   el.again.addEventListener('click', () => { if (mode !== 'single') mode = 'practice'; begin() })
 
   // ---------- share ----------
-  // Same shape as other daily games:  "UIUC Krillion #3 🌽 / 385 / emoji grid"
+  // Same shape as other daily games:  "UIUC Cornion #3 🌽 / 385 / emoji grid"
   function shareText() {
     const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
     const icon = XMAS ? '🌽🎄' : '🌽'
-    const title = mode === 'daily' || mode === 'archive' ? `UIUC Krillion #${gameNo(playDay)} ${icon}` : DAILY ? `UIUC Krillion practice ${icon}` : `UIUC Krillion (beta) ${icon}`
+    const title = mode === 'daily' || mode === 'archive' ? `UIUC Cornion #${gameNo(playDay)} ${icon}` : DAILY ? `UIUC Cornion practice ${icon}` : `UIUC Cornion (beta) ${icon}`
     return `${title}\n${totalPts}\n\n${grid}`
   }
   el.share.addEventListener('click', async () => {

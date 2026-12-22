@@ -457,3 +457,5 @@ body:not(.playing) main { flex: 1; }
   body:not(.playing) main section { margin: 0 auto; }
   body:not(.playing) .tagline { margin-bottom: 16px; }
 }
+#choices button.confirm { background: var(--orange); }
+#choices small { flex-basis: 100%; font-size: 12px; }
