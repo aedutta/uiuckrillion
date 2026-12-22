@@ -462,3 +462,27 @@ body:not(.playing) main { flex: 1; }
 #rules .lede { text-align: center; margin: 2px 0 10px; font: 22px/1.15 Jersey, monospace; letter-spacing: .02em; }
 #rules .lede b { color: var(--accent-text); }
 #guide:focus { outline: none; }
+
+/* Start screen centerpiece: a giant cornstalk growing in the middle of the quad (scripts/make_corn_art.py).
+   Sized in the background art's own pixels (480 x 288 stretched to the screen) so it matches the scene. */
+.hero-corn { display: none; }
+@media (min-width: 761px) {
+  body:not(.playing) .hero-corn {
+    display: block;
+    position: absolute;
+    z-index: -1;
+    left: 50%;
+    bottom: 16%;
+    width: calc(64 * 100vw / 480);
+    height: calc(150 * 100svh / 288);
+    margin-left: calc(-32 * 100vw / 480);
+    background: url("assets/corn-hero.png") center / 100% 100% no-repeat;
+    image-rendering: pixelated;
+    transform-origin: 50% 100%;
+    animation: corn-sway 5s ease-in-out infinite alternate;
+    filter: drop-shadow(0 0 18px #ffd84d55);
+  }
+  html.dark body:not(.playing) .hero-corn { filter: brightness(.7) saturate(.85) drop-shadow(0 0 16px #ffd84d44); }
+}
+@keyframes corn-sway { from { transform: rotate(-1.2deg); } to { transform: rotate(1.2deg); } }
+@media (prefers-reduced-motion: reduce) { .hero-corn { animation: none !important; } }
