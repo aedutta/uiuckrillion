@@ -1677,6 +1677,22 @@
         "https://en.wikipedia.org/wiki/Burton_Baskin"
       ],
       "status": "open"
+    },
+    {
+      "name": "Four color theorem proof",
+      "aliases": [
+        "Four color theorem",
+        "Four colour theorem",
+        "4 color theorem",
+        "Four Colors Suffice",
+        "four color map theorem"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | math (proved in 1976 by Kenneth Appel and Wolfgang Haken, the first major computer-assisted proof; the campus postmark read 'Four Colors Suffice')",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Four_color_theorem"
+      ]
     }
   ],
   "excluded": {
