@@ -5,7 +5,7 @@ An unofficial UIUC trivia UI prototype. Open `index.html` in a modern browser. A
 For local development with Python 3, run this from the checkout and visit http://127.0.0.1:8000/.
 
 ```sh
-python -m http.server 8000 --bind 127.0.0.1
+python scripts/serve.py 8000
 ```
 
 ## Playtest
