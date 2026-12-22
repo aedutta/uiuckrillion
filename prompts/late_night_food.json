@@ -446,6 +446,21 @@
       "sources": [
         "https://www.foodlatenight.com/illinois/champaign"
       ]
+    },
+    {
+      "name": "DD Fish",
+      "aliases": [
+        "Didi Fish",
+        "DD Fish Champaign",
+        "DD Grilled Fish"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Near campus (401 S 1st St, Champaign); Sichuan grilled fish, open until about 1:30-2 AM",
+      "sources": [
+        "https://www.yelp.com/biz/dd-fish-champaign",
+        "https://www.didifishil.com/"
+      ]
     }
   ],
   "excluded": {

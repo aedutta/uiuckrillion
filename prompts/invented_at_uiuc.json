@@ -1584,6 +1584,22 @@
         "https://en.wikipedia.org/wiki/Pedit5",
         "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
       ]
+    },
+    {
+      "name": "MESI protocol",
+      "aliases": [
+        "MESI",
+        "Illinois protocol",
+        "MESI cache coherence protocol",
+        "MESI coherence protocol",
+        "Illinois cache coherence protocol"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | computing (cache coherence, Papamarcos & Patel, 1984)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/MESI_protocol"
+      ]
     }
   ],
   "excluded": {
