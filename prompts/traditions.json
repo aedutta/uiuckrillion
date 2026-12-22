@@ -185,7 +185,10 @@
     {
       "name": "Block I",
       "aliases": [
-        "Block I"
+        "Block I",
+        "Block I card stunts",
+        "card stunts",
+        "card stunt"
       ],
       "tier": "rare",
       "status": "open",
@@ -284,7 +287,11 @@
       "name": "Grange Grove",
       "aliases": [
         "Grange Grove",
-        "Grange Grove tailgate"
+        "Grange Grove tailgate",
+        "tailgating",
+        "tailgate",
+        "tailgates",
+        "tailgating at Grange Grove"
       ],
       "tier": "rare",
       "status": "open",
@@ -781,12 +788,17 @@
       "name": "Illinois Marathon",
       "aliases": [
         "Champaign Marathon",
-        "Christie Clinic Illinois Marathon"
+        "Christie Clinic Illinois Marathon",
+        "marathon"
       ],
       "tier": "rare",
       "status": "open",
       "tier_source": "teammate list",
-      "review": "from teammate hand-checked list; confirm scope + sources"
+      "review": "from teammate hand-checked list; confirm scope + sources",
+      "sources": [
+        "https://ipmnewsroom.org/grad-student-and-teacher-win-the-2026-christie-clinic-marathon-thousands-travel-to-champaign-to-compete-in-the-annual-race/",
+        "https://www.runningusa.org/industry-news/christie-clinic-illinois-race-weekend-celebrates-17th-running-sells-out-multiple-distances/"
+      ]
     },
     {
       "name": "Marching Illini",
@@ -820,16 +832,6 @@
       "name": "International Week",
       "aliases": [
         "I Week"
-      ],
-      "tier": "deep_cut",
-      "status": "open",
-      "tier_source": "teammate list",
-      "review": "from teammate hand-checked list; confirm scope + sources"
-    },
-    {
-      "name": "Block I card stunts",
-      "aliases": [
-        "Card stunts"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -886,10 +888,6 @@
       {
         "name": "Pygmalion Festival",
         "reason": "Active in 2025, with a smaller footprint that year. A local festival rather than a campus one. Dropped the unsourced 'Pyg'."
-      },
-      {
-        "name": "Illinois Marathon",
-        "reason": "A community event, not a university one (not re-fetched)."
       },
       {
         "name": "Boneyard Arts Festival",

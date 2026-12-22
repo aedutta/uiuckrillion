@@ -274,7 +274,8 @@
       "aliases": [
         "Loomis",
         "Loomis Lab",
-        "Loomis Laboratory"
+        "Loomis Laboratory",
+        "Physics Building"
       ],
       "tier": "schooler",
       "status": "open",
@@ -349,7 +350,11 @@
       "aliases": [
         "ACES Library",
         "ACESL",
-        "ACES Lib"
+        "ACES Lib",
+        "Funk",
+        "Funk Library",
+        "Funk ACES",
+        "ACES"
       ],
       "tier": "rare",
       "status": "open",
@@ -590,7 +595,9 @@
     },
     {
       "name": "Education Building",
-      "aliases": [],
+      "aliases": [
+        "College of Education"
+      ],
       "tier": "rare",
       "status": "open",
       "area": "Champaign (F&S 0160)",
@@ -668,7 +675,8 @@
       "name": "H.E. Kenney Gymnasium",
       "aliases": [
         "Kenney Gym",
-        "Kenney Gymnasium"
+        "Kenney Gymnasium",
+        "Kenney"
       ],
       "tier": "rare",
       "status": "open",
@@ -997,7 +1005,11 @@
       "aliases": [
         "MNTL",
         "Micro and Nanotechnology Lab",
-        "Micro and Nanotechnology Laboratory"
+        "Micro and Nanotechnology Laboratory",
+        "HMNTL",
+        "Holonyak Lab",
+        "Nanotech",
+        "Nanotech Building"
       ],
       "tier": "rare",
       "status": "open",
@@ -1122,7 +1134,12 @@
       "name": "Sidney Lu Mechanical Engineering Building",
       "aliases": [
         "MEB",
-        "Mechanical Engineering Building"
+        "Mechanical Engineering Building",
+        "Mech Building",
+        "MechE Building",
+        "ME Building",
+        "Mech E Building",
+        "Mechanical Building"
       ],
       "tier": "rare",
       "status": "open",
@@ -1178,7 +1195,8 @@
       "aliases": [
         "Wymer Hall",
         "Wymer",
-        "SWH"
+        "SWH",
+        "Waimer"
       ],
       "tier": "rare",
       "status": "open",
@@ -1231,7 +1249,10 @@
       "name": "Temple Hoyne Buell Hall",
       "aliases": [
         "THBH",
-        "Buell Hall"
+        "Buell Hall",
+        "Temple Buell Hall",
+        "Temple Buell",
+        "TBH"
       ],
       "tier": "rare",
       "status": "open",
@@ -1284,7 +1305,9 @@
     {
       "name": "University High School",
       "aliases": [
-        "UHS"
+        "UHS",
+        "Uni High",
+        "Uni"
       ],
       "tier": "rare",
       "status": "open",
@@ -2266,7 +2289,8 @@
       "name": "Taft Hall",
       "aliases": [
         "Taft",
-        "Taft-Van Doren"
+        "Taft-Van Doren",
+        "TVD"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -3335,16 +3359,6 @@
       ]
     },
     {
-      "name": "Conference Center",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Champaign (F&S 1214)",
-      "sources": [
-        "https://fs.illinois.edu/building-list-a-z"
-      ]
-    },
-    {
       "name": "Conference Center Addition",
       "aliases": [],
       "tier": "krillion",
@@ -3442,17 +3456,6 @@
       "area": "Urbana (F&S 0365)",
       "sources": [
         "https://fs.illinois.edu/building-list-a-z"
-      ]
-    },
-    {
-      "name": "Dance Studio",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Urbana (F&S 0268)",
-      "sources": [
-        "https://fs.illinois.edu/building-list-a-z",
-        "https://registrar.illinois.edu/faculty-staff/course-catalog-and-scheduling/banner-building-codes/"
       ]
     },
     {
@@ -4006,16 +4009,6 @@
       ]
     },
     {
-      "name": "Garage",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Champaign (F&S 0940)",
-      "sources": [
-        "https://fs.illinois.edu/building-list-a-z"
-      ]
-    },
-    {
       "name": "Garage and Car Pool",
       "aliases": [],
       "tier": "krillion",
@@ -4111,16 +4104,6 @@
       "tier": "krillion",
       "status": "open",
       "area": "Urbana (F&S 1486)",
-      "sources": [
-        "https://fs.illinois.edu/building-list-a-z"
-      ]
-    },
-    {
-      "name": "Grounds Shed",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Champaign/Urbana (F&S 1516, 1533)",
       "sources": [
         "https://fs.illinois.edu/building-list-a-z"
       ]
@@ -4228,16 +4211,6 @@
       "tier": "krillion",
       "status": "open",
       "area": "Urbana (F&S 0885)",
-      "sources": [
-        "https://fs.illinois.edu/building-list-a-z"
-      ]
-    },
-    {
-      "name": "House",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Urbana (F&S 1188)",
       "sources": [
         "https://fs.illinois.edu/building-list-a-z"
       ]
@@ -4713,16 +4686,6 @@
       ]
     },
     {
-      "name": "Multi-Purpose Building",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Champaign (F&S 1532, other)",
-      "sources": [
-        "https://fs.illinois.edu/building-list-a-z"
-      ]
-    },
-    {
       "name": "Natural History Survey Greenhouse",
       "aliases": [],
       "tier": "krillion",
@@ -5021,7 +4984,6 @@
     {
       "name": "Pennsylvania Lounge Building",
       "aliases": [
-        "PAR Lounge",
         "Pennsylvania Lounge"
       ],
       "tier": "krillion",
@@ -5188,16 +5150,6 @@
       "tier": "krillion",
       "status": "open",
       "area": "Champaign (F&S 0829)",
-      "sources": [
-        "https://fs.illinois.edu/building-list-a-z"
-      ]
-    },
-    {
-      "name": "Pole Shed",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Urbana (F&S 1189)",
       "sources": [
         "https://fs.illinois.edu/building-list-a-z"
       ]
@@ -6003,9 +5955,12 @@
       "name": "Student Dining and Residential Programs Building",
       "aliases": [
         "SDRP",
-        "Student Dining & Residential Programs"
+        "Student Dining & Residential Programs",
+        "Ike",
+        "Ikenberry",
+        "Ikenberry Dining Center"
       ],
-      "tier": "krillion",
+      "tier": "schooler",
       "status": "open",
       "area": "Champaign (F&S 1247)",
       "sources": [

@@ -1331,6 +1331,22 @@
         "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
         "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
       ]
+    },
+    {
+      "name": "ANSC 207: The Science of Pets and How to Care for Them",
+      "aliases": [
+        "ANSC 207",
+        "ANSC207",
+        "Science of Pets",
+        "Pets class",
+        "Science of Pets and Their Care"
+      ],
+      "tier": "deep_cut",
+      "area": "UIUC Gen Ed",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {

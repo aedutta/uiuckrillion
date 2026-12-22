@@ -23,7 +23,8 @@
       "name": "309 Green",
       "aliases": [
         "309 E Green",
-        "309 East Green"
+        "309 East Green",
+        "309"
       ],
       "tier": "plankton",
       "status": "open",
@@ -115,7 +116,8 @@
       "sources": [
         "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc/apartments",
         "https://en.uhomes.com/us/urbana-champaign"
-      ]
+      ],
+      "share": false
     },
     {
       "name": "Octave",

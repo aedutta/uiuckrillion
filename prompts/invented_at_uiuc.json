@@ -1600,6 +1600,83 @@
       "sources": [
         "https://en.wikipedia.org/wiki/MESI_protocol"
       ]
+    },
+    {
+      "name": "Eta Kappa Nu",
+      "aliases": [
+        "HKN",
+        "IEEE-HKN",
+        "IEEE Eta Kappa Nu"
+      ],
+      "tier": "deep_cut",
+      "area": "made_at_uiuc | student org (ECE honor society founded at Illinois, Oct 28 1904 by Maurice L. Carr and others; Alpha chapter)",
+      "sources": [
+        "https://hkn.ieee.org/hkn-chapters/all-chapters/alpha-chapter-2",
+        "https://en.wikipedia.org/wiki/Eta_Kappa_Nu"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "PrairieLearn",
+      "aliases": [
+        "Prairie Learn"
+      ],
+      "tier": "rare",
+      "area": "made_at_uiuc | education software (online homework/exam platform, developed since 2014 by Matthew West, Craig Zilles and others in the College of Engineering)",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/29598",
+        "https://mechse.illinois.edu/news/wests-prairielearn-making-waves-change-across-campus"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Computer-Based Testing Facility",
+      "aliases": [
+        "CBTF",
+        "computer based testing facility"
+      ],
+      "tier": "deep_cut",
+      "area": "made_at_uiuc | education (founded by Matthew West and Craig Zilles alongside PrairieLearn)",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/29598"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "NCSA",
+      "aliases": [
+        "National Center for Supercomputing Applications"
+      ],
+      "tier": "rare",
+      "area": "made_at_uiuc | research center (founded 1986 by Larry Smarr)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Center_for_Supercomputing_Applications"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Hot Ones",
+      "aliases": [],
+      "tier": "rare",
+      "area": "by_alumni_later | web series (co-created 2015 by Sean Evans, UIUC BA 2008, and Chris Schonberger)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hot_Ones",
+        "https://en.wikipedia.org/wiki/Sean_Evans_(interviewer)"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Baskin-Robbins",
+      "aliases": [
+        "Baskin Robbins",
+        "31 Flavors"
+      ],
+      "tier": "deep_cut",
+      "area": "by_alumni_later | company (co-founded 1945/46 by Burt Baskin, UIUC 1935)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burton_Baskin"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {

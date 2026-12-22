@@ -931,5 +931,17 @@
     ],
     "closed_or_uncertain": [],
     "untiered": []
+  },
+  "match": {
+    "filler": [
+      "east",
+      "west",
+      "north",
+      "south",
+      "e",
+      "w",
+      "n",
+      "s"
+    ]
   }
 }

@@ -163,7 +163,7 @@
         "Cracked on Green"
       ],
       "tier": "rare",
-      "status": "uncertain",
+      "status": "open",
       "area": "Campustown (619 E Green St storefront, in the former Antonio's space; yellow food truck)",
       "sources": [
         "https://www.hercampus.com/?p=575632",
@@ -223,7 +223,7 @@
         "Merry-Ann's",
         "Merry Anns"
       ],
-      "tier": "rare",
+      "tier": "plankton",
       "status": "open",
       "area": "Champaign (1510 S Neil St). Former campus (1103 W Oregon / 701 S Gregory, Urbana) and downtown (1 E Main) locations no longer appear on the official site.",
       "sources": [
@@ -232,7 +232,8 @@
         "https://www.foodlatenight.com/illinois/champaign",
         "https://dailyillini.com/uncategorized/2013/12/17/6-places-to-eat-at-midnight",
         "https://www.theodysseyonline.com/best-place-eat-chambana",
-        "https://isms.illinois.edu/2019/dining_guide.php"
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-drunk-food/"
       ]
     },
     {
@@ -268,7 +269,7 @@
         "Vinny's Pizza"
       ],
       "tier": "rare",
-      "status": "uncertain",
+      "status": "open",
       "area": "Campustown (Green St, Champaign)",
       "sources": [
         "https://dailyillini.com/?p=323921",
@@ -282,7 +283,7 @@
         "Winging Out"
       ],
       "tier": "rare",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Campustown (301 E Green St, Champaign)",
       "sources": [
         "https://dailyillini.com/uncategorized/2013/12/17/6-places-to-eat-at-midnight",
@@ -328,7 +329,7 @@
         "DPDough"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "open",
       "area": "Campustown (33 E Green St, Champaign)",
       "sources": [
         "https://dailyillini.com/uncategorized/2013/12/17/6-places-to-eat-at-midnight",
@@ -367,7 +368,7 @@
         "Jurassic"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "open",
       "area": "Campustown (404 E Green St, Champaign)",
       "sources": [
         "https://dailyillini.com/features/2014/12/02/jurassic-grill-brings-new-era-of-burgers-to-campus",
@@ -426,13 +427,15 @@
         "Mo's food truck",
         "Mo's Burritos truck"
       ],
-      "tier": "krillion",
-      "status": "uncertain",
-      "area": "Champaign (listing at 40 E Green St; food truck on N Prospect; restaurant on N Neil)",
+      "tier": "schooler",
+      "status": "open",
+      "area": "Food truck at 1104 N Prospect Ave (Prospect & Bradley), north Champaign, off campus; restaurant at 705 N Neil St",
       "sources": [
         "https://www.foodlatenight.com/illinois/champaign",
         "https://www.smilepolitely.com/food-drink/quick-and-affordable-mexican-food-at-mos-burritos-food-truck/",
-        "https://order.online/store/food-truck-mo%27s-burritos-champaign-844934"
+        "https://order.online/store/food-truck-mo%27s-burritos-champaign-844934",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-drunk-food/",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-food-truck/"
       ]
     },
     {

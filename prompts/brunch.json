@@ -104,14 +104,15 @@
         "Urbana Garden",
         "Urbana Garden Family Restaurant"
       ],
-      "tier": "schooler",
+      "tier": "plankton",
       "status": "open",
       "area": "Urbana (810 W Killarney St)",
       "sources": [
         "https://www.chambanamoms.com/2025/06/26/restaurants-champaign-urbana-openings-closings/",
         "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/",
         "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
-        "https://wanderlog.com/list/geoCategory/231454"
+        "https://wanderlog.com/list/geoCategory/231454",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-breakfast-place/"
       ]
     },
     {
@@ -181,7 +182,7 @@
         "Einstein's"
       ],
       "tier": "rare",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Campus (Illini Union, 1401 W Green St), chain",
       "sources": [
         "https://isms.illinois.edu/2019/dining_guide.php"
@@ -350,7 +351,7 @@
         "Miga Champaign"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Champaign",
       "sources": [
         "https://spoonuniversity.com/school/uiuc/miga-offers-new-brunch-options-just-in-time-for-graduation/"

@@ -418,9 +418,7 @@
     {
       "name": "Panera Bread",
       "aliases": [
-        "Panera",
-        "Panda Express",
-        "Panda"
+        "Panera"
       ],
       "tier": "rare",
       "status": "uncertain",
@@ -699,8 +697,8 @@
         "Garcias"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
-      "area": "108 E. Green St., Champaign",
+      "status": "closed",
+      "area": "Green St, Champaign (former; Campustown flagship near 6th & Green closed 2008; by 2021 only the Mattis Ave store was left)",
       "sources": [
         "https://www.allmenus.com/il/champaign/17072-garcias/menu/"
       ]

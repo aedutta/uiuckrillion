@@ -8,7 +8,7 @@
  "known_gaps": [
   "Courses graded only S/U (some seminars, labs, 199/299 topics) are missing from the GPA data.",
   "Cross-listed courses appear as separate codes; titles shared by several codes are not used as aliases.",
-  "Retired classes students still remember (e.g. RHET 105, CS 125) are missing; decide whether past courses count.",
+  "Retired classes students still remember (e.g. RHET 105, CS 125) are missing; decide whether past courses count. RHET 105 (graded CR/NC, so not in the GPA data) was added by hand on 2026-12-23: re-add it after a rebuild.",
   "Enrollment is a proxy for how many players think of a course; tune with real play data.",
   "No gem picked: the team should choose a fun, real One in a Krillion class."
  ],
@@ -40591,6 +40591,21 @@
    "students_since_2022": 21,
    "enrollment_rank": 2723,
    "terms_taught": 1
+  },
+  {
+   "name": "RHET 105",
+   "title": "Writing and Research",
+   "aliases": [
+    "RHET-105",
+    "RHET105",
+    "rhet 105",
+    "Rhet",
+    "Rhetoric",
+    "Rhetoric 105",
+    "Writing and Research"
+   ],
+   "tier": "plankton",
+   "tier_source": "editorial (added by hand: graded CR/NC, so not in the GPA dataset)"
   }
  ]
 }

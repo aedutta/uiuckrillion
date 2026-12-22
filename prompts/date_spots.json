@@ -530,7 +530,7 @@
         "Bread Co",
         "Bread Co."
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "Urbana (706 S. Goodwin Ave.) - Swiss-inspired restaurant",
       "sources": [
@@ -559,7 +559,7 @@
         "Literary",
         "The Literary Book Bar"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "Downtown Champaign - book bar/cafe",
       "sources": [
@@ -627,7 +627,7 @@
         "Boltini"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Downtown Champaign (211 N. Neil St.) - martini bar",
       "sources": [
         "https://localwiki.org/cu/Boltini_Lounge",
@@ -665,7 +665,7 @@
       "name": "Cowboy Monkey",
       "aliases": [],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "open",
       "area": "Downtown Champaign - bar/restaurant",
       "sources": [
         "https://localwiki.org/cu/Cowboy_Monkey",
@@ -718,7 +718,7 @@
         "Manzellas"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "open",
       "area": "Champaign (115 S. First St.) - Italian restaurant",
       "sources": [
         "https://dailyillini.com/?p=132718",
@@ -1113,6 +1113,35 @@
       "sources": [
         "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/"
       ]
+    },
+    {
+      "name": "Fiesta Cafe",
+      "aliases": [
+        "Fiesta Café",
+        "Fiesta"
+      ],
+      "tier": "rare",
+      "area": "Champaign near campus/downtown (216 S. 1st St.) - Mexican restaurant & margaritas",
+      "sources": [
+        "https://www.smilepolitely.com/food-drink/good-margaritas-and-big-tacos-at-fiesta-cafe/",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "The Scratching Post",
+      "aliases": [
+        "Scratching Post",
+        "Scratching Post Cat Cafe",
+        "cat cafe",
+        "cat lounge"
+      ],
+      "tier": "rare",
+      "area": "Midtown/Downtown Champaign (114 E. University Ave.) - cat lounge & board game cafe",
+      "sources": [
+        "https://www.chambanamoms.com/2025/07/07/scratching-post-cat-cafe-champaign/"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {

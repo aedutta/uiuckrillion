@@ -36,7 +36,6 @@
       "name": "Altgeld Hall",
       "aliases": [
         "Altgeld",
-        "Law Building",
         "Altgeld Tower"
       ],
       "tier": "plankton",
@@ -416,6 +415,33 @@
         "https://en.wikipedia.org/wiki/Foellinger_Auditorium",
         "https://admissions.illinois.edu/self-guided-quad-tour/"
       ]
+    },
+    {
+      "name": "Harker Hall fountain",
+      "aliases": [
+        "Harker fountain"
+      ],
+      "tier": "deep_cut",
+      "area": "fountain at Harker Hall, north side of the Main Quad",
+      "sources": [
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Quad squirrels",
+      "aliases": [
+        "squirrels",
+        "squirrel",
+        "the squirrels",
+        "Quad squirrel"
+      ],
+      "tier": "schooler",
+      "area": "Main Quad, brought to campus in 1901",
+      "sources": [
+        "https://las.illinois.edu/news/2023-09-06/squirrel-experiment"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {

@@ -573,7 +573,9 @@
     },
     {
       "name": "Lisle",
-      "aliases": [],
+      "aliases": [
+        "Lyle"
+      ],
       "tier": "rare",
       "status": "open",
       "area": "DuPage County - west suburbs | tier: uncommon",
@@ -2139,6 +2141,26 @@
         "https://news.illinois.edu/view/6367/208033",
         "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
       ]
+    },
+    {
+      "name": "Crest Hill",
+      "aliases": [],
+      "tier": "deep_cut",
+      "area": "Will County",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Crest_Hill,_Illinois"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Bellwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "area": "Cook County - west suburbs",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bellwood,_Illinois"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {

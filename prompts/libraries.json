@@ -24,7 +24,8 @@
         "Funk Library",
         "ACES Library",
         "Funk ACES Library",
-        "Funk ACES"
+        "Funk ACES",
+        "ACES"
       ],
       "tier": "plankton",
       "status": "open",
@@ -41,7 +42,9 @@
         "Grainger",
         "Grainger Library",
         "Grainger Engineering Library",
-        "GELIC"
+        "GELIC",
+        "Engineering Library",
+        "Engineering Lib"
       ],
       "tier": "plankton",
       "status": "open",
@@ -117,7 +120,7 @@
         "Undergrad Library"
       ],
       "tier": "schooler",
-      "status": "open",
+      "status": "closed",
       "area": "FORMER (closed May 13, 2022). The building is being converted into the Archives and Special Collections Building, with a grand opening planned for Spring 2028.",
       "sources": [
         "https://www.library.illinois.edu/geninfo/?p=4576",

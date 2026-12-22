@@ -40,11 +40,20 @@
   // "coffees", "bars" and "cafes" are filler too.
   const isFiller = w => FILLER.has(w) || (w.length > 3 && w.endsWith('s') && FILLER.has(w.slice(0, -1)))
 
-  function core(norm) {
+  function core(norm, extra) {
     const t = tokens(norm)
-    const kept = t.filter(w => !isFiller(w))
+    const kept = t.filter(w => !isFiller(w) && !(extra && extra.has(w)))
     return (kept.length ? kept : t).join(' ')
   }
+
+  // Filler words that still say what KIND of place it is. "Lincoln Hall" is not "Lincoln" (Avenue) and
+  // "Evans Hall" is not Bob Evans: if the guess has one of these, the answer it matches must have it too.
+  // (Leaving it off is fine: "Altgeld" still finds Altgeld Hall.)
+  const KIND = new Set(['hall', 'building', 'center', 'house', 'inn'])
+  const kindsOf = norm => tokens(norm)
+    .map(w => (w === 'centre' || w === 'centres' ? 'center' : w.length > 3 && w.endsWith('s') && KIND.has(w.slice(0, -1)) ? w.slice(0, -1) : w))
+    .filter(w => KIND.has(w))
+  const hasKinds = (need, have) => need.every(w => have.includes(w))
 
   const compact = s => s.replace(/ /g, '')
   const digitsOf = s => (s.match(/\d+/g) || []).join(' ')
@@ -90,14 +99,19 @@
   function createMatcher(answers, opts) {
     opts = opts || {}
     const minPrefix = opts.minPrefix || 5
-    const forms = []          // { id, full, core, fullC, coreC, digits }
-    const exact = new Map()   // normalized string -> Set(answer index)
+    // Extra filler words for one prompt, e.g. "east"/"west" for streets ("East John Street" is John Street).
+    const extra = new Set((opts.filler || []).map(w => normalize(w)))
+    const coreOf = n => core(n, extra)
+    const fill = w => isFiller(w) || extra.has(w)
+    const forms = []          // { id, full, core, fullC, coreC, digits, kinds }
+    const fullExact = new Map()   // a name or alias as written (normalized, or without spaces) -> Set(answer index)
+    const coreExact = new Map()   // the same with filler words dropped
     const tokenOwners = new Map() // core token -> Set(answer index)
 
-    const addExact = (key, id) => {
+    const addTo = (map, key, id) => {
       if (!key) return
-      if (!exact.has(key)) exact.set(key, new Set())
-      exact.get(key).add(id)
+      if (!map.has(key)) map.set(key, new Set())
+      map.get(key).add(id)
     }
 
     answers.forEach((a, id) => {
@@ -105,10 +119,10 @@
       for (const s of surfaces) {
         const full = normalize(s)
         if (!full) continue
-        const c = core(full)
-        forms.push({ id, full, core: c, fullC: compact(full), coreC: compact(c), digits: digitsOf(full) })
-        addExact(full, id); addExact(compact(full), id)
-        addExact(c, id); addExact(compact(c), id)
+        const c = coreOf(full)
+        forms.push({ id, full, core: c, fullC: compact(full), coreC: compact(c), digits: digitsOf(full), kinds: kindsOf(full) })
+        addTo(fullExact, full, id); addTo(fullExact, compact(full), id)
+        addTo(coreExact, c, id); addTo(coreExact, compact(c), id)
         for (const t of tokens(c)) {
           if (t.length >= 5 && !/\d/.test(t)) {
             if (!tokenOwners.has(t)) tokenOwners.set(t, new Set())
@@ -124,26 +138,41 @@
     function match(input) {
       const full = normalize(input)
       if (!full) return result('none', { reason: 'empty' })
-      const c = core(full)
+      const c = coreOf(full)
       const digits = digitsOf(full)
+      const kinds = kindsOf(full)
+      // Can this answer's form be reached through its core, given the kind words the guess used?
+      const kindOk = f => hasKinds(kinds, f.kinds)
+      const idKindOk = (id, key) => forms.some(f => f.id === id && [f.full, f.fullC, f.core, f.coreC].includes(key) && kindOk(f))
+      const exactResult = ids => ids.size === 1
+        ? result('match', { answer: answers[one(ids)], method: 'exact', distance: 0 })
+        : result('ambiguous', { options: [...ids].map(i => answers[i]), method: 'exact' })
 
-      // 1. Exact (normalized, filler-stripped, or space-insensitive)
+      // 1a. Exact: the guess is a name or alias as written. This beats a match that needs filler dropped,
+      //     so "isr" is ISR on the dining list even though "ISR cafe" (InfiniTEA) also cores to "isr".
+      for (const key of [full, compact(full)]) {
+        const ids = fullExact.get(key)
+        if (ids) return exactResult(ids)
+      }
+      // 1b. Exact once filler words are dropped from the guess and/or the answer ("the murphys bar").
+      //     Through the core, only answers that also carry the guess's kind words.
       for (const key of [full, compact(full), c, compact(c)]) {
-        const ids = exact.get(key)
-        if (ids && ids.size === 1) return result('match', { answer: answers[one(ids)], method: 'exact', distance: 0 })
-        if (ids && ids.size > 1) return result('ambiguous', { options: [...ids].map(i => answers[i]), method: 'exact' })
+        let ids = new Set([...(coreExact.get(key) || []), ...(key === c || key === compact(c) ? fullExact.get(key) || [] : [])])
+        if (kinds.length) ids = new Set([...ids].filter(id => idKindOk(id, key)))
+        if (ids.size) return exactResult(ids)
       }
 
       const q = compact(c)
       const qFull = compact(full)
       if (q.length < 2) return result('none', { reason: 'too short' })
       // Only filler words ("cafe", "the bar", "coffees") and no exact hit: never guess.
-      if (tokens(full).every(isFiller)) return result('none', { reason: 'only generic words' })
+      if (tokens(full).every(fill)) return result('none', { reason: 'only generic words' })
 
       // 2. Fuzzy: best distance per answer. Digits must match exactly.
       const best = new Map() // id -> distance
       for (const f of forms) {
         if (f.digits !== digits) continue
+        if (!kindOk(f)) continue
         for (const [inp, cand] of [[q, f.coreC], [qFull, f.fullC]]) {
           // Judge by the shorter side, so a missing whole word ("library" vs "law library") is not a typo.
           const max = Math.min(allowance(cand.length), allowance(inp.length))
@@ -169,7 +198,9 @@
       if (qFull.length >= minPrefix && !digits) {
         const ids = new Set()
         for (const f of forms) {
-          if (f.fullC.startsWith(qFull) || f.coreC.startsWith(q)) ids.add(f.id)
+          // A guess that names its kind ("lincoln hall") is not cut off mid-name: only the full form counts.
+          // The core of the guess must itself be long enough ("the arc" is not a cut-off "Archives …").
+          if (f.fullC.startsWith(qFull) || (!kinds.length && q.length >= minPrefix && f.coreC.startsWith(q))) ids.add(f.id)
         }
         if (ids.size === 1) return result('match', { answer: answers[one(ids)], method: 'prefix', distance: 0 })
         if (ids.size > 1) return result('ambiguous', { options: [...ids].slice(0, 3).map(i => answers[i]), method: 'prefix' })
@@ -177,13 +208,18 @@
 
       // 4. One distinctive word ("paradiso" -> Caffe Paradiso), with typo tolerance.
       const words = tokens(c)
-      if (words.length === 1 && q.length >= 5 && !digits) {
-        const ids = new Set()
+      // Only for a guess that is just that word: "lincoln hall" is not a cut-down "Lincoln Avenue Residence Halls".
+      if (words.length === 1 && q.length >= 5 && !digits && !kinds.length) {
+        const ids = new Set(), shared = new Set()
         for (const [tok, owners] of tokenOwners) {
-          if (owners.size !== 1) continue
-          if (editDistance(q, tok, allowance(tok.length) - 1) <= allowance(tok.length) - 1) ids.add(one(owners))
+          if (owners.size > 3) continue
+          if (editDistance(q, tok, allowance(tok.length) - 1) > allowance(tok.length) - 1) continue
+          if (owners.size === 1) ids.add(one(owners))
+          else for (const id of owners) shared.add(id)
         }
         if (ids.size === 1) return result('match', { answer: answers[one(ids)], method: 'word', distance: 0 })
+        // A word two or three answers share ("malatang"): offer them.
+        if (!ids.size && shared.size >= 2 && shared.size <= 3) return result('ambiguous', { options: [...shared].map(i => answers[i]), method: 'word' })
       }
 
       return result('none', { reason: 'no close answer' })
@@ -194,30 +230,46 @@
 
   // The same place is often an answer to several prompts, and each list grew its own nicknames ("Chem Annex"
   // was on the Main Quad list but not the buildings list). Give every answer the names and aliases its
-  // same-named twins carry on other lists, unless one would collide with a different answer on this list.
+  // same-named twins carry on other lists, unless one would collide with a different answer on this list,
+  // by any of the keys the matcher looks up (as written, without spaces, or with filler words dropped).
+  // Opt out per list ("share_aliases": false) or per answer ("share": false) when a name means different
+  // things on different lists (varsity vs intramural Basketball; Latitude the dining station vs the apartments).
   // Answers keep their identity; only their alias arrays grow. Run it once, before building matchers.
   function shareAliases(prompts) {
+    const keysOf = f => {
+      const n = normalize(f), c = core(n)
+      return [...new Set([n, compact(n), c, compact(c)])].filter(Boolean)
+    }
+    const sharing = p => p.share_aliases !== false
     const twins = new Map()
-    for (const p of prompts) for (const a of p.answers || []) {
-      const key = normalize(a.name)
-      if (!twins.has(key)) twins.set(key, [])
-      twins.get(key).push({ p, forms: [a.name, ...(a.aliases || [])] })
+    for (const p of prompts) {
+      if (!sharing(p)) continue
+      for (const a of p.answers || []) {
+        if (a.share === false) continue
+        const key = normalize(a.name)
+        if (!twins.has(key)) twins.set(key, [])
+        twins.get(key).push({ p, forms: [a.name, ...(a.aliases || [])] })
+      }
     }
     let added = 0
     for (const p of prompts) {
-      const owner = new Map()
-      for (const a of p.answers || []) for (const f of [a.name, ...(a.aliases || [])]) {
-        const n = normalize(f)
-        owner.set(n, owner.has(n) && owner.get(n) !== a ? null : a)
-      }
+      if (!sharing(p)) continue
+      const owner = new Map() // key -> answer, or null when two answers already share it
+      const own = (k, a) => owner.set(k, owner.has(k) && owner.get(k) !== a ? null : a)
+      for (const a of p.answers || []) for (const f of [a.name, ...(a.aliases || [])]) for (const k of keysOf(f)) own(k, a)
       for (const a of p.answers || []) {
+        if (a.share === false) continue
+        const mine = new Set([a.name, ...(a.aliases || [])].map(normalize))
         const extra = []
         for (const t of twins.get(normalize(a.name)) || []) {
           if (t.p === p) continue
           for (const f of t.forms) {
             const n = normalize(f)
-            if (!n || owner.has(n)) continue
-            owner.set(n, a)
+            if (!n || mine.has(n)) continue
+            const keys = keysOf(f)
+            if (keys.some(k => owner.has(k) && owner.get(k) !== a)) continue
+            for (const k of keys) owner.set(k, a)
+            mine.add(n)
             extra.push(f)
           }
         }

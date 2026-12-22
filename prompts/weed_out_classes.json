@@ -116,7 +116,11 @@
         "Orgo 1",
         "Orgo I",
         "Organic Chemistry",
-        "Organic Chem"
+        "Organic Chem",
+        "OChem",
+        "O Chem",
+        "O-Chem",
+        "Ochem 1"
       ],
       "tier": "schooler",
       "status": "open",
@@ -264,7 +268,10 @@
         "Chem 332",
         "Orgo 2",
         "Orgo II",
-        "Organic Chemistry II"
+        "Organic Chemistry II",
+        "OChem 2",
+        "O Chem 2",
+        "Ochem II"
       ],
       "tier": "rare",
       "status": "open",
@@ -436,7 +443,8 @@
       "name": "TAM 211: Statics",
       "aliases": [
         "TAM 211",
-        "TAM211"
+        "TAM211",
+        "Statics"
       ],
       "tier": "rare",
       "status": "open",

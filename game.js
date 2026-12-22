@@ -82,6 +82,8 @@
 
   // Prompts whose lists overlap. When a guess misses here but is on a sibling's list,
   // the player is told why (e.g. a Nobel-winning professor who isn't an alum).
+  // Lists whose 'closed' answers are retired things, not shut-down places.
+  const RETIRED_NOT_CLOSED = new Set(['invented_at_uiuc', 'traditions'])
   const GROUPS = [
     ['late_night_food', 'green_st_food', 'pizza', 'boba', 'brunch', 'dessert', 'coffee', 'dining', 'bars'],
     ['alums', 'nobel', 'illini_legends', 'pro_athletes'],
@@ -326,7 +328,7 @@
 
   function startRound() {
     const p = rounds[i]
-    if (!p.matcher) p.matcher = KrillionMatcher.createMatcher(p.answers)
+    if (!p.matcher) p.matcher = KrillionMatcher.createMatcher(p.answers, p.match)
     el.round.textContent = `ROUND ${i + 1} / ${rounds.length}`
     ;[...el.steps.children].forEach((x, k) => { x.className = k < i ? 'done' : k === i ? 'now' : '' })
     el.q.textContent = p.prompt
@@ -395,13 +397,19 @@
   }
 
   // Where else do we know this guess from? Only confident matches (exact name/alias or one typo).
+  // Names this list deliberately leaves out (excluded.out_of_scope / rejected), as a matcher of their own.
+  function heldMatcherOf(p) {
+    if (p.heldMatcher !== undefined) return p.heldMatcher
+    const ex = p.excluded || {}
+    const held = [...(ex.out_of_scope || []), ...(ex.rejected || [])].filter(x => x && x.name).map(x => ({ name: x.name, aliases: [] }))
+    return (p.heldMatcher = held.length ? KrillionMatcher.createMatcher(held, p.match) : null)
+  }
+
   function knownElsewhere(p, typed) {
     const sure = r => r.status === 'match' && (r.method === 'exact' || r.distance <= 1)
-    const ex = p.excluded || {}
-    const held = [...(ex.out_of_scope || []), ...(ex.rejected || [])].map(x => ({ name: x.name, aliases: [] }))
-    if (held.length) {
-      p.heldMatcher = p.heldMatcher || KrillionMatcher.createMatcher(held)
-      const r = p.heldMatcher.match(typed)
+    const hm = heldMatcherOf(p)
+    if (hm) {
+      const r = hm.match(typed)
       if (sure(r)) return { text: `We’ve looked at ${r.answer.name} for this one and left it off for now.`, where: 'held' }
     }
     const group = GROUPS.find(g => g.includes(p.key)) || []
@@ -409,7 +417,7 @@
       if (key === p.key) continue
       const o = all.find(d => d.key === key)
       if (!o) continue
-      o.matcher = o.matcher || KrillionMatcher.createMatcher(o.answers)
+      o.matcher = o.matcher || KrillionMatcher.createMatcher(o.answers, o.match)
       const r = o.matcher.match(typed)
       if (sure(r)) {
         const list = o.prompt.replace(/^Name (a|an) /i, '')
@@ -431,7 +439,14 @@
     }
     clearPending()
     attempts.push(typed)
-    const r = rounds[i].matcher.match(typed)
+    let r = rounds[i].matcher.match(typed)
+    // A name this list deliberately leaves out ("Chicago" for suburbs) is rejected outright, not turned into
+    // a "did you mean" for a lookalike (Chicago Heights). Exact names and aliases on the list still win.
+    if (r.status === 'ambiguous' || (r.status === 'match' && r.method !== 'exact')) {
+      const hm = heldMatcherOf(rounds[i])
+      const h = hm && hm.match(typed)
+      if (h && h.status === 'match' && h.method === 'exact') r = { status: 'none', reason: 'held' }
+    }
     const entry = logGuess(typed, r)
     // Corrections happen in the box before anything is planted: a typo fix ('fuzzy') or a filled-in
     // name ('prefix', 'word') replaces the text with the answer it found, and Enter again plants it.
@@ -498,7 +513,7 @@
   // made of it, and what the player did next. That shows which typos to forgive and which answers are missing.
   function logGuess(text, r) {
     const entry = {
-      guess: text, result: r.status === 'match' ? r.method : r.status,
+      guess: text, result: r.status === 'match' ? r.method : r.reason === 'held' ? 'held' : r.status,
       matched: r.status === 'match' ? r.answer.name : r.status === 'ambiguous' ? r.options.map(o => o.name).join(' / ') : '',
       outcome: r.status === 'match' ? (r.method === 'exact' ? 'planted' : 'suggested') : r.status === 'ambiguous' ? 'offered choices' : 'rejected',
       ms: Math.round(performance.now() - roundStart),
@@ -592,7 +607,7 @@
       const pct = lastCrowd.share * 100
       bits.push(`${pct < 1 ? 'Under 1%' : `${Math.round(pct)}%`} of ${lastCrowd.n} players said this.`)
     } else if (t) bits.push(t.note)
-    if (answer && answer.status === 'closed') bits.push('Closed now, but it counts.')
+    if (answer && answer.status === 'closed') bits.push(RETIRED_NOT_CLOSED.has(p.key) ? 'Retired now, but it counts.' : 'Closed now, but it counts.')
     el.rvNote.textContent = bits.join(' ')
     fillReportRow(p, answer, typed)
     el.rvVote.querySelectorAll('button').forEach(x => x.classList.remove('picked'))

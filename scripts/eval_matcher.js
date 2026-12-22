@@ -65,7 +65,7 @@ for (const key of keys) {
   if (!data) continue
   const answers = data.answers || []
   if (!answers.length) continue
-  const m = createMatcher(answers)
+  const m = createMatcher(answers, data.match)
   const c = { right: 0, wrong: 0, ambiguous: 0, none: 0 }
   const wrongs = []
   answers.forEach(a => {

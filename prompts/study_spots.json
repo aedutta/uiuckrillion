@@ -449,7 +449,12 @@
         "Sidney Lu",
         "Sidney Lu MEB",
         "MEB",
-        "Mechanical Engineering Building"
+        "Mechanical Engineering Building",
+        "Mech Building",
+        "MechE Building",
+        "ME Building",
+        "Mech E Building",
+        "Mechanical Building"
       ],
       "tier": "rare",
       "status": "open",

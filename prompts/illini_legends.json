@@ -67,7 +67,6 @@
         "Harold Grange",
         "Galloping Ghost",
         "The Galloping Ghost",
-        "Grange",
         "Wheaton Iceman",
         "Wheaton Ice Man"
       ],
@@ -1389,6 +1388,85 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
       ]
+    },
+    {
+      "name": "Isaiah Williams",
+      "aliases": [],
+      "tier": "rare",
+      "area": "football; 2019-23; QB then WR (first-team All-Big Ten); now NFL Jets",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Isaiah_Williams_(wide_receiver,_born_2001)"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Kylan Boswell",
+      "aliases": [
+        "Boswell"
+      ],
+      "tier": "schooler",
+      "area": "men's basketball; 2024-26; G (2026 Final Four)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kylan_Boswell"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Andrej Stojaković",
+      "aliases": [
+        "Andrej Stojakovic",
+        "Stojakovic",
+        "Stojaković"
+      ],
+      "tier": "schooler",
+      "area": "men's basketball; 2025-present; G (2026 Final Four; son of Peja)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andrej_Stojaković"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "David Mirković",
+      "aliases": [
+        "David Mirkovic",
+        "Mirkovic",
+        "Mirković"
+      ],
+      "tier": "rare",
+      "area": "men's basketball; 2025-present; F (2026 Final Four)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/David_Mirković"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Tomislav Ivišić",
+      "aliases": [
+        "Tomislav Ivisic",
+        "Ivisic",
+        "Ivišić"
+      ],
+      "tier": "rare",
+      "area": "men's basketball; 2024-present; C (2026 Final Four)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tomislav_Ivišić"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Zvonimir Ivišić",
+      "aliases": [
+        "Zvonimir Ivisic",
+        "Zvonimir",
+        "Ivisic",
+        "Ivišić"
+      ],
+      "tier": "rare",
+      "area": "men's basketball; 2025-present (Kentucky 2023-24, Arkansas 2024-25); F/C (2026 Final Four)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zvonimir_Ivišić"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {

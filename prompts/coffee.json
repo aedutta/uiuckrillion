@@ -115,7 +115,7 @@
         "Caffè Paradiso",
         "Caffe Paradisio"
       ],
-      "tier": "schooler",
+      "tier": "plankton",
       "status": "open",
       "area": "Urbana campus edge (801 S Lincoln Ave)",
       "sources": [
@@ -123,7 +123,8 @@
         "https://mycoffeeexplorer.com/guides/urbana-il",
         "https://cremaapp.com/coffee/illinois/urbana",
         "https://wanderlog.com/list/geoCategory/294369",
-        "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/"
+        "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-coffee-shop/"
       ]
     },
     {
@@ -355,13 +356,14 @@
         "7brew",
         "7 Brew Coffee"
       ],
-      "tier": "deep_cut",
+      "tier": "schooler",
       "status": "open",
       "area": "Champaign (Springfield Ave, S Neil) + Urbana (N Broadway), drive-thru",
       "sources": [
         "https://locations.7brew.com/il/champaign/1805-south-neil-street",
         "https://www.chambanamoms.com/tag/seven-brew/",
-        "https://7brew.com/location/illinois-champaign-000778"
+        "https://7brew.com/location/illinois-champaign-000778",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-coffee-shop/"
       ]
     },
     {

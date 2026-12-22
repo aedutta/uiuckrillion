@@ -235,7 +235,12 @@
         "Dinin Illini Food Truck",
         "Dinin' Illini",
         "Good2Go Food Truck",
-        "Good2Go truck"
+        "Good2Go truck",
+        "Illini Food Truck",
+        "Dining Food Truck",
+        "Good2Go",
+        "Good 2 Go",
+        "Food Truck"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -348,11 +353,13 @@
       ]
     },
     {
-      "name": "Abbondante Grill",
+      "name": "Abbondante",
       "aliases": [
-        "Abbondante"
+        "Abbondante Grill",
+        "Abbondante Pizza & Pasta",
+        "Abbondante Pizza and Pasta"
       ],
-      "tier": "krillion",
+      "tier": "deep_cut",
       "status": "open",
       "area": "Micro-restaurant in Pennsylvania Avenue Dining Hall (PAR)",
       "sources": [
@@ -399,13 +406,16 @@
     },
     {
       "name": "Latitude",
-      "aliases": [],
+      "aliases": [
+        "Latitudes"
+      ],
       "tier": "krillion",
       "status": "open",
       "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
       "sources": [
         "https://eatsmart.housing.illinois.edu/NetNutrition/46"
-      ]
+      ],
+      "share": false
     },
     {
       "name": "Provolone Soup, Salad, Deli & Dessert Station",
@@ -433,11 +443,12 @@
       ]
     },
     {
-      "name": "Saporito Pasta",
+      "name": "Saporito",
       "aliases": [
-        "Saporito"
+        "Saporito Pizza",
+        "Saporito Pasta"
       ],
-      "tier": "krillion",
+      "tier": "deep_cut",
       "status": "open",
       "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
       "sources": [
@@ -448,33 +459,6 @@
       "name": "Sky Garden",
       "aliases": [],
       "tier": "krillion",
-      "status": "open",
-      "area": "Micro-restaurant in Pennsylvania Avenue Dining Hall (PAR)",
-      "sources": [
-        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
-      ]
-    },
-    {
-      "name": "Saporito Pizza",
-      "aliases": [
-        "Saporito"
-      ],
-      "tier": "deep_cut",
-      "tier_source": "manual fix (was merged into Saporito Pasta)",
-      "status": "open",
-      "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
-      "sources": [
-        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
-      ]
-    },
-    {
-      "name": "Abbondante Pizza & Pasta",
-      "aliases": [
-        "Abbondante Pizza and Pasta",
-        "Abbondante"
-      ],
-      "tier": "deep_cut",
-      "tier_source": "manual fix (was merged into Abbondante Grill)",
       "status": "open",
       "area": "Micro-restaurant in Pennsylvania Avenue Dining Hall (PAR)",
       "sources": [

@@ -41,7 +41,8 @@
         "100E",
         "100E Yellow",
         "100W",
-        "100W Yellow"
+        "100W Yellow",
+        "Yellow 1"
       ],
       "tier": "plankton",
       "status": "open",
@@ -76,7 +77,8 @@
         "120E",
         "120E Teal",
         "120W",
-        "120W Teal"
+        "120W Teal",
+        "Teal 12"
       ],
       "tier": "plankton",
       "status": "open",
@@ -110,7 +112,8 @@
         "130E",
         "130E Silver",
         "130W",
-        "130W Silver"
+        "130W Silver",
+        "Silver 13"
       ],
       "tier": "plankton",
       "status": "open",
@@ -144,7 +147,8 @@
         "220E",
         "220E Illini",
         "220W",
-        "220W Illini"
+        "220W Illini",
+        "Illini 22"
       ],
       "tier": "plankton",
       "status": "open",
@@ -168,7 +172,8 @@
         "10E",
         "10E Gold",
         "10W",
-        "10W Gold"
+        "10W Gold",
+        "Gold 10"
       ],
       "tier": "schooler",
       "status": "open",
@@ -201,7 +206,8 @@
         "20E",
         "20E Red",
         "20W",
-        "20W Red"
+        "20W Red",
+        "Red 2"
       ],
       "tier": "schooler",
       "status": "open",
@@ -224,7 +230,8 @@
         "21E",
         "21E Raven",
         "21W",
-        "21W Raven"
+        "21W Raven",
+        "Raven 21"
       ],
       "tier": "schooler",
       "status": "open",
@@ -247,7 +254,8 @@
         "24E",
         "24E Link",
         "24W",
-        "24W Link"
+        "24W Link",
+        "Link 24"
       ],
       "tier": "schooler",
       "status": "open",
@@ -282,7 +290,8 @@
         "50E",
         "50E Green",
         "50W",
-        "50W Green"
+        "50W Green",
+        "Green 5"
       ],
       "tier": "schooler",
       "status": "open",
@@ -306,7 +315,8 @@
         "14E",
         "14E Navy",
         "14W",
-        "14W Navy"
+        "14W Navy",
+        "Navy 14"
       ],
       "tier": "rare",
       "status": "open",
@@ -354,7 +364,8 @@
         "30E",
         "30E Lavender",
         "30W",
-        "30W Lavender"
+        "30W Lavender",
+        "Lavender 3"
       ],
       "tier": "rare",
       "status": "open",
@@ -377,7 +388,8 @@
         "4E",
         "4E Blue",
         "4W",
-        "4W Blue"
+        "4W Blue",
+        "Blue 4"
       ],
       "tier": "rare",
       "status": "open",
@@ -400,7 +412,8 @@
         "6E",
         "6E Orange",
         "6W",
-        "6W Orange"
+        "6W Orange",
+        "Orange 6"
       ],
       "tier": "rare",
       "status": "open",
@@ -423,7 +436,8 @@
         "8E",
         "8E Bronze",
         "8W",
-        "8W Bronze"
+        "8W Bronze",
+        "Bronze 8"
       ],
       "tier": "rare",
       "status": "open",
@@ -471,7 +485,8 @@
         "11E",
         "11E Ruby",
         "11W",
-        "11W Ruby"
+        "11W Ruby",
+        "Ruby 11"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -510,7 +525,8 @@
         "16E",
         "16E Pink",
         "16W",
-        "16W Pink"
+        "16W Pink",
+        "Pink 16"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -535,7 +551,8 @@
         "280E",
         "280E tranSPORT",
         "280W",
-        "280W tranSPORT"
+        "280W tranSPORT",
+        "tranSPORT 280"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -571,7 +588,8 @@
         "70E",
         "70E Grey",
         "70W",
-        "70W Grey"
+        "70W Grey",
+        "Grey 7"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -594,7 +612,8 @@
         "9E",
         "9E Brown",
         "9W",
-        "9W Brown"
+        "9W Brown",
+        "Brown 9"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -617,7 +636,8 @@
         "17E",
         "17E Cherry",
         "17W",
-        "17W Cherry"
+        "17W Cherry",
+        "Cherry 17"
       ],
       "tier": "krillion",
       "status": "open",
@@ -640,7 +660,8 @@
         "180E",
         "180E Lime",
         "180W",
-        "180W Lime"
+        "180W Lime",
+        "Lime 180"
       ],
       "tier": "krillion",
       "status": "open",

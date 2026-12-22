@@ -122,7 +122,7 @@
         "Manolo's Pizza",
         "Manolo's Pizza and Empanadas"
       ],
-      "tier": "schooler",
+      "tier": "plankton",
       "status": "open",
       "area": "Urbana - campus, 1115 W Oregon St",
       "sources": [
@@ -141,7 +141,7 @@
         "Mia Za's Cafe",
         "Mia Za's Italian Cafe"
       ],
-      "tier": "schooler",
+      "tier": "plankton",
       "status": "open",
       "area": "Champaign - Campustown, 629 E Green St",
       "sources": [
@@ -186,7 +186,7 @@
         "Blaze Fast-Fire'd Pizza"
       ],
       "tier": "rare",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Campus - Illini Union; off-campus store (2506 N Prospect Ave, opened ~2017) closed August 2022",
       "sources": [
         "https://www.chambanamoms.com/2022/08/31/openings-closings-in-champaign-urbana-restaurants/",
@@ -233,7 +233,7 @@
       ],
       "tier": "rare",
       "status": "open",
-      "area": "Chain - Champaign, 1907 W Springfield Ave (earlier 401 W Kirby Ave per Her Campus)",
+      "area": "Champaign: 512 S Neil St (near Neil & Green) and 1907 W Springfield Ave",
       "sources": [
         "https://phoenix.aws.mapquest.com/us/illinois/jets-pizza-358649826",
         "https://www.hercampus.com/?p=594160",
@@ -386,7 +386,7 @@
         "Geovantis"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Champaign - Campustown bar, 401 E Green St",
       "sources": [
         "https://isms.illinois.edu/2019/dining_guide.php"
@@ -437,7 +437,7 @@
       "name": "One World Pizza",
       "aliases": [],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Champaign - Campustown, 508 E Green St",
       "sources": [
         "https://reviews.birdeye.com/d/pizza/champaign-il"
@@ -486,7 +486,7 @@
       "name": "Sbarro",
       "aliases": [],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Campus - Illini Union, 1401 W Green St, Urbana",
       "sources": [
         "https://isms.illinois.edu/2019/dining_guide.php"

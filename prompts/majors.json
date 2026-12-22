@@ -195,7 +195,9 @@
       "name": "Computer Engineering",
       "aliases": [
         "CompE",
-        "Computer Eng"
+        "Computer Eng",
+        "ECE",
+        "Electrical and Computer Engineering"
       ],
       "tier": "schooler",
       "status": "open",
@@ -221,7 +223,9 @@
     {
       "name": "Electrical Engineering",
       "aliases": [
-        "EE"
+        "EE",
+        "ECE",
+        "Electrical and Computer Engineering"
       ],
       "tier": "schooler",
       "status": "open",
@@ -2166,7 +2170,16 @@
   ],
   "excluded": {
     "out_of_scope": [],
-    "rejected": []
+    "rejected": [
+      {
+        "name": "Engineering",
+        "reason": "A college (Grainger), not a major."
+      },
+      {
+        "name": "Business",
+        "reason": "Gies is a college; the majors are Accountancy, Finance, etc. 'Business Undeclared' is not a major."
+      }
+    ]
   },
   "review": {
     "alias_collisions": [

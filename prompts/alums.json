@@ -1892,6 +1892,31 @@
         "https://giesbusiness.illinois.edu/"
       ],
       "review": "Accepted though he has no Wikipedia article: players expect him (Illinois Chicks' version counts him). A bare 'Gies' is not an alias because it also names the college."
+    },
+    {
+      "name": "Keaton Wagler",
+      "aliases": [
+        "Wagler"
+      ],
+      "tier": "schooler",
+      "area": "sports (NBA, Clippers; led Illinois to 2026 Final Four)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Keaton_Wagler"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Brandin Podziemski",
+      "aliases": [
+        "Podz",
+        "Podziemski"
+      ],
+      "tier": "deep_cut",
+      "area": "sports (NBA, Golden State Warriors; Illinois 2021-22, 16 games off the bench, before Santa Clara)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brandin_Podziemski"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {

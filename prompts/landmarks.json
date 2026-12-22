@@ -945,6 +945,49 @@
       "sources": [
         "https://dailyillini.com/uncategorized/2011/10/13/statues-art-that-hide-in-plain-sight-help-enrich-our-campus-community-life"
       ]
+    },
+    {
+      "name": "Dick Butkus statue",
+      "aliases": [
+        "Butkus statue",
+        "Butkus",
+        "Dick Butkus"
+      ],
+      "tier": "rare",
+      "area": "statue - outside Gies Memorial Stadium / Smith Football Center (unveiled Oct 2019)",
+      "sources": [
+        "https://fightingillini.com/news/2019/10/11/football-dick-butkus-statue-unveiled"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Diana Fountain",
+      "aliases": [
+        "Diana",
+        "Diana statue",
+        "Diana sculpture"
+      ],
+      "tier": "deep_cut",
+      "area": "Carl Milles bronze fountain in the courtyard west of the Illini Union",
+      "sources": [
+        "https://www.chambanamoms.com/2026/03/04/family-friendly-university-of-illinois-quad/"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Tau Beta Pi bent",
+      "aliases": [
+        "Tau Beta Pi statue",
+        "TBP bent",
+        "the bent",
+        "Tau Beta Pi"
+      ],
+      "tier": "deep_cut",
+      "area": "statue of the Tau Beta Pi insignia outside Engineering Hall west entrance",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tau_Beta_Pi"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {

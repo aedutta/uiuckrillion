@@ -135,7 +135,10 @@
       "name": "Shawnee National Forest",
       "aliases": [
         "Shawnee",
-        "Jackson Falls"
+        "Jackson Falls",
+        "Garden of the Gods",
+        "Garden of the Gods Illinois",
+        "Garden of the Gods Recreation Area"
       ],
       "tier": "schooler",
       "status": "open",
@@ -853,7 +856,7 @@
         "Grand Bear Lodge"
       ],
       "tier": "krillion",
-      "status": "uncertain",
+      "status": "open",
       "area": "Indoor waterpark resort near Starved Rock (Utica), ~2 hr north",
       "sources": [
         "https://www.chambanamoms.com/day-trips/"

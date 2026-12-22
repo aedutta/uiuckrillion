@@ -515,7 +515,7 @@
       "name": "Quad Cones",
       "aliases": [],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Illini Union (southwest entrance), on campus - ice cream",
       "sources": [
         "https://dailyillini.com/uncategorized/2013/04/17/get-the-scoop-top-spots-for-summer-treats"
@@ -689,6 +689,18 @@
         "https://www.ubereats.com/store/teamoji/WGIfSaSuQAC1_d8VzQCaWw"
       ],
       "review": "Added by team call: a boba shop, but its menu has tiramisu, mochi and donuts, and players type it for dessert."
+    },
+    {
+      "name": "Culver's",
+      "aliases": [
+        "Culvers"
+      ],
+      "tier": "rare",
+      "area": "Champaign (2302 S Neil St; 903 W Marketview Dr) and Urbana (201 W University Ave) - frozen custard, chain",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-milkshake/"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {

@@ -25,8 +25,7 @@
         "Activities and Recreation Center",
         "Activities & Recreation Center",
         "the ARC",
-        "IMPE",
-        "Intramural Physical Education Building"
+        "IMPE"
       ],
       "tier": "plankton",
       "status": "open",
@@ -350,7 +349,9 @@
       "aliases": [
         "Bardeen Quad",
         "Bardeen Quadrangle",
-        "Engineering Quadrangle"
+        "Engineering Quadrangle",
+        "Eng Quad",
+        "Bardeen"
       ],
       "tier": "rare",
       "status": "open",
@@ -368,7 +369,8 @@
         "ACES Library",
         "Funk ACES Library",
         "Funk ACES",
-        "Funk Family ACES Library"
+        "Funk Family ACES Library",
+        "ACES"
       ],
       "tier": "rare",
       "status": "open",
@@ -411,7 +413,9 @@
       "aliases": [
         "Lincoln Avenue Residence Halls",
         "LAR Dining Hall",
-        "Lincoln Avenue Dining Hall"
+        "Lincoln Avenue Dining Hall",
+        "Lincoln Ave",
+        "Lincoln Avenue"
       ],
       "tier": "rare",
       "status": "open",
@@ -571,7 +575,7 @@
       "aliases": [],
       "tier": "deep_cut",
       "status": "open",
-      "area": "Open area on the first floor of Engineering Hall used for engineering social events",
+      "area": "Open area just outside Engineering Hall's west entrance (south end of the Engineering Quad), used for engineering social events and Engineering Open House",
       "sources": [
         "https://en.wikipedia.org/wiki/Engineering_Hall_(University_of_Illinois_Urbana-Champaign)"
       ]
@@ -734,7 +738,12 @@
         "Sidney Lu Mechanical Engineering Building",
         "Mechanical Engineering Building",
         "LuMEB",
-        "LUMEB"
+        "LUMEB",
+        "Mech Building",
+        "MechE Building",
+        "ME Building",
+        "Mech E Building",
+        "Mechanical Building"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -954,6 +963,74 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
       ]
+    },
+    {
+      "name": "Lincoln",
+      "aliases": [
+        "Lincoln Hall"
+      ],
+      "tier": "rare",
+      "area": "Lincoln Hall, 702 S Wright St, Main Quad",
+      "sources": [
+        "https://fs.illinois.edu/building-list-a-z"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "FLB",
+      "aliases": [
+        "LCLB",
+        "Foreign Languages Building",
+        "Foreign Language Building",
+        "Literatures, Cultures and Linguistics Building",
+        "Literatures, Cultures & Linguistics Building"
+      ],
+      "tier": "rare",
+      "area": "707 S Mathews Ave, Main Quad; renamed LCLB in 2023",
+      "sources": [
+        "https://slcl.illinois.edu/news/2023-03-23t160809/foreign-languages-building-renamed-literatures-cultures-linguistics-building"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Chem Annex",
+      "aliases": [
+        "Chemistry Annex",
+        "Chemistry Annex Building"
+      ],
+      "tier": "deep_cut",
+      "area": "Chemistry Annex, east side of the Main Quad (CBTF lab on 2nd floor)",
+      "sources": [
+        "https://fs.illinois.edu/building-list-a-z"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "CLSL",
+      "aliases": [
+        "Chemical and Life Sciences Laboratory",
+        "Chemical & Life Sciences Laboratory",
+        "Chemical and Life Sciences Lab"
+      ],
+      "tier": "deep_cut",
+      "area": "601 S Goodwin Ave, Urbana",
+      "sources": [
+        "https://fs.illinois.edu/building-list-a-z"
+      ],
+      "status": "open"
+    },
+    {
+      "name": "Greg Hall",
+      "aliases": [
+        "Gregory Hall",
+        "Gregory"
+      ],
+      "tier": "deep_cut",
+      "area": "Gregory Hall, 810 S Wright St",
+      "sources": [
+        "https://fs.illinois.edu/building-list-a-z"
+      ],
+      "status": "open"
     }
   ],
   "excluded": {
