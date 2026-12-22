@@ -422,7 +422,9 @@
       }
     } else {
       Sound.nope()
-      el.hint.textContent = elsewhere ? elsewhere.text : `“${typed}” didn’t take root. Try another!`
+      // Same message whether or not we know the answer from another prompt: naming the other list reads like
+      // a ruling, and plenty of answers fit two prompts. Which list knew it still goes in the report (known_in).
+      el.hint.textContent = `“${typed}” didn’t take root. Try another!`
       offerReport(miss)
       el.entry.classList.remove('shake'); void el.entry.offsetWidth; el.entry.classList.add('shake')
     }

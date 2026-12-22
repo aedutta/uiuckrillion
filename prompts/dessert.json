@@ -3,7 +3,7 @@
   "label": "Dessert",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
-  "scope": "Places in Champaign-Urbana where dessert is the main thing: ice cream, frozen yogurt, cookies, donuts, cupcakes, crepes, bakeries known for sweets. Chains count once. Tag area.",
+  "scope": "Places in Champaign-Urbana where dessert is the main thing: ice cream, frozen yogurt, cookies, donuts, cupcakes, crepes, bakeries known for sweets. Chains count once. Tag area. Boba and tea shops with a real dessert menu (e.g. Teamoji: tiramisu, mochi) count.",
   "gem": {
     "name": "El Oasis",
     "why": "An open, top-rated Urbana paleteria (#1 on Yelp's ice cream list). A few players who've ventured off campus will type it, and it feels like a real insider pick rather than trivia."
@@ -675,6 +675,20 @@
       "sources": [
         "https://www.chambanamoms.com/2020/04/30/tasty-tart-opens-in-champaign-on-may-1/"
       ]
+    },
+    {
+      "name": "Teamoji",
+      "aliases": [
+        "Tea Moji"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown (625 E Green St, Champaign)",
+      "sources": [
+        "https://order.online/store/-246071/",
+        "https://www.ubereats.com/store/teamoji/WGIfSaSuQAC1_d8VzQCaWw"
+      ],
+      "review": "Added by team call: a boba shop, but its menu has tiramisu, mochi and donuts, and players type it for dessert."
     }
   ],
   "excluded": {
