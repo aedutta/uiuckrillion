@@ -1,0 +1,1164 @@
+{
+  "prompt": "Name a first-date spot in Champaign-Urbana",
+  "label": "First date",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
+  "scope": "Specific places in Champaign-Urbana that students and locals recommend for a date: restaurants, cafes, dessert spots, bars with a date vibe, activities (bowling, mini golf, escape rooms, movie theaters, arcades), parks and gardens. Must be a real named place (tag closed ones). Generic categories (\"a restaurant\") do not count.",
+  "gem": {
+    "name": "University of Illinois Observatory",
+    "why": "An on-campus historic observatory with free public telescope nights. It's open, cheap and romantic, and it makes other players say 'oh, that's perfect' even though only a few will type it."
+  },
+  "too_clever": [
+    "Japan House",
+    "University of Illinois Arboretum",
+    "Allerton Park",
+    "Illini Union Rec Room",
+    "Crystal Lake Park",
+    "Krannert Art Museum"
+  ],
+  "answers": [
+    {
+      "name": "Allerton Park",
+      "aliases": [
+        "Allerton",
+        "Robert Allerton Park",
+        "Allerton Mansion",
+        "Allerton Gardens"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Monticello (UIUC-owned, about 25 mi from C-U) - park & gardens",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://www.chambanamoms.com/2026/01/18/valentines-day-dates-adults-champaign-urbana/",
+        "https://en.wikipedia.org/wiki/Robert_Allerton_Park"
+      ]
+    },
+    {
+      "name": "Japan House",
+      "aliases": [
+        "Japan House gardens",
+        "Japan House tea ceremony"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Urbana / UIUC campus (Arboretum) - garden & cultural center",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/5-hot-spots-to-spice-up-your-next-date-on-campus/",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://japanhouse.illinois.edu/visit"
+      ]
+    },
+    {
+      "name": "University of Illinois Arboretum",
+      "aliases": [
+        "Arboretum",
+        "The Arboretum",
+        "UI Arboretum"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Urbana / UIUC campus - gardens",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/5-hot-spots-to-spice-up-your-next-date-on-campus/",
+        "https://www.hercampus.com/?p=500018",
+        "https://dailyillini.com/?p=32228"
+      ]
+    },
+    {
+      "name": "Caffe Paradiso",
+      "aliases": [
+        "Paradiso",
+        "Cafe Paradiso"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana (Lincoln Ave.) - coffee shop",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/5-hot-spots-to-spice-up-your-next-date-on-campus/",
+        "https://dailyillini.com/best-of-cu/2022/11/04/best-coffee-caffe-paradiso"
+      ]
+    },
+    {
+      "name": "Crystal Lake Park",
+      "aliases": [
+        "Crystal Lake",
+        "Crystal Lake Park Lake House"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana - park (paddle boats)",
+      "sources": [
+        "https://www.hercampus.com/?p=282361",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://www.urbanaparks.org/lake-house-in-crystal-lake-park"
+      ]
+    },
+    {
+      "name": "Curtis Orchard",
+      "aliases": [
+        "Curtis Apple Orchard",
+        "Curtis Orchard & Pumpkin Patch"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign - apple orchard & pumpkin patch",
+      "sources": [
+        "https://www.hercampus.com/?p=282361",
+        "https://las.illinois.edu/news/blog/las-insider/2024-04-25/my-favorite-things-do-urbana-champaign-area"
+      ]
+    },
+    {
+      "name": "Illini Union Rec Room",
+      "aliases": [
+        "Illini Union bowling",
+        "Illini Union Rec Center",
+        "Illini Union"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC campus (Illini Union basement) - bowling, billiards",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/5-hot-spots-to-spice-up-your-next-date-on-campus/",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Jarling's Custard Cup",
+      "aliases": [
+        "Jarling's",
+        "Jarlings",
+        "Custard Cup"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign (309 W. Kirby Ave.) - frozen custard",
+      "sources": [
+        "https://www.hercampus.com/?p=500018",
+        "https://www.chambanamoms.com/2020/12/02/champaign-jarlings-custard-cup-shipping-nationwide/",
+        "https://dailyillini.com/news/2015/03/30/jarlings-custard-cup-closed-upon-inventory-sellout/"
+      ]
+    },
+    {
+      "name": "Krannert Art Museum",
+      "aliases": [
+        "KAM",
+        "Krannert Art Museum"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign / UIUC campus - museum",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend",
+        "https://kam.illinois.edu/event/fall-2025-grand-reopening-celebration"
+      ]
+    },
+    {
+      "name": "Krannert Center for the Performing Arts",
+      "aliases": [
+        "Krannert Center",
+        "Krannert",
+        "KCPA"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana / UIUC campus - performing arts venue",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/5-hot-spots-to-spice-up-your-next-date-on-campus/",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://www.chambanamoms.com/2026/01/18/valentines-day-dates-adults-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Papa Del's",
+      "aliases": [
+        "Papa Dels",
+        "Papa Del's Pizza"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign - deep-dish pizza",
+      "sources": [
+        "https://www.hercampus.com/?p=500018"
+      ]
+    },
+    {
+      "name": "Sakanaya",
+      "aliases": [
+        "Sakanaya Restaurant"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown Champaign (403 E. Green St.) - sushi",
+      "sources": [
+        "https://dailyillini.com/?p=132718",
+        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/",
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Savoy 16",
+      "aliases": [
+        "Savoy 16 IMAX",
+        "Savoy theater",
+        "Savoy Theatre",
+        "Goodrich Savoy 16",
+        "Phoenix Savoy 16"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Savoy - movie theater",
+      "sources": [
+        "https://www.chambanamoms.com/2026/01/18/valentines-day-dates-adults-champaign-urbana/",
+        "https://www.chambanamoms.com/2020/12/04/savoy-16-re-open/",
+        "https://www.hercampus.com/school/illinois/community-blog-cu-date-guide-fun-nights-town-0/"
+      ]
+    },
+    {
+      "name": "Seven Saints",
+      "aliases": [
+        "7 Saints"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Downtown Champaign (32 E. Chester St.) - tavern",
+      "sources": [
+        "https://dailyillini.com/?p=132718",
+        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/",
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "UI Ice Arena",
+      "aliases": [
+        "Ice Arena",
+        "University of Illinois Ice Arena",
+        "UIUC Ice Arena"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign / UIUC campus (Armory Ave.) - ice skating",
+      "sources": [
+        "https://www.chambanamoms.com/2026/01/18/valentines-day-dates-adults-champaign-urbana/",
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend",
+        "https://dailyillini.com/?p=32228"
+      ]
+    },
+    {
+      "name": "AMC Champaign 13",
+      "aliases": [
+        "AMC",
+        "AMC Champaign",
+        "AMC 13"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "North Champaign - movie theater",
+      "sources": [
+        "https://dailyillini.com/features/2021/10/18/students-return-to-movie-theaters/",
+        "https://www.amctheatres.com/movie-theatres/springfield-il/amc-champaign-13/showtimes"
+      ]
+    },
+    {
+      "name": "Activities and Recreation Center",
+      "aliases": [
+        "ARC",
+        "the ARC"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC campus - rec center (climbing wall)",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/5-hot-spots-to-spice-up-your-next-date-on-campus/"
+      ]
+    },
+    {
+      "name": "Big Grove Tavern",
+      "aliases": [
+        "Big Grove"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign (1 E. Main St.) - restaurant",
+      "sources": [
+        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/",
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/",
+        "https://enjoyillinois.com/explore/listing/big-grove-tavern"
+      ]
+    },
+    {
+      "name": "Black Dog Smoke & Ale House",
+      "aliases": [
+        "Black Dog",
+        "Black Dog BBQ"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign & Urbana - BBQ restaurant",
+      "sources": [
+        "https://dailyillini.com/?p=138102",
+        "https://www.chambanamoms.com/2025/06/26/restaurants-champaign-urbana-openings-closings/"
+      ]
+    },
+    {
+      "name": "Blind Pig Brewery",
+      "aliases": [
+        "Blind Pig",
+        "The Blind Pig"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign (moved to 301 N. Neil St. in 2025) - brewpub",
+      "sources": [
+        "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "BrewLab",
+      "aliases": [
+        "Brew Lab",
+        "BrewLab Coffee"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown Champaign - coffee shop",
+      "sources": [
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/",
+        "https://dailyillini.com/features/2017/07/20/brewlab-offers-chance-espresso-yo-self/"
+      ]
+    },
+    {
+      "name": "Caffe Bene",
+      "aliases": [
+        "Cafe Bene"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown Champaign (524 E. Green St.) - cafe",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://mycoffeeexplorer.com/shops/caff-bene-champaign-il"
+      ]
+    },
+    {
+      "name": "Champaign-Urbana Adventures in Time and Space",
+      "aliases": [
+        "CU Adventures",
+        "C-U Adventures",
+        "Adventures in Time and Space",
+        "Time and Space"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (302 N. Broadway) - escape room",
+      "sources": [
+        "https://las.illinois.edu/news/blog/las-insider/2024-04-25/my-favorite-things-do-urbana-champaign-area",
+        "https://www.hercampus.com/?p=282361",
+        "https://www.chambanamoms.com/2026/06/11/urbana-parcadia/"
+      ]
+    },
+    {
+      "name": "Espresso Royale",
+      "aliases": [
+        "Espresso Royale CU"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus Champaign-Urbana - coffee shops",
+      "sources": [
+        "https://www.hercampus.com/?p=500018",
+        "https://espressoroyale.order.tryperdiem.com/locations",
+        "https://www.chambanamoms.com/2020/06/11/espresso-royale-champaign-urbana-remain-open/"
+      ]
+    },
+    {
+      "name": "Esquire Lounge",
+      "aliases": [
+        "Esquire",
+        "The Esquire"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign - bar with pool tables",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Flying Machine Avionics",
+      "aliases": [
+        "Avionics",
+        "Flying Machine",
+        "Flying Machine Coffee"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Midtown Champaign - coffee shop",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Hamilton Walker's",
+      "aliases": [
+        "Hamilton Walkers",
+        "Hamilton Walker's Steakhouse"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign - steakhouse",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/",
+        "https://experiencecu.org/brilliant-stories?rec_id=327"
+      ]
+    },
+    {
+      "name": "Jupiter's at the Crossing",
+      "aliases": [
+        "Jupiter's",
+        "Jupiters"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - pizza & billiards bar",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Kofusion",
+      "aliases": [
+        "Ko Fusion",
+        "KoFusion"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign - Asian fusion/sushi",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/",
+        "https://www.hercampus.com/school/illinois/community-blog-cu-date-guide-fun-nights-town-0/"
+      ]
+    },
+    {
+      "name": "Nando Milano Trattoria",
+      "aliases": [
+        "Nando Milano"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign (204 N. Neil St.) - Italian restaurant",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/",
+        "https://www.chambanamoms.com/2016/01/08/mom-review-nando-milano-trattoria-is-our-new-date-destination/",
+        "https://www.hercampus.com/?p=408547"
+      ]
+    },
+    {
+      "name": "Riggs Beer Company",
+      "aliases": [
+        "Riggs",
+        "Riggs Brewery"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana - brewery & beer garden",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://www.chambanamoms.com/2026/01/18/valentines-day-dates-adults-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Silvercreek",
+      "aliases": [
+        "Silver Creek",
+        "Silvercreek Restaurant"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (402 N. Race St.) - New American restaurant",
+      "sources": [
+        "https://dailyillini.com/?p=132718",
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend",
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Star Karaoke",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Savoy - private karaoke rooms",
+      "sources": [
+        "https://las.illinois.edu/news/blog/las-insider/2024-04-25/my-favorite-things-do-urbana-champaign-area",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "State Farm Center",
+      "aliases": [
+        "SFC",
+        "Assembly Hall"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC campus - arena",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Suzu's Bakery",
+      "aliases": [
+        "Suzu's",
+        "Suzu's Japanese Bakery",
+        "Suzus"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - Japanese bakery",
+      "sources": [
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend"
+      ]
+    },
+    {
+      "name": "The Bread Company",
+      "aliases": [
+        "Bread Company",
+        "Bread Co",
+        "Bread Co."
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (706 S. Goodwin Ave.) - Swiss-inspired restaurant",
+      "sources": [
+        "https://dailyillini.com/?p=132718",
+        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/",
+        "https://www.hercampus.com/?p=500018"
+      ]
+    },
+    {
+      "name": "The Canopy Club",
+      "aliases": [
+        "Canopy",
+        "Canopy Club"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (708 S. Goodwin Ave.) - music venue",
+      "sources": [
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend",
+        "https://enjoyillinois.com/explore/listing/canopy-club"
+      ]
+    },
+    {
+      "name": "The Literary",
+      "aliases": [
+        "Literary",
+        "The Literary Book Bar"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign - book bar/cafe",
+      "sources": [
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/",
+        "https://mycoffeeexplorer.com/shops/the-literary-champaign-il"
+      ]
+    },
+    {
+      "name": "The Pottery Place",
+      "aliases": [
+        "Pottery Place"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - paint-your-own pottery",
+      "sources": [
+        "https://www.hercampus.com/?p=282361",
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Virginia Theatre",
+      "aliases": [
+        "The Virginia",
+        "Virginia Theater"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign - historic theater",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://dailyillini.com/?p=32228"
+      ]
+    },
+    {
+      "name": "Alto Vineyards",
+      "aliases": [
+        "Alto",
+        "Alto Vineyards Champaign"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - winery",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://www.chambanamoms.com/2026/01/18/valentines-day-dates-adults-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Bacaro",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (113 N. Walnut St.) - wine lounge/restaurant",
+      "sources": [
+        "https://chambanamoms.com/?p=999317",
+        "https://localwiki.org/cu/bacaro",
+        "https://www.hercampus.com/school/illinois/community-blog-cu-date-guide-fun-nights-town-0/"
+      ]
+    },
+    {
+      "name": "Boltini Lounge",
+      "aliases": [
+        "Boltini"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Downtown Champaign (211 N. Neil St.) - martini bar",
+      "sources": [
+        "https://localwiki.org/cu/Boltini_Lounge",
+        "https://dailyillini.com/uncategorized/2012/05/03/where-was-the-best-date-youaeve-ever-had-in-champaign-urbana"
+      ]
+    },
+    {
+      "name": "Brainstorm Escapes",
+      "aliases": [
+        "Brainstorm"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (61 E. University Ave.) - escape room",
+      "sources": [
+        "https://www.hercampus.com/?p=282361",
+        "https://maps.roadtrippers.com/us/champaign-il/entertainment/brainstorm-escapes"
+      ]
+    },
+    {
+      "name": "Cafe Kopi",
+      "aliases": [
+        "Kopi",
+        "Café Kopi"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (109 N. Walnut St.) - coffeehouse",
+      "sources": [
+        "https://dailyillini.com/?p=348541",
+        "https://wanderlog.com/place/details/2886643"
+      ]
+    },
+    {
+      "name": "Cowboy Monkey",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Downtown Champaign - bar/restaurant",
+      "sources": [
+        "https://localwiki.org/cu/Cowboy_Monkey",
+        "https://www.hercampus.com/school/illinois/community-blog-cu-date-guide-fun-nights-town-0/"
+      ]
+    },
+    {
+      "name": "Escobar's",
+      "aliases": [
+        "Escobar"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (6 E. Columbia Ave.) - Latin restaurant",
+      "sources": [
+        "https://dailyillini.com/?p=28355",
+        "https://www.hercampus.com/school/illinois/community-blog-cu-date-guide-fun-nights-town-0/"
+      ]
+    },
+    {
+      "name": "Hopscotch Bakery",
+      "aliases": [
+        "Hopscotch",
+        "Hopscotch Bakery and Market",
+        "Hopscotch Cakes"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (802 W. John St.) - bakery/cafe",
+      "sources": [
+        "https://chambanamoms.com/locations/hopscotch-bakery-and-market",
+        "https://squareup.com/outreach/campaigns/KV2wTrL5EPeK/content",
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Luna Cafe",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign - upscale restaurant (per one undated blog)",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/community-blog-cu-date-guide-fun-nights-town-0/"
+      ]
+    },
+    {
+      "name": "Manzella's Italian Patio",
+      "aliases": [
+        "Manzella's",
+        "Manzellas"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (115 S. First St.) - Italian restaurant",
+      "sources": [
+        "https://dailyillini.com/?p=132718",
+        "https://wetheitalians.com/news/origin-story-manzellas-italian-patio"
+      ]
+    },
+    {
+      "name": "Meadowbrook Park",
+      "aliases": [
+        "Meadowbrook",
+        "Wandell Sculpture Garden"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - park & sculpture garden",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://wanderlog.com/list/geoCategory/1716054"
+      ]
+    },
+    {
+      "name": "Miga",
+      "aliases": [
+        "Miga Restaurant"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (301 N. Neil St.) - Japanese/sushi lounge",
+      "sources": [
+        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/",
+        "https://www.hercampus.com/?p=408547",
+        "https://www.airbnb.com/things-to-do/places/773197"
+      ]
+    },
+    {
+      "name": "Old Orchard",
+      "aliases": [
+        "Old Orchard mini golf"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Savoy - mini golf",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Parcadia",
+      "aliases": [
+        "Parcadia mini golf"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana (302 N. Broadway Ave., Suite 101) - medieval mini-golf tavern",
+      "sources": [
+        "https://www.chambanamoms.com/2026/06/11/urbana-parcadia/",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Pekara Bakery & Bistro",
+      "aliases": [
+        "Pekara",
+        "Pekara Bakery"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign - bakery/cafe",
+      "sources": [
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Punch! Bar and Lounge",
+      "aliases": [
+        "Punch",
+        "Punch Bar",
+        "Punch!"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign - cocktail bar",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/",
+        "https://experiencecu.org/brilliant-stories?rec_id=327"
+      ]
+    },
+    {
+      "name": "Radio Maria",
+      "aliases": [
+        "Radio Maria's"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (Walnut St.) - tapas restaurant",
+      "sources": [
+        "https://chambanamoms.com/?p=999317",
+        "https://www.chambanamoms.com/2019/02/28/farrens-moving-radio-maria-downtown-champaign/",
+        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/"
+      ]
+    },
+    {
+      "name": "Rick's Bakery",
+      "aliases": [
+        "Ricks Bakery",
+        "Rick's"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - bakery",
+      "sources": [
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend"
+      ]
+    },
+    {
+      "name": "Rose Bowl Tavern",
+      "aliases": [
+        "Rose Bowl"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - bar with live music",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Skateland",
+      "aliases": [
+        "Skateland Savoy"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Savoy - roller skating & laser tag",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/",
+        "https://www.hercampus.com/school/illinois/spring-date-ideas-that-will-make-you-feel-like-youre-in-a-rom-com/"
+      ]
+    },
+    {
+      "name": "Spurlock Museum",
+      "aliases": [
+        "Spurlock"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana / UIUC campus - museum",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/1716054"
+      ]
+    },
+    {
+      "name": "Station Theatre",
+      "aliases": [
+        "Station Theater"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - community theater (Celebration Company)",
+      "sources": [
+        "https://www.chambanamoms.com/2026/01/18/valentines-day-dates-adults-champaign-urbana/",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Stix Arcade Bar",
+      "aliases": [
+        "Stix"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (116 N. Walnut St.) - arcade bar",
+      "sources": [
+        "https://www.replaymag.com/stix-arcade-bar-announces-closure/?amp=1",
+        "https://www.replaymag.com/stix-arcade-bar-opens-in-illinois/",
+        "https://prospectusnews.com/stix-arcade-bar-is-back-in-business"
+      ]
+    },
+    {
+      "name": "Sun Singer",
+      "aliases": [
+        "Sunsinger",
+        "Sun Singer Wine & Spirits"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - restaurant & wine shop",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/",
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend"
+      ]
+    },
+    {
+      "name": "The Art Theater",
+      "aliases": [
+        "Art Theater",
+        "Art Theater Co-op",
+        "Art Theatre"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (126 W. Church St.) - movie theater",
+      "sources": [
+        "https://dailyillini.com/?p=222719",
+        "https://dailyillini.com/special-sections/2017/02/09/unique-ways-impress-date",
+        "https://will.illinois.edu/tags/art-theater"
+      ]
+    },
+    {
+      "name": "The Axe Bar",
+      "aliases": [
+        "Axe Bar"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - axe throwing bar",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "The Caffeine Rx",
+      "aliases": [
+        "Caffeine Rx",
+        "Caffeine RX"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign - coffee shop",
+      "sources": [
+        "https://www.chambanamoms.com/2026/01/18/valentines-day-dates-adults-champaign-urbana/",
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Timpone's",
+      "aliases": [
+        "Timpones"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Urbana (710 S. Goodwin Ave.) - Italian restaurant",
+      "sources": [
+        "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/",
+        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/",
+        "https://dailyillini.com/?p=71617"
+      ]
+    },
+    {
+      "name": "Urbana Boulders",
+      "aliases": [
+        "Urbana Boulders climbing gym"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - bouldering gym",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "V. Picasso",
+      "aliases": [
+        "V Picasso",
+        "Picasso"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Downtown Champaign - wine bar/restaurant",
+      "sources": [
+        "https://www.smilepolitely.com/splog/hanks_table_to_open_where_v-_picasso_recently_closed/",
+        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/"
+      ]
+    },
+    {
+      "name": "Wedge Tequila Bar & Grill",
+      "aliases": [
+        "Wedge",
+        "Wedge Tequila"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (415 N. Neil St.) - Mexican restaurant/bar",
+      "sources": [
+        "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/",
+        "https://www.hercampus.com/?p=408547"
+      ]
+    },
+    {
+      "name": "Fire Doll Studio",
+      "aliases": [
+        "Fire Doll"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Downtown Champaign - candle-making studio",
+      "sources": [
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Harvest Moon Drive-In",
+      "aliases": [
+        "Harvest Moon",
+        "Harvest Moon Drive-In Theatre"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Gibson City (about 30 mi from C-U) - drive-in movies",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Jane Addams Book Shop",
+      "aliases": [
+        "Jane Addams Bookshop"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Downtown Champaign - used bookstore",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/1716054",
+        "https://experiencecu.org/brilliant-stories?rec_id=327"
+      ]
+    },
+    {
+      "name": "LabEscape",
+      "aliases": [
+        "Lab Escape",
+        "Lab Escapes"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Physics (Loomis) - science escape room",
+      "sources": [
+        "https://www.hercampus.com/?p=282361",
+        "https://physics.illinois.edu/outreach/labescape"
+      ]
+    },
+    {
+      "name": "University of Illinois Observatory",
+      "aliases": [
+        "UI Observatory",
+        "Astronomical Observatory",
+        "the Observatory"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC campus (Urbana) - observatory",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "West Side Park",
+      "aliases": [
+        "Westside Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - park",
+      "sources": [
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "William M. Staerkel Planetarium",
+      "aliases": [
+        "Parkland Planetarium",
+        "Staerkel Planetarium",
+        "the Planetarium"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign (Parkland College) - planetarium",
+      "sources": [
+        "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend",
+        "https://www.chambanamoms.com/champaign-urbana-date-night-ideas/"
+      ]
+    },
+    {
+      "name": "Writers Room at Hotel Royer",
+      "aliases": [
+        "Writers Room",
+        "Hotel Royer"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - restaurant in a historic hotel",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/great-date-night-restaurants-in-champaign-urbana/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "The Clybourne",
+        "reason": "Closed Sept 2018, and the building was torn down. It was a campus bar, not much of a date spot; one 2012 reader mention is weak."
+      },
+      {
+        "name": "Eternal Flame",
+        "reason": "A campus monument, not a date destination. Its only support is a single reader's superstition, so most players would not accept it."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Old Orchard Lanes (alias)",
+        "reason": "The source only mentions mini golf at Old Orchard in Savoy, so the bowling-alley alias is unsupported. Old Orchard itself is kept."
+      },
+      {
+        "name": "Krannert (alias on Krannert Art Museum)",
+        "reason": "It clashes with Krannert Center, so map bare 'Krannert' only to Krannert Center."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'arc' (Activities and Recreation Center) vs 'amc' (AMC Champaign 13)"
+    ],
+    "closed_or_uncertain": [
+      "Bacaro [closed] tier=deep_cut",
+      "Boltini Lounge [uncertain] tier=deep_cut",
+      "Brainstorm Escapes [uncertain] tier=deep_cut",
+      "Cafe Kopi [closed] tier=deep_cut",
+      "Cowboy Monkey [uncertain] tier=deep_cut",
+      "Escobar's [closed] tier=deep_cut",
+      "Hopscotch Bakery [uncertain] tier=deep_cut",
+      "Luna Cafe [uncertain] tier=deep_cut",
+      "Manzella's Italian Patio [uncertain] tier=deep_cut",
+      "Miga [closed] tier=deep_cut",
+      "Radio Maria [closed] tier=deep_cut",
+      "Stix Arcade Bar [closed] tier=deep_cut",
+      "The Art Theater [closed] tier=deep_cut",
+      "Timpone's [closed] tier=deep_cut",
+      "V. Picasso [uncertain] tier=deep_cut",
+      "Wedge Tequila Bar & Grill [closed] tier=deep_cut"
+    ],
+    "untiered": []
+  }
+}

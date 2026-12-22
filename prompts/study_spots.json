@@ -1,0 +1,984 @@
+{
+  "prompt": "Name a good study spot on campus",
+  "label": "Study spot",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
+  "scope": "Named places at UIUC or in Champaign-Urbana where students actually go to study: libraries, study lounges and atriums in campus buildings (e.g. BIF atrium, Siebel Center for Design, ECEB, CIF), the Illini Union, cafes students study in, public libraries. Must be a real, specific place a student could walk into today (tag closed ones). Use the name students say; aliases for nicknames (UGL, Grainger, BIF, SCD).",
+  "gem": {
+    "name": "Orange Room (Main Library)",
+    "why": "It is open, has a memorable insider nickname, and regular Main Library users will type it. That makes it satisfying without being too obscure."
+  },
+  "too_clever": [
+    "Funk ACES Library",
+    "Siebel Center for Design",
+    "Main Library",
+    "Caffe Paradiso",
+    "Campus Instructional Facility"
+  ],
+  "answers": [
+    {
+      "name": "Campus Instructional Facility",
+      "aliases": [
+        "CIF"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "academic building (1405 W Springfield Ave, Urbana)",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2023/06/07/where-to-cram-a-comprehensive-guide-to-study-spots-on-campus/",
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus"
+      ]
+    },
+    {
+      "name": "Grainger Engineering Library",
+      "aliases": [
+        "Grainger",
+        "Grainger Library",
+        "Grainger Engineering Library",
+        "Grainger Engineering Library Information Center",
+        "GELIC"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "library (Engineering Quad, Urbana)",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2023/06/07/where-to-cram-a-comprehensive-guide-to-study-spots-on-campus/",
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://www.library.illinois.edu/using-library-spaces/study-space-directory/",
+        "https://dailyillini.com/?p=237345"
+      ]
+    },
+    {
+      "name": "Illini Union",
+      "aliases": [
+        "Union",
+        "The Union",
+        "Illini Union"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "student union (north end of Main Quad)",
+      "sources": [
+        "https://union.illinois.edu/studyspaces",
+        "https://dailyillini.com/?p=237345",
+        "https://netmath.illinois.edu/10-best-study-spots-campus"
+      ]
+    },
+    {
+      "name": "Main Library",
+      "aliases": [
+        "Main",
+        "Main Lib",
+        "Main Stacks",
+        "University Library"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "library (between Main Quad and South Quad)",
+      "sources": [
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://dailyillini.com/?p=237345",
+        "https://www.library.illinois.edu/geninfo/?p=4576",
+        "https://www.hercampus.com/?p=1292500"
+      ]
+    },
+    {
+      "name": "Business Instructional Facility",
+      "aliases": [
+        "BIF",
+        "BIF atrium",
+        "Business Instructional Facility"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "academic building (Gies College of Business, 515 E Gregory Dr)",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2023/06/07/where-to-cram-a-comprehensive-guide-to-study-spots-on-campus/",
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus",
+        "https://espressoroyale.order.tryperdiem.com/locations"
+      ]
+    },
+    {
+      "name": "Electrical and Computer Engineering Building",
+      "aliases": [
+        "ECEB",
+        "ECE Building"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "academic building (Engineering Campus)",
+      "sources": [
+        "https://ece.illinois.edu/news/3843",
+        "https://scs.illinois.edu/news/2021-05-04t144209/study-spaces"
+      ]
+    },
+    {
+      "name": "Espresso Royale",
+      "aliases": [
+        "Espresso Royale",
+        "ER",
+        "Espresso Royale Daniel St",
+        "Krannertview"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "cafe chain (8 C-U locations)",
+      "sources": [
+        "https://espressoroyale.order.tryperdiem.com/locations",
+        "https://las.illinois.edu/news/blog/las-insider/2023-12-08/best-coffee-shops-university-illinois",
+        "https://dailyillini.com/life_and_culture-stories/2023/06/07/where-to-cram-a-comprehensive-guide-to-study-spots-on-campus/"
+      ]
+    },
+    {
+      "name": "Funk ACES Library",
+      "aliases": [
+        "ACES Library",
+        "Funk",
+        "Funk Library",
+        "Funk ACES",
+        "ACES Funk Library",
+        "ACES"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "library (South Quad, Urbana)",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2023/06/07/where-to-cram-a-comprehensive-guide-to-study-spots-on-campus/",
+        "https://www.hercampus.com/?p=1737822",
+        "https://dailyillini.com/?p=237345",
+        "https://netmath.illinois.edu/10-best-study-spots-campus"
+      ]
+    },
+    {
+      "name": "Main Quad",
+      "aliases": [
+        "The Quad",
+        "Quad",
+        "Main Quad"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "outdoor",
+      "sources": [
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://www.hercampus.com/?p=1737822"
+      ]
+    },
+    {
+      "name": "Siebel Center for Design",
+      "aliases": [
+        "SCD",
+        "Siebel Center for Design",
+        "Siebel Design"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "academic building (1200 block of S Fourth St)",
+      "sources": [
+        "https://designcenter.illinois.edu/thecenter",
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus"
+      ]
+    },
+    {
+      "name": "Thomas M. Siebel Center for Computer Science",
+      "aliases": [
+        "Siebel",
+        "Siebel Center",
+        "Siebel CS",
+        "Siebel Center for Computer Science"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "academic building (201 N Goodwin Ave, Urbana)",
+      "sources": [
+        "https://mechse.illinois.edu/news/blogs/taylor-made-oh-great-there-isnE28099t-any-room",
+        "https://espressoroyale.order.tryperdiem.com/locations"
+      ]
+    },
+    {
+      "name": "Activities and Recreation Center",
+      "aliases": [
+        "ARC",
+        "The ARC"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "rec center",
+      "sources": [
+        "https://www.hercampus.com/?p=1737822",
+        "https://scs.illinois.edu/news/2021-05-04t144209/study-spaces"
+      ]
+    },
+    {
+      "name": "Arboretum",
+      "aliases": [
+        "The Arboretum",
+        "Arboretum",
+        "Japan House",
+        "Idea Garden"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "outdoor (S Lincoln Ave, Urbana)",
+      "sources": [
+        "https://dailyillini.com/features/2015/08/19/lesser-known-places-to-study-hang-out-with-friends/",
+        "https://dailyillini.com/buzz-stories/buzz-magazine-archive/2018/05/03/skip-grainger-buzzs-best-off-campus-study-spots"
+      ]
+    },
+    {
+      "name": "BrewLab Coffee",
+      "aliases": [
+        "BrewLab",
+        "Brew Lab",
+        "Brewlab"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "cafe (Green and 5th, Campustown)",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2023/06/07/where-to-cram-a-comprehensive-guide-to-study-spots-on-campus/",
+        "https://las.illinois.edu/news/blog/las-insider/2023-12-08/best-coffee-shops-university-illinois"
+      ]
+    },
+    {
+      "name": "Caffe Paradiso",
+      "aliases": [
+        "Paradiso",
+        "Cafe Paradiso",
+        "Caffè Paradiso",
+        "Caffe Paradiso"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "cafe (801 S Lincoln Ave, Urbana)",
+      "sources": [
+        "https://dailyillini.com/best-of-cu/2022/11/04/best-coffee-caffe-paradiso",
+        "https://www.hercampus.com/?p=1292500"
+      ]
+    },
+    {
+      "name": "Champaign Public Library",
+      "aliases": [
+        "CPL",
+        "Champaign Library",
+        "Champaign Public Library"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "public library (Green St, Champaign)",
+      "sources": [
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus",
+        "https://champaign.org/douglass"
+      ]
+    },
+    {
+      "name": "Communications Library",
+      "aliases": [
+        "Communications Library",
+        "Comms Library",
+        "Comm Library",
+        "Gregory Hall library",
+        "Gregory Hall",
+        "Gregory"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "library (Gregory Hall, Rooms 122 and 39)",
+      "sources": [
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus",
+        "https://www.library.illinois.edu/using-library-spaces/study-space-directory/",
+        "https://dailyillini.com/?p=259729"
+      ]
+    },
+    {
+      "name": "County Market (Stoughton St)",
+      "aliases": [
+        "County Market",
+        "County Market loft",
+        "Caribou Coffee County Market"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "grocery store cafe and loft (331 E Stoughton St, Champaign)",
+      "sources": [
+        "https://mechse.illinois.edu/news/blogs/taylor-made-oh-great-there-isnE28099t-any-room",
+        "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+      ]
+    },
+    {
+      "name": "Flying Machine Coffee",
+      "aliases": [
+        "Flying Machine",
+        "Flying Machine Avionics",
+        "Avionics",
+        "Flying Machine Avionic"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "cafe (Avionics, 202 S 1st St, Champaign; the original Urbana shop is closed)",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2023/06/07/where-to-cram-a-comprehensive-guide-to-study-spots-on-campus/",
+        "https://mycoffeeexplorer.com/shops/flying-machine-avionics-champaign-il"
+      ]
+    },
+    {
+      "name": "Illini Union Courtyard Cafe",
+      "aliases": [
+        "Courtyard Cafe",
+        "Courtyard Café",
+        "Union Courtyard",
+        "Union Starbucks"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "student union cafe (Starbucks)",
+      "sources": [
+        "https://union.illinois.edu/studyspaces",
+        "https://dailyillini.com/?p=259729"
+      ]
+    },
+    {
+      "name": "Illini Union Pine Lounge",
+      "aliases": [
+        "Pine Lounge"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "student union lounge",
+      "sources": [
+        "https://union.illinois.edu/studyspaces"
+      ]
+    },
+    {
+      "name": "Illini Union South Lounge",
+      "aliases": [
+        "South Lounge",
+        "Union South Lounge"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "student union lounge",
+      "sources": [
+        "https://union.illinois.edu/studyspaces"
+      ]
+    },
+    {
+      "name": "Krannert Center for the Performing Arts",
+      "aliases": [
+        "Krannert",
+        "Krannert Center",
+        "KCPA",
+        "Krannert lobby"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "arts venue (Urbana)",
+      "sources": [
+        "https://bulletins.illinois.edu/view/113545734/20251207",
+        "https://mechse.illinois.edu/news/blogs/taylor-made-oh-great-there-isnE28099t-any-room"
+      ]
+    },
+    {
+      "name": "Lincoln Hall",
+      "aliases": [
+        "Lincoln Hall",
+        "Lincoln Hall courtyard"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "academic building (Main Quad)",
+      "sources": [
+        "https://mechse.illinois.edu/news/blogs/taylor-made-oh-great-there-isnE28099t-any-room",
+        "https://publish.illinois.edu/las-transfer-advisory-group/?p=512",
+        "https://scs.illinois.edu/news/2021-05-04t144209/study-spaces"
+      ]
+    },
+    {
+      "name": "Main Library Reading Room",
+      "aliases": [
+        "Reading Room",
+        "Main Reading Room",
+        "Main Library Reading Room"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "library study room (Main Library, 2nd floor)",
+      "sources": [
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus",
+        "https://dailyillini.com/features/2015/08/19/lesser-known-places-to-study-hang-out-with-friends/",
+        "https://dailyillini.com/?p=237345"
+      ]
+    },
+    {
+      "name": "Orange Room (Main Library)",
+      "aliases": [
+        "Orange Room",
+        "The Orange Room"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "library study room (Main Library, 1st floor, TLAS)",
+      "sources": [
+        "https://www.library.illinois.edu/using-library-spaces/study-space-directory/",
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus",
+        "https://www.hercampus.com/?p=1292500"
+      ]
+    },
+    {
+      "name": "Psychology Building atrium",
+      "aliases": [
+        "Psych Building",
+        "Psychology Building",
+        "Psych atrium",
+        "Psych Building atrium"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "academic building (center of campus)",
+      "sources": [
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus",
+        "https://psychology.illinois.edu/news/2022-10-08t024847/inside-psychology-buildings-atrium-renovation"
+      ]
+    },
+    {
+      "name": "Sidney Lu Mechanical Engineering Building",
+      "aliases": [
+        "Sidney Lu",
+        "Sidney Lu MEB",
+        "MEB",
+        "Mechanical Engineering Building"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "academic building (Engineering Campus)",
+      "sources": [
+        "https://www.hercampus.com/?p=1292500",
+        "https://www.hercampus.com/?p=1400760",
+        "https://uiaa.org/2024/04/29/the-big-picture-pod-people/"
+      ]
+    },
+    {
+      "name": "Social Sciences, Health, and Education Library",
+      "aliases": [
+        "SSHEL",
+        "SSHEL Library",
+        "Social Sciences Health and Education Library"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "library (Main Library, Rooms 101 and 123)",
+      "sources": [
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus",
+        "https://www.library.illinois.edu/using-library-spaces/study-space-directory/"
+      ]
+    },
+    {
+      "name": "South Quad",
+      "aliases": [
+        "South Quad"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "outdoor",
+      "sources": [
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://dailyillini.com/?p=259729"
+      ]
+    },
+    {
+      "name": "Starbucks (Green Street)",
+      "aliases": [
+        "Starbucks",
+        "Green Street Starbucks",
+        "Starbucks on Green"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "cafe (503 E Green St, Champaign)",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+      ]
+    },
+    {
+      "name": "The Literary",
+      "aliases": [
+        "The Literary",
+        "Literary"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "bookstore/bar/cafe (122 N Neil St, downtown Champaign)",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2023/06/07/where-to-cram-a-comprehensive-guide-to-study-spots-on-campus/",
+        "https://www.shelf-awareness.com/theshelf/2026-07-23/the_literary_champaign_ill._adding_retreat_and_event_space.html"
+      ]
+    },
+    {
+      "name": "Undergraduate Library",
+      "aliases": [
+        "UGL",
+        "Undergrad Library",
+        "Undergraduate Library",
+        "Undergrad Lib"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "library (Main Quad), closed",
+      "sources": [
+        "https://www.library.illinois.edu/geninfo/?p=4576",
+        "https://dailyillini.com/?p=237345"
+      ]
+    },
+    {
+      "name": "Albert E. Jenner, Jr. Law Library",
+      "aliases": [
+        "Law Library",
+        "Jenner Law Library"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "library (College of Law)",
+      "sources": [
+        "https://get.illinois.edu/explore/libraries/"
+      ]
+    },
+    {
+      "name": "Aroma Cafe",
+      "aliases": [
+        "Aroma",
+        "Aroma Cafe",
+        "Aroma Café"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "cafe (downtown Champaign), closed",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/04/09/aroma-cafe-offers-students-ideal-spot-for-studying-specialty-coffee",
+        "https://www.chambanamoms.com/2023/09/14/openings-closings-restaurants-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Bevier Hall",
+      "aliases": [
+        "Bevier",
+        "Bevier Hall"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "academic building",
+      "sources": [
+        "https://scs.illinois.edu/news/2021-05-04t144209/study-spaces",
+        "https://dailyillini.com/?p=259729"
+      ]
+    },
+    {
+      "name": "Boneyard Creek",
+      "aliases": [
+        "Boneyard",
+        "The Boneyard",
+        "Boneyard Creek"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "outdoor (Engineering Campus / Urbana)",
+      "sources": [
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://dailyillini.com/buzz-stories/buzz-magazine-archive/2018/05/03/skip-grainger-buzzs-best-off-campus-study-spots"
+      ]
+    },
+    {
+      "name": "Cafe Kopi",
+      "aliases": [
+        "Kopi",
+        "Café Kopi",
+        "Cafe Kopi"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "cafe (109 N Walnut St, downtown Champaign), closed",
+      "sources": [
+        "https://dailyillini.com/?p=348541",
+        "https://www.wandtv.com/community/long-time-champaign-coffee-shop-to-close-this-december/article_14b6a440-8b38-11ef-ac45-bfea4e0fa5f4.html"
+      ]
+    },
+    {
+      "name": "Caffe Bene",
+      "aliases": [
+        "Caffé Bene",
+        "Cafe Bene",
+        "Caffe Bene"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "cafe (524 E Green St, Champaign)",
+      "sources": [
+        "https://dailyillini.com/?p=259729",
+        "https://mycoffeeexplorer.com/shops/caff-bene-champaign-il"
+      ]
+    },
+    {
+      "name": "Chemistry Library",
+      "aliases": [
+        "Chem Library",
+        "Chemistry Library"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "library (Noyes Laboratory, Room 170)",
+      "sources": [
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/",
+        "https://publish.illinois.edu/las-transfer-advisory-group/?p=512"
+      ]
+    },
+    {
+      "name": "Engineering Hall",
+      "aliases": [
+        "Engineering Hall"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "academic building (Engineering Quad)",
+      "sources": [
+        "https://scs.illinois.edu/news/2021-05-04t144209/study-spaces"
+      ]
+    },
+    {
+      "name": "Everitt Laboratory",
+      "aliases": [
+        "Everitt",
+        "Everitt Lab"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "academic building (Engineering Campus)",
+      "sources": [
+        "https://scs.illinois.edu/news/2021-05-04t144209/study-spaces",
+        "https://dailyillini.com/?p=259729"
+      ]
+    },
+    {
+      "name": "Foreign Languages Building",
+      "aliases": [
+        "FLB",
+        "Foreign Language Building",
+        "Foreign Languages Building"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "academic building",
+      "sources": [
+        "https://publish.illinois.edu/las-transfer-advisory-group/?p=512"
+      ]
+    },
+    {
+      "name": "Ikenberry Commons",
+      "aliases": [
+        "Ike",
+        "Ikenberry",
+        "Ikenberry Commons",
+        "SDRP"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "residence hall commons",
+      "sources": [
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus"
+      ]
+    },
+    {
+      "name": "Illini Union Presidents Lounge",
+      "aliases": [
+        "Presidents Lounge",
+        "President's Lounge",
+        "Presidential Lounge"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "student union lounge",
+      "sources": [
+        "https://union.illinois.edu/studyspaces",
+        "https://www.hercampus.com/?p=1400760"
+      ]
+    },
+    {
+      "name": "Illini Union Room 187",
+      "aliases": [
+        "Room 187",
+        "Union 187"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "student union study space",
+      "sources": [
+        "https://union.illinois.edu/studyspaces"
+      ]
+    },
+    {
+      "name": "Illinois Street Residence Halls",
+      "aliases": [
+        "ISR",
+        "Illinois Street Residence Halls"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "residence hall",
+      "sources": [
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus"
+      ]
+    },
+    {
+      "name": "International and Area Studies Library",
+      "aliases": [
+        "IAS Library",
+        "IAS",
+        "International and Area Studies Library"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "library (inside Main Library)",
+      "sources": [
+        "https://www.library.illinois.edu/using-library-spaces/study-space-directory/",
+        "https://get.illinois.edu/explore/libraries/"
+      ]
+    },
+    {
+      "name": "Literatures and Languages Library",
+      "aliases": [
+        "Literatures and Languages Library",
+        "Literature and Languages Library",
+        "LLL",
+        "Shebik Family Reading Room",
+        "Shebik Reading Room"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "library (inside Main Library)",
+      "sources": [
+        "https://www.library.illinois.edu/using-library-spaces/study-space-directory/"
+      ]
+    },
+    {
+      "name": "Loomis Laboratory",
+      "aliases": [
+        "Loomis",
+        "Loomis Lab"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "academic building (Green St)",
+      "sources": [
+        "https://publish.illinois.edu/las-transfer-advisory-group/?p=512"
+      ]
+    },
+    {
+      "name": "Mathematics Library",
+      "aliases": [
+        "Math Library",
+        "Mathematics Library"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "library (Altgeld Hall; collection temporarily in Main Library stacks)",
+      "sources": [
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/"
+      ]
+    },
+    {
+      "name": "Music and Performing Arts Library",
+      "aliases": [
+        "MPAL",
+        "Music Library",
+        "School of Music Library",
+        "Music Building"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "library (Music Building, Room 1300, Urbana)",
+      "sources": [
+        "https://www.library.illinois.edu/using-library-spaces/study-space-directory/",
+        "https://www.hercampus.com/?p=1737822",
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/",
+        "https://mechse.illinois.edu/news/blogs/taylor-made-oh-great-there-isnE28099t-any-room"
+      ]
+    },
+    {
+      "name": "Pekara Bakery and Bistro",
+      "aliases": [
+        "Pekara"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "bakery cafe (Champaign)",
+      "sources": [
+        "https://dailyillini.com/features/2015/08/19/lesser-known-places-to-study-hang-out-with-friends/",
+        "https://whatnow.com/?p=395506"
+      ]
+    },
+    {
+      "name": "Ricker Library of Architecture and Art",
+      "aliases": [
+        "Ricker",
+        "Ricker Library",
+        "Architecture Library"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "library (Architecture Building, Room 208)",
+      "sources": [
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/"
+      ]
+    },
+    {
+      "name": "Urbana Free Library",
+      "aliases": [
+        "Urbana Free Library",
+        "Urbana Library",
+        "Urbana Public Library"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "public library (210 W Green St, Urbana)",
+      "sources": [
+        "https://housing.illinois.edu/explore/blogs/SmartStudySpacesOnCampus",
+        "https://urbanafreelibrary.org/node/138"
+      ]
+    },
+    {
+      "name": "Campus Recreation Center East",
+      "aliases": [
+        "CRCE"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "rec center (Urbana)",
+      "sources": [
+        "https://mechse.illinois.edu/news/blogs/taylor-made-oh-great-there-isnE28099t-any-room"
+      ]
+    },
+    {
+      "name": "Douglass Branch Library",
+      "aliases": [
+        "Douglass Library",
+        "Douglass Branch"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "public library (504 E Grove St, Champaign)",
+      "sources": [
+        "https://champaign.org/douglass"
+      ]
+    },
+    {
+      "name": "History, Philosophy, and Newspaper Library",
+      "aliases": [
+        "HPNL",
+        "HPNL Reading Room",
+        "Newspaper Library"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "library (inside Main Library)",
+      "sources": [
+        "https://www.library.illinois.edu/using-library-spaces/study-space-directory/"
+      ]
+    },
+    {
+      "name": "Map Library",
+      "aliases": [
+        "Map Library",
+        "Map Reading Room"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "library (inside Main Library)",
+      "sources": [
+        "https://www.library.illinois.edu/using-library-spaces/study-space-directory/"
+      ]
+    },
+    {
+      "name": "Veterinary Medicine Library",
+      "aliases": [
+        "Vet Med Library",
+        "Vet Library"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "library (Vet Med Basic Sciences Building, Room 1257)",
+      "sources": [
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Oak Street Library",
+        "reason": "The directory lists an 'Oak St. Reading Room', but this is a storage facility and no student source treats it as a study spot. Accept only if you want to be lenient. I dropped the bare 'Oak Street' alias (a street name)."
+      },
+      {
+        "name": "Merry Ann's Diner",
+        "reason": "A real diner, but it is known as a late-night food spot, not a study spot. One listing marks the downtown location permanently closed, while others don't."
+      },
+      {
+        "name": "Mirabelle Fine Pastries",
+        "reason": "A LocalWiki summary seen in search results says the shop has no seating, so it is a poor fit for a study spot. I could not confirm its 2026 status."
+      },
+      {
+        "name": "Hessel Park",
+        "reason": "A real park, but a reasonable student would rarely accept a city park as a campus study spot. Borderline."
+      },
+      {
+        "name": "The Sipyard",
+        "reason": "Likely closed: an Airbnb listing (seen in search results) marks it permanently closed, and a GoFundMe refers to reviving 'The Old Sipyard'. There was no formal announcement. It was an evening beer garden, so a poor fit for a study spot."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Gregory Hall",
+        "reason": "Merged into Communications Library, which is housed in Gregory Hall. Its only other study-spot evidence is a COVID-era 2021 Study Hall."
+      },
+      {
+        "name": "Music Building",
+        "reason": "Merged into Music and Performing Arts Library (in the Music Building). Its 'Smith Music Hall' alias was invented and wrong (Smith Memorial Hall is a separate building)."
+      },
+      {
+        "name": "Shebik Family Reading Room (as alias of Main Library Reading Room)",
+        "reason": "Mis-attributed: the official directory lists it under the Literatures and Languages Library. Moved to that new entry."
+      },
+      {
+        "name": "Ike Library / ISR Library (aliases)",
+        "reason": "Unconfirmed residence-hall libraries, seen only in a search snippet. Removed from aliases."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'main library' (Main Library) vs 'map library' (Map Library)",
+      "'main library' (Main Library) vs 'math library' (Mathematics Library)",
+      "'main reading room' (Main Library Reading Room) vs 'map reading room' (Map Library)",
+      "'ias library' (International and Area Studies Library) vs 'map library' (Map Library)",
+      "'ias library' (International and Area Studies Library) vs 'law library' (Albert E. Jenner, Jr. Law Library)",
+      "'map library' (Map Library) vs 'math library' (Mathematics Library)",
+      "'map library' (Map Library) vs 'law library' (Albert E. Jenner, Jr. Law Library)",
+      "'comm library' (Communications Library) vs 'chem library' (Chemistry Library)",
+      "'bif' (Business Instructional Facility) vs 'cif' (Campus Instructional Facility)"
+    ],
+    "closed_or_uncertain": [
+      "County Market (Stoughton St) [uncertain] tier=rare",
+      "Starbucks (Green Street) [uncertain] tier=rare",
+      "Undergraduate Library [closed] tier=rare",
+      "Aroma Cafe [closed] tier=deep_cut",
+      "Bevier Hall [uncertain] tier=deep_cut",
+      "Cafe Kopi [closed] tier=deep_cut",
+      "Caffe Bene [uncertain] tier=deep_cut",
+      "Engineering Hall [uncertain] tier=deep_cut",
+      "Everitt Laboratory [uncertain] tier=deep_cut",
+      "Mathematics Library [uncertain] tier=deep_cut",
+      "Pekara Bakery and Bistro [uncertain] tier=deep_cut"
+    ],
+    "untiered": []
+  }
+}

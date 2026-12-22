@@ -1,0 +1,1289 @@
+{
+  "prompt": "Name a weed-out class at UIUC",
+  "label": "Weed-out",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
+  "scope": "UIUC courses that students widely call weed-out, brutal, or infamous (low average GPA in the UIUC GPA dataset at waf.cs.illinois.edu/discovery/gpa_of_every_course, r/UIUC threads, Daily Illini). Answer name = course code and title (e.g. \"CHEM 102: General Chemistry I\"); aliases must include the code with and without the space and common nicknames (\"orgo\", \"MCB 150\"). Course must be currently offered.",
+  "gem": {
+    "name": "ECE 385: Digital Systems Laboratory",
+    "why": "It's open and it's real: up to 30 hours a week, and the professor himself calls the lab 'essentially hazing.' ECE students will type it and anyone else will laugh when it shows up. That makes it a satisfying 'one in a krillion' rather than a random course number."
+  },
+  "too_clever": [
+    "CS 374: Introduction to Algorithms & Models of Computation",
+    "ECE 391: Computer Systems Engineering",
+    "CHEM 232: Elementary Organic Chemistry I",
+    "CS 173: Discrete Structures",
+    "MATH 241: Calculus III"
+  ],
+  "answers": [
+    {
+      "name": "CHEM 102: General Chemistry I",
+      "aliases": [
+        "CHEM 102",
+        "CHEM102",
+        "Chem 102",
+        "Gen Chem",
+        "Gen Chem 1",
+        "General Chemistry"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Chemistry",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://talk.collegeconfidential.com/t/why-me/1310881",
+        "https://www.shemmassianconsulting.com/blog/university-of-illinois-urbana-champaign-premed"
+      ]
+    },
+    {
+      "name": "CS 225: Data Structures",
+      "aliases": [
+        "CS 225",
+        "CS225",
+        "Data Structures"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Computer Science",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/CS%20Course%20Offerings/CS225/",
+        "https://wiki.hkn.illinois.edu/Example%20Schedules/CE%20Schedules/robotics-physics-minor-6-semester/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MATH 231: Calculus II",
+      "aliases": [
+        "MATH 231",
+        "MATH231",
+        "Math 231",
+        "Calc 2",
+        "Calc II",
+        "Calculus 2"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Math",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/course%20wiki/math%20course%20offerings/math231/",
+        "https://talk.collegeconfidential.com/t/current-cs-physics-major-at-uiuc-answering-questions/1949285",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "PHYS 211: University Physics: Mechanics",
+      "aliases": [
+        "PHYS 211",
+        "PHYS211",
+        "Phys 211",
+        "Physics 211",
+        "Mechanics"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Physics",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://talk.collegeconfidential.com/t/trying-to-avoid-physics-weed-out-sequence/1456904",
+        "https://ontheline.web.illinois.edu/kevin-pitts-interview-transcript/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CHEM 104: General Chemistry II",
+      "aliases": [
+        "CHEM 104",
+        "CHEM104",
+        "Chem 104",
+        "Gen Chem 2",
+        "Gen Chem II"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Chemistry",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CHEM 232: Elementary Organic Chemistry I",
+      "aliases": [
+        "CHEM 232",
+        "CHEM232",
+        "Chem 232",
+        "Orgo",
+        "Orgo 1",
+        "Orgo I",
+        "Organic Chemistry",
+        "Organic Chem"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Chemistry",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://www.shemmassianconsulting.com/blog/university-of-illinois-urbana-champaign-premed",
+        "https://chemistry.illinois.edu/news/2026-08-25/smitha-pillai-uses-molecule-centered-learning-connect-organic-chemistry-real-world-contexts"
+      ]
+    },
+    {
+      "name": "CS 173: Discrete Structures",
+      "aliases": [
+        "CS 173",
+        "CS173",
+        "Discrete Structures",
+        "Discrete",
+        "Discrete Math"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Computer Science",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/CS%20Course%20Offerings/CS173/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CS 374: Introduction to Algorithms & Models of Computation",
+      "aliases": [
+        "CS 374",
+        "CS374",
+        "ECE 374",
+        "ECE374",
+        "CS/ECE 374",
+        "374",
+        "Algorithms"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Computer Science",
+      "sources": [
+        "https://courses.grainger.illinois.edu/cs374al1/sp2026/about/",
+        "https://wiki.acm.illinois.edu/classes/CS/CS374",
+        "https://talk.collegeconfidential.com/t/current-cs-physics-major-at-uiuc-answering-questions/1949285",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 391: Computer Systems Engineering",
+      "aliases": [
+        "ECE 391",
+        "ECE391",
+        "391"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/ECE%20Course%20Offerings/ECE391/",
+        "https://courses.grainger.illinois.edu/cs374al1/sp2026/about/",
+        "https://wiki.acm.illinois.edu/classes/CS/CS341",
+        "https://wiki.hkn.illinois.edu/Example%20Schedules/CE%20Schedules/robotics-physics-minor-6-semester/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MATH 241: Calculus III",
+      "aliases": [
+        "MATH 241",
+        "MATH241",
+        "Math 241",
+        "Calc 3",
+        "Calc III",
+        "Calculus 3",
+        "Multivariable Calculus"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Math",
+      "sources": [
+        "https://talk.collegeconfidential.com/t/current-cs-physics-major-at-uiuc-answering-questions/1949285",
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/MATH%20Course%20Offerings/MATH241/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MCB 150: Molecular & Cellular Basis of Life",
+      "aliases": [
+        "MCB 150",
+        "MCB150",
+        "MCB"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Biology (premed)",
+      "sources": [
+        "https://talk.collegeconfidential.com/t/why-me/1310881",
+        "https://www.shemmassianconsulting.com/blog/university-of-illinois-urbana-champaign-premed",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "PHYS 212: University Physics: Electricity & Magnetism",
+      "aliases": [
+        "PHYS 212",
+        "PHYS212",
+        "Phys 212",
+        "Physics 212",
+        "E&M"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Physics",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://talk.collegeconfidential.com/t/trying-to-avoid-physics-weed-out-sequence/1456904",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CHEM 202: Accelerated Chemistry I",
+      "aliases": [
+        "CHEM 202",
+        "CHEM202",
+        "Chem 202",
+        "Accelerated Chem",
+        "Accelerated Chemistry"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Chemistry",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://talk.collegeconfidential.com/t/why-me/1310881",
+        "https://www.shemmassianconsulting.com/blog/university-of-illinois-urbana-champaign-premed"
+      ]
+    },
+    {
+      "name": "CHEM 332: Elementary Organic Chemistry II",
+      "aliases": [
+        "CHEM 332",
+        "CHEM332",
+        "Chem 332",
+        "Orgo 2",
+        "Orgo II",
+        "Organic Chemistry II"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Chemistry",
+      "sources": [
+        "https://chemistry.illinois.edu/news/2026-08-25/smitha-pillai-uses-molecule-centered-learning-connect-organic-chemistry-real-world-contexts",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CS 341: System Programming",
+      "aliases": [
+        "CS 341",
+        "CS341",
+        "System Programming",
+        "Systems Programming",
+        "CS 241",
+        "CS241"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Computer Science",
+      "sources": [
+        "https://wiki.acm.illinois.edu/classes/CS/CS341",
+        "https://talk.collegeconfidential.com/t/current-cs-physics-major-at-uiuc-answering-questions/1949285",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 110: Introduction to Electronics",
+      "aliases": [
+        "ECE 110",
+        "ECE110",
+        "Intro to Electronics"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 210: Analog Signal Processing",
+      "aliases": [
+        "ECE 210",
+        "ECE210",
+        "Analog Signal Processing"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/ECE%20Course%20Offerings/ECE210/",
+        "https://wiki.hkn.illinois.edu/Example%20Schedules/CE%20Schedules/robotics-physics-minor-6-semester/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 220: Computer Systems & Programming",
+      "aliases": [
+        "ECE 220",
+        "ECE220"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/ECE%20Course%20Offerings/ECE220/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECON 302: Intermediate Microeconomic Theory",
+      "aliases": [
+        "ECON 302",
+        "ECON302",
+        "Econ 302",
+        "Intermediate Micro",
+        "Inter Micro"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Economics",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "IB 150: Organismal & Evolutionary Biology",
+      "aliases": [
+        "IB 150",
+        "IB150"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Biology (premed)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MATH 220: Calculus",
+      "aliases": [
+        "MATH 220",
+        "MATH220",
+        "Math 220"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Math",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MATH 221: Calculus I",
+      "aliases": [
+        "MATH 221",
+        "MATH221",
+        "Math 221",
+        "Calc 1",
+        "Calc I",
+        "Calculus 1"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Math",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://wiki.hkn.illinois.edu/course%20wiki/math%20course%20offerings/math231/"
+      ]
+    },
+    {
+      "name": "MATH 257: Linear Algebra with Computational Applications",
+      "aliases": [
+        "MATH 257",
+        "MATH257",
+        "Math 257",
+        "Linear Algebra",
+        "Lin Alg"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Math",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Example%20Schedules/CE%20Schedules/robotics-physics-minor-6-semester/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MCB 450: Introductory Biochemistry",
+      "aliases": [
+        "MCB 450",
+        "MCB450",
+        "Biochem",
+        "Biochemistry"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Biology (premed)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://app.sib.illinois.edu/courses/175"
+      ]
+    },
+    {
+      "name": "TAM 211: Statics",
+      "aliases": [
+        "TAM 211",
+        "TAM211"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Engineering Mechanics (TAM)",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "TAM 212: Introductory Dynamics",
+      "aliases": [
+        "TAM 212",
+        "TAM212",
+        "Dynamics"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Engineering Mechanics (TAM)",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CHEM 101: Introductory Chemistry",
+      "aliases": [
+        "CHEM 101",
+        "CHEM101",
+        "Chem 101",
+        "Intro Chem"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Chemistry",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CHEM 204: Accelerated Chemistry II",
+      "aliases": [
+        "CHEM 204",
+        "CHEM204",
+        "Chem 204",
+        "Accelerated Chem 2"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Chemistry",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://talk.collegeconfidential.com/t/why-me/1310881",
+        "https://www.shemmassianconsulting.com/blog/university-of-illinois-urbana-champaign-premed"
+      ]
+    },
+    {
+      "name": "CHEM 236: Fundamental Organic Chemistry I",
+      "aliases": [
+        "CHEM 236",
+        "CHEM236",
+        "Chem 236"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Chemistry",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://www.shemmassianconsulting.com/blog/university-of-illinois-urbana-champaign-premed"
+      ]
+    },
+    {
+      "name": "ECE 190: Introduction to Computing Systems",
+      "aliases": [
+        "ECE 190",
+        "ECE190"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 290: Computer Engineering I",
+      "aliases": [
+        "ECE 290",
+        "ECE290"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 310: Digital Signal Processing",
+      "aliases": [
+        "ECE 310",
+        "ECE310",
+        "DSP"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/ECE%20Course%20Offerings/ECE310/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 313: Probability with Engineering Applications",
+      "aliases": [
+        "ECE 313",
+        "ECE313",
+        "MATH 362",
+        "MATH362"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/ECE%20Course%20Offerings/ECE313/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 329: Fields and Waves I",
+      "aliases": [
+        "ECE 329",
+        "ECE329",
+        "Fields and Waves"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/ECE%20Course%20Offerings/ECE329/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 340: Semiconductor Electronics",
+      "aliases": [
+        "ECE 340",
+        "ECE340",
+        "Semiconductors"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/ECE%20Course%20Offerings/ECE340/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 385: Digital Systems Laboratory",
+      "aliases": [
+        "ECE 385",
+        "ECE385",
+        "Digital Systems Lab"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/ECE%20Course%20Offerings/ECE385/",
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 411: Computer Organization & Design",
+      "aliases": [
+        "ECE 411",
+        "ECE411"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/ECE%20Course%20Offerings/ECE411/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECON 202: Economic Statistics I",
+      "aliases": [
+        "ECON 202",
+        "ECON202",
+        "Econ 202",
+        "Econ Stats"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Economics",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECON 203: Economic Statistics II",
+      "aliases": [
+        "ECON 203",
+        "ECON203",
+        "Econ 203"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Economics",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "FIN 300: Financial Markets",
+      "aliases": [
+        "FIN 300",
+        "FIN300",
+        "Fin 300",
+        "Financial Markets"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Business (Gies)",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2019/02/04/courses-challenge-students-to-achieve-potential/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MATH 115: Preparation for Calculus",
+      "aliases": [
+        "MATH 115",
+        "MATH115",
+        "Math 115",
+        "Precalc",
+        "Pre-calc"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Math",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MATH 225: Introductory Matrix Theory",
+      "aliases": [
+        "MATH 225",
+        "MATH225",
+        "Math 225",
+        "Matrix Theory"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Math",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MCB 250: Molecular Genetics",
+      "aliases": [
+        "MCB 250",
+        "MCB250",
+        "Molecular Genetics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Biology (premed)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "PHYS 225: Relativity & Math Applications",
+      "aliases": [
+        "PHYS 225",
+        "PHYS225",
+        "Phys 225",
+        "Physics 225"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Physics",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/PHYS%20Course%20Offerings/PHYS225/",
+        "https://wiki.hkn.illinois.edu/Example%20Schedules/CE%20Schedules/robotics-physics-minor-6-semester/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "PSYC 210: Behavioral Neuroscience",
+      "aliases": [
+        "PSYC 210",
+        "PSYC210",
+        "Psych 210",
+        "Behavioral Neuroscience"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Psychology",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "TAM 210: Introduction to Statics",
+      "aliases": [
+        "TAM 210",
+        "TAM210",
+        "Statics",
+        "Intro to Statics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Engineering Mechanics (TAM)",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "TAM 251: Introductory Solid Mechanics",
+      "aliases": [
+        "TAM 251",
+        "TAM251",
+        "Solid Mechanics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Engineering Mechanics (TAM)",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "AE 321: Mechanics of Aerospace Structures",
+      "aliases": [
+        "AE 321",
+        "AE321"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Aerospace Engineering",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ANSC 222: Anatomy and Physiology",
+      "aliases": [
+        "ANSC 222",
+        "ANSC222"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Animal Sciences (pre-vet)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CEE 201: Systems Engineering & Economics",
+      "aliases": [
+        "CEE 201",
+        "CEE201"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Civil Engineering",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CEE 202: Engineering Risk & Uncertainty",
+      "aliases": [
+        "CEE 202",
+        "CEE202"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Civil Engineering",
+      "sources": [
+        "https://grainger.illinois.edu/news/stories/2012-05-18-engineering-illinois-revamp-targeted-undergraduate-courses",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CEE 300: Behavior of Materials",
+      "aliases": [
+        "CEE 300",
+        "CEE300"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Civil Engineering",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CHBE 221: Principles of Chemical Engineering",
+      "aliases": [
+        "CHBE 221",
+        "CHBE221"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Chemical Engineering",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CHBE 421: Momentum and Heat Transfer",
+      "aliases": [
+        "CHBE 421",
+        "CHBE421"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Chemical Engineering",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CS 461: Computer Security I",
+      "aliases": [
+        "CS 461",
+        "CS461",
+        "Computer Security"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Computer Science",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MATH 417: Introduction to Abstract Algebra",
+      "aliases": [
+        "MATH 417",
+        "MATH417",
+        "Math 417",
+        "Abstract Algebra"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Math",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "PHYS 325: Classical Mechanics I",
+      "aliases": [
+        "PHYS 325",
+        "PHYS325",
+        "Phys 325",
+        "Physics 325",
+        "Classical Mechanics"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Physics",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/PHYS%20Course%20Offerings/PHYS325/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "CHEM 237: Structure and Synthesis",
+        "reason": "The premed blog lists it as the lab that goes with CHEM 236. A companion lab with only GPA evidence is not what students mean by a weed-out class."
+      },
+      {
+        "name": "CS 233: Computer Architecture",
+        "reason": "The evidence is mild ('somewhat challenging') and the GPA is high. Nothing calls it weed-out or infamous, so it is out of scope unless you want a very lenient list."
+      }
+    ],
+    "rejected": []
+  },
+  "review": {
+    "alias_collisions": [
+      "'chem 102 general chemistry i' (CHEM 102: General Chemistry I) vs 'chem 104 general chemistry ii' (CHEM 104: General Chemistry II)",
+      "'chem 102' (CHEM 102: General Chemistry I) vs 'chem 104' (CHEM 104: General Chemistry II)",
+      "'chem 102' (CHEM 102: General Chemistry I) vs 'chem104' (CHEM 104: General Chemistry II)",
+      "'chem 102' (CHEM 102: General Chemistry I) vs 'chem 232' (CHEM 232: Elementary Organic Chemistry I)",
+      "'chem 102' (CHEM 102: General Chemistry I) vs 'chem 332' (CHEM 332: Elementary Organic Chemistry II)",
+      "'chem 102' (CHEM 102: General Chemistry I) vs 'chem 202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem 102' (CHEM 102: General Chemistry I) vs 'chem202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem 102' (CHEM 102: General Chemistry I) vs 'chem 204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem 102' (CHEM 102: General Chemistry I) vs 'chem 101' (CHEM 101: Introductory Chemistry)",
+      "'chem 102' (CHEM 102: General Chemistry I) vs 'chem101' (CHEM 101: Introductory Chemistry)",
+      "'chem102' (CHEM 102: General Chemistry I) vs 'chem 104' (CHEM 104: General Chemistry II)",
+      "'chem102' (CHEM 102: General Chemistry I) vs 'chem104' (CHEM 104: General Chemistry II)",
+      "'chem102' (CHEM 102: General Chemistry I) vs 'chem232' (CHEM 232: Elementary Organic Chemistry I)",
+      "'chem102' (CHEM 102: General Chemistry I) vs 'chem332' (CHEM 332: Elementary Organic Chemistry II)",
+      "'chem102' (CHEM 102: General Chemistry I) vs 'chem 202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem102' (CHEM 102: General Chemistry I) vs 'chem202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem102' (CHEM 102: General Chemistry I) vs 'chem204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem102' (CHEM 102: General Chemistry I) vs 'chem 101' (CHEM 101: Introductory Chemistry)",
+      "'chem102' (CHEM 102: General Chemistry I) vs 'chem101' (CHEM 101: Introductory Chemistry)",
+      "'gen chem' (CHEM 102: General Chemistry I) vs 'gen chem 2' (CHEM 104: General Chemistry II)",
+      "'gen chem 1' (CHEM 102: General Chemistry I) vs 'gen chem 2' (CHEM 104: General Chemistry II)",
+      "'gen chem 1' (CHEM 102: General Chemistry I) vs 'gen chem ii' (CHEM 104: General Chemistry II)",
+      "'chem 104' (CHEM 104: General Chemistry II) vs 'chem 202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem 104' (CHEM 104: General Chemistry II) vs 'chem 204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem 104' (CHEM 104: General Chemistry II) vs 'chem204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem 104' (CHEM 104: General Chemistry II) vs 'chem 101' (CHEM 101: Introductory Chemistry)",
+      "'chem 104' (CHEM 104: General Chemistry II) vs 'chem101' (CHEM 101: Introductory Chemistry)",
+      "'chem104' (CHEM 104: General Chemistry II) vs 'chem202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem104' (CHEM 104: General Chemistry II) vs 'chem 204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem104' (CHEM 104: General Chemistry II) vs 'chem204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem104' (CHEM 104: General Chemistry II) vs 'chem 101' (CHEM 101: Introductory Chemistry)",
+      "'chem104' (CHEM 104: General Chemistry II) vs 'chem101' (CHEM 101: Introductory Chemistry)",
+      "'chem 232 elementary organic chemistry i' (CHEM 232: Elementary Organic Chemistry I) vs 'chem 332 elementary organic chemistry ii' (CHEM 332: Elementary Organic Chemistry II)",
+      "'chem 232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem 332' (CHEM 332: Elementary Organic Chemistry II)",
+      "'chem 232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem332' (CHEM 332: Elementary Organic Chemistry II)",
+      "'chem 232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem 202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem 232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem 232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem 204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem 232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem 236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'chem 232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'chem232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem 332' (CHEM 332: Elementary Organic Chemistry II)",
+      "'chem232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem332' (CHEM 332: Elementary Organic Chemistry II)",
+      "'chem232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem 202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem 236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'chem232' (CHEM 232: Elementary Organic Chemistry I) vs 'chem236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'orgo 1' (CHEM 232: Elementary Organic Chemistry I) vs 'orgo 2' (CHEM 332: Elementary Organic Chemistry II)",
+      "'orgo 1' (CHEM 232: Elementary Organic Chemistry I) vs 'orgo ii' (CHEM 332: Elementary Organic Chemistry II)",
+      "'orgo i' (CHEM 232: Elementary Organic Chemistry I) vs 'orgo 2' (CHEM 332: Elementary Organic Chemistry II)",
+      "'orgo i' (CHEM 232: Elementary Organic Chemistry I) vs 'orgo ii' (CHEM 332: Elementary Organic Chemistry II)",
+      "'chem 332' (CHEM 332: Elementary Organic Chemistry II) vs 'chem 202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem 332' (CHEM 332: Elementary Organic Chemistry II) vs 'chem 236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'chem332' (CHEM 332: Elementary Organic Chemistry II) vs 'chem202' (CHEM 202: Accelerated Chemistry I)",
+      "'chem332' (CHEM 332: Elementary Organic Chemistry II) vs 'chem236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'chem 202 accelerated chemistry i' (CHEM 202: Accelerated Chemistry I) vs 'chem 204 accelerated chemistry ii' (CHEM 204: Accelerated Chemistry II)",
+      "'chem 202' (CHEM 202: Accelerated Chemistry I) vs 'chem 204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem 202' (CHEM 202: Accelerated Chemistry I) vs 'chem204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem 202' (CHEM 202: Accelerated Chemistry I) vs 'chem 101' (CHEM 101: Introductory Chemistry)",
+      "'chem 202' (CHEM 202: Accelerated Chemistry I) vs 'chem 236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'chem 202' (CHEM 202: Accelerated Chemistry I) vs 'cee 202' (CEE 202: Engineering Risk & Uncertainty)",
+      "'chem202' (CHEM 202: Accelerated Chemistry I) vs 'chem 204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem202' (CHEM 202: Accelerated Chemistry I) vs 'chem204' (CHEM 204: Accelerated Chemistry II)",
+      "'chem202' (CHEM 202: Accelerated Chemistry I) vs 'chem101' (CHEM 101: Introductory Chemistry)",
+      "'chem202' (CHEM 202: Accelerated Chemistry I) vs 'chem236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'chem202' (CHEM 202: Accelerated Chemistry I) vs 'cee 202' (CEE 202: Engineering Risk & Uncertainty)",
+      "'chem202' (CHEM 202: Accelerated Chemistry I) vs 'cee202' (CEE 202: Engineering Risk & Uncertainty)",
+      "'accelerated chem' (CHEM 202: Accelerated Chemistry I) vs 'accelerated chem 2' (CHEM 204: Accelerated Chemistry II)",
+      "'chem 204' (CHEM 204: Accelerated Chemistry II) vs 'chem 101' (CHEM 101: Introductory Chemistry)",
+      "'chem 204' (CHEM 204: Accelerated Chemistry II) vs 'chem 236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'chem204' (CHEM 204: Accelerated Chemistry II) vs 'chem101' (CHEM 101: Introductory Chemistry)",
+      "'chem204' (CHEM 204: Accelerated Chemistry II) vs 'chem236' (CHEM 236: Fundamental Organic Chemistry I)",
+      "'math 220' (MATH 220: Calculus) vs 'math 221' (MATH 221: Calculus I)",
+      "'math 220' (MATH 220: Calculus) vs 'math221' (MATH 221: Calculus I)",
+      "'math 220' (MATH 220: Calculus) vs 'math 231' (MATH 231: Calculus II)",
+      "'math 220' (MATH 220: Calculus) vs 'math 241' (MATH 241: Calculus III)",
+      "'math 220' (MATH 220: Calculus) vs 'math 225' (MATH 225: Introductory Matrix Theory)",
+      "'math 220' (MATH 220: Calculus) vs 'math225' (MATH 225: Introductory Matrix Theory)",
+      "'math 220' (MATH 220: Calculus) vs 'math 257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'math220' (MATH 220: Calculus) vs 'math 221' (MATH 221: Calculus I)",
+      "'math220' (MATH 220: Calculus) vs 'math221' (MATH 221: Calculus I)",
+      "'math220' (MATH 220: Calculus) vs 'math231' (MATH 231: Calculus II)",
+      "'math220' (MATH 220: Calculus) vs 'math241' (MATH 241: Calculus III)",
+      "'math220' (MATH 220: Calculus) vs 'math 225' (MATH 225: Introductory Matrix Theory)",
+      "'math220' (MATH 220: Calculus) vs 'math225' (MATH 225: Introductory Matrix Theory)",
+      "'math220' (MATH 220: Calculus) vs 'math257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'math 221 calculus i' (MATH 221: Calculus I) vs 'math 231 calculus ii' (MATH 231: Calculus II)",
+      "'math 221' (MATH 221: Calculus I) vs 'math 231' (MATH 231: Calculus II)",
+      "'math 221' (MATH 221: Calculus I) vs 'math231' (MATH 231: Calculus II)",
+      "'math 221' (MATH 221: Calculus I) vs 'math 241' (MATH 241: Calculus III)",
+      "'math 221' (MATH 221: Calculus I) vs 'math241' (MATH 241: Calculus III)",
+      "'math 221' (MATH 221: Calculus I) vs 'math 225' (MATH 225: Introductory Matrix Theory)",
+      "'math 221' (MATH 221: Calculus I) vs 'math225' (MATH 225: Introductory Matrix Theory)",
+      "'math 221' (MATH 221: Calculus I) vs 'math 257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'math221' (MATH 221: Calculus I) vs 'math 231' (MATH 231: Calculus II)",
+      "'math221' (MATH 221: Calculus I) vs 'math231' (MATH 231: Calculus II)",
+      "'math221' (MATH 221: Calculus I) vs 'math 241' (MATH 241: Calculus III)",
+      "'math221' (MATH 221: Calculus I) vs 'math241' (MATH 241: Calculus III)",
+      "'math221' (MATH 221: Calculus I) vs 'math 225' (MATH 225: Introductory Matrix Theory)",
+      "'math221' (MATH 221: Calculus I) vs 'math225' (MATH 225: Introductory Matrix Theory)",
+      "'math221' (MATH 221: Calculus I) vs 'math257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'calc 1' (MATH 221: Calculus I) vs 'calc 2' (MATH 231: Calculus II)",
+      "'calc 1' (MATH 221: Calculus I) vs 'calc ii' (MATH 231: Calculus II)",
+      "'calc 1' (MATH 221: Calculus I) vs 'calc 3' (MATH 241: Calculus III)",
+      "'calc i' (MATH 221: Calculus I) vs 'calc 2' (MATH 231: Calculus II)",
+      "'calc i' (MATH 221: Calculus I) vs 'calc ii' (MATH 231: Calculus II)",
+      "'calc i' (MATH 221: Calculus I) vs 'calc 3' (MATH 241: Calculus III)",
+      "'calc i' (MATH 221: Calculus I) vs 'calc iii' (MATH 241: Calculus III)",
+      "'calculus 1' (MATH 221: Calculus I) vs 'calculus 2' (MATH 231: Calculus II)",
+      "'calculus 1' (MATH 221: Calculus I) vs 'calculus 3' (MATH 241: Calculus III)",
+      "'math 231 calculus ii' (MATH 231: Calculus II) vs 'math 241 calculus iii' (MATH 241: Calculus III)",
+      "'math 231' (MATH 231: Calculus II) vs 'math 241' (MATH 241: Calculus III)",
+      "'math 231' (MATH 231: Calculus II) vs 'math241' (MATH 241: Calculus III)",
+      "'math 231' (MATH 231: Calculus II) vs 'math 225' (MATH 225: Introductory Matrix Theory)",
+      "'math 231' (MATH 231: Calculus II) vs 'math 257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'math231' (MATH 231: Calculus II) vs 'math 241' (MATH 241: Calculus III)",
+      "'math231' (MATH 231: Calculus II) vs 'math241' (MATH 241: Calculus III)",
+      "'math231' (MATH 231: Calculus II) vs 'math225' (MATH 225: Introductory Matrix Theory)",
+      "'math231' (MATH 231: Calculus II) vs 'math257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'calc 2' (MATH 231: Calculus II) vs 'calc 3' (MATH 241: Calculus III)",
+      "'calc ii' (MATH 231: Calculus II) vs 'calc 3' (MATH 241: Calculus III)",
+      "'calc ii' (MATH 231: Calculus II) vs 'calc iii' (MATH 241: Calculus III)",
+      "'calculus 2' (MATH 231: Calculus II) vs 'calculus 3' (MATH 241: Calculus III)",
+      "'math 241' (MATH 241: Calculus III) vs 'math 225' (MATH 225: Introductory Matrix Theory)",
+      "'math 241' (MATH 241: Calculus III) vs 'math 257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'math 241' (MATH 241: Calculus III) vs 'math 417' (MATH 417: Introduction to Abstract Algebra)",
+      "'math241' (MATH 241: Calculus III) vs 'math225' (MATH 225: Introductory Matrix Theory)",
+      "'math241' (MATH 241: Calculus III) vs 'math257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'math241' (MATH 241: Calculus III) vs 'math 417' (MATH 417: Introduction to Abstract Algebra)",
+      "'math241' (MATH 241: Calculus III) vs 'math417' (MATH 417: Introduction to Abstract Algebra)",
+      "'math 115' (MATH 115: Preparation for Calculus) vs 'math 225' (MATH 225: Introductory Matrix Theory)",
+      "'math 115' (MATH 115: Preparation for Calculus) vs 'math 417' (MATH 417: Introduction to Abstract Algebra)",
+      "'math115' (MATH 115: Preparation for Calculus) vs 'math225' (MATH 225: Introductory Matrix Theory)",
+      "'math115' (MATH 115: Preparation for Calculus) vs 'math417' (MATH 417: Introduction to Abstract Algebra)",
+      "'math 225' (MATH 225: Introductory Matrix Theory) vs 'math 257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'math225' (MATH 225: Introductory Matrix Theory) vs 'math 257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'math225' (MATH 225: Introductory Matrix Theory) vs 'math257' (MATH 257: Linear Algebra with Computational Applications)",
+      "'math 257' (MATH 257: Linear Algebra with Computational Applications) vs 'math 417' (MATH 417: Introduction to Abstract Algebra)",
+      "'math257' (MATH 257: Linear Algebra with Computational Applications) vs 'math417' (MATH 417: Introduction to Abstract Algebra)",
+      "'phys 211' (PHYS 211: University Physics: Mechanics) vs 'phys 212' (PHYS 212: University Physics: Electricity & Magnetism)",
+      "'phys 211' (PHYS 211: University Physics: Mechanics) vs 'phys212' (PHYS 212: University Physics: Electricity & Magnetism)",
+      "'phys 211' (PHYS 211: University Physics: Mechanics) vs 'phys 225' (PHYS 225: Relativity & Math Applications)",
+      "'phys211' (PHYS 211: University Physics: Mechanics) vs 'phys 212' (PHYS 212: University Physics: Electricity & Magnetism)",
+      "'phys211' (PHYS 211: University Physics: Mechanics) vs 'phys212' (PHYS 212: University Physics: Electricity & Magnetism)",
+      "'phys211' (PHYS 211: University Physics: Mechanics) vs 'phys225' (PHYS 225: Relativity & Math Applications)",
+      "'physics 211' (PHYS 211: University Physics: Mechanics) vs 'physics 212' (PHYS 212: University Physics: Electricity & Magnetism)",
+      "'physics 211' (PHYS 211: University Physics: Mechanics) vs 'physics 225' (PHYS 225: Relativity & Math Applications)",
+      "'phys 212' (PHYS 212: University Physics: Electricity & Magnetism) vs 'phys 225' (PHYS 225: Relativity & Math Applications)",
+      "'phys212' (PHYS 212: University Physics: Electricity & Magnetism) vs 'phys225' (PHYS 225: Relativity & Math Applications)",
+      "'physics 212' (PHYS 212: University Physics: Electricity & Magnetism) vs 'physics 225' (PHYS 225: Relativity & Math Applications)",
+      "'phys 225' (PHYS 225: Relativity & Math Applications) vs 'phys 325' (PHYS 325: Classical Mechanics I)",
+      "'phys 225' (PHYS 225: Relativity & Math Applications) vs 'phys325' (PHYS 325: Classical Mechanics I)",
+      "'phys225' (PHYS 225: Relativity & Math Applications) vs 'phys 325' (PHYS 325: Classical Mechanics I)",
+      "'phys225' (PHYS 225: Relativity & Math Applications) vs 'phys325' (PHYS 325: Classical Mechanics I)",
+      "'physics 225' (PHYS 225: Relativity & Math Applications) vs 'physics 325' (PHYS 325: Classical Mechanics I)",
+      "'cs 173' (CS 173: Discrete Structures) vs 'cs 374' (CS 374: Introduction to Algorithms & Models of Computation)",
+      "'cs 225' (CS 225: Data Structures) vs 'cs 241' (CS 341: System Programming)",
+      "'cs 341' (CS 341: System Programming) vs 'cs 374' (CS 374: Introduction to Algorithms & Models of Computation)",
+      "'cs 341' (CS 341: System Programming) vs 'cs 461' (CS 461: Computer Security I)",
+      "'cs 241' (CS 341: System Programming) vs 'cs 461' (CS 461: Computer Security I)",
+      "'ece 374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece 313' (ECE 313: Probability with Engineering Applications)",
+      "'ece 374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece 310' (ECE 310: Digital Signal Processing)",
+      "'ece 374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece 329' (ECE 329: Fields and Waves I)",
+      "'ece 374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece 340' (ECE 340: Semiconductor Electronics)",
+      "'ece 374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece 385' (ECE 385: Digital Systems Laboratory)",
+      "'ece 374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece 391' (ECE 391: Computer Systems Engineering)",
+      "'ece374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece313' (ECE 313: Probability with Engineering Applications)",
+      "'ece374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece310' (ECE 310: Digital Signal Processing)",
+      "'ece374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece329' (ECE 329: Fields and Waves I)",
+      "'ece374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece340' (ECE 340: Semiconductor Electronics)",
+      "'ece374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece385' (ECE 385: Digital Systems Laboratory)",
+      "'ece374' (CS 374: Introduction to Algorithms & Models of Computation) vs 'ece391' (ECE 391: Computer Systems Engineering)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece 210' (ECE 210: Analog Signal Processing)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece210' (ECE 210: Analog Signal Processing)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece 220' (ECE 220: Computer Systems & Programming)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece 313' (ECE 313: Probability with Engineering Applications)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece 310' (ECE 310: Digital Signal Processing)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece310' (ECE 310: Digital Signal Processing)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece 340' (ECE 340: Semiconductor Electronics)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece 411' (ECE 411: Computer Organization & Design)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece411' (ECE 411: Computer Organization & Design)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece 190' (ECE 190: Introduction to Computing Systems)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece190' (ECE 190: Introduction to Computing Systems)",
+      "'ece 110' (ECE 110: Introduction to Electronics) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece 210' (ECE 210: Analog Signal Processing)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece210' (ECE 210: Analog Signal Processing)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece220' (ECE 220: Computer Systems & Programming)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece313' (ECE 313: Probability with Engineering Applications)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece 310' (ECE 310: Digital Signal Processing)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece310' (ECE 310: Digital Signal Processing)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece340' (ECE 340: Semiconductor Electronics)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece411' (ECE 411: Computer Organization & Design)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece 190' (ECE 190: Introduction to Computing Systems)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece190' (ECE 190: Introduction to Computing Systems)",
+      "'ece110' (ECE 110: Introduction to Electronics) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece 220' (ECE 220: Computer Systems & Programming)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece220' (ECE 220: Computer Systems & Programming)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece 313' (ECE 313: Probability with Engineering Applications)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece 310' (ECE 310: Digital Signal Processing)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece310' (ECE 310: Digital Signal Processing)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece 340' (ECE 340: Semiconductor Electronics)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece 411' (ECE 411: Computer Organization & Design)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece 190' (ECE 190: Introduction to Computing Systems)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece 210' (ECE 210: Analog Signal Processing) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece 220' (ECE 220: Computer Systems & Programming)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece220' (ECE 220: Computer Systems & Programming)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece313' (ECE 313: Probability with Engineering Applications)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece 310' (ECE 310: Digital Signal Processing)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece310' (ECE 310: Digital Signal Processing)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece340' (ECE 340: Semiconductor Electronics)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece411' (ECE 411: Computer Organization & Design)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece 190' (ECE 190: Introduction to Computing Systems)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece190' (ECE 190: Introduction to Computing Systems)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece210' (ECE 210: Analog Signal Processing) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'ece 220' (ECE 220: Computer Systems & Programming) vs 'ece 310' (ECE 310: Digital Signal Processing)",
+      "'ece 220' (ECE 220: Computer Systems & Programming) vs 'ece 329' (ECE 329: Fields and Waves I)",
+      "'ece 220' (ECE 220: Computer Systems & Programming) vs 'ece 340' (ECE 340: Semiconductor Electronics)",
+      "'ece 220' (ECE 220: Computer Systems & Programming) vs 'ece 190' (ECE 190: Introduction to Computing Systems)",
+      "'ece 220' (ECE 220: Computer Systems & Programming) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece 220' (ECE 220: Computer Systems & Programming) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'ece220' (ECE 220: Computer Systems & Programming) vs 'ece310' (ECE 310: Digital Signal Processing)",
+      "'ece220' (ECE 220: Computer Systems & Programming) vs 'ece329' (ECE 329: Fields and Waves I)",
+      "'ece220' (ECE 220: Computer Systems & Programming) vs 'ece340' (ECE 340: Semiconductor Electronics)",
+      "'ece220' (ECE 220: Computer Systems & Programming) vs 'ece190' (ECE 190: Introduction to Computing Systems)",
+      "'ece220' (ECE 220: Computer Systems & Programming) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece220' (ECE 220: Computer Systems & Programming) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'ece 313' (ECE 313: Probability with Engineering Applications) vs 'ece 310' (ECE 310: Digital Signal Processing)",
+      "'ece 313' (ECE 313: Probability with Engineering Applications) vs 'ece310' (ECE 310: Digital Signal Processing)",
+      "'ece 313' (ECE 313: Probability with Engineering Applications) vs 'ece 329' (ECE 329: Fields and Waves I)",
+      "'ece 313' (ECE 313: Probability with Engineering Applications) vs 'ece 340' (ECE 340: Semiconductor Electronics)",
+      "'ece 313' (ECE 313: Probability with Engineering Applications) vs 'ece 385' (ECE 385: Digital Systems Laboratory)",
+      "'ece 313' (ECE 313: Probability with Engineering Applications) vs 'ece 391' (ECE 391: Computer Systems Engineering)",
+      "'ece 313' (ECE 313: Probability with Engineering Applications) vs 'ece 411' (ECE 411: Computer Organization & Design)",
+      "'ece313' (ECE 313: Probability with Engineering Applications) vs 'ece 310' (ECE 310: Digital Signal Processing)",
+      "'ece313' (ECE 313: Probability with Engineering Applications) vs 'ece310' (ECE 310: Digital Signal Processing)",
+      "'ece313' (ECE 313: Probability with Engineering Applications) vs 'ece329' (ECE 329: Fields and Waves I)",
+      "'ece313' (ECE 313: Probability with Engineering Applications) vs 'ece340' (ECE 340: Semiconductor Electronics)",
+      "'ece313' (ECE 313: Probability with Engineering Applications) vs 'ece385' (ECE 385: Digital Systems Laboratory)",
+      "'ece313' (ECE 313: Probability with Engineering Applications) vs 'ece391' (ECE 391: Computer Systems Engineering)",
+      "'ece313' (ECE 313: Probability with Engineering Applications) vs 'ece411' (ECE 411: Computer Organization & Design)",
+      "'ece 310' (ECE 310: Digital Signal Processing) vs 'ece 329' (ECE 329: Fields and Waves I)",
+      "'ece 310' (ECE 310: Digital Signal Processing) vs 'ece 340' (ECE 340: Semiconductor Electronics)",
+      "'ece 310' (ECE 310: Digital Signal Processing) vs 'ece340' (ECE 340: Semiconductor Electronics)",
+      "'ece 310' (ECE 310: Digital Signal Processing) vs 'ece 385' (ECE 385: Digital Systems Laboratory)",
+      "'ece 310' (ECE 310: Digital Signal Processing) vs 'ece 391' (ECE 391: Computer Systems Engineering)",
+      "'ece 310' (ECE 310: Digital Signal Processing) vs 'ece 411' (ECE 411: Computer Organization & Design)",
+      "'ece 310' (ECE 310: Digital Signal Processing) vs 'ece 190' (ECE 190: Introduction to Computing Systems)",
+      "'ece 310' (ECE 310: Digital Signal Processing) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece310' (ECE 310: Digital Signal Processing) vs 'ece329' (ECE 329: Fields and Waves I)",
+      "'ece310' (ECE 310: Digital Signal Processing) vs 'ece 340' (ECE 340: Semiconductor Electronics)",
+      "'ece310' (ECE 310: Digital Signal Processing) vs 'ece340' (ECE 340: Semiconductor Electronics)",
+      "'ece310' (ECE 310: Digital Signal Processing) vs 'ece385' (ECE 385: Digital Systems Laboratory)",
+      "'ece310' (ECE 310: Digital Signal Processing) vs 'ece391' (ECE 391: Computer Systems Engineering)",
+      "'ece310' (ECE 310: Digital Signal Processing) vs 'ece411' (ECE 411: Computer Organization & Design)",
+      "'ece310' (ECE 310: Digital Signal Processing) vs 'ece 190' (ECE 190: Introduction to Computing Systems)",
+      "'ece310' (ECE 310: Digital Signal Processing) vs 'ece190' (ECE 190: Introduction to Computing Systems)",
+      "'ece310' (ECE 310: Digital Signal Processing) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'ece 329' (ECE 329: Fields and Waves I) vs 'ece 340' (ECE 340: Semiconductor Electronics)",
+      "'ece 329' (ECE 329: Fields and Waves I) vs 'ece 385' (ECE 385: Digital Systems Laboratory)",
+      "'ece 329' (ECE 329: Fields and Waves I) vs 'ece 391' (ECE 391: Computer Systems Engineering)",
+      "'ece 329' (ECE 329: Fields and Waves I) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece329' (ECE 329: Fields and Waves I) vs 'ece340' (ECE 340: Semiconductor Electronics)",
+      "'ece329' (ECE 329: Fields and Waves I) vs 'ece385' (ECE 385: Digital Systems Laboratory)",
+      "'ece329' (ECE 329: Fields and Waves I) vs 'ece391' (ECE 391: Computer Systems Engineering)",
+      "'ece329' (ECE 329: Fields and Waves I) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece329' (ECE 329: Fields and Waves I) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'ece 340' (ECE 340: Semiconductor Electronics) vs 'ece 385' (ECE 385: Digital Systems Laboratory)",
+      "'ece 340' (ECE 340: Semiconductor Electronics) vs 'ece 391' (ECE 391: Computer Systems Engineering)",
+      "'ece 340' (ECE 340: Semiconductor Electronics) vs 'ece 190' (ECE 190: Introduction to Computing Systems)",
+      "'ece 340' (ECE 340: Semiconductor Electronics) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece340' (ECE 340: Semiconductor Electronics) vs 'ece385' (ECE 385: Digital Systems Laboratory)",
+      "'ece340' (ECE 340: Semiconductor Electronics) vs 'ece391' (ECE 391: Computer Systems Engineering)",
+      "'ece340' (ECE 340: Semiconductor Electronics) vs 'ece190' (ECE 190: Introduction to Computing Systems)",
+      "'ece340' (ECE 340: Semiconductor Electronics) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'ece 385' (ECE 385: Digital Systems Laboratory) vs 'ece 391' (ECE 391: Computer Systems Engineering)",
+      "'ece385' (ECE 385: Digital Systems Laboratory) vs 'ece391' (ECE 391: Computer Systems Engineering)",
+      "'ece 391' (ECE 391: Computer Systems Engineering) vs 'ece 411' (ECE 411: Computer Organization & Design)",
+      "'ece 391' (ECE 391: Computer Systems Engineering) vs 'ece 190' (ECE 190: Introduction to Computing Systems)",
+      "'ece 391' (ECE 391: Computer Systems Engineering) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece391' (ECE 391: Computer Systems Engineering) vs 'ece411' (ECE 411: Computer Organization & Design)",
+      "'ece391' (ECE 391: Computer Systems Engineering) vs 'ece190' (ECE 190: Introduction to Computing Systems)",
+      "'ece391' (ECE 391: Computer Systems Engineering) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'tam 210' (TAM 210: Introduction to Statics) vs 'tam 211' (TAM 211: Statics)",
+      "'tam 210' (TAM 210: Introduction to Statics) vs 'tam211' (TAM 211: Statics)",
+      "'tam 210' (TAM 210: Introduction to Statics) vs 'tam 212' (TAM 212: Introductory Dynamics)",
+      "'tam 210' (TAM 210: Introduction to Statics) vs 'tam212' (TAM 212: Introductory Dynamics)",
+      "'tam 210' (TAM 210: Introduction to Statics) vs 'tam 251' (TAM 251: Introductory Solid Mechanics)",
+      "'tam210' (TAM 210: Introduction to Statics) vs 'tam 211' (TAM 211: Statics)",
+      "'tam210' (TAM 210: Introduction to Statics) vs 'tam211' (TAM 211: Statics)",
+      "'tam210' (TAM 210: Introduction to Statics) vs 'tam 212' (TAM 212: Introductory Dynamics)",
+      "'tam210' (TAM 210: Introduction to Statics) vs 'tam212' (TAM 212: Introductory Dynamics)",
+      "'tam210' (TAM 210: Introduction to Statics) vs 'tam251' (TAM 251: Introductory Solid Mechanics)",
+      "'tam 211' (TAM 211: Statics) vs 'tam 212' (TAM 212: Introductory Dynamics)",
+      "'tam 211' (TAM 211: Statics) vs 'tam212' (TAM 212: Introductory Dynamics)",
+      "'tam 211' (TAM 211: Statics) vs 'tam 251' (TAM 251: Introductory Solid Mechanics)",
+      "'tam 211' (TAM 211: Statics) vs 'tam251' (TAM 251: Introductory Solid Mechanics)",
+      "'tam211' (TAM 211: Statics) vs 'tam 212' (TAM 212: Introductory Dynamics)",
+      "'tam211' (TAM 211: Statics) vs 'tam212' (TAM 212: Introductory Dynamics)",
+      "'tam211' (TAM 211: Statics) vs 'tam 251' (TAM 251: Introductory Solid Mechanics)",
+      "'tam211' (TAM 211: Statics) vs 'tam251' (TAM 251: Introductory Solid Mechanics)",
+      "'tam 212' (TAM 212: Introductory Dynamics) vs 'tam 251' (TAM 251: Introductory Solid Mechanics)",
+      "'tam212' (TAM 212: Introductory Dynamics) vs 'tam251' (TAM 251: Introductory Solid Mechanics)",
+      "'mcb 150' (MCB 150: Molecular & Cellular Basis of Life) vs 'ib 150' (IB 150: Organismal & Evolutionary Biology)",
+      "'mcb 150' (MCB 150: Molecular & Cellular Basis of Life) vs 'mcb 250' (MCB 250: Molecular Genetics)",
+      "'mcb 150' (MCB 150: Molecular & Cellular Basis of Life) vs 'mcb250' (MCB 250: Molecular Genetics)",
+      "'mcb 150' (MCB 150: Molecular & Cellular Basis of Life) vs 'mcb 450' (MCB 450: Introductory Biochemistry)",
+      "'mcb 150' (MCB 150: Molecular & Cellular Basis of Life) vs 'mcb450' (MCB 450: Introductory Biochemistry)",
+      "'mcb150' (MCB 150: Molecular & Cellular Basis of Life) vs 'mcb 250' (MCB 250: Molecular Genetics)",
+      "'mcb150' (MCB 150: Molecular & Cellular Basis of Life) vs 'mcb250' (MCB 250: Molecular Genetics)",
+      "'mcb150' (MCB 150: Molecular & Cellular Basis of Life) vs 'mcb 450' (MCB 450: Introductory Biochemistry)",
+      "'mcb150' (MCB 150: Molecular & Cellular Basis of Life) vs 'mcb450' (MCB 450: Introductory Biochemistry)",
+      "'mcb 250' (MCB 250: Molecular Genetics) vs 'mcb 450' (MCB 450: Introductory Biochemistry)",
+      "'mcb 250' (MCB 250: Molecular Genetics) vs 'mcb450' (MCB 450: Introductory Biochemistry)",
+      "'mcb250' (MCB 250: Molecular Genetics) vs 'mcb 450' (MCB 450: Introductory Biochemistry)",
+      "'mcb250' (MCB 250: Molecular Genetics) vs 'mcb450' (MCB 450: Introductory Biochemistry)",
+      "'econ 302' (ECON 302: Intermediate Microeconomic Theory) vs 'econ 202' (ECON 202: Economic Statistics I)",
+      "'econ 302' (ECON 302: Intermediate Microeconomic Theory) vs 'econ202' (ECON 202: Economic Statistics I)",
+      "'econ 302' (ECON 302: Intermediate Microeconomic Theory) vs 'econ 203' (ECON 203: Economic Statistics II)",
+      "'econ302' (ECON 302: Intermediate Microeconomic Theory) vs 'econ 202' (ECON 202: Economic Statistics I)",
+      "'econ302' (ECON 302: Intermediate Microeconomic Theory) vs 'econ202' (ECON 202: Economic Statistics I)",
+      "'econ302' (ECON 302: Intermediate Microeconomic Theory) vs 'econ203' (ECON 203: Economic Statistics II)",
+      "'econ 202 economic statistics i' (ECON 202: Economic Statistics I) vs 'econ 203 economic statistics ii' (ECON 203: Economic Statistics II)",
+      "'econ 202' (ECON 202: Economic Statistics I) vs 'econ 203' (ECON 203: Economic Statistics II)",
+      "'econ 202' (ECON 202: Economic Statistics I) vs 'econ203' (ECON 203: Economic Statistics II)",
+      "'econ202' (ECON 202: Economic Statistics I) vs 'econ 203' (ECON 203: Economic Statistics II)",
+      "'econ202' (ECON 202: Economic Statistics I) vs 'econ203' (ECON 203: Economic Statistics II)",
+      "'chbe 221' (CHBE 221: Principles of Chemical Engineering) vs 'chbe 421' (CHBE 421: Momentum and Heat Transfer)",
+      "'chbe 221' (CHBE 221: Principles of Chemical Engineering) vs 'chbe421' (CHBE 421: Momentum and Heat Transfer)",
+      "'chbe221' (CHBE 221: Principles of Chemical Engineering) vs 'chbe 421' (CHBE 421: Momentum and Heat Transfer)",
+      "'chbe221' (CHBE 221: Principles of Chemical Engineering) vs 'chbe421' (CHBE 421: Momentum and Heat Transfer)",
+      "'cee 300' (CEE 300: Behavior of Materials) vs 'cee 201' (CEE 201: Systems Engineering & Economics)",
+      "'cee 300' (CEE 300: Behavior of Materials) vs 'cee 202' (CEE 202: Engineering Risk & Uncertainty)",
+      "'cee300' (CEE 300: Behavior of Materials) vs 'cee201' (CEE 201: Systems Engineering & Economics)",
+      "'cee300' (CEE 300: Behavior of Materials) vs 'cee202' (CEE 202: Engineering Risk & Uncertainty)",
+      "'cee 201' (CEE 201: Systems Engineering & Economics) vs 'cee 202' (CEE 202: Engineering Risk & Uncertainty)",
+      "'cee 201' (CEE 201: Systems Engineering & Economics) vs 'cee202' (CEE 202: Engineering Risk & Uncertainty)",
+      "'cee201' (CEE 201: Systems Engineering & Economics) vs 'cee 202' (CEE 202: Engineering Risk & Uncertainty)",
+      "'cee201' (CEE 201: Systems Engineering & Economics) vs 'cee202' (CEE 202: Engineering Risk & Uncertainty)",
+      "'ece 190' (ECE 190: Introduction to Computing Systems) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece 190' (ECE 190: Introduction to Computing Systems) vs 'ece290' (ECE 290: Computer Engineering I)",
+      "'ece190' (ECE 190: Introduction to Computing Systems) vs 'ece 290' (ECE 290: Computer Engineering I)",
+      "'ece190' (ECE 190: Introduction to Computing Systems) vs 'ece290' (ECE 290: Computer Engineering I)"
+    ],
+    "closed_or_uncertain": [
+      "ECE 190: Introduction to Computing Systems [closed] tier=deep_cut",
+      "ECE 290: Computer Engineering I [closed] tier=deep_cut"
+    ],
+    "untiered": []
+  }
+}

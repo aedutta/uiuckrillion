@@ -1,0 +1,1015 @@
+{
+  "prompt": "Name a spot for photos or the sunset in C-U",
+  "label": "Photo spot",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
+  "scope": "Specific named places in Champaign-Urbana (including campus) where students take graduation, couple, or sunset photos: e.g. Alma Mater, Main Quad, Morrow Plots, Japan House, Arboretum, Hallene Gateway, parking-garage rooftops, Meadowbrook Park, Crystal Lake. Must be a real named spot; tag area.",
+  "gem": {
+    "name": "South Farms",
+    "why": "Driving out past the edge of campus to the South Farms fields for a wide, flat Illinois sunset is a real thing upperclassmen do. It's open and active, a handful of players will actually type it, and it feels more like insider knowledge than any statue or building."
+  },
+  "too_clever": [
+    "Altgeld Hall",
+    "Japan House",
+    "Krannert Center rooftop",
+    "Allerton Park",
+    "McFarland Bell Tower",
+    "Hallene Gateway",
+    "Morrow Plots"
+  ],
+  "answers": [
+    {
+      "name": "Alma Mater",
+      "aliases": [
+        "Alma",
+        "Alma Mater statue",
+        "Alma statue"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "campus - Green & Wright (north of Altgeld)",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://admissions.illinois.edu/self-guided-quad-tour/",
+        "https://dailyillini.com/special-sections/graduation-guide/2017/05/01/top-seven-places-take-graduation-pictures",
+        "https://www.society19.com/best-photo-locations-at-the-university-of-illinois/",
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban"
+      ]
+    },
+    {
+      "name": "Japan House",
+      "aliases": [
+        "Japan House gardens",
+        "Japan House and Gardens",
+        "Japanese garden",
+        "Japan House cherry blossoms"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "campus - Arboretum, south Urbana",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://dailyillini.com/special-sections/graduation-guide/2017/05/01/top-seven-places-take-graduation-pictures",
+        "https://www.hercampus.com/school/illinois/instaworthy-places-chambana",
+        "https://www.chambanamoms.com/2025/07/07/champaign-urbana-photography/"
+      ]
+    },
+    {
+      "name": "Main Quad",
+      "aliases": [
+        "The Quad",
+        "Quad",
+        "Main Quadrangle"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "campus - Main Quad",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://www.hercampus.com/?p=2141339",
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban",
+        "https://www.society19.com/best-photo-locations-at-the-university-of-illinois/"
+      ]
+    },
+    {
+      "name": "Allerton Park",
+      "aliases": [
+        "Robert Allerton Park",
+        "Allerton",
+        "Allerton Gardens",
+        "Fu Dog Garden"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Monticello (about 25 mi, University-owned)",
+      "sources": [
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban",
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/"
+      ]
+    },
+    {
+      "name": "Altgeld Hall",
+      "aliases": [
+        "Altgeld",
+        "Altgeld tower",
+        "Altgeld bell tower"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "campus - Green & Wright",
+      "sources": [
+        "https://s51dev.smilepolitely.com/?p=80636",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Downtown Champaign",
+      "aliases": [
+        "Downtown Champaign alley",
+        "Blind Pig beer garden"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Downtown Champaign",
+      "sources": [
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban",
+        "https://www.hercampus.com/school/illinois/instaworthy-places-chambana"
+      ]
+    },
+    {
+      "name": "Foellinger Auditorium",
+      "aliases": [
+        "Foellinger",
+        "Foellinger steps",
+        "Foellinger Auditorium steps",
+        "Foellinger Aud"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "campus - south end of Main Quad",
+      "sources": [
+        "https://dailyillini.com/special-sections/graduation-guide/2017/05/01/top-seven-places-take-graduation-pictures",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Gies Memorial Stadium",
+      "aliases": [
+        "Memorial Stadium",
+        "Memorial Stadium columns",
+        "the stadium",
+        "Zuppke Field"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "campus - south (Kirby & First St)",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://www.society19.com/best-photo-locations-at-the-university-of-illinois/"
+      ]
+    },
+    {
+      "name": "Hallene Gateway",
+      "aliases": [
+        "Hallene Gate",
+        "Hallene Gateway Plaza",
+        "Hallene"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "campus - Lincoln Ave & Illinois St",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://uiaa.org/2016/04/05/the-hallene-gateway/",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Illini Union",
+      "aliases": [
+        "Union",
+        "the Union",
+        "Illini Union steps",
+        "Illini Union South Lounge"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "campus - north end of Main Quad",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://dailyillini.com/?p=267754"
+      ]
+    },
+    {
+      "name": "Krannert Center for the Performing Arts",
+      "aliases": [
+        "Krannert Center",
+        "Krannert",
+        "KCPA",
+        "Krannert rooftop",
+        "Krannert roof",
+        "Krannert amphitheater"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "campus - Goodwin & Oregon, Urbana",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://dailyillini.com/special-sections/2015/05/24/the-most-beautiful-places-on-campus"
+      ]
+    },
+    {
+      "name": "McFarland Memorial Bell Tower",
+      "aliases": [
+        "Bell Tower",
+        "McFarland Bell Tower",
+        "South Quad bell tower",
+        "McFarland"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "campus - South Quad",
+      "sources": [
+        "https://dailyillini.com/special-sections/graduation-guide/2017/05/01/top-seven-places-take-graduation-pictures",
+        "https://dailyillini.com/special-sections/2015/05/24/the-most-beautiful-places-on-campus",
+        "https://en.wikipedia.org/wiki/McFarland_Memorial_Bell_Tower"
+      ]
+    },
+    {
+      "name": "University of Illinois Arboretum",
+      "aliases": [
+        "Arboretum",
+        "the Arboretum",
+        "UI Arboretum"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "campus - south Urbana (Lincoln & Florida)",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/",
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/"
+      ]
+    },
+    {
+      "name": "Alice Campbell Alumni Center fountain",
+      "aliases": [
+        "Alumni Center",
+        "Alumni Center fountain",
+        "Alumni Fountain",
+        "Alumni arches",
+        "Lincoln bench",
+        "Abe Lincoln bench",
+        "Alice Campbell"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Lincoln Ave",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban"
+      ]
+    },
+    {
+      "name": "Boneyard Creek",
+      "aliases": [
+        "Boneyard",
+        "the Boneyard"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Engineering campus / North Quad near Grainger",
+      "sources": [
+        "https://dailyillini.com/special-sections/graduation-guide/2017/05/01/top-seven-places-take-graduation-pictures"
+      ]
+    },
+    {
+      "name": "Campus Instructional Facility",
+      "aliases": [
+        "CIF",
+        "CIF Illinois letters",
+        "Illinois letters"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Wright St & Springfield Ave",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/"
+      ]
+    },
+    {
+      "name": "Campustown murals",
+      "aliases": [
+        "Green Street murals",
+        "Campustown mural",
+        "Green & Second mural"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown - Green St area",
+      "sources": [
+        "https://www.chambanamoms.com/2024/04/11/a-dozen-murals-of-champaign-urbana/",
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/"
+      ]
+    },
+    {
+      "name": "Computing a Future (Grainger Bob statue)",
+      "aliases": [
+        "Grainger Bob",
+        "Grainger Bob statue",
+        "Computing a Future"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Engineering campus",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/"
+      ]
+    },
+    {
+      "name": "Crystal Lake Park",
+      "aliases": [
+        "Crystal Lake",
+        "Crystal Lake boathouse",
+        "Lake House"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana - 206 W Park St",
+      "sources": [
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/",
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/",
+        "https://www.urbanaparks.org/parks/crystal-lake-park"
+      ]
+    },
+    {
+      "name": "Curtis Orchard",
+      "aliases": [
+        "Curtis Orchard & Pumpkin Patch",
+        "Curtis Orchard yellow brick road"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - southwest edge",
+      "sources": [
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban",
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/"
+      ]
+    },
+    {
+      "name": "Downtown Urbana",
+      "aliases": [
+        "Downtown Urbana alleys",
+        "Sipyard",
+        "Market at the Square"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Urbana",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/instaworthy-places-chambana",
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban"
+      ]
+    },
+    {
+      "name": "Engineering Quad",
+      "aliases": [
+        "Bardeen Quad",
+        "E-Quad",
+        "North Quad",
+        "Bardeen Quadrangle"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - north (Engineering)",
+      "sources": [
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Grange Grove",
+      "aliases": [
+        "Grange Grove gate",
+        "Grange Grove Block I",
+        "Block I gate",
+        "big I"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - outside Gies Memorial Stadium",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban",
+        "https://www.society19.com/best-photo-locations-at-the-university-of-illinois/"
+      ]
+    },
+    {
+      "name": "Green Street Alma mural",
+      "aliases": [
+        "Alma mural",
+        "Green St Alma mural"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown - Green St",
+      "sources": [
+        "https://www.chambanamoms.com/2024/04/11/a-dozen-murals-of-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Harker Hall",
+      "aliases": [
+        "Harker Hall fountain",
+        "Harker"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Main Quad by the Union",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/"
+      ]
+    },
+    {
+      "name": "Hessel Park",
+      "aliases": [
+        "Hessel"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - southwest of campus",
+      "sources": [
+        "https://champaignparks.org/7-fall-foliage-photo-hot-spots/",
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/"
+      ]
+    },
+    {
+      "name": "Idea Garden",
+      "aliases": [
+        "IDEA Garden"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Arboretum next to Japan House",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/instaworthy-places-chambana",
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/",
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/"
+      ]
+    },
+    {
+      "name": "KAM's Alma mural",
+      "aliases": [
+        "Kams",
+        "KAM's",
+        "Kams mural"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campustown - 102 E Green St",
+      "sources": [
+        "https://www.society19.com/best-photo-locations-at-the-university-of-illinois/",
+        "https://dailyillini.com/life_and_culture/2020/02/24/life-imitates-art-classic-kams-mural-repainted-reflects-history-brings-familiarity",
+        "https://dailyillini.com/news/2019/10/21/kams-bids-daniel-street-bar-farewell/"
+      ]
+    },
+    {
+      "name": "Krannert Art Museum",
+      "aliases": [
+        "KAM"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Sixth St & Peabody Dr",
+      "sources": [
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban",
+        "https://dailyillini.com/?p=267754"
+      ]
+    },
+    {
+      "name": "Lake of the Woods",
+      "aliases": [
+        "Lake of the Woods covered bridge",
+        "covered bridge",
+        "Mabery Gelvin Botanical Garden"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Mahomet (about 10 mi west of C-U)",
+      "sources": [
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban",
+        "https://www.chambanamoms.com/2024/07/14/best-places-to-see-a-sunset-in-champaign-urbana/",
+        "https://www.chambanamoms.com/2025/07/07/champaign-urbana-photography/"
+      ]
+    },
+    {
+      "name": "Lincoln Hall",
+      "aliases": [
+        "Lincoln Hall steps",
+        "Lincoln bust"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Main Quad",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Main Library Bronze Tablets",
+      "aliases": [
+        "Bronze Tablets",
+        "Main Library",
+        "University Library",
+        "Main Library bronze tablets"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Wright St / Gregory Dr",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/"
+      ]
+    },
+    {
+      "name": "Meadowbrook Park",
+      "aliases": [
+        "Meadowbrook",
+        "Wandell Sculpture Garden",
+        "Meadowbrook prairie"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana - 2808 S Race St",
+      "sources": [
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban",
+        "https://www.hercampus.com/school/illinois/instaworthy-places-chambana",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2024/03/28/best-of-cu-best-park-illini-grove/",
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/"
+      ]
+    },
+    {
+      "name": "Morrow Plots",
+      "aliases": [
+        "Morrow",
+        "Morrow Plot",
+        "the cornfield"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Gregory Dr by the Undergrad Library",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/",
+        "https://admissions.illinois.edu/self-guided-quad-tour/",
+        "https://mix945.com/news/298892-aces-celebrates-150-years-of-the-morrow-plots"
+      ]
+    },
+    {
+      "name": "North Parking Garage roof",
+      "aliases": [
+        "parking garage roof",
+        "parking garage rooftop",
+        "garage rooftop",
+        "North Parking Garage"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - parking structure",
+      "sources": [
+        "https://uihistories.library.illinois.edu/cgi-bin/viewimg?ID=31655"
+      ]
+    },
+    {
+      "name": "South Farms",
+      "aliases": [
+        "South Farm",
+        "UI South Farms"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - south farmland",
+      "sources": [
+        "https://uihistories.library.illinois.edu/cgi-bin/viewimg?ID=24082"
+      ]
+    },
+    {
+      "name": "South Quad",
+      "aliases": [
+        "South-South Quad"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - south of Gregory Dr",
+      "sources": [
+        "https://dailyillini.com/special-sections/2015/05/24/the-most-beautiful-places-on-campus"
+      ]
+    },
+    {
+      "name": "University of Illinois entrance sign",
+      "aliases": [
+        "Illinois sign",
+        "University of Illinois sign",
+        "U of I sign",
+        "University of Illinois Founded 1867 wall"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "campus - Urbana entrance where tours start",
+      "sources": [
+        "https://dailyillini.com/special-sections/graduation-guide/2017/05/01/top-seven-places-take-graduation-pictures",
+        "https://www.society19.com/best-photo-locations-at-the-university-of-illinois/"
+      ]
+    },
+    {
+      "name": "Busey Woods",
+      "aliases": [
+        "Busey Woods boardwalk"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - north side of Crystal Lake Park",
+      "sources": [
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/",
+        "https://www.urbanaparks.org/parks/crystal-lake-park"
+      ]
+    },
+    {
+      "name": "Dodds Park",
+      "aliases": [
+        "Dodds"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - next to Parkland College",
+      "sources": [
+        "https://www.chambanamoms.com/2024/07/14/best-places-to-see-a-sunset-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Helms Park",
+      "aliases": [
+        "Second Street Basin",
+        "Boneyard Creek Second Street Basin",
+        "Stone Arch Bridge"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - Midtown, Boneyard Creek near Second St",
+      "sources": [
+        "https://champaignparks.org/7-fall-foliage-photo-hot-spots/",
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/"
+      ]
+    },
+    {
+      "name": "Jane Addams Book Shop",
+      "aliases": [
+        "Jane Addams Bookshop"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign - 208 N Neil St",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/instaworthy-places-chambana",
+        "https://dailyillini.com/buzz-magazine-archive/2019/11/09/best-bookstore-jane-addams-book-shop/"
+      ]
+    },
+    {
+      "name": "Kaufman Lake",
+      "aliases": [
+        "Kaufman Lake Park"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - southwest",
+      "sources": [
+        "https://champaignparks.org/7-fall-foliage-photo-hot-spots/"
+      ]
+    },
+    {
+      "name": "Plant Biology Greenhouses",
+      "aliases": [
+        "Greenhouses",
+        "Greenhouse Conservatory",
+        "Plant Biology Conservatory",
+        "campus greenhouse"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "campus - near Main Quad",
+      "sources": [
+        "https://dailyillini.com/special-sections/2015/05/24/the-most-beautiful-places-on-campus"
+      ]
+    },
+    {
+      "name": "Prairie Fruits Farm",
+      "aliases": [
+        "Prairie Fruits Farm goats"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign - north edge",
+      "sources": [
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban"
+      ]
+    },
+    {
+      "name": "Quintessential Engineer",
+      "aliases": [
+        "Quintessential Engineer statue"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "campus - Engineering campus",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/"
+      ]
+    },
+    {
+      "name": "Research Park pond",
+      "aliases": [
+        "Research Park",
+        "UI Research Park pond"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - 2021 S First St",
+      "sources": [
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/"
+      ]
+    },
+    {
+      "name": "Roger Ebert statue",
+      "aliases": [
+        "Ebert statue",
+        "Virginia Theatre",
+        "Virginia Theater"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign - Park St",
+      "sources": [
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban",
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/"
+      ]
+    },
+    {
+      "name": "Scott Park",
+      "aliases": [
+        "Scott Park bridge"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - Campustown edge, Boneyard Creek",
+      "sources": [
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/",
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/"
+      ]
+    },
+    {
+      "name": "Sunset Ridge Park",
+      "aliases": [
+        "Sunset Ridge"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - west (off Staley Rd)",
+      "sources": [
+        "https://www.chambanamoms.com/2024/07/14/best-places-to-see-a-sunset-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Trevett-Finch Park / Old Town Champaign",
+      "aliases": [
+        "Trevett-Finch Park",
+        "Old Town Champaign",
+        "Old Town Champaign brick streets",
+        "Park & Prospect brick streets"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - Old Town (Park & Prospect Aves)",
+      "sources": [
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/",
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/"
+      ]
+    },
+    {
+      "name": "West Side Park",
+      "aliases": [
+        "Westside Park"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - near downtown",
+      "sources": [
+        "https://champaignparks.org/7-fall-foliage-photo-hot-spots/"
+      ]
+    },
+    {
+      "name": "Wohlers / Architecture Building courtyard",
+      "aliases": [
+        "Architecture Building courtyard",
+        "Wohlers courtyard",
+        "David Kinley courtyard",
+        "Weston Fountain"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "campus - Wright St near Main Quad",
+      "sources": [
+        "https://dailyillini.com/special-sections/2015/05/24/the-most-beautiful-places-on-campus"
+      ]
+    },
+    {
+      "name": "Colbert Park",
+      "aliases": [
+        "Colbert Park Savoy"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Savoy (adjoins Champaign)",
+      "sources": [
+        "https://www.chambanamoms.com/2024/07/14/best-places-to-see-a-sunset-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Darwin's Playground",
+      "aliases": [
+        "Darwins Playground",
+        "Darwin's Playground statue"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "campus - statue (location not given)",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/"
+      ]
+    },
+    {
+      "name": "Johnston Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://champaignparks.org/7-fall-foliage-photo-hot-spots/"
+      ]
+    },
+    {
+      "name": "Mattis Park",
+      "aliases": [
+        "Mattis Park bridge"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://champaignparks.org/7-fall-foliage-photo-hot-spots/",
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/"
+      ]
+    },
+    {
+      "name": "Outside of Ordinary mural",
+      "aliases": [
+        "Outside of Ordinary"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Downtown Champaign - 16 E Taylor St",
+      "sources": [
+        "https://chambanamoms.com/2020/08/28/where-to-instagram-in-champaign-urban"
+      ]
+    },
+    {
+      "name": "Porter Park",
+      "aliases": [
+        "Rising Road",
+        "Porter Park Rising Rd"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - west (Rising Rd)",
+      "sources": [
+        "https://www.chambanamoms.com/2024/07/14/best-places-to-see-a-sunset-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Race Street Bridge",
+      "aliases": [
+        "Race St bridge"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - south of Silvercreek",
+      "sources": [
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/"
+      ]
+    },
+    {
+      "name": "Schnucks parking lot on Mattis",
+      "aliases": [
+        "Schnucks Mattis",
+        "Schnucks parking lot"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Mattis Ave",
+      "sources": [
+        "https://www.chambanamoms.com/2024/07/14/best-places-to-see-a-sunset-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Spalding Skatepark",
+      "aliases": [
+        "Spalding Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://champaignparks.org/7-fall-foliage-photo-hot-spots/"
+      ]
+    },
+    {
+      "name": "State Street neighborhood",
+      "aliases": [
+        "State Street Urbana",
+        "State Street brick streets"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - State St",
+      "sources": [
+        "https://www.chambanamoms.com/2025/09/13/fall-family-photo-outdoor/",
+        "https://www.chambanamoms.com/2022/05/02/family-photos-champaign-urbana-spring/"
+      ]
+    },
+    {
+      "name": "The Long Way Home",
+      "aliases": [
+        "Long Way Home",
+        "The Long Way Home statue"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "campus - statue (location not given)",
+      "sources": [
+        "https://commencement.illinois.edu/campus-photo-opportunities/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Eternal Flame",
+        "reason": "Real landmark, but there is no evidence it is a photo or sunset spot. Borderline; accept only at low value if lenient."
+      },
+      {
+        "name": "Illini Grove",
+        "reason": "Popular park, but the source doesn't mention photos or sunsets. Borderline."
+      },
+      {
+        "name": "Boneyard Greenway",
+        "reason": "No photo or sunset link. It overlaps with the Boneyard Creek answer."
+      },
+      {
+        "name": "Office of Student Financial Aid amphitheater",
+        "reason": "Real, but described as a quiet or stargazing spot rather than a photo spot. I dropped the unsourced 'financial aid steps'."
+      },
+      {
+        "name": "Homer Lake",
+        "reason": "Real photo spot, but outside C-U and not student-typical."
+      },
+      {
+        "name": "Sangamon River Forest Preserve",
+        "reason": "Real sunset spot, but in Fisher, outside C-U."
+      },
+      {
+        "name": "Buffalo Trace Prairie",
+        "reason": "Real, but outside C-U and not student-typical."
+      },
+      {
+        "name": "Middle Fork River Forest Preserve",
+        "reason": "MISSING from the candidate list, and the same sunset article names it. It is well known but too far from C-U for the scope, so it is listed for completeness."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Cornfield north of Mattis",
+        "reason": "Chambanamoms 2024 suggests driving north on Mattis to a cornfield, but that is an unnamed generic spot, not a real named place. The Schnucks lot entry covers the named Mattis spot."
+      },
+      {
+        "name": "Sorority / fraternity houses, freshman dorms, barns (Society19)",
+        "reason": "Generic categories, not specific named spots."
+      },
+      {
+        "name": "Bare alias 'cherry blossoms' (Japan House)",
+        "reason": "Names no place, so I removed it from the aliases. 'Japan House cherry blossoms' is kept."
+      },
+      {
+        "name": "Alias 'North Campus Parking Deck' (North Parking Garage roof)",
+        "reason": "No source I saw ties this name to the 'North Parking Garage, Sunset' archive photo, so I removed it."
+      },
+      {
+        "name": "Alias 'Arb' (Arboretum), 'Southern Quad' (South Quad), 'Neil Street' (Downtown Champaign), 'financial aid steps' (OSFA), 'Master Gardeners' Idea Garden'",
+        "reason": "Unsourced nicknames or names, so I dropped them from the aliases."
+      },
+      {
+        "name": "Scott Park as an alias of Helms Park",
+        "reason": "It is a separate park, so I split it into its own answer."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'south quad' (South Quad) vs 'north quad' (Engineering Quad)",
+      "'kam' (Krannert Art Museum) vs 'kams' (KAM's Alma mural)"
+    ],
+    "closed_or_uncertain": [
+      "KAM's Alma mural [uncertain] tier=rare",
+      "Prairie Fruits Farm [uncertain] tier=deep_cut"
+    ],
+    "untiered": []
+  }
+}

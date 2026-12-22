@@ -1,0 +1,1047 @@
+{
+  "prompt": "Name a day trip from Champaign-Urbana",
+  "label": "Day trip",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
+  "scope": "Specific destinations within about 3 hours of Champaign-Urbana that students and locals actually make day trips to: cities (Chicago, Indianapolis, St. Louis, Bloomington-Normal, Springfield), state parks and nature areas (Allerton Park, Kickapoo, Turkey Run, Starved Rock), attractions (Arthur Amish country, Monticello, Danville), orchards, outlets. Tag distance/area.",
+  "gem": {
+    "name": "Hardy's Reindeer Ranch",
+    "why": "Open and very C-U. A real seasonal tradition that some students will type, though few people think of it first. Naming the reindeer ranch feels like an insider answer."
+  },
+  "too_clever": [
+    "Allerton Park",
+    "Starved Rock State Park",
+    "Turkey Run State Park",
+    "Curtis Orchard",
+    "Arthur (Amish country)",
+    "Shawnee National Forest / Garden of the Gods",
+    "City Museum"
+  ],
+  "answers": [
+    {
+      "name": "Allerton Park",
+      "aliases": [
+        "Allerton",
+        "Robert Allerton Park",
+        "Allerton Park and Retreat Center",
+        "Allerton Mansion",
+        "Allerton GLOW"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "University-owned park/gardens, Monticello, 27 mi / ~30 min west",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
+        "https://dailyillini.com/special-sections/international-student-guide/2018/08/15/off-campus-spots-to-shake-up-your-routine",
+        "https://www.chambanamoms.com/day-trips/",
+        "https://experiencecu.org/trip-planning/ideas-and-itineraries/weekend-getaways"
+      ]
+    },
+    {
+      "name": "Chicago",
+      "aliases": [
+        "Chi-Town",
+        "Chitown",
+        "Windy City",
+        "Chicago IL"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "City, ~138 mi / ~2-2.5 hr north (I-57, Amtrak)",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
+        "https://www.chambanamoms.com/day-trips/",
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/"
+      ]
+    },
+    {
+      "name": "Starved Rock State Park",
+      "aliases": [
+        "Starved Rock",
+        "Starved Rock Illinois"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "State park, Oglesby/Utica (LaSalle County), 115 mi / ~2 hr north",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
+        "https://www.chambanamoms.com/day-trips/",
+        "https://www.shawlocal.com/illinois-valley/2025/12/23/22-million-the-new-normal-at-starved-rock"
+      ]
+    },
+    {
+      "name": "Arthur",
+      "aliases": [
+        "Amish Country",
+        "Arthur IL",
+        "Illinois Amish Country",
+        "Amish"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Amish country town, 38 mi / ~45 min south",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
+        "https://calendars.illinois.edu/detail/3715/33486510",
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Curtis Orchard",
+      "aliases": [
+        "Curtis Orchard & Pumpkin Patch",
+        "Curtis Orchard and Pumpkin Patch",
+        "Curtis"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Orchard/pumpkin patch, 3902 S Duncan Rd, Champaign, ~15 min",
+      "sources": [
+        "https://dailyillini.com/special-sections/international-student-guide/2018/08/15/off-campus-spots-to-shake-up-your-routine",
+        "https://experiencecu.org/trip-planning/ideas-and-itineraries/weekend-getaways"
+      ]
+    },
+    {
+      "name": "Indianapolis",
+      "aliases": [
+        "Indy",
+        "Indianapolis IN",
+        "Children's Museum of Indianapolis"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "City, Indiana, ~2 hr east (I-74)",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/",
+        "https://www.chambanamoms.com/2026/03/31/indianapolis-family-road-trip/"
+      ]
+    },
+    {
+      "name": "Peoria",
+      "aliases": [
+        "Peoria IL",
+        "Grand View Drive"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "City, 90 mi / ~1.5 hr west (I-74)",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Shawnee National Forest",
+      "aliases": [
+        "Shawnee",
+        "Jackson Falls"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "National forest, southern Illinois, ~214 mi / ~3+ hr south",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/04/23/university-students-share-5-summer-getaways"
+      ]
+    },
+    {
+      "name": "Six Flags Great America",
+      "aliases": [
+        "Six Flags",
+        "Great America",
+        "Six Flags Gurnee",
+        "Fright Fest"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Amusement park, Gurnee IL, 177 mi / ~3 hr north",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
+        "https://calendars.illinois.edu/detail/6991/33493408"
+      ]
+    },
+    {
+      "name": "Springfield",
+      "aliases": [
+        "Springfield IL",
+        "Springfield Illinois",
+        "Dana-Thomas House",
+        "Lake Springfield"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "City (state capital), 87 mi / ~1 hr 20 min west (I-72)",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "St. Louis",
+      "aliases": [
+        "Saint Louis",
+        "St Louis",
+        "STL",
+        "St. Louis MO"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "City, Missouri, just under or about 3 hr southwest",
+      "sources": [
+        "https://www.chambanamoms.com/2021/05/06/road-trip-visit-saint-louis-family-kids/",
+        "https://calendars.illinois.edu/detail/3715/33520897",
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Turkey Run State Park",
+      "aliases": [
+        "Turkey Run",
+        "Turkey Run Indiana"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "State park, Parke County, Indiana, ~1 hr 15 min east",
+      "sources": [
+        "https://www.chambanamoms.com/2025/09/24/turkey-run-state-park-indiana/",
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Abraham Lincoln Presidential Library and Museum (Springfield Lincoln sites)",
+      "aliases": [
+        "Lincoln Presidential Museum",
+        "Abraham Lincoln Presidential Museum",
+        "Lincoln Museum",
+        "ALPLM",
+        "Lincoln's Tomb",
+        "Lincoln Tomb",
+        "Lincoln Home",
+        "Lincoln sites"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Attractions, Springfield, ~1 hr 20 min",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Arcola",
+      "aliases": [
+        "Arcola IL",
+        "Broom Palace",
+        "Walldog murals"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Town in Amish country, ~30 min south (I-57)",
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Champaign-Urbana",
+        "https://experiencecu.org/trip-planning/ideas-and-itineraries/weekend-getaways"
+      ]
+    },
+    {
+      "name": "Bloomington-Normal",
+      "aliases": [
+        "Bloomington-Normal IL",
+        "Bloomington IL",
+        "Normal",
+        "Normal IL",
+        "Illinois State University"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Twin cities, ~50-60 min west (I-74)",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/"
+      ]
+    },
+    {
+      "name": "City Museum",
+      "aliases": [
+        "City Museum St. Louis",
+        "St. Louis City Museum"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Attraction, St. Louis, ~3 hr",
+      "sources": [
+        "https://www.chambanamoms.com/2021/05/06/road-trip-visit-saint-louis-family-kids/"
+      ]
+    },
+    {
+      "name": "Danville",
+      "aliases": [
+        "Danville IL",
+        "Danville Dans",
+        "Danville Stadium"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "City, Vermilion County, ~30-40 min east (I-74)",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Decatur",
+      "aliases": [
+        "Decatur IL"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "City, ~45-50 min west (I-72)",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Effingham",
+      "aliases": [
+        "Effingham IL",
+        "Firefly Grill"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "City, ~1 hr 15 min south (I-57)",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/"
+      ]
+    },
+    {
+      "name": "Gateway Arch",
+      "aliases": [
+        "The Arch",
+        "St. Louis Arch",
+        "Gateway Arch National Park"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Attraction / national park, St. Louis, ~3 hr",
+      "sources": [
+        "https://www.chambanamoms.com/2021/06/24/summer-day-trips-from-champaign-urbana-2021/",
+        "https://stacker.com/illinois/champaign/closest-national-parks-champaign",
+        "https://www.chambanamoms.com/2021/05/06/road-trip-visit-saint-louis-family-kids/"
+      ]
+    },
+    {
+      "name": "Hardy's Reindeer Ranch",
+      "aliases": [
+        "Hardy's",
+        "Hardys Reindeer Ranch",
+        "Reindeer Ranch"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Farm, Rantoul, ~20 min north (fall and holiday season)",
+      "sources": [
+        "https://www.chambanamoms.com/2025/08/19/hardys-reindeer-ranch-rantoul-kids/"
+      ]
+    },
+    {
+      "name": "Homer Lake",
+      "aliases": [
+        "Homer Lake Forest Preserve"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Forest preserve, Homer, 12 mi / ~20 min east",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/04/23/university-students-share-5-summer-getaways",
+        "https://experiencecu.org/trip-planning/ideas-and-itineraries/weekend-getaways"
+      ]
+    },
+    {
+      "name": "Illinois State Fair",
+      "aliases": [
+        "State Fair",
+        "Illinois State Fairgrounds"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Seasonal event (August), Springfield, ~1 hr 20 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Indiana Dunes National Park",
+      "aliases": [
+        "Indiana Dunes",
+        "the Dunes",
+        "Indiana Dunes State Park"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "National park, NW Indiana, ~126 mi straight-line / ~2.5-3 hr",
+      "sources": [
+        "https://stacker.com/illinois/champaign/closest-national-parks-champaign"
+      ]
+    },
+    {
+      "name": "Kickapoo State Recreation Area",
+      "aliases": [
+        "Kickapoo",
+        "Kickapoo State Park",
+        "Kickapoo State Rec Area"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "State park, Oakwood (Vermilion County), 29 mi / ~30 min east (I-74)",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/04/23/university-students-share-5-summer-getaways",
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/",
+        "https://dnr.illinois.gov/parks/park.kickapoo.html"
+      ]
+    },
+    {
+      "name": "Lake of the Woods",
+      "aliases": [
+        "Lake of the Woods Forest Preserve"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Forest preserve, Mahomet, ~15 min west",
+      "sources": [
+        "https://experiencecu.org/trip-planning/ideas-and-itineraries/weekend-getaways"
+      ]
+    },
+    {
+      "name": "Monticello",
+      "aliases": [
+        "Monticello IL"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Town, Piatt County, ~20-30 min west (I-72)",
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Champaign-Urbana"
+      ]
+    },
+    {
+      "name": "Rantoul",
+      "aliases": [
+        "Rantoul IL"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Town, 12 mi / ~15-20 min north (I-57)",
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Champaign-Urbana"
+      ]
+    },
+    {
+      "name": "The Great Pumpkin Patch",
+      "aliases": [
+        "Great Pumpkin Patch"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Pumpkin farm, Arthur, ~45 min south (fall)",
+      "sources": [
+        "https://enjoyillinois.com/explore/listing/the-great-pumpkin-patch"
+      ]
+    },
+    {
+      "name": "Tuscola",
+      "aliases": [
+        "Tuscola IL",
+        "Tuscola Outlets",
+        "Outlets at Tuscola",
+        "Tanger Outlets Tuscola"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Town / outlet mall, ~25-30 min south (I-57)",
+      "sources": [
+        "https://www.yahoo.com/news/tuscola-outlet-stores-dwindled-180100643.html",
+        "https://www.chambanamoms.com/day-trips/",
+        "https://enjoyillinois.com/explore/listing/tanger-outlet-center-at-tuscola"
+      ]
+    },
+    {
+      "name": "West Lafayette / Purdue",
+      "aliases": [
+        "Purdue",
+        "Purdue University",
+        "West Lafayette",
+        "Lafayette",
+        "Lafayette IN"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "College town, Indiana, ~91 mi / ~1 hr 40 min east (I-74)",
+      "sources": [
+        "https://www.rome2rio.com/s/Activities-and-Recreation-Center-UIUC/Purdue-University",
+        "https://distancefrom.co/distance/champaign-to-west-lafayette/"
+      ]
+    },
+    {
+      "name": "Aikman Wildlife Adventure",
+      "aliases": [
+        "Aikman",
+        "Aikman Wildlife",
+        "Aikman Wildlife Park"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Drive-through wildlife park, Arcola (former Rockome Gardens site), ~45 min south",
+      "sources": [
+        "https://www.chambanamoms.com/2021/06/24/summer-day-trips-from-champaign-urbana-2021/",
+        "https://spacesarchives.org/explore/search-the-online-collection/rockome-gardens/",
+        "https://www.onlyinyourstate.com/illinois/wildlife-park-il/"
+      ]
+    },
+    {
+      "name": "Cahokia Mounds",
+      "aliases": [
+        "Cahokia",
+        "Cahokia Mounds State Historic Site"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Historic site, Collinsville IL (St. Louis metro east), ~2.5-3 hr",
+      "sources": [
+        "https://dnrhistoric.illinois.gov/experience/sites/site.cahokia-mounds.html"
+      ]
+    },
+    {
+      "name": "Casey",
+      "aliases": [
+        "Casey IL",
+        "Casey Big Things",
+        "Big Things Small Town"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Roadside-attractions town, ~1 hr 20 min south",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Caterpillar Visitors Center",
+      "aliases": [
+        "Caterpillar Visitor Center",
+        "Cat Visitors Center",
+        "Caterpillar Museum"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Attraction, downtown Peoria, ~1 hr 15 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/"
+      ]
+    },
+    {
+      "name": "Chanute Air Museum",
+      "aliases": [
+        "Octave Chanute Aerospace Museum",
+        "Chanute Aerospace Museum",
+        "Chanute"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Former aviation museum, Rantoul (closed)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Octave_Chanute_Aerospace_Museum"
+      ]
+    },
+    {
+      "name": "Clinton Lake",
+      "aliases": [
+        "Clinton Lake State Recreation Area"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake / recreation area, DeWitt County, ~40 min west",
+      "sources": [
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/",
+        "https://www.chambanamoms.com/tag/clinton-lake/"
+      ]
+    },
+    {
+      "name": "Ironhide Bison Ranch",
+      "aliases": [
+        "Ironhide Bison",
+        "Ironhide"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Bison ranch, Villa Grove, ~30 min south",
+      "sources": [
+        "https://experiencecu.org/trip-planning/ideas-and-itineraries/weekend-getaways",
+        "https://news.luc.edu/?p=15142"
+      ]
+    },
+    {
+      "name": "Knight's Action Park",
+      "aliases": [
+        "Knights Action Park",
+        "Splash Kingdom",
+        "Knight's Action Park Springfield"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Amusement/water park, Springfield, ~1 hr 20 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://www.groupon.com/deals/gl-knight-s-action-park",
+        "https://www.enjoyillinois.com/explore/listing/knights-action-park/"
+      ]
+    },
+    {
+      "name": "L&A Family Farms Sunflower Maze",
+      "aliases": [
+        "Sunflower Maze",
+        "Paris sunflower maze",
+        "L&A Family Farms",
+        "Paris IL",
+        "Paris sunflowers"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Seasonal sunflower maze, Paris IL, ~1 hr 10 min (July-Aug)",
+      "sources": [
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/",
+        "https://www.chambanamoms.com/2025/07/28/find-champaign-urbana-sunflower-fields/"
+      ]
+    },
+    {
+      "name": "Lake Shelbyville",
+      "aliases": [
+        "Shelbyville"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Reservoir, Shelbyville, ~1 hr 15 min south",
+      "sources": [
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/",
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/"
+      ]
+    },
+    {
+      "name": "Lincoln's New Salem",
+      "aliases": [
+        "New Salem",
+        "Lincoln's New Salem State Historic Site"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Historic site near Petersburg (Springfield area), ~1.5 hr",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/"
+      ]
+    },
+    {
+      "name": "Little Theatre On The Square",
+      "aliases": [
+        "The Little Theatre",
+        "Little Theatre"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Summer-stock theater, Sullivan, ~1 hr south",
+      "sources": [
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
+        "https://www.thelittletheatre.org/2026-summer-season"
+      ]
+    },
+    {
+      "name": "Matthiessen State Park",
+      "aliases": [
+        "Matthiessen"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "State park, Oglesby, ~1 hr 45 min north",
+      "sources": [
+        "https://www.chambanamoms.com/2025/09/24/matthiessen-state-park-with-kids/",
+        "https://www.chambanamoms.com/day-trips/",
+        "https://shawlocal.com/illinois-valley/2023/12/26/matthiessen-state-park-poised-for-2nd-best-year-with-nearly-545000-visitors"
+      ]
+    },
+    {
+      "name": "Middle Fork River Forest Preserve",
+      "aliases": [
+        "Middle Fork",
+        "Middle Fork Forest Preserve"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Forest preserve, Penfield (Champaign County), ~40 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://experiencecu.org/trip-planning/ideas-and-itineraries/weekend-getaways"
+      ]
+    },
+    {
+      "name": "Miller Park Zoo",
+      "aliases": [
+        "Miller Park",
+        "Bloomington zoo"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Zoo, Bloomington IL, ~50 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/"
+      ]
+    },
+    {
+      "name": "Monticello Railway Museum",
+      "aliases": [
+        "Monticello Railway",
+        "Monticello train museum"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Heritage railroad, Monticello, ~18 mi / 25 min west",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monticello_Railway_Museum"
+      ]
+    },
+    {
+      "name": "Museum of the Grand Prairie",
+      "aliases": [
+        "Grand Prairie museum"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Museum, Mahomet (Lake of the Woods), ~15 min",
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Champaign-Urbana"
+      ]
+    },
+    {
+      "name": "Peoria Zoo",
+      "aliases": [
+        "Peoria Zoo at Glen Oak Park",
+        "Glen Oak Park"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Zoo, Peoria, ~1.5 hr",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/"
+      ]
+    },
+    {
+      "name": "Rockome Gardens",
+      "aliases": [
+        "Rockome"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Former Amish theme park, Arcola (closed)",
+      "sources": [
+        "https://spacesarchives.org/explore/search-the-online-collection/rockome-gardens/",
+        "https://en.wikivoyage.org/wiki/Champaign-Urbana"
+      ]
+    },
+    {
+      "name": "Scovill Zoo",
+      "aliases": [
+        "Scovill Park Zoo",
+        "Decatur zoo"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Zoo, Decatur, ~50 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Shades State Park",
+      "aliases": [
+        "Shades"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "State park, near Waveland/Alamo, Indiana, ~1.5 hr east",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shades_State_Park",
+        "https://www.chambanamoms.com/2025/09/24/turkey-run-state-park-indiana/"
+      ]
+    },
+    {
+      "name": "Terre Haute",
+      "aliases": [
+        "Terre Haute IN",
+        "Square Donuts"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "City, Indiana, ~1.5 hr southeast",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Wildlife Prairie Park",
+      "aliases": [
+        "Wildlife Prairie State Park"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Wildlife park near Peoria, ~1.5 hr",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Children's Discovery Museum",
+      "aliases": [
+        "Children's Discovery Museum Normal"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Museum, Normal, ~1 hr",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Children's Museum of Illinois",
+      "aliases": [
+        "Decatur children's museum"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Museum, Decatur, ~50 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://www.chambanamoms.com/2025/12/25/champaign-urbana-unique-day-trips/"
+      ]
+    },
+    {
+      "name": "Forest Glen Preserve",
+      "aliases": [
+        "Forest Glen"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Nature preserve near Westville (Vermilion County), ~45 min",
+      "sources": [
+        "https://dnr.illinois.gov/inpc/area.area6vermilionforestglenseep.html"
+      ]
+    },
+    {
+      "name": "Fox Ridge State Park",
+      "aliases": [
+        "Fox Ridge"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "State park just south of Charleston, ~1 hr",
+      "sources": [
+        "https://dnr.illinois.gov/parks/park.foxridge.html"
+      ]
+    },
+    {
+      "name": "Grand Bear Resort",
+      "aliases": [
+        "Grand Bear",
+        "Grand Bear Lodge"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Indoor waterpark resort near Starved Rock (Utica), ~2 hr north",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Henson Robinson Zoo",
+      "aliases": [
+        "Springfield zoo"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Zoo, Springfield, ~1 hr 20 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://www.chambanamoms.com/2025/12/25/champaign-urbana-unique-day-trips/"
+      ]
+    },
+    {
+      "name": "Illinois State Museum",
+      "aliases": [
+        "State Museum"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Museum, Springfield, ~1 hr 20 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Kennekuk County Park",
+      "aliases": [
+        "Kennekuk"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "County park, 5 mi west of Danville, ~35 min east",
+      "sources": [
+        "https://vccd.org/kennekuk-county-park/"
+      ]
+    },
+    {
+      "name": "Lincoln Log Cabin State Historic Site",
+      "aliases": [
+        "Lincoln Log Cabin"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Historic site near Charleston, ~1 hr south",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Lincoln Trail State Park",
+      "aliases": [
+        "Lincoln Trail"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "State park, 2 mi south of Marshall (Clark County), ~1.5 hr",
+      "sources": [
+        "https://dnr.illinois.gov/parks/park.lincolntrail.html"
+      ]
+    },
+    {
+      "name": "Moraine View State Recreation Area",
+      "aliases": [
+        "Moraine View",
+        "Moraine View State Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "State park, LeRoy, ~45 min",
+      "sources": [
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/",
+        "https://www.chambanamoms.com/tag/clinton-lake/"
+      ]
+    },
+    {
+      "name": "Okaw Valley Orchard",
+      "aliases": [
+        "Okaw Valley"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Orchard near Sullivan, ~1 hr south",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/",
+        "https://experiencecu.org/trip-planning/ideas-and-itineraries/weekend-getaways"
+      ]
+    },
+    {
+      "name": "Peoria Riverfront Museum",
+      "aliases": [
+        "Riverfront Museum"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Museum, Peoria, ~1 hr 20 min",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Sugar Grove Nature Center",
+      "aliases": [
+        "Imagination Grove",
+        "Imagination Grove at Sugar Grove Nature Center"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Nature center near Bloomington-Normal, ~1 hr",
+      "sources": [
+        "https://www.chambanamoms.com/day-trips/"
+      ]
+    },
+    {
+      "name": "Weldon Springs State Park",
+      "aliases": [
+        "Weldon Springs"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "State park near Clinton, under 1 hr west",
+      "sources": [
+        "https://www.chambanamoms.com/tag/clinton-lake/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Kickapoo Rail Trail",
+        "reason": "Real, but it starts in Urbana, so it's a local bike ride more than a day trip. Wikivoyage lists it under 'Do', not 'Go next'. I could not find it on the ChambanaMoms day-trips page I fetched. Dropped the 'KRT' alias because no source supports it."
+      },
+      {
+        "name": "Meramec Caverns",
+        "reason": "ChambanaMoms says it is 'about an hour outside of St. Louis', and St. Louis is already about 3 hr away, so the total is about 4 hr. That's outside the 3-hour scope, and it's only suggested as an add-on to a St. Louis trip."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Springpatch (alias of Springfield)",
+        "reason": "Nickname not supported by any source; dropped from the aliases."
+      },
+      {
+        "name": "Funks Grove (alias of Sugar Grove Nature Center)",
+        "reason": "Unverified, and it names a different place; dropped."
+      },
+      {
+        "name": "Lincoln Library (alias of ALPLM)",
+        "reason": "It's the name of Springfield's public library, so it would accept the wrong thing; dropped."
+      },
+      {
+        "name": "Mahomet (alias of Lake of the Woods)",
+        "reason": "A town, not the preserve; dropped."
+      },
+      {
+        "name": "Chanute (alias of Rantoul)",
+        "reason": "Points to the closed Chanute Air Museum or the former base; moved to that entry."
+      },
+      {
+        "name": "Charleston (alias of Lincoln Log Cabin)",
+        "reason": "A different answer (the city, home of EIU); dropped from the aliases."
+      },
+      {
+        "name": "Sullivan (alias of Little Theatre On The Square)",
+        "reason": "The town is a different answer; dropped."
+      },
+      {
+        "name": "Effingham Cross, BloNo, Fu Dog Garden, MRM, KRT, The 200 Acres, Lake Decatur, Kickapoo Oakwood, Garden of the Gods, Kennekuk Cove, Lincoln Trail Lake",
+        "reason": "Aliases not supported by any page I fetched; dropped under the strict alias rule. BloNo and Fu Dog Garden are probably real usages and could come back if a source is found."
+      },
+      {
+        "name": "s51dev.smilepolitely.com source (Turkey Run)",
+        "reason": "Dev-mirror domain, not a real published source; removed."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "Chanute Air Museum [closed] tier=deep_cut",
+      "Rockome Gardens [closed] tier=deep_cut",
+      "Grand Bear Resort [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

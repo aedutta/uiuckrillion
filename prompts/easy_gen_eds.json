@@ -1,0 +1,1542 @@
+{
+  "prompt": "Name a Gen Ed people take for an easy A",
+  "label": "Easy Gen Ed",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
+  "scope": "UIUC courses that satisfy a General Education requirement (per courses.illinois.edu / the catalog Gen Ed lists) and that students describe as easy or high-GPA (use the UIUC GPA dataset at waf.cs.illinois.edu/discovery/gpa_of_every_course, r/UIUC \"easy gen ed\" threads, Daily Illini). Answer name = course code and title (e.g. \"ESE 210: Social & Environmental Issues\"); aliases must include the code with and without the space (\"ESE 210\", \"ESE210\") and common nicknames. Exclude courses no longer offered.",
+  "gem": {
+    "name": "CPSC 131: Agriculture in Mythology",
+    "why": "It's open, takes about 1.6k students at a 3.90 GPA, and has a funny name. A real slice of upperclassmen swear by it as the secret non-Western easy A, so it's satisfying to hit without being unguessable."
+  },
+  "too_clever": [
+    "ANTH 246: Forensic Science",
+    "RST 242: Nature and American Culture",
+    "MACS 100: Intro to Popular TV & Movies",
+    "ATMS 120: Severe and Hazardous Weather",
+    "SHS 222: Language & Culture of Deaf Communities",
+    "CLCV 115: Mythology of Greece and Rome"
+  ],
+  "answers": [
+    {
+      "name": "ANTH 246: Forensic Science",
+      "aliases": [
+        "ANTH 246",
+        "ANTH246",
+        "Forensic Science",
+        "Forensics"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Life (LS)",
+      "sources": [
+        "https://las.illinois.edu/news/blog/las-insider/2022-06-07/whats-most-popular-las-course",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ATMS 120: Severe and Hazardous Weather",
+      "aliases": [
+        "ATMS 120",
+        "ATMS120",
+        "ESE 120",
+        "ESE120",
+        "Severe and Hazardous Weather",
+        "Severe Weather"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical (PS) / QR2",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://journalism.web.illinois.edu/freshi/?p=307",
+        "https://las.illinois.edu/news/blog/las-insider/2022-06-07/whats-most-popular-las-course",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ]
+    },
+    {
+      "name": "MACS 100: Intro to Popular TV & Movies",
+      "aliases": [
+        "MACS 100",
+        "MACS100",
+        "Intro to Popular TV and Movies",
+        "Intro to Popular TV & Movies",
+        "Popular TV & Movies"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Western Culture",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "RST 242: Nature and American Culture",
+      "aliases": [
+        "RST 242",
+        "RST242",
+        "LA 242",
+        "LA242",
+        "NRES 242",
+        "NRES242",
+        "Nature and American Culture"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "UIUC Gen Ed - Western Culture",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ADV 150: Introduction to Advertising",
+      "aliases": [
+        "ADV 150",
+        "ADV150",
+        "Intro to Advertising",
+        "Introduction to Advertising"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://www.theodysseyonline.com/classes-you-should-take-illinois",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ASTR 100: Introduction to Astronomy",
+      "aliases": [
+        "ASTR 100",
+        "ASTR100",
+        "Intro to Astronomy",
+        "Perspectives in Astronomy",
+        "Astronomy"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical (PS)",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://dailyillini.com/uncategorized/2009/07/20/q-which-gen-ed-courses-should-i-enroll-in-3/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ]
+    },
+    {
+      "name": "CLCV 115: Mythology of Greece and Rome",
+      "aliases": [
+        "CLCV 115",
+        "CLCV115",
+        "Greek Mythology",
+        "Mythology of Greece and Rome",
+        "Greek and Roman Mythology"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Western Culture",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://dailyillini.com/uncategorized/2009/07/20/q-which-gen-ed-courses-should-i-enroll-in-3/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ]
+    },
+    {
+      "name": "ECON 102: Microeconomic Principles",
+      "aliases": [
+        "ECON 102",
+        "ECON102",
+        "Micro",
+        "Microeconomics",
+        "Microeconomic Principles"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://journalism.web.illinois.edu/freshi/?p=307",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ]
+    },
+    {
+      "name": "FSHN 120: Contemporary Nutrition",
+      "aliases": [
+        "FSHN 120",
+        "FSHN120",
+        "Contemporary Nutrition",
+        "Nutrition"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Life (LS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "GEOL 118: Natural Disasters",
+      "aliases": [
+        "GEOL 118",
+        "GEOL118",
+        "ESE 118",
+        "ESE118",
+        "GLBL 118",
+        "GLBL118",
+        "Natural Disasters"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical (PS)",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://journalism.web.illinois.edu/freshi/?p=307",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 208: Introduction to Medical Ethics",
+      "aliases": [
+        "HK 208",
+        "HK208",
+        "CHLH 260",
+        "CHLH260",
+        "Medical Ethics",
+        "Intro to Medical Ethics"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Hist & Phil",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 243: Sport & Modern Society",
+      "aliases": [
+        "HK 243",
+        "HK243",
+        "KIN 249",
+        "KIN249",
+        "Sport & Modern Society",
+        "Sport and Modern Society"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MUS 133: Introduction to World Music",
+      "aliases": [
+        "MUS 133",
+        "MUS133",
+        "World Music",
+        "Intro to World Music",
+        "Introduction to World Music"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Non-Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "PSYC 100: Intro Psych",
+      "aliases": [
+        "PSYC 100",
+        "PSYC100",
+        "Psych 100",
+        "Intro Psych",
+        "Intro to Psychology"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Behavioral Sci (BSC)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://dailyillini.com/uncategorized/2009/07/20/q-which-gen-ed-courses-should-i-enroll-in-3/"
+      ]
+    },
+    {
+      "name": "SHS 222: Language & Culture of Deaf Communities",
+      "aliases": [
+        "SHS 222",
+        "SHS222",
+        "EPSY 222",
+        "EPSY222",
+        "Deaf Culture",
+        "Language and Culture of Deaf Communities"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority / Social Sci",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "SOC 100: Introduction to Sociology",
+      "aliases": [
+        "SOC 100",
+        "SOC100",
+        "Intro to Sociology",
+        "Intro Soc"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://las.illinois.edu/news/blog/las-insider/2022-06-07/whats-most-popular-las-course",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "STAT 100: Statistics",
+      "aliases": [
+        "STAT 100",
+        "STAT100",
+        "Intro to Statistics",
+        "Statistics"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Quantitative Reasoning I",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://www.hercampus.com/school/illinois/best-classes-at-uiuc/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ]
+    },
+    {
+      "name": "THEA 101: Introduction to Theatre Arts",
+      "aliases": [
+        "THEA 101",
+        "THEA101",
+        "Theatre 101",
+        "Theater 101",
+        "Intro to Theatre",
+        "Introduction to Theatre Arts"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts",
+      "sources": [
+        "https://www.theodysseyonline.com/classes-you-should-take-illinois",
+        "https://journalism.web.illinois.edu/freshi/?p=307",
+        "https://dailyillini.com/?p=219025",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ]
+    },
+    {
+      "name": "ANSC 250: Companion Animals in Society",
+      "aliases": [
+        "ANSC 250",
+        "ANSC250",
+        "Companion Animals",
+        "Companion Animals in Society"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Western Culture",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ANTH 101: Introduction to Anthropology",
+      "aliases": [
+        "ANTH 101",
+        "ANTH101",
+        "Intro to Anthropology",
+        "Intro Anthro"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci / Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ANTH 103: Anthropology in a Changing World",
+      "aliases": [
+        "ANTH 103",
+        "ANTH103",
+        "Anthro in a Changing World",
+        "Anthropology in a Changing World"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci / Non-Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "BTW 250: Principles of Business Communication",
+      "aliases": [
+        "BTW 250",
+        "BTW250",
+        "Business Communication",
+        "Principles of Business Communication"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/Advanced%20Composition/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CLCV 224: Greco-Roman Antiquity and US Minority Cultures",
+      "aliases": [
+        "CLCV 224",
+        "CLCV224"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / US Minority",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CPSC 131: Agriculture in Mythology",
+      "aliases": [
+        "CPSC 131",
+        "CPSC131",
+        "Agriculture in Mythology",
+        "Ag in Mythology"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Culture",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CWL 207: Indian Cinema in Context",
+      "aliases": [
+        "CWL 207",
+        "CWL207",
+        "MACS 207",
+        "MACS207",
+        "Indian Cinema",
+        "Indian Cinema in Context"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Non-Western",
+      "sources": [
+        "https://las.illinois.edu/news/blog/las-insider/2022-06-07/whats-most-popular-las-course",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "DANC 100: Intro to Contemporary Dance",
+      "aliases": [
+        "DANC 100",
+        "DANC100",
+        "Intro to Contemporary Dance"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECON 103: Macroeconomic Principles",
+      "aliases": [
+        "ECON 103",
+        "ECON103",
+        "Macro",
+        "Macroeconomics",
+        "Macroeconomic Principles"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ENGL 104: Introduction to Film",
+      "aliases": [
+        "ENGL 104",
+        "ENGL104",
+        "MACS 104",
+        "MACS104",
+        "Intro to Film",
+        "Introduction to Film"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://las.illinois.edu/news/blog/las-insider/2022-06-07/whats-most-popular-las-course",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ESE 210: Social & Environmental Issues",
+      "aliases": [
+        "ESE 210",
+        "ESE210",
+        "GGIS 210",
+        "GGIS210",
+        "GEOG 210",
+        "GEOG210",
+        "Social & Environmental Issues",
+        "Social and Environmental Issues"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/fa2019.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "FSHN 101: The Science of Food and How it Relates to You",
+      "aliases": [
+        "FSHN 101",
+        "FSHN101",
+        "Science of Food",
+        "The Science of Food"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical (PS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HDFS 105: Intro to Human Development",
+      "aliases": [
+        "HDFS 105",
+        "HDFS105",
+        "Intro to Human Development"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Behavioral Sci (BSC)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HIST 104: Black Music",
+      "aliases": [
+        "HIST 104",
+        "HIST104",
+        "Black Music"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Hist & Phil / US Minority",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 110: Contemporary Health",
+      "aliases": [
+        "HK 110",
+        "HK110",
+        "CHLH 100",
+        "CHLH100",
+        "Contemporary Health"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 111: Introduction to Public Health",
+      "aliases": [
+        "HK 111",
+        "HK111",
+        "CHLH 101",
+        "CHLH101",
+        "Intro to Public Health",
+        "Introduction to Public Health"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 207: Introduction to Epidemiology",
+      "aliases": [
+        "HK 207",
+        "HK207",
+        "CHLH 274",
+        "CHLH274",
+        "Intro to Epidemiology",
+        "Epidemiology"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Quantitative Reasoning I",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 271: Health Equity in the United States",
+      "aliases": [
+        "HK 271",
+        "HK271",
+        "IHLT 232",
+        "IHLT232",
+        "Health Equity",
+        "Health Equity in the United States"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Culture",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "IS 101: Introduction to Information Sciences",
+      "aliases": [
+        "IS 101",
+        "IS101",
+        "Intro to Information Sciences",
+        "Introduction to Information Sciences"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MACS 101: Introduction to the Media",
+      "aliases": [
+        "MACS 101",
+        "MACS101",
+        "Intro to the Media",
+        "Introduction to the Media"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MUS 132: Popular Music Studies",
+      "aliases": [
+        "MUS 132",
+        "MUS132",
+        "Popular Music Studies",
+        "History of Rock"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / US Minority",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "REL 110: World Religions",
+      "aliases": [
+        "REL 110",
+        "REL110",
+        "PHIL 110",
+        "PHIL110",
+        "RLST 110",
+        "RLST110",
+        "World Religions"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Hist & Phil / Non-Western",
+      "sources": [
+        "https://las.illinois.edu/news/blog/las-insider/2022-06-07/whats-most-popular-las-course",
+        "https://dailyillini.com/uncategorized/2009/07/20/q-which-gen-ed-courses-should-i-enroll-in-3/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ]
+    },
+    {
+      "name": "RST 100: Recreation, Sport, and Tourism in Modern Society",
+      "aliases": [
+        "RST 100",
+        "RST100",
+        "Recreation, Sport, and Tourism",
+        "Recreation Sport and Tourism in Modern Society"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "RST 335: Leisure and Consumer Culture",
+      "aliases": [
+        "RST 335",
+        "RST335",
+        "Leisure and Consumer Culture"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci / Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "SCAN 251: Viking Mythology",
+      "aliases": [
+        "SCAN 251",
+        "SCAN251",
+        "CWL 251",
+        "CWL251",
+        "MDVL 251",
+        "MDVL251",
+        "REL 251",
+        "REL251",
+        "Viking Mythology"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Hist & Phil / Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "SPED 117: The Culture of Disability",
+      "aliases": [
+        "SPED 117",
+        "SPED117",
+        "Culture of Disability"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Hist & Phil",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ABE 152: Water in the Global Environment",
+      "aliases": [
+        "ABE 152",
+        "ABE152",
+        "Water in the Global Environment"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical (PS) / Non-Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ACE 255: Economics of Food and Environmental Justice",
+      "aliases": [
+        "ACE 255",
+        "ACE255",
+        "Economics of Food and Environmental Justice"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci / US Minority",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ANSC 255: Animal Ethics",
+      "aliases": [
+        "ANSC 255",
+        "ANSC255",
+        "Animal Ethics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Hist & Phil",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ATMS 140: Climate and Global Change",
+      "aliases": [
+        "ATMS 140",
+        "ATMS140",
+        "ESE 140",
+        "ESE140",
+        "Climate and Global Change"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical (PS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "BTW 261: Principles of Technical Communication",
+      "aliases": [
+        "BTW 261",
+        "BTW261",
+        "Technical Communication",
+        "Principles of Technical Communication"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition",
+      "sources": [
+        "https://wiki.hkn.illinois.edu/Course%20Wiki/Advanced%20Composition/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ]
+    },
+    {
+      "name": "CHEM 108: Chemistry, Everyday Phenomena",
+      "aliases": [
+        "CHEM 108",
+        "CHEM108",
+        "Chemistry of Everyday Phenomena"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical (PS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CLCV 231: Development of Ancient Cities",
+      "aliases": [
+        "CLCV 231",
+        "CLCV231",
+        "JS 231",
+        "JS231",
+        "Ancient Cities",
+        "Development of Ancient Cities"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Hist & Phil / Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CW 100: Intro to Creative Writing",
+      "aliases": [
+        "CW 100",
+        "CW100",
+        "Intro to Creative Writing",
+        "Creative Writing"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "EALC 230: Popular Cultures of Contemporary East Asia",
+      "aliases": [
+        "EALC 230",
+        "EALC230",
+        "CWL 230",
+        "CWL230",
+        "East Asian Pop Culture"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Non-Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "EDUC 201: Identity and Difference in Education",
+      "aliases": [
+        "EDUC 201",
+        "EDUC201",
+        "Identity and Difference in Education"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Culture",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "EDUC 202: Social Justice, School and Society",
+      "aliases": [
+        "EDUC 202",
+        "EDUC202",
+        "Social Justice, School and Society"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition / Humanities Hist & Phil",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "EPSY 201: Educational Psychology",
+      "aliases": [
+        "EPSY 201",
+        "EPSY201",
+        "Educational Psychology",
+        "Ed Psych"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Behavioral Sci (BSC)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "FR 156: Exploring Paris",
+      "aliases": [
+        "FR 156",
+        "FR156",
+        "Exploring Paris"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "GGIS 101: Global Development & Environment",
+      "aliases": [
+        "GGIS 101",
+        "GGIS101",
+        "GEOG 101",
+        "GEOG101",
+        "Global Development and Environment"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci / Non-Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "GLBL 100: Intro to Global Studies",
+      "aliases": [
+        "GLBL 100",
+        "GLBL100",
+        "Intro to Global Studies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci / Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 302: Disability in American Society",
+      "aliases": [
+        "HK 302",
+        "HK302",
+        "REHB 330",
+        "REHB330",
+        "Disability in American Society"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "IB 110: Race and Environmental Biology",
+      "aliases": [
+        "IB 110",
+        "IB110",
+        "Race and Environmental Biology"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Life / US Minority",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "IS 202: Social Aspects of Information Technology",
+      "aliases": [
+        "IS 202",
+        "IS202",
+        "INFO 202",
+        "INFO202",
+        "MACS 202",
+        "MACS202",
+        "Social Aspects of Info Tech",
+        "Social Aspects of Information Technology"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "LAW 301: Introduction to Law",
+      "aliases": [
+        "LAW 301",
+        "LAW301",
+        "Intro to Law",
+        "Introduction to Law"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Hist & Phil",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "LEAD 260: Foundations of Leadership",
+      "aliases": [
+        "LEAD 260",
+        "LEAD260",
+        "Foundations of Leadership"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MACS 203: Contemporary Movies",
+      "aliases": [
+        "MACS 203",
+        "MACS203",
+        "Contemporary Movies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "NRES 101: Wildlife Conservation in the 21st Century",
+      "aliases": [
+        "NRES 101",
+        "NRES101",
+        "Wildlife Conservation"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Life (LS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "PLPA 200: Plants, Pathogens, and People",
+      "aliases": [
+        "PLPA 200",
+        "PLPA200",
+        "Plants, Pathogens, and People",
+        "Plants Pathogens and People"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Life (LS) / Advanced Composition",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "PSYC 239: Community Psychology",
+      "aliases": [
+        "PSYC 239",
+        "PSYC239",
+        "Community Psych",
+        "Community Psychology"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "SPAN 248: Latin American Diaspora through Film",
+      "aliases": [
+        "SPAN 248",
+        "SPAN248",
+        "LLS 248",
+        "LLS248",
+        "Latin American Diaspora through Film"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / US Minority",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "THEA 110: Broadway Musicals",
+      "aliases": [
+        "THEA 110",
+        "THEA110",
+        "Broadway Musicals"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CPSC 116: The Global Food Production Web",
+      "aliases": [
+        "CPSC 116",
+        "CPSC116",
+        "Global Food Production Web"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Culture",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "EALC 365: Contemporary Korean Society",
+      "aliases": [
+        "EALC 365",
+        "EALC365",
+        "Contemporary Korean Society"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci / Non-Western",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "GEOL 104: Geology of the National Parks",
+      "aliases": [
+        "GEOL 104",
+        "GEOL104",
+        "ESE 104",
+        "ESE104",
+        "Geology of the National Parks"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical (PS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 140: Social Science of Human Movement",
+      "aliases": [
+        "HK 140",
+        "HK140",
+        "KIN 140",
+        "KIN140",
+        "Social Sci of Human Movement",
+        "Social Science of Human Movement"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (SS)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "IS 145: Mapping Inequalities",
+      "aliases": [
+        "IS 145",
+        "IS145",
+        "Mapping Inequalities"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority / QR2 / Social Sci",
+      "sources": [
+        "https://www.society19.com/?p=132385",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
+      ]
+    },
+    {
+      "name": "JOUR 101: Interactive Media & You",
+      "aliases": [
+        "JOUR 101",
+        "JOUR101",
+        "Interactive Media and You"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Behavioral Sci (BSC)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "MUS 130: Music Then and Now",
+      "aliases": [
+        "MUS 130",
+        "MUS130",
+        "Music Then and Now",
+        "Intro to the Art of Music",
+        "Introduction to the Art of Music"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Western Culture",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/fa2019.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "REL 208: Cultures & Literatures of South Asia",
+      "aliases": [
+        "REL 208",
+        "REL208",
+        "ASST 208",
+        "ASST208",
+        "CWL 208",
+        "CWL208",
+        "SAME 208",
+        "SAME208",
+        "Cultures and Literatures of South Asia"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Non-Western",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "NRES 100: Fundamentals of Environmental Science",
+        "reason": "Real Gen Ed, but neither the GPA data nor any student source supports 'easy A'. Accept at minimal points at most."
+      },
+      {
+        "name": "ATMS 100: Introduction to Meteorology",
+        "reason": "Real Gen Ed (cross-listed as GGIS 100, and GEOG 100 in Sp2022), but its GPA is low and no source calls it easy. Not a good 'easy A' answer."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "NRES 102: Introduction to NRES",
+        "reason": "Not a Gen Ed. It is absent from the Spring 2027 Gen Ed list (gened-courses.csv) and the Fall 2018/2019 and Spring 2023 history lists. It is a real NRES orientation course (GPA ~3.53), but it is the wrong kind of answer. NRES 100/101 are the NRES Gen Eds and are kept."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'ese 210' (ESE 210: Social & Environmental Issues) vs 'ese 120' (ATMS 120: Severe and Hazardous Weather)",
+      "'ese 210' (ESE 210: Social & Environmental Issues) vs 'ese120' (ATMS 120: Severe and Hazardous Weather)",
+      "'ese 210' (ESE 210: Social & Environmental Issues) vs 'ese 118' (GEOL 118: Natural Disasters)",
+      "'ese 210' (ESE 210: Social & Environmental Issues) vs 'ese 104' (GEOL 104: Geology of the National Parks)",
+      "'ese 210' (ESE 210: Social & Environmental Issues) vs 'ese 140' (ATMS 140: Climate and Global Change)",
+      "'ese210' (ESE 210: Social & Environmental Issues) vs 'ese 120' (ATMS 120: Severe and Hazardous Weather)",
+      "'ese210' (ESE 210: Social & Environmental Issues) vs 'ese120' (ATMS 120: Severe and Hazardous Weather)",
+      "'ese210' (ESE 210: Social & Environmental Issues) vs 'ese118' (GEOL 118: Natural Disasters)",
+      "'ese210' (ESE 210: Social & Environmental Issues) vs 'ese 104' (GEOL 104: Geology of the National Parks)",
+      "'ese210' (ESE 210: Social & Environmental Issues) vs 'ese104' (GEOL 104: Geology of the National Parks)",
+      "'ese210' (ESE 210: Social & Environmental Issues) vs 'ese 140' (ATMS 140: Climate and Global Change)",
+      "'ese210' (ESE 210: Social & Environmental Issues) vs 'ese140' (ATMS 140: Climate and Global Change)",
+      "'ggis 210' (ESE 210: Social & Environmental Issues) vs 'ggis 101' (GGIS 101: Global Development & Environment)",
+      "'ggis210' (ESE 210: Social & Environmental Issues) vs 'ggis 101' (GGIS 101: Global Development & Environment)",
+      "'ggis210' (ESE 210: Social & Environmental Issues) vs 'ggis101' (GGIS 101: Global Development & Environment)",
+      "'geog 210' (ESE 210: Social & Environmental Issues) vs 'geog 101' (GGIS 101: Global Development & Environment)",
+      "'geog210' (ESE 210: Social & Environmental Issues) vs 'geog 101' (GGIS 101: Global Development & Environment)",
+      "'geog210' (ESE 210: Social & Environmental Issues) vs 'geog101' (GGIS 101: Global Development & Environment)",
+      "'rst 100' (RST 100: Recreation, Sport, and Tourism in Modern Society) vs 'rlst 110' (REL 110: World Religions)",
+      "'rst 100' (RST 100: Recreation, Sport, and Tourism in Modern Society) vs 'astr 100' (ASTR 100: Introduction to Astronomy)",
+      "'rst 100' (RST 100: Recreation, Sport, and Tourism in Modern Society) vs 'astr100' (ASTR 100: Introduction to Astronomy)",
+      "'rst100' (RST 100: Recreation, Sport, and Tourism in Modern Society) vs 'rlst110' (REL 110: World Religions)",
+      "'rst100' (RST 100: Recreation, Sport, and Tourism in Modern Society) vs 'astr100' (ASTR 100: Introduction to Astronomy)",
+      "'hk 243' (HK 243: Sport & Modern Society) vs 'hk 208' (HK 208: Introduction to Medical Ethics)",
+      "'hk 243' (HK 243: Sport & Modern Society) vs 'hk 207' (HK 207: Introduction to Epidemiology)",
+      "'hk 243' (HK 243: Sport & Modern Society) vs 'hk 271' (HK 271: Health Equity in the United States)",
+      "'hk 243' (HK 243: Sport & Modern Society) vs 'hk 140' (HK 140: Social Science of Human Movement)",
+      "'kin 249' (HK 243: Sport & Modern Society) vs 'kin 140' (HK 140: Social Science of Human Movement)",
+      "'kin249' (HK 243: Sport & Modern Society) vs 'kin140' (HK 140: Social Science of Human Movement)",
+      "'mus 130' (MUS 130: Music Then and Now) vs 'mus 133' (MUS 133: Introduction to World Music)",
+      "'mus 130' (MUS 130: Music Then and Now) vs 'mus133' (MUS 133: Introduction to World Music)",
+      "'mus 130' (MUS 130: Music Then and Now) vs 'mus 132' (MUS 132: Popular Music Studies)",
+      "'mus 130' (MUS 130: Music Then and Now) vs 'mus132' (MUS 132: Popular Music Studies)",
+      "'mus130' (MUS 130: Music Then and Now) vs 'mus 133' (MUS 133: Introduction to World Music)",
+      "'mus130' (MUS 130: Music Then and Now) vs 'mus133' (MUS 133: Introduction to World Music)",
+      "'mus130' (MUS 130: Music Then and Now) vs 'mus 132' (MUS 132: Popular Music Studies)",
+      "'mus130' (MUS 130: Music Then and Now) vs 'mus132' (MUS 132: Popular Music Studies)",
+      "'hk 111' (HK 111: Introduction to Public Health) vs 'hk 110' (HK 110: Contemporary Health)",
+      "'hk 111' (HK 111: Introduction to Public Health) vs 'hk 271' (HK 271: Health Equity in the United States)",
+      "'hk 111' (HK 111: Introduction to Public Health) vs 'hk 140' (HK 140: Social Science of Human Movement)",
+      "'hk111' (HK 111: Introduction to Public Health) vs 'hk110' (HK 110: Contemporary Health)",
+      "'chlh 101' (HK 111: Introduction to Public Health) vs 'chlh 100' (HK 110: Contemporary Health)",
+      "'chlh 101' (HK 111: Introduction to Public Health) vs 'chlh100' (HK 110: Contemporary Health)",
+      "'chlh101' (HK 111: Introduction to Public Health) vs 'chlh 100' (HK 110: Contemporary Health)",
+      "'chlh101' (HK 111: Introduction to Public Health) vs 'chlh100' (HK 110: Contemporary Health)",
+      "'hk 110' (HK 110: Contemporary Health) vs 'ib 110' (IB 110: Race and Environmental Biology)",
+      "'hk 110' (HK 110: Contemporary Health) vs 'hk 140' (HK 140: Social Science of Human Movement)",
+      "'hk110' (HK 110: Contemporary Health) vs 'hk140' (HK 140: Social Science of Human Movement)",
+      "'chlh 100' (HK 110: Contemporary Health) vs 'chlh 260' (HK 208: Introduction to Medical Ethics)",
+      "'chlh100' (HK 110: Contemporary Health) vs 'chlh260' (HK 208: Introduction to Medical Ethics)",
+      "'atms 120' (ATMS 120: Severe and Hazardous Weather) vs 'atms 140' (ATMS 140: Climate and Global Change)",
+      "'atms 120' (ATMS 120: Severe and Hazardous Weather) vs 'atms140' (ATMS 140: Climate and Global Change)",
+      "'atms120' (ATMS 120: Severe and Hazardous Weather) vs 'atms 140' (ATMS 140: Climate and Global Change)",
+      "'atms120' (ATMS 120: Severe and Hazardous Weather) vs 'atms140' (ATMS 140: Climate and Global Change)",
+      "'ese 120' (ATMS 120: Severe and Hazardous Weather) vs 'ese 118' (GEOL 118: Natural Disasters)",
+      "'ese 120' (ATMS 120: Severe and Hazardous Weather) vs 'ese 104' (GEOL 104: Geology of the National Parks)",
+      "'ese 120' (ATMS 120: Severe and Hazardous Weather) vs 'ese 140' (ATMS 140: Climate and Global Change)",
+      "'ese 120' (ATMS 120: Severe and Hazardous Weather) vs 'ese140' (ATMS 140: Climate and Global Change)",
+      "'ese120' (ATMS 120: Severe and Hazardous Weather) vs 'ese118' (GEOL 118: Natural Disasters)",
+      "'ese120' (ATMS 120: Severe and Hazardous Weather) vs 'ese104' (GEOL 104: Geology of the National Parks)",
+      "'ese120' (ATMS 120: Severe and Hazardous Weather) vs 'ese 140' (ATMS 140: Climate and Global Change)",
+      "'ese120' (ATMS 120: Severe and Hazardous Weather) vs 'ese140' (ATMS 140: Climate and Global Change)",
+      "'geol 118' (GEOL 118: Natural Disasters) vs 'geol 104' (GEOL 104: Geology of the National Parks)",
+      "'geol118' (GEOL 118: Natural Disasters) vs 'geol104' (GEOL 104: Geology of the National Parks)",
+      "'ese 118' (GEOL 118: Natural Disasters) vs 'ese 104' (GEOL 104: Geology of the National Parks)",
+      "'ese 118' (GEOL 118: Natural Disasters) vs 'ese 140' (ATMS 140: Climate and Global Change)",
+      "'ese118' (GEOL 118: Natural Disasters) vs 'ese104' (GEOL 104: Geology of the National Parks)",
+      "'ese118' (GEOL 118: Natural Disasters) vs 'ese140' (ATMS 140: Climate and Global Change)",
+      "'glbl 118' (GEOL 118: Natural Disasters) vs 'glbl 100' (GLBL 100: Intro to Global Studies)",
+      "'glbl118' (GEOL 118: Natural Disasters) vs 'glbl100' (GLBL 100: Intro to Global Studies)",
+      "'geol 104' (GEOL 104: Geology of the National Parks) vs 'geog 101' (GGIS 101: Global Development & Environment)",
+      "'geol104' (GEOL 104: Geology of the National Parks) vs 'geog101' (GGIS 101: Global Development & Environment)",
+      "'ese 104' (GEOL 104: Geology of the National Parks) vs 'ese 140' (ATMS 140: Climate and Global Change)",
+      "'ese104' (GEOL 104: Geology of the National Parks) vs 'ese140' (ATMS 140: Climate and Global Change)",
+      "'thea 101' (THEA 101: Introduction to Theatre Arts) vs 'thea 110' (THEA 110: Broadway Musicals)",
+      "'thea 101' (THEA 101: Introduction to Theatre Arts) vs 'thea110' (THEA 110: Broadway Musicals)",
+      "'thea101' (THEA 101: Introduction to Theatre Arts) vs 'thea110' (THEA 110: Broadway Musicals)",
+      "'mus 133' (MUS 133: Introduction to World Music) vs 'mus 132' (MUS 132: Popular Music Studies)",
+      "'mus 133' (MUS 133: Introduction to World Music) vs 'mus132' (MUS 132: Popular Music Studies)",
+      "'mus133' (MUS 133: Introduction to World Music) vs 'mus 132' (MUS 132: Popular Music Studies)",
+      "'mus133' (MUS 133: Introduction to World Music) vs 'mus132' (MUS 132: Popular Music Studies)",
+      "'macs 100' (MACS 100: Intro to Popular TV & Movies) vs 'macs 101' (MACS 101: Introduction to the Media)",
+      "'macs 100' (MACS 100: Intro to Popular TV & Movies) vs 'macs101' (MACS 101: Introduction to the Media)",
+      "'macs 100' (MACS 100: Intro to Popular TV & Movies) vs 'macs 207' (CWL 207: Indian Cinema in Context)",
+      "'macs 100' (MACS 100: Intro to Popular TV & Movies) vs 'macs 202' (IS 202: Social Aspects of Information Technology)",
+      "'macs 100' (MACS 100: Intro to Popular TV & Movies) vs 'macs 104' (ENGL 104: Introduction to Film)",
+      "'macs 100' (MACS 100: Intro to Popular TV & Movies) vs 'macs104' (ENGL 104: Introduction to Film)",
+      "'macs 100' (MACS 100: Intro to Popular TV & Movies) vs 'macs 203' (MACS 203: Contemporary Movies)",
+      "'macs100' (MACS 100: Intro to Popular TV & Movies) vs 'macs 101' (MACS 101: Introduction to the Media)",
+      "'macs100' (MACS 100: Intro to Popular TV & Movies) vs 'macs101' (MACS 101: Introduction to the Media)",
+      "'macs100' (MACS 100: Intro to Popular TV & Movies) vs 'macs207' (CWL 207: Indian Cinema in Context)",
+      "'macs100' (MACS 100: Intro to Popular TV & Movies) vs 'macs202' (IS 202: Social Aspects of Information Technology)",
+      "'macs100' (MACS 100: Intro to Popular TV & Movies) vs 'macs 104' (ENGL 104: Introduction to Film)",
+      "'macs100' (MACS 100: Intro to Popular TV & Movies) vs 'macs104' (ENGL 104: Introduction to Film)",
+      "'macs100' (MACS 100: Intro to Popular TV & Movies) vs 'macs203' (MACS 203: Contemporary Movies)",
+      "'macs 101' (MACS 101: Introduction to the Media) vs 'macs 207' (CWL 207: Indian Cinema in Context)",
+      "'macs 101' (MACS 101: Introduction to the Media) vs 'macs 202' (IS 202: Social Aspects of Information Technology)",
+      "'macs 101' (MACS 101: Introduction to the Media) vs 'macs 104' (ENGL 104: Introduction to Film)",
+      "'macs 101' (MACS 101: Introduction to the Media) vs 'macs104' (ENGL 104: Introduction to Film)",
+      "'macs 101' (MACS 101: Introduction to the Media) vs 'macs 203' (MACS 203: Contemporary Movies)",
+      "'macs101' (MACS 101: Introduction to the Media) vs 'macs207' (CWL 207: Indian Cinema in Context)",
+      "'macs101' (MACS 101: Introduction to the Media) vs 'macs202' (IS 202: Social Aspects of Information Technology)",
+      "'macs101' (MACS 101: Introduction to the Media) vs 'macs 104' (ENGL 104: Introduction to Film)",
+      "'macs101' (MACS 101: Introduction to the Media) vs 'macs104' (ENGL 104: Introduction to Film)",
+      "'macs101' (MACS 101: Introduction to the Media) vs 'macs203' (MACS 203: Contemporary Movies)",
+      "'epsy 222' (SHS 222: Language & Culture of Deaf Communities) vs 'epsy 201' (EPSY 201: Educational Psychology)",
+      "'epsy222' (SHS 222: Language & Culture of Deaf Communities) vs 'epsy201' (EPSY 201: Educational Psychology)",
+      "'cwl 207' (CWL 207: Indian Cinema in Context) vs 'cwl 208' (REL 208: Cultures & Literatures of South Asia)",
+      "'cwl 207' (CWL 207: Indian Cinema in Context) vs 'cwl208' (REL 208: Cultures & Literatures of South Asia)",
+      "'cwl 207' (CWL 207: Indian Cinema in Context) vs 'cwl 230' (EALC 230: Popular Cultures of Contemporary East Asia)",
+      "'cwl 207' (CWL 207: Indian Cinema in Context) vs 'cwl 251' (SCAN 251: Viking Mythology)",
+      "'cwl207' (CWL 207: Indian Cinema in Context) vs 'cwl 208' (REL 208: Cultures & Literatures of South Asia)",
+      "'cwl207' (CWL 207: Indian Cinema in Context) vs 'cwl208' (REL 208: Cultures & Literatures of South Asia)",
+      "'cwl207' (CWL 207: Indian Cinema in Context) vs 'cwl230' (EALC 230: Popular Cultures of Contemporary East Asia)",
+      "'cwl207' (CWL 207: Indian Cinema in Context) vs 'cwl251' (SCAN 251: Viking Mythology)",
+      "'macs 207' (CWL 207: Indian Cinema in Context) vs 'macs 202' (IS 202: Social Aspects of Information Technology)",
+      "'macs 207' (CWL 207: Indian Cinema in Context) vs 'macs202' (IS 202: Social Aspects of Information Technology)",
+      "'macs 207' (CWL 207: Indian Cinema in Context) vs 'macs 104' (ENGL 104: Introduction to Film)",
+      "'macs 207' (CWL 207: Indian Cinema in Context) vs 'macs 203' (MACS 203: Contemporary Movies)",
+      "'macs 207' (CWL 207: Indian Cinema in Context) vs 'macs203' (MACS 203: Contemporary Movies)",
+      "'macs207' (CWL 207: Indian Cinema in Context) vs 'macs 202' (IS 202: Social Aspects of Information Technology)",
+      "'macs207' (CWL 207: Indian Cinema in Context) vs 'macs202' (IS 202: Social Aspects of Information Technology)",
+      "'macs207' (CWL 207: Indian Cinema in Context) vs 'macs104' (ENGL 104: Introduction to Film)",
+      "'macs207' (CWL 207: Indian Cinema in Context) vs 'macs 203' (MACS 203: Contemporary Movies)",
+      "'macs207' (CWL 207: Indian Cinema in Context) vs 'macs203' (MACS 203: Contemporary Movies)",
+      "'rel 208' (REL 208: Cultures & Literatures of South Asia) vs 'rel 251' (SCAN 251: Viking Mythology)",
+      "'rel208' (REL 208: Cultures & Literatures of South Asia) vs 'rel251' (SCAN 251: Viking Mythology)",
+      "'cwl 208' (REL 208: Cultures & Literatures of South Asia) vs 'cwl 230' (EALC 230: Popular Cultures of Contemporary East Asia)",
+      "'cwl 208' (REL 208: Cultures & Literatures of South Asia) vs 'cwl 251' (SCAN 251: Viking Mythology)",
+      "'cwl208' (REL 208: Cultures & Literatures of South Asia) vs 'cwl230' (EALC 230: Popular Cultures of Contemporary East Asia)",
+      "'cwl208' (REL 208: Cultures & Literatures of South Asia) vs 'cwl251' (SCAN 251: Viking Mythology)",
+      "'cpsc 131' (CPSC 131: Agriculture in Mythology) vs 'cpsc 116' (CPSC 116: The Global Food Production Web)",
+      "'cpsc131' (CPSC 131: Agriculture in Mythology) vs 'cpsc116' (CPSC 116: The Global Food Production Web)",
+      "'hk 302' (HK 302: Disability in American Society) vs 'hk 208' (HK 208: Introduction to Medical Ethics)",
+      "'hk 302' (HK 302: Disability in American Society) vs 'hk 207' (HK 207: Introduction to Epidemiology)",
+      "'hk 208' (HK 208: Introduction to Medical Ethics) vs 'hk 207' (HK 207: Introduction to Epidemiology)",
+      "'hk 208' (HK 208: Introduction to Medical Ethics) vs 'hk 271' (HK 271: Health Equity in the United States)",
+      "'hk208' (HK 208: Introduction to Medical Ethics) vs 'hk207' (HK 207: Introduction to Epidemiology)",
+      "'chlh 260' (HK 208: Introduction to Medical Ethics) vs 'chlh 274' (HK 207: Introduction to Epidemiology)",
+      "'chlh260' (HK 208: Introduction to Medical Ethics) vs 'chlh274' (HK 207: Introduction to Epidemiology)",
+      "'hk 207' (HK 207: Introduction to Epidemiology) vs 'hk 271' (HK 271: Health Equity in the United States)",
+      "'ggis 101' (GGIS 101: Global Development & Environment) vs 'is 101' (IS 101: Introduction to Information Sciences)",
+      "'clcv 231' (CLCV 231: Development of Ancient Cities) vs 'clcv 224' (CLCV 224: Greco-Roman Antiquity and US Minority Cultures)",
+      "'clcv231' (CLCV 231: Development of Ancient Cities) vs 'clcv224' (CLCV 224: Greco-Roman Antiquity and US Minority Cultures)",
+      "'is 101' (IS 101: Introduction to Information Sciences) vs 'is 202' (IS 202: Social Aspects of Information Technology)",
+      "'is 101' (IS 101: Introduction to Information Sciences) vs 'is 145' (IS 145: Mapping Inequalities)",
+      "'macs 202' (IS 202: Social Aspects of Information Technology) vs 'macs 104' (ENGL 104: Introduction to Film)",
+      "'macs 202' (IS 202: Social Aspects of Information Technology) vs 'macs 203' (MACS 203: Contemporary Movies)",
+      "'macs 202' (IS 202: Social Aspects of Information Technology) vs 'macs203' (MACS 203: Contemporary Movies)",
+      "'macs202' (IS 202: Social Aspects of Information Technology) vs 'macs104' (ENGL 104: Introduction to Film)",
+      "'macs202' (IS 202: Social Aspects of Information Technology) vs 'macs 203' (MACS 203: Contemporary Movies)",
+      "'macs202' (IS 202: Social Aspects of Information Technology) vs 'macs203' (MACS 203: Contemporary Movies)",
+      "'ansc 250' (ANSC 250: Companion Animals in Society) vs 'ansc 255' (ANSC 255: Animal Ethics)",
+      "'ansc 250' (ANSC 250: Companion Animals in Society) vs 'ansc255' (ANSC 255: Animal Ethics)",
+      "'ansc250' (ANSC 250: Companion Animals in Society) vs 'ansc 255' (ANSC 255: Animal Ethics)",
+      "'ansc250' (ANSC 250: Companion Animals in Society) vs 'ansc255' (ANSC 255: Animal Ethics)",
+      "'btw 250' (BTW 250: Principles of Business Communication) vs 'btw 261' (BTW 261: Principles of Technical Communication)",
+      "'btw250' (BTW 250: Principles of Business Communication) vs 'btw261' (BTW 261: Principles of Technical Communication)",
+      "'anth 103' (ANTH 103: Anthropology in a Changing World) vs 'anth 101' (ANTH 101: Introduction to Anthropology)",
+      "'anth 103' (ANTH 103: Anthropology in a Changing World) vs 'anth101' (ANTH 101: Introduction to Anthropology)",
+      "'anth103' (ANTH 103: Anthropology in a Changing World) vs 'anth 101' (ANTH 101: Introduction to Anthropology)",
+      "'anth103' (ANTH 103: Anthropology in a Changing World) vs 'anth101' (ANTH 101: Introduction to Anthropology)",
+      "'fshn 120' (FSHN 120: Contemporary Nutrition) vs 'fshn 101' (FSHN 101: The Science of Food and How it Relates to You)",
+      "'fshn120' (FSHN 120: Contemporary Nutrition) vs 'fshn101' (FSHN 101: The Science of Food and How it Relates to You)",
+      "'cwl 230' (EALC 230: Popular Cultures of Contemporary East Asia) vs 'cwl 251' (SCAN 251: Viking Mythology)",
+      "'cwl230' (EALC 230: Popular Cultures of Contemporary East Asia) vs 'cwl251' (SCAN 251: Viking Mythology)",
+      "'soc 100' (SOC 100: Introduction to Sociology) vs 'psyc 100' (PSYC 100: Intro Psych)",
+      "'soc100' (SOC 100: Introduction to Sociology) vs 'psyc100' (PSYC 100: Intro Psych)",
+      "'econ 103 macroeconomic principles' (ECON 103: Macroeconomic Principles) vs 'econ 102 microeconomic principles' (ECON 102: Microeconomic Principles)",
+      "'econ 103' (ECON 103: Macroeconomic Principles) vs 'econ 102' (ECON 102: Microeconomic Principles)",
+      "'econ 103' (ECON 103: Macroeconomic Principles) vs 'econ102' (ECON 102: Microeconomic Principles)",
+      "'econ103' (ECON 103: Macroeconomic Principles) vs 'econ 102' (ECON 102: Microeconomic Principles)",
+      "'econ103' (ECON 103: Macroeconomic Principles) vs 'econ102' (ECON 102: Microeconomic Principles)",
+      "'macro' (ECON 103: Macroeconomic Principles) vs 'micro' (ECON 102: Microeconomic Principles)",
+      "'macroeconomics' (ECON 103: Macroeconomic Principles) vs 'microeconomics' (ECON 102: Microeconomic Principles)",
+      "'macroeconomic principles' (ECON 103: Macroeconomic Principles) vs 'microeconomic principles' (ECON 102: Microeconomic Principles)",
+      "'educ 201' (EDUC 201: Identity and Difference in Education) vs 'educ 202' (EDUC 202: Social Justice, School and Society)",
+      "'educ 201' (EDUC 201: Identity and Difference in Education) vs 'educ202' (EDUC 202: Social Justice, School and Society)",
+      "'educ201' (EDUC 201: Identity and Difference in Education) vs 'educ 202' (EDUC 202: Social Justice, School and Society)",
+      "'educ201' (EDUC 201: Identity and Difference in Education) vs 'educ202' (EDUC 202: Social Justice, School and Society)",
+      "'macs 104' (ENGL 104: Introduction to Film) vs 'macs 203' (MACS 203: Contemporary Movies)",
+      "'macs104' (ENGL 104: Introduction to Film) vs 'macs203' (MACS 203: Contemporary Movies)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  }
+}

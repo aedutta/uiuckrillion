@@ -1,0 +1,2208 @@
+{
+  "prompt": "Name a Chicago suburb UIUC students are from",
+  "label": "Chicago suburb",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
+  "scope": "Incorporated suburbs of Chicago (municipalities in Cook, DuPage, Lake, Kane, McHenry, Will counties; use Wikipedia \"List of Chicago suburbs\" / county municipality lists). Any real Chicago suburb counts; tier by how many UIUC students come from there (larger, higher-income, closer suburbs and big feeder high schools are common: Naperville, Schaumburg). Chicago neighborhoods (Lincoln Park) are NOT suburbs; put them in rejected. Aliases: common short forms (\"Arlington Heights\" -> \"Arlington Hts\", \"AH\"), \"Naperville\" not \"Naper\".",
+  "gem": {
+    "name": "Kenilworth",
+    "why": "Illinois' tiny, famously wealthy North Shore village, wedged between Wilmette and Winnetka. A few New Trier kids will actually type it, and nearly everyone else forgets it exists. It's real, current and satisfying to say."
+  },
+  "too_clever": [
+    "Winnetka",
+    "Hinsdale",
+    "Rosemont",
+    "Gurnee",
+    "Oak Brook",
+    "Evanston",
+    "Cicero",
+    "Harvard"
+  ],
+  "answers": [
+    {
+      "name": "Arlington Heights",
+      "aliases": [
+        "Arlington Hts",
+        "Arlington Hts.",
+        "AH"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: very common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://news.illinois.edu/view/6367/205006",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Evanston",
+      "aliases": [],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Cook County - North Shore | tier: common",
+      "sources": [
+        "https://dailyillini.com/special-sections/international-student-guide/2019/08/20/what-im-from-chicago-really-means/",
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Naperville",
+      "aliases": [],
+      "tier": "plankton",
+      "status": "open",
+      "area": "DuPage/Will County - west suburbs | tier: very common",
+      "sources": [
+        "https://dailyillini.com/special-sections/international-student-guide/2019/08/20/what-im-from-chicago-really-means/",
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Schaumburg",
+      "aliases": [],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: very common",
+      "sources": [
+        "https://dailyillini.com/special-sections/international-student-guide/2019/08/20/what-im-from-chicago-really-means/",
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois",
+        "https://peoriacharter.com/findmystop"
+      ]
+    },
+    {
+      "name": "Aurora",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Kane/DuPage/Will County - west suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Barrington",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook/Lake County - NW suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Buffalo Grove",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Lake/Cook County - north suburbs | tier: very common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Deerfield",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Lake/Cook County - North Shore | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Des Plaines",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Downers Grove",
+      "aliases": [
+        "Downers"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois",
+        "https://peoriacharter.com/findmystop"
+      ]
+    },
+    {
+      "name": "Elgin",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Kane/Cook County - NW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Elmhurst",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Glen Ellyn",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Glenview",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook County - north suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Gurnee",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Highland Park",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Lake County - North Shore | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Hinsdale",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "DuPage/Cook County - west suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Joliet",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Will County - SW suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lake Forest",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Lake County - North Shore | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Northbrook",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook County - North Shore | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois",
+        "https://peoriacharter.com/findmystop"
+      ]
+    },
+    {
+      "name": "Oak Lawn",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Oak Park",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook County - near west suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Orland Park",
+      "aliases": [
+        "Orland"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook/Will County - SW suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Palatine",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Park Ridge",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Plainfield",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Will County - SW suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Skokie",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook County - north suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois",
+        "https://peoriacharter.com/findmystop"
+      ]
+    },
+    {
+      "name": "Tinley Park",
+      "aliases": [
+        "Tinley"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook/Will County - south suburbs | tier: common",
+      "sources": [
+        "https://dailyillini.com/special-sections/international-student-guide/2019/08/20/what-im-from-chicago-really-means/",
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Vernon Hills",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Wheaton",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Wilmette",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Cook County - North Shore | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Algonquin",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "McHenry/Kane County - NW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Batavia",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Kane/DuPage County - Fox Valley | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Berwyn",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - near west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Bolingbrook",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Will/DuPage County - SW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Brookfield",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Cicero",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - near west suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Crystal Lake",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "McHenry County - NW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Darien",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Elk Grove Village",
+      "aliases": [
+        "Elk Grove"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook/DuPage County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Frankfort",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Will County - south suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Geneva",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Kane County - Fox Valley | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Grayslake",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/205006",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Hoffman Estates",
+      "aliases": [
+        "Hoffman"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook/Kane County - NW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "La Grange",
+      "aliases": [
+        "LaGrange"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lake Zurich",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Lake County - north/NW suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lemont",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook/Will County - SW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Libertyville",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lisle",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lockport",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Will County - SW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lombard",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Mokena",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Will County - south suburbs | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Morton Grove",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - north suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Mount Prospect",
+      "aliases": [
+        "Mt Prospect",
+        "Mt. Prospect"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Mundelein",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "New Lenox",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Will County - south suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Niles",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - north suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois",
+        "https://peoriacharter.com/findmystop"
+      ]
+    },
+    {
+      "name": "Oak Brook",
+      "aliases": [
+        "Oakbrook"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "DuPage/Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois",
+        "https://peoriacharter.com/findmystop"
+      ]
+    },
+    {
+      "name": "Oswego",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Kendall/Will County - SW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois",
+        "https://en.wikipedia.org/wiki/Chicago_metropolitan_area"
+      ]
+    },
+    {
+      "name": "Palos Heights",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Rosemont",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - near NW suburbs | tier: rare",
+      "sources": [
+        "https://dailyillini.com/special-sections/international-student-guide/2019/08/20/what-im-from-chicago-really-means/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "St. Charles",
+      "aliases": [
+        "St Charles",
+        "Saint Charles"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Kane/DuPage County - Fox Valley | tier: common",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Waukegan",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Western Springs",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Wheeling",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook/Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Winnetka",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Cook County - North Shore | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Woodridge",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "DuPage/Will County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Addison",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Alsip",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Antioch",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - far north suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Barrington Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook/Lake/Kane/McHenry County - NW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Bartlett",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook/DuPage/Kane County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Bensenville",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage/Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-13/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Bloomingdale",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Blue Island",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-13/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Bridgeview",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Burbank",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Burr Ridge",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage/Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Calumet City",
+      "aliases": [
+        "Cal City"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Carol Stream",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Carpentersville",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County - NW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Cary",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Chicago Heights",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Chicago Ridge",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Clarendon Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Country Club Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Crete",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Dolton",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Elmwood Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - near west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Evergreen Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Flossmoor",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Forest Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - near west suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Fox Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake/McHenry County - north suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Franklin Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Glencoe",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - North Shore | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Glendale Heights",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-13/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Hanover Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook/DuPage County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Harvard",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County - exurb | tier: rare",
+      "sources": [
+        "https://dailyillini.com/special-sections/international-student-guide/2019/08/20/what-im-from-chicago-really-means/",
+        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Harvey",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Hazel Crest",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Hickory Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Highwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - North Shore | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Homer Glen",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County - SW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Homewood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Huntley",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry/Kane County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Inverness",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Itasca",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "La Grange Park",
+      "aliases": [
+        "LaGrange Park"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lake Bluff",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - North Shore | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lake Villa",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/205006",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lake in the Hills",
+      "aliases": [
+        "LITH"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lansing",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lincolnshire",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/205006",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lincolnwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lindenhurst",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Long Grove",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Matteson",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook/Will County - south suburbs | tier: rare",
+      "sources": [
+        "https://peoriacharter.com/findmystop",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Maywood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "McHenry",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County - far NW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Melrose Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Midlothian",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Minooka",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Grundy/Will/Kendall County - SW exurb | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Montgomery",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane/Kendall County - Fox Valley | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/205006",
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Norridge",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "North Aurora",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County - Fox Valley | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "North Chicago",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Northfield",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - North Shore | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Oak Forest",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Olympia Fields",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Palos Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Palos Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Park Forest",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook/Will County - south suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Prospect Heights",
+      "aliases": [
+        "Prospect Hts"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "River Forest",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Riverside",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Riverwoods",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Rolling Meadows",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Romeoville",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County - SW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Roselle",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage/Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Round Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Round Lake Beach",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Schiller Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Shorewood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County - SW suburbs | tier: uncommon",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "South Barrington",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "South Elgin",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County - Fox Valley | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "South Holland",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Streamwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Sugar Grove",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County - Fox Valley | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Villa Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Warrenville",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Wauconda",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "West Chicago",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/205006",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Westchester",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Westmont",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Willowbrook",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Winfield",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-13/",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Wood Dale",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Woodstock",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County - far NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Yorkville",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kendall County - SW exurb | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Chicago_metropolitan_area"
+      ]
+    },
+    {
+      "name": "Zion",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County - far north suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Beach Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Lake County - north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Channahon",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Will/Grundy County - SW exurb | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Countryside",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Deer Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Lake/Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "East Dundee",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Kane/Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Elburn",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Kane County - Fox Valley exurb | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Fox River Grove",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "McHenry/Lake County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
+        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Gilberts",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Kane County - NW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Hampshire",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Kane County - exurb | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-13/",
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Harwood Heights",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Cook County - NW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Hawthorn Woods",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Lake County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Indian Head Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Kenilworth",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Cook County - North Shore | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Kildeer",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Lake County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/205006",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Lake Barrington",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Lake County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/205006",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Manhattan",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Will County - south exurb | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Maple Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Kane County - exurb | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Medinah",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "DuPage County - unincorporated | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-13/",
+        "https://en.wikipedia.org/wiki/Medinah,_Illinois"
+      ]
+    },
+    {
+      "name": "Monee",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Will County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "North Barrington",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Lake County - NW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-chosen-for-academic-excellence-leadership/",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Oakbrook Terrace",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "DuPage County - west suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Orland Hills",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Peotone",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Will County - south exurb | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Richton Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "River Grove",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Cook County - west suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Steger",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Will/Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/205006",
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "University Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Will/Cook County - south suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Wadsworth",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Lake County - far north suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-13/",
+        "https://en.wikipedia.org/wiki/Lake_County,_Illinois"
+      ]
+    },
+    {
+      "name": "West Dundee",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Kane County - NW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Willow Springs",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Wilmington",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Will County - SW exurb | tier: rare",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
+      ]
+    },
+    {
+      "name": "Worth",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Cook County - SW suburbs | tier: rare",
+      "sources": [
+        "https://news.illinois.edu/view/6367/208033",
+        "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": [
+      {
+        "name": "Chicago",
+        "reason": "The city itself, not a suburb; the prompt asks for a suburb. The aliases 'Chi' and 'Chicago city' are rejected too."
+      },
+      {
+        "name": "Lincoln Park",
+        "reason": "A Chicago neighborhood (community area 7), not a suburb. Source: https://en.wikipedia.org/wiki/Community_areas_in_Chicago"
+      },
+      {
+        "name": "Hyde Park",
+        "reason": "A Chicago neighborhood (community area 41), not a suburb."
+      },
+      {
+        "name": "Lake View",
+        "reason": "A Chicago neighborhood (community area 6), not a suburb. The alias 'Lakeview' is rejected too."
+      },
+      {
+        "name": "Wicker Park",
+        "reason": "A Chicago neighborhood inside the West Town community area, not a suburb."
+      },
+      {
+        "name": "Bridgeport",
+        "reason": "A Chicago neighborhood (community area 60), not a suburb."
+      },
+      {
+        "name": "Beverly",
+        "reason": "A Chicago neighborhood (community area 72) inside city limits. People often take it for a suburb."
+      },
+      {
+        "name": "Edison Park",
+        "reason": "A Chicago neighborhood (community area 9) next to Park Ridge, not a suburb."
+      },
+      {
+        "name": "Norwood Park",
+        "reason": "A Chicago neighborhood (community area 10), not a suburb."
+      },
+      {
+        "name": "Rogers Park",
+        "reason": "A Chicago neighborhood (community area 1), not a suburb."
+      },
+      {
+        "name": "Edgewater",
+        "reason": "A Chicago neighborhood (community area 77), not a suburb."
+      },
+      {
+        "name": "Rockford",
+        "reason": "A separate city and metro area in Winnebago County, not a Chicago suburb. It is a common UIUC hometown and appears on all 6 honors lists checked."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'lake forest' (Lake Forest) vs 'oak forest' (Oak Forest)",
+      "'shorewood' (Shorewood) vs 'homewood' (Homewood)",
+      "'south barrington' (South Barrington) vs 'north barrington' (North Barrington)",
+      "'oak forest' (Oak Forest) vs 'park forest' (Park Forest)",
+      "'west dundee' (West Dundee) vs 'east dundee' (East Dundee)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  }
+}
