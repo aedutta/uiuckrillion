@@ -214,7 +214,9 @@
     },
     {
       "name": "Shawarma Joint",
-      "aliases": [],
+      "aliases": [
+        "Shawarma"
+      ],
       "tier": "schooler",
       "status": "open",
       "area": "627 E. Green St., Champaign",
@@ -384,7 +386,8 @@
     {
       "name": "Maize Mexican Grill",
       "aliases": [
-        "Maize"
+        "Maize",
+        "Maize Mexican"
       ],
       "tier": "rare",
       "status": "open",
@@ -414,7 +417,9 @@
     {
       "name": "Panera Bread",
       "aliases": [
-        "Panera"
+        "Panera",
+        "Panda Express",
+        "Panda"
       ],
       "tier": "rare",
       "status": "uncertain",
@@ -479,7 +484,8 @@
       "aliases": [
         "Vinny's",
         "Vinny's Pizza",
-        "Vinnys"
+        "Vinnys",
+        "Vinnys by the Slice"
       ],
       "tier": "rare",
       "status": "open",
@@ -492,7 +498,8 @@
     {
       "name": "Zorba's",
       "aliases": [
-        "Zorbas"
+        "Zorbas",
+        "Zorbas Gyros"
       ],
       "tier": "rare",
       "status": "closed",
@@ -1114,6 +1121,16 @@
       "sources": [
         "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
       ]
+    },
+    {
+      "name": "Jip Bap",
+      "aliases": [
+        "Jipbap Taste of Korea"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "tier_source": "teammate list",
+      "review": "from teammate hand-checked list; confirm scope + sources"
     }
   ],
   "excluded": {

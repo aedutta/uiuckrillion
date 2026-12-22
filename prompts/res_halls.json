@@ -22,7 +22,8 @@
       "aliases": [
         "FAR",
         "Florida Avenue",
-        "Florida Ave"
+        "Florida Ave",
+        "Florida Avenue Residence Hall"
       ],
       "tier": "plankton",
       "status": "open",
@@ -65,7 +66,8 @@
       "aliases": [
         "PAR",
         "Pennsylvania Avenue",
-        "Penn Ave"
+        "Penn Ave",
+        "Pennsylvania Avenue Residence Hall"
       ],
       "tier": "plankton",
       "status": "open",
@@ -80,7 +82,8 @@
       "aliases": [
         "Allen",
         "Unit One",
-        "Unit One/Allen Hall"
+        "Unit One/Allen Hall",
+        "Unit 1"
       ],
       "tier": "schooler",
       "status": "open",
@@ -106,7 +109,8 @@
       "name": "Busey-Evans Halls",
       "aliases": [
         "Busey-Evans",
-        "Busey Evans"
+        "Busey Evans",
+        "Busey Evans Hall"
       ],
       "tier": "schooler",
       "status": "open",
@@ -133,7 +137,10 @@
         "Ikenberry",
         "Six Pack",
         "Six-Pack",
-        "6 Pack"
+        "6 Pack",
+        "Ike",
+        "Ikenberry Commons North",
+        "Ikenberry Commons South"
       ],
       "tier": "schooler",
       "status": "open",
@@ -164,7 +171,8 @@
       "aliases": [
         "LAR",
         "Lincoln Avenue",
-        "Lincoln Ave"
+        "Lincoln Ave",
+        "Lincoln Avenue Residence Hall"
       ],
       "tier": "schooler",
       "status": "open",

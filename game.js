@@ -108,7 +108,9 @@
   // The game day turns over at midnight Central time.
   const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
   const DAY = Math.round(Date.UTC(+TODAY.slice(0, 4), +TODAY.slice(5, 7) - 1, +TODAY.slice(8, 10)) / 864e5)
-  let mode = 'daily', roundStart = 0, attempts = [], vote = ''
+  const DAILY = CFG.daily === true
+  if (!DAILY) document.documentElement.classList.add('no-daily')
+  let mode = DAILY ? 'daily' : 'practice', roundStart = 0, attempts = [], vote = ''
   // Day numbers are days since 1970 (UTC dates). Game #1 is launch day; archive games replay a past day.
   const dayOf = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5)
   const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
@@ -210,12 +212,13 @@
   }
 
   function paintStart() {
-    const done = mode !== 'single' && dailyDone()
+    const done = DAILY && mode !== 'single' && dailyDone()
     if (done) mode = 'practice'
     const n = Math.min(ROUNDS, bank.length)
     el.count.textContent = done ? `You played #${gameNo(DAY)}: ${done.pts} pts. New field at midnight!`
       : mode === 'single' ? `1 prompt · ${SECONDS} seconds`
-      : `Field #${gameNo(DAY)} · ${n} prompts · ${SECONDS} seconds each`
+      : DAILY ? `Field #${gameNo(DAY)} · ${n} prompts · ${SECONDS} seconds each`
+      : `${n} random prompts from ${bank.length} · ${SECONDS} seconds each`
     el.begin.firstChild.textContent = done ? 'Practice with random prompts ' : 'Begin '
     el.begin.disabled = !bank.length
   }
@@ -552,7 +555,7 @@
     if (mode === 'daily' || mode === 'archive') savePlayed(playDay, totalPts, grid)
     track('game', { pts: totalPts, note: grid })
     el.sharePreview.textContent = shareText()
-    el.again.textContent = mode === 'single' ? 'Play again' : mode === 'practice' ? 'Another practice round' : 'Practice with random prompts'
+    el.again.textContent = mode === 'single' || !DAILY ? 'Play again' : mode === 'practice' ? 'Another practice round' : 'Practice with random prompts'
     vote = ''
     el.rate.hidden = false
     el.rate.querySelectorAll('button').forEach(b => b.classList.remove('picked'))
@@ -626,7 +629,7 @@
   function shareText() {
     const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
     const icon = XMAS ? '🌽🎄' : '🌽'
-    const title = mode === 'daily' || mode === 'archive' ? `UIUC Krillion #${gameNo(playDay)} ${icon}` : `UIUC Krillion practice ${icon}`
+    const title = mode === 'daily' || mode === 'archive' ? `UIUC Krillion #${gameNo(playDay)} ${icon}` : DAILY ? `UIUC Krillion practice ${icon}` : `UIUC Krillion (beta) ${icon}`
     return `${title}\n${totalPts}\n\n${grid}`
   }
   el.share.addEventListener('click', async () => {

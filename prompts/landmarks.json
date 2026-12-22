@@ -70,7 +70,8 @@
       "aliases": [
         "the Quad",
         "Main Quadrangle",
-        "Quad"
+        "Quad",
+        "UIUC Main Quad"
       ],
       "tier": "plankton",
       "status": "open",
@@ -103,7 +104,8 @@
       "aliases": [
         "Altgeld",
         "Altgeld tower",
-        "Altgeld castle"
+        "Altgeld castle",
+        "Altgeld Bell Tower"
       ],
       "tier": "schooler",
       "status": "open",
@@ -257,7 +259,8 @@
       "name": "Main Library",
       "aliases": [
         "Main Library",
-        "the Library"
+        "the Library",
+        "UIUC Main Library"
       ],
       "tier": "schooler",
       "status": "open",
@@ -287,7 +290,8 @@
         "State Farm Center",
         "Assembly Hall",
         "State Farm",
-        "Flying Saucer"
+        "Flying Saucer",
+        "SFC"
       ],
       "tier": "schooler",
       "status": "open",
@@ -302,7 +306,9 @@
         "Observatory",
         "the Observatory",
         "UI Observatory",
-        "Astronomical Observatory"
+        "Astronomical Observatory",
+        "University of Illinois Observatory",
+        "UIUC Observatory"
       ],
       "tier": "rare",
       "status": "open",
@@ -374,7 +380,9 @@
         "McFarland Bell Tower",
         "McFarland Carillon",
         "McFarland",
-        "bell tower"
+        "bell tower",
+        "South Quad Bell Tower",
+        "McFarland Tower"
       ],
       "tier": "rare",
       "status": "open",
@@ -481,7 +489,9 @@
       "name": "University of Illinois Arboretum",
       "aliases": [
         "Arboretum",
-        "the Arboretum"
+        "the Arboretum",
+        "UIUC Arboretum",
+        "Illinois Arboretum"
       ],
       "tier": "rare",
       "status": "open",
@@ -671,7 +681,8 @@
       "name": "Sen Cherry Tree Allee",
       "aliases": [
         "Japan House cherry trees",
-        "Sen Cherry Tree Allee"
+        "Sen Cherry Tree Allee",
+        "Japan House Sen Cherry Tree Allée"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -753,7 +764,8 @@
       "name": "Grange Rock",
       "aliases": [
         "The Grange Rock",
-        "Red Grange Rock"
+        "Red Grange Rock",
+        "Grange Grove"
       ],
       "tier": "krillion",
       "status": "open",

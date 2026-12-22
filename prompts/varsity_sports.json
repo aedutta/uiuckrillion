@@ -20,7 +20,9 @@
       "aliases": [
         "football",
         "Illini football",
-        "FB"
+        "FB",
+        "American Football",
+        "Men’s Football"
       ],
       "tier": "plankton",
       "status": "open",
@@ -40,7 +42,8 @@
         "hoops",
         "women's basketball",
         "womens basketball",
-        "WBB"
+        "WBB",
+        "Bball"
       ],
       "tier": "plankton",
       "status": "open",
@@ -54,7 +57,8 @@
     {
       "name": "Baseball",
       "aliases": [
-        "baseball"
+        "baseball",
+        "Men’s Baseball"
       ],
       "tier": "schooler",
       "status": "open",
@@ -98,7 +102,8 @@
     {
       "name": "Wrestling",
       "aliases": [
-        "wrestling"
+        "wrestling",
+        "Men’s Wrestling"
       ],
       "tier": "schooler",
       "status": "open",
@@ -120,7 +125,8 @@
         "indoor track",
         "outdoor track",
         "women's track",
-        "women's track and field"
+        "women's track and field",
+        "Track Field"
       ],
       "tier": "rare",
       "status": "open",
@@ -134,7 +140,8 @@
     {
       "name": "Softball",
       "aliases": [
-        "softball"
+        "softball",
+        "Women’s Softball"
       ],
       "tier": "rare",
       "status": "open",

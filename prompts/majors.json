@@ -194,7 +194,7 @@
       "name": "Computer Engineering",
       "aliases": [
         "CompE",
-        "CE"
+        "Computer Eng"
       ],
       "tier": "schooler",
       "status": "open",
@@ -319,7 +319,8 @@
     {
       "name": "Mathematics",
       "aliases": [
-        "Math"
+        "Math",
+        "Maths"
       ],
       "tier": "schooler",
       "status": "open",
@@ -417,7 +418,9 @@
         "Stat CS",
         "Stats CS",
         "STAT + CS",
-        "Statistics & Computer Science"
+        "Statistics & Computer Science",
+        "Statistics+CS",
+        "CS+Stats"
       ],
       "tier": "schooler",
       "status": "open",
@@ -798,7 +801,8 @@
       "name": "Information Sciences + Data Science",
       "aliases": [
         "Info Sci + Data Science",
-        "IS + DS"
+        "IS + DS",
+        "Information Sciences + DS"
       ],
       "tier": "rare",
       "status": "open",
@@ -851,7 +855,8 @@
       "aliases": [
         "MatSE",
         "Materials Engineering",
-        "Materials Science"
+        "Materials Science",
+        "MSE"
       ],
       "tier": "rare",
       "status": "open",
@@ -867,7 +872,8 @@
         "Math and CS",
         "Math CS",
         "Math + CS",
-        "Math & Computer Science"
+        "Math & Computer Science",
+        "CS+Math"
       ],
       "tier": "rare",
       "status": "open",
@@ -1070,7 +1076,8 @@
       "aliases": [
         "Accountancy and Data Science",
         "Accounting + Data Science",
-        "Accy + DS"
+        "Accy + DS",
+        "Accountancy + DS"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1166,7 +1173,9 @@
     {
       "name": "Business + Data Science",
       "aliases": [
-        "Business and Data Science"
+        "Business and Data Science",
+        "BUS+DS",
+        "Business + DS"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1465,7 +1474,8 @@
     {
       "name": "Finance + Data Science",
       "aliases": [
-        "Finance and Data Science"
+        "Finance and Data Science",
+        "Finance + DS"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1634,7 +1644,8 @@
       "name": "Molecular and Cellular Biology + Data Science",
       "aliases": [
         "MCB + Data Science",
-        "MCB + DS"
+        "MCB + DS",
+        "Molecular and Cellular Biology + DS"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1858,7 +1869,8 @@
       "name": "Astronomy + Data Science",
       "aliases": [
         "Astronomy and Data Science",
-        "Astro + DS"
+        "Astro + DS",
+        "Astronomy + DS"
       ],
       "tier": "krillion",
       "status": "open",
@@ -1872,7 +1884,8 @@
       "name": "Chemical Engineering + Data Science",
       "aliases": [
         "ChemE + Data Science",
-        "ChemE + DS"
+        "ChemE + DS",
+        "Chemical Engineering + DS"
       ],
       "tier": "krillion",
       "status": "open",
@@ -1903,7 +1916,8 @@
         "CS + Geography",
         "CS + GIS",
         "CS + GGIS",
-        "Computer Science and Geography"
+        "Computer Science and Geography",
+        "CS + Geography & Geographic Information Science"
       ],
       "tier": "krillion",
       "status": "open",
@@ -2023,7 +2037,8 @@
       "name": "Materials Science and Engineering + Data Science",
       "aliases": [
         "MatSE + Data Science",
-        "MatSE + DS"
+        "MatSE + DS",
+        "Materials Science & Engineering + DS"
       ],
       "tier": "krillion",
       "status": "open",
@@ -2064,7 +2079,8 @@
       "name": "Nuclear, Plasma, and Radiological Engineering + Data Science",
       "aliases": [
         "NPRE + Data Science",
-        "NPRE + DS"
+        "NPRE + DS",
+        "Nuclear, Plasma, and Radiological Engineering + DS"
       ],
       "tier": "krillion",
       "status": "open",
@@ -2135,7 +2151,8 @@
       "aliases": [
         "Info Sci",
         "InfoSci",
-        "IS"
+        "IS",
+        "Information Science"
       ],
       "tier": "rare",
       "tier_source": "manual fix (was merged into Information Systems)",

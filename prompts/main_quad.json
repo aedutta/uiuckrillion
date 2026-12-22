@@ -35,7 +35,8 @@
       "name": "Altgeld Hall",
       "aliases": [
         "Altgeld",
-        "Law Building"
+        "Law Building",
+        "Altgeld Tower"
       ],
       "tier": "plankton",
       "status": "open",
@@ -70,7 +71,8 @@
       "aliases": [
         "the Union",
         "Union",
-        "Illini Union Building"
+        "Illini Union Building",
+        "IU"
       ],
       "tier": "plankton",
       "status": "open",
@@ -87,7 +89,9 @@
       "aliases": [
         "English",
         "Woman's Building",
-        "Women's Building"
+        "Women's Building",
+        "English Bldg",
+        "EB"
       ],
       "tier": "schooler",
       "status": "open",
@@ -101,7 +105,8 @@
     {
       "name": "Gregory Hall",
       "aliases": [
-        "Gregory"
+        "Gregory",
+        "Greg Hall"
       ],
       "tier": "schooler",
       "status": "open",
@@ -114,7 +119,8 @@
     {
       "name": "Lincoln Hall",
       "aliases": [
-        "Lincoln"
+        "Lincoln",
+        "LH"
       ],
       "tier": "schooler",
       "status": "open",
@@ -212,7 +218,10 @@
         "Henry Admin Building",
         "Henry Administration",
         "Henry Admin",
-        "David Dodds Henry Administration Building"
+        "David Dodds Henry Administration Building",
+        "Henry Admin Bldg",
+        "HAB",
+        "David D Henry Administration Building"
       ],
       "tier": "rare",
       "status": "open",
@@ -230,7 +239,11 @@
         "Foreign Languages Building",
         "Foreign Language Building",
         "LCLB",
-        "FLB"
+        "FLB",
+        "LCL",
+        "Foreign Languages",
+        "Literatures Cultures and Linguistics",
+        "Literatures Cultures Linguistics Building"
       ],
       "tier": "rare",
       "status": "open",
@@ -244,7 +257,8 @@
       "name": "Natural History Building",
       "aliases": [
         "Natural History",
-        "NHB"
+        "NHB",
+        "Natural History Bldg"
       ],
       "tier": "rare",
       "status": "open",
@@ -283,7 +297,8 @@
     {
       "name": "Chemistry Annex",
       "aliases": [
-        "Chem Annex"
+        "Chem Annex",
+        "Chemistry Annex Building"
       ],
       "tier": "deep_cut",
       "status": "open",

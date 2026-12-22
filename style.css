@@ -221,6 +221,7 @@ html.xmas.dark .field { background: linear-gradient(transparent calc(100% - 30px
 @media (prefers-reduced-motion: reduce) { .lights i { animation: none; } }
 
 /* share preview + calendar */
+html.no-daily [data-calendar], html.no-daily .daily-only, html:not(.no-daily) .beta-only { display: none !important; }
 .share-preview { margin: 4px auto 12px; padding: 10px 14px; width: fit-content; min-width: 60%; text-align: left; font: 15px/1.35 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; background: var(--field-bg); border: 2px dashed var(--rule); border-radius: 8px; }
 .share-btn { background: var(--orange); color: #142447 !important; }
 #calendar { width: min(100% - 32px, 380px); }
