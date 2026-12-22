@@ -86,9 +86,12 @@ section, dialog {
   padding-bottom: 16px;
 }
 .status b { gap: 5px; font: 23px Jersey, monospace; }
-.steps { gap: 5px; }
-i { width: 15px; height: 10px; background: #e1d6bd; border-radius: 2px; }
-i:first-child { background: var(--orange); }
+.steps { width: 37%; background: #e1d6bd; border-radius: 3px; overflow: hidden; }
+#meter { height: 10px; width: 100%; background: var(--orange); }
+#clock { min-width: 57px; justify-content: end; }
+.urgent { color: #ae300a; }
+#welcome p { max-width: 310px; margin: 0 auto 10px; line-height: 1.5; }
+#response:focus { outline: none; }
 label, h2 {
   display: block;
   font: 40px/.98 Jersey, monospace;
@@ -144,12 +147,11 @@ li b { float: right; }
   nav { gap: 7px; }
   nav button { padding: 10px 8px; font-size: 12px; gap: 4px; }
   main { padding-top: 4vh; padding-bottom: 142px; }
-  h1 { font-size: min(18.5vw, 106px); }
+  h1 { font-size: min(16.5vw, 106px); }
   section, dialog { padding: 18px 16px; }
   label, h2 { font-size: 34px; }
   .status b { font-size: 20px; }
-  .steps { gap: 3px; }
-  i { width: 10px; }
+  .steps { width: 29%; }
   img { bottom: 14px; left: 9%; width: 126px; }
   small { font-size: 12px; }
 }
@@ -164,4 +166,31 @@ li b { float: right; }
   nav button { padding-inline: 6px; }
   label { font-size: 29px; }
   .tagline { font-size: 18px; margin-bottom: 16px; }
+}
+
+
+[hidden] { display: none !important; }
+#card h2 { font-size: 58px; margin: 6px auto 12px; }
+#breakdown { padding: 0; margin: 0 0 16px; }
+#breakdown li {
+  display: grid;
+  grid-template-columns: 1fr 35% 36px;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 0;
+  font-weight: bold;
+  font-size: clamp(13px, 3.6vw, 16px);
+}
+#breakdown b { text-align: right; }
+meter { width: 100%; }
+meter::-webkit-meter-optimum-value { background: var(--orange); }
+.actions { display: flex; gap: 10px; margin-bottom: 12px; }
+.actions button { flex: 1; padding: 12px 4px; }
+#manual { width: 100%; height: 10em; }
+#reset { margin-bottom: 6px; }
+body:has(#card:not([hidden])) .tagline { display: none; }
+body:has(#card:not([hidden])) h1 { font-size: min(14vw, 76px); margin-bottom: 20px; }
+@media (max-height: 740px) {
+  body:has(#card:not([hidden])) h1 { display: none; }
+  body:has(#card:not([hidden])) main { padding-top: 10px; }
 }
