@@ -457,7 +457,8 @@ body:not(.playing) main { flex: 1; }
   body:not(.playing) main section { margin: 0 auto; }
   body:not(.playing) .tagline { margin-bottom: 16px; }
 }
-#choices button.confirm { background: var(--orange); }
+#answer.fixed { border-color: var(--good); box-shadow: 0 0 0 3px #3f8a3055; font-weight: bold; }
 #choices small { flex-basis: 100%; font-size: 12px; }
 #rules .lede { text-align: center; margin: 2px 0 10px; font: 22px/1.15 Jersey, monospace; letter-spacing: .02em; }
 #rules .lede b { color: var(--accent-text); }
+#guide:focus { outline: none; }

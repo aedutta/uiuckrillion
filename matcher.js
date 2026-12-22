@@ -145,7 +145,8 @@
       for (const f of forms) {
         if (f.digits !== digits) continue
         for (const [inp, cand] of [[q, f.coreC], [qFull, f.fullC]]) {
-          const max = allowance(cand.length)
+          // Judge by the shorter side, so a missing whole word ("library" vs "law library") is not a typo.
+          const max = Math.min(allowance(cand.length), allowance(inp.length))
           if (max === 0) continue
           // Digits already match exactly (filtered above), so any edits are in the letters.
           let d = editDistance(inp, cand, max)

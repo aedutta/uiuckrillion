@@ -329,7 +329,7 @@
     ;[...el.steps.children].forEach((x, k) => { x.className = k < i ? 'done' : k === i ? 'now' : '' })
     el.q.textContent = p.prompt
     attempts = []
-    pending = null
+    clearPending()
     el.answer.value = ''
     el.hint.textContent = ''
     el.reportNow.hidden = true
@@ -405,14 +405,15 @@
     if (!live) return
     const typed = el.answer.value.trim()
     if (!typed) return
-    // Second Enter on the same text confirms a spelling fix.
-    if (pending && typed.toLowerCase() === pending.typed.toLowerCase()) return finishRound(pending.answer, typed)
-    pending = null
+    // Second Enter on the corrected text (still in the box, unedited) plants it.
+    if (pending && typed === pending.answer.name) return finishRound(pending.answer, pending.typed)
+    clearPending()
     attempts.push(typed)
     const r = rounds[i].matcher.match(typed)
-    // Typos are fixed before anything is planted: show what it will count as and let the player
-    // confirm (Enter again or tap) or edit. Exact names, aliases and shortened names plant right away.
-    if (r.status === 'match' && r.method === 'fuzzy') return askConfirm(r.answer, typed)
+    // Corrections happen in the box before anything is planted: a typo fix ('fuzzy') or a filled-in
+    // name ('prefix', 'word') replaces the text with the answer it found, and Enter again plants it.
+    // Exact names and aliases plant right away.
+    if (r.status === 'match' && r.method !== 'exact') return askConfirm(r.answer, typed)
     if (r.status === 'match') return finishRound(r.answer, typed)
     const elsewhere = r.status === 'none' ? knownElsewhere(rounds[i], typed) : null
     let miss = misses.find(m => m.round === i && m.text.toLowerCase() === typed.toLowerCase())
@@ -472,17 +473,17 @@
     pending = { answer, typed }
     Sound.maybe()
     el.reportNow.hidden = true
-    el.hint.textContent = 'Did you mean…'
     el.choices.innerHTML = ''
-    const b = document.createElement('button')
-    b.type = 'button'
-    b.className = 'confirm'
-    b.textContent = `${answer.name} ✓`
-    b.addEventListener('click', () => finishRound(answer, typed))
-    const note = document.createElement('small')
-    note.textContent = 'Enter again to plant it, or fix your spelling'
-    el.choices.append(b, note)
+    el.hint.textContent = 'Did you mean this? Enter to plant it, or edit it.'
+    el.answer.value = answer.name
+    el.answer.classList.add('fixed')
     el.answer.focus()
+    el.answer.setSelectionRange(answer.name.length, answer.name.length)
+  }
+
+  function clearPending() {
+    pending = null
+    el.answer.classList.remove('fixed')
   }
 
   function finishRound(answer, typed) {
@@ -855,6 +856,7 @@
     el.dug.textContent += ' Thanks for the feedback!'
   })
   el.reportAll.addEventListener('click', reportAll)
+  el.answer.addEventListener('input', () => { if (pending) { clearPending(); el.hint.textContent = '' } })
   el.suggestForm.addEventListener('submit', sendSuggestion)
   document.querySelectorAll('[data-suggest]').forEach(b => b.addEventListener('click', openSuggest))
   el.sound.addEventListener('click', () => { Sound.toggle(); paintSound(); if (Sound.isOn()) Sound.go() })
