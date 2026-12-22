@@ -19,7 +19,7 @@
     schooler: { label: 'Knee-High', pts: 30, emoji: '🌿', land: [2.6, 4.5], note: 'Solid. Plenty of people got here.' },
     rare: { label: 'Sky-High', pts: 60, emoji: '🌾', land: [16, 28], note: 'Taller than the Alma. Not many people think of this one.' },
     deep_cut: { label: 'Bell Tower', pts: 85, emoji: '🔔', land: [70, 128], note: 'Real insider knowledge.' },
-    krillion: { label: 'Illini', pts: 100, emoji: '🌽', land: [300, 300], note: 'The best answer on the board.' },
+    krillion: { label: 'Cornion', pts: 100, emoji: '🌽', land: [300, 300], note: 'The best answer on the board.' },
   }
   const MISS_EMOJI = '🟫'
   const RATINGS = [[600, 'Alma Mater'], [450, 'Super senior'], [300, 'Upperclassman'], [150, 'Sophomore'], [0, 'Freshman orientation']]
@@ -51,7 +51,7 @@
   const TOP = s(ZONES[ZONES.length - 1].to)
   const fmtFt = ft => ft < 10 ? `${ft.toFixed(1)} ft` : `${Math.round(ft)} ft`
 
-  const GEM_ONLY_KRILLION = true // only the prompt's gem scores Illini
+  const GEM_ONLY_KRILLION = true // only the prompt's gem scores Cornion
   // Crowd rarity (crowd.js): once enough beta players have played a prompt, what they actually typed
   // decides each answer's tier. Loaded from the sheet's web app; until then the file tiers stand.
   let crowd = null, lastCrowd = null

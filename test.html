@@ -56,7 +56,7 @@
   <script>
   document.addEventListener('DOMContentLoaded', async () => {
     const CFG = window.GAME_CONFIG || {}
-    const TIER = { plankton: '🍿 Popcorn · 10', schooler: '🌿 Knee-High · 30', rare: '🌾 Sky-High · 60', deep_cut: '🔔 Bell Tower · 85', krillion: '🌽 Illini · 100' }
+    const TIER = { plankton: '🍿 Popcorn · 10', schooler: '🌿 Knee-High · 30', rare: '🌾 Sky-High · 60', deep_cut: '🔔 Bell Tower · 85', krillion: '🌽 Cornion · 100' }
     const $ = id => document.getElementById(id)
     const tierOf = (p, a) => (p.gem && p.gem.name === a.name) ? 'krillion' : (a.tier === 'krillion' ? 'deep_cut' : (a.tier || 'rare'))
     const manifest = await (await fetch('prompts/manifest.json', { cache: 'no-cache' })).json()
