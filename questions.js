@@ -6,7 +6,7 @@ const questions = [
     groups: [
       [ // 25 points
         ["Illini Union", "Union", "IU"],
-        ["Foellinger Auditorium", "Foellinger", "Foellinger Aud", "Follinger", "Foelinger"],
+        ["Foellinger Auditorium", "Foellinger", "Foellinger Aud"],
       ],
       [ // 50 points
         ["Altgeld Hall", "Altgeld", "Altgeld Tower", "Altgeld Bell Tower"],
@@ -92,7 +92,7 @@ const questions = [
       ],
       [ // 100 points
         ["Leonard Hall", "Leonard"],
-        ["Shelden Hall", "Shelden", "Sheldon"],
+        ["Shelden Hall", "Shelden"],
         ["Oglesby Hall", "Oglesby"],
         ["Trelease Hall", "Trelease"],
         ["Babcock Hall", "Babcock"],

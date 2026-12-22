@@ -34,8 +34,15 @@
       </div>
       <form id="entry" hidden>
         <label for="answer" id="prompt"></label>
-        <input id="answer" maxlength="100" required pattern=".*\S.*" placeholder="Type your answer…" autocomplete="off">
+        <input id="answer" maxlength="100" required pattern=".*\S.*" placeholder="Type your answer…" autocomplete="off" spellcheck="false" autocorrect="off" aria-describedby="feedback">
         <button class="primary">Submit answer <span aria-hidden="true">→</span></button>
+        <div role="status" aria-live="polite">
+          <div id="feedback"></div>
+          <button type="button" id="hint" hidden>
+            <span>Did you mean <strong id="spelling"></strong>?</span>
+            <span>Submit →</span>
+          </button>
+        </div>
       </form>
       <div id="result" hidden>
         <h2 id="response" tabindex="-1" aria-describedby="score detail"></h2>
@@ -60,9 +67,9 @@
   </main>
   <dialog id="rules" aria-labelledby="guide">
     <h2 id="guide">How to play</h2>
-    <p>Submit one answer per question. You have 25 seconds each. The clock keeps running in menus.</p>
-    <p>Take a break between questions. We use a curated list with common aliases. Some valid answers may be missing.</p>
-    <p>Correct answers earn 25, 50, 75 or 100 points based on estimated rarity. Unrecognized answers and timeouts earn zero. Copy or save your scorecard after seven rounds.</p>
+    <p>Keep guessing for 25 seconds. A correct answer ends the round. The clock keeps running in menus.</p>
+    <p>Tap a spelling suggestion to submit it, or keep typing. Our list includes common aliases but may miss some valid answers.</p>
+    <p>Correct answers earn 25, 50, 75 or 100 points based on estimated rarity. Timeouts earn zero. Copy or save your scorecard after seven rounds.</p>
     <form method="dialog"><button class="primary">Got it</button></form>
   </dialog>
   <dialog id="leaders" aria-labelledby="ranking">

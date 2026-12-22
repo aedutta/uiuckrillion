@@ -1,6 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { createRound, bank, scorecard } = require('./round.js');
+const { createRound, bank, scorecard, typoSize } = require('./round.js');
 
 test('every canonical answer and alias returns its assigned score', () => {
   assert.equal(bank.length, 7);
@@ -26,12 +26,43 @@ test('spacing, case, punctuation and former names work across tiers', () => {
   ]) assert.equal(createRound(0).submit(text, 100).points, points);
 });
 
-test('blanks leave the round open and an incorrect guess locks it', () => {
+test('misses leave the deadline unchanged and allow a correct retry', () => {
   const round = createRound(0);
   assert.equal(round.submit('   ', 200), undefined);
-  const miss = round.submit('Illini Union Bookstore', 300);
-  assert.equal(miss.points, 0);
-  assert.equal(round.submit('Union', 400), miss);
+  assert.equal(round.submit('Illini Union Bookstore', 300), undefined);
+  assert.equal(round.submit('Nope', 24000), undefined);
+  assert.equal(round.remaining(24000), 1);
+  assert.equal(round.submit('Union', 24999).points, 25);
+});
+
+test('nearby typos suggest a spelling and require confirmation', () => {
+  const round = createRound(0);
+  for (const typo of ['foelinger', 'foeinger', 'foelligner', 'foellxxinger']) {
+    assert.equal(round.suggest(typo), 'Foellinger');
+    assert.equal(round.submit(typo, 8000), undefined);
+  }
+  assert.equal(round.submit(round.suggest('foelinger'), 9000).name, 'Foellinger Auditorium');
+});
+
+test('a suggestion can be ignored or expire', () => {
+  const round = createRound(0);
+  assert.equal(round.suggest('foelinger'), 'Foellinger');
+  assert.equal(round.suggest('Chem Annex'), undefined);
+  assert.equal(round.submit('Chem Annex', 24000).name, 'Chemistry Annex');
+  const late = createRound(0);
+  assert.equal(late.submit('foelinger', 24900), undefined);
+  assert.equal(late.submit(late.suggest('foelinger'), 25000).points, 0);
+});
+
+test('scattered errors and unrelated guesses never suggest or score', () => {
+  assert.ok(typoSize('morbis', 'zorbas') > 2);
+  assert.ok(typoSize('ragilos', 'manolos') > 2);
+  const round = createRound(0, 1);
+  for (const guess of ['morbis', 'ragilos', 'foelinger']) {
+    assert.equal(round.suggest(guess), undefined);
+    assert.equal(round.submit(guess, 3000), undefined);
+  }
+  assert.equal(round.submit('Zorbas', 4000).points, 100);
 });
 
 test('a last-millisecond answer survives a later timeout tick', () => {
@@ -59,7 +90,7 @@ function play(guesses) {
     const start = i * 60000;
     const round = createRound(start, i);
     assert.equal(round.remaining(start), 25);
-    return round.submit(text, start + (text ? 1000 : 25000));
+    return round.submit(text, start + 1000) ?? round.submit('', start + 25000);
   });
 }
 
@@ -84,5 +115,5 @@ test('qualifying a sport with a team preserves its rarity', () => {
   const guess = text => createRound(0, 3).submit(text, 100);
   assert.deepEqual(guess("women's basketball"), guess('Basketball'));
   assert.deepEqual(guess("men's golf"), guess('Golf'));
-  assert.equal(guess("men's soccer").points, 0);
+  assert.equal(guess("men's soccer"), undefined);
 });
