@@ -1,0 +1,104 @@
+// Game sounds, synthesized with Web Audio: no audio files, nothing to license.
+// Browsers only allow audio after a tap/click, so the first sound comes from the Start button.
+// The mute choice is remembered in localStorage ('sound' = 'off').
+(function (root) {
+  'use strict'
+
+  let ctx = null, master = null
+  let on = true
+  try { on = localStorage.getItem('sound') !== 'off' } catch (_) {}
+
+  function audio() {
+    if (!on) return null
+    if (!ctx) {
+      const AC = root.AudioContext || root.webkitAudioContext
+      if (!AC) return null
+      ctx = new AC()
+      master = ctx.createGain()
+      master.gain.value = 0.45
+      master.connect(ctx.destination)
+    }
+    if (ctx.state === 'suspended') ctx.resume()
+    return ctx
+  }
+
+  function tone({ type = 'sine', freq, to = null, start = 0, dur = 0.2, vol = 0.25, attack = 0.006 }) {
+    const c = audio()
+    if (!c) return
+    const t = c.currentTime + start
+    const o = c.createOscillator(), g = c.createGain()
+    o.type = type
+    o.frequency.setValueAtTime(freq, t)
+    if (to) o.frequency.exponentialRampToValueAtTime(to, t + dur)
+    g.gain.setValueAtTime(0.0001, t)
+    g.gain.linearRampToValueAtTime(vol, t + attack)
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur)
+    o.connect(g).connect(master)
+    o.start(t)
+    o.stop(t + dur + 0.05)
+  }
+
+  // C major pentatonic, two octaves: every combination sounds pleasant.
+  const SCALE = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51, 1567.98]
+
+  const Sound = {
+    isOn: () => on,
+    toggle() {
+      on = !on
+      try { localStorage.setItem('sound', on ? 'on' : 'off') } catch (_) {}
+      if (!on && ctx) ctx.suspend()
+      if (on) Sound.unlock()
+      return on
+    },
+    // Call from a click handler so mobile browsers allow audio later.
+    unlock() { audio() },
+
+    go() { tone({ type: 'triangle', freq: 784, dur: 0.12, vol: 0.18 }) },
+    tick(last) { tone({ type: 'square', freq: last ? 1046 : 880, dur: 0.05, vol: 0.05 }) },
+    nope() {
+      tone({ type: 'square', freq: 150, to: 110, dur: 0.14, vol: 0.06 })
+      tone({ type: 'sine', freq: 120, to: 70, dur: 0.22, vol: 0.25 })
+    },
+    maybe() {
+      tone({ type: 'triangle', freq: 523.25, dur: 0.12, vol: 0.16 })
+      tone({ type: 'triangle', freq: 659.25, start: 0.1, dur: 0.16, vol: 0.16 })
+    },
+    plant() { tone({ type: 'sine', freq: 180, to: 90, dur: 0.18, vol: 0.3 }) },
+
+    // Rising tone that follows the stalk: `curve` is height fractions (0..1) over `ms`.
+    grow(ms, curve) {
+      const c = audio()
+      if (!c || ms <= 0) return
+      const t = c.currentTime
+      const freqs = Float32Array.from(curve, f => 196 * Math.pow(2, 2.6 * f))
+      for (const [type, mult, vol] of [['triangle', 1, 0.11], ['sine', 2, 0.04]]) {
+        const o = c.createOscillator(), g = c.createGain()
+        o.type = type
+        o.frequency.setValueCurveAtTime(freqs.map(f => f * mult), t, ms / 1000)
+        g.gain.setValueAtTime(0.0001, t)
+        g.gain.linearRampToValueAtTime(vol, t + 0.08)
+        g.gain.setValueAtTime(vol, t + ms / 1000 - 0.12)
+        g.gain.exponentialRampToValueAtTime(0.0001, t + ms / 1000 + 0.05)
+        o.connect(g).connect(master)
+        o.start(t)
+        o.stop(t + ms / 1000 + 0.1)
+      }
+    },
+
+    // Chime that gets fuller with each tier; the Golden Ear gets a fanfare.
+    reveal(tier) {
+      if (!tier) return Sound.nope()
+      if (tier === 'krillion') {
+        ;[0, 2, 3, 5, 7, 8].forEach((n, k) => tone({ type: 'triangle', freq: SCALE[n], start: k * 0.085, dur: 0.3, vol: 0.2 }))
+        ;[5, 7, 8].forEach(n => tone({ type: 'sine', freq: SCALE[n], start: 0.55, dur: 1.4, vol: 0.13 }))
+        ;[0, 1, 2, 3, 4, 5].forEach(k => tone({ type: 'sine', freq: 2093 + k * 260, start: 0.6 + k * 0.06, dur: 0.25, vol: 0.04 }))
+        return
+      }
+      const notes = { plankton: [0], schooler: [0, 2], rare: [0, 2, 3], deep_cut: [0, 2, 3, 5] }[tier] || [0]
+      notes.forEach((n, k) => tone({ type: 'triangle', freq: SCALE[n], start: k * 0.09, dur: 0.45, vol: 0.18 }))
+    },
+    done() { [0, 3, 5].forEach((n, k) => tone({ type: 'triangle', freq: SCALE[n], start: k * 0.12, dur: 0.5, vol: 0.15 })) },
+  }
+
+  root.GameSound = Sound
+})(typeof window !== 'undefined' ? window : globalThis)

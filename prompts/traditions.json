@@ -1,0 +1,887 @@
+{
+  "prompt": "Name a UIUC campus tradition or annual event",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Recurring campus traditions, rituals, and annual events at UIUC (e.g. Quad Day, Homecoming, Moms Weekend, Dance Marathon). Include student-run and unofficial ones that are widely known. Tag current vs discontinued.",
+  "gem": {
+    "name": "Dial-A-Carol",
+    "why": "An active, 60-plus-year tradition that returned in Dec 2026. Students call Snyder Hall and get a carol sung to them. Former dorm residents will type it, and it's charming to reveal as the rare pick."
+  },
+  "too_clever": [
+    "Alma Mater statue traditions",
+    "Chief Illiniwek",
+    "Orange Krush",
+    "Rubbing Lincoln's nose",
+    "Engineering Open House",
+    "Spring Jam"
+  ],
+  "answers": [
+    {
+      "name": "Homecoming",
+      "aliases": [
+        "Illinois Homecoming",
+        "Homecoming Week",
+        "Homecoming weekend",
+        "Homecoming game"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Official university tradition, fall",
+      "sources": [
+        "https://homecoming.illinois.edu/",
+        "https://homecoming.illinois.edu/schedule/"
+      ]
+    },
+    {
+      "name": "Quad Day",
+      "aliases": [
+        "Quad Day",
+        "Quadday"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Welcome Week RSO fair on the Main Quad, Sunday before classes",
+      "sources": [
+        "https://dailyillini.com/opinions-stories/columns-opinions/culture/2026/09/08/opinion-quad-day-loss-tradition/",
+        "https://newstudent.illinois.edu/orientation/welcomeweek",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Unofficial St. Patrick's Day",
+      "aliases": [
+        "Unofficial",
+        "Unofficial St. Patrick's Day",
+        "Unofficial Saint Patrick's Day",
+        "Unofficial St. Patty's Day",
+        "Shamrock Stagger"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Unofficial student drinking holiday, first Friday of March",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Unofficial_Saint_Patrick%27s_Day",
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family"
+      ]
+    },
+    {
+      "name": "Alma Mater statue traditions",
+      "aliases": [
+        "Alma Mater",
+        "Alma Mater photo",
+        "Alma Mater graduation photo",
+        "Alma Mater pictures",
+        "Climbing the Alma Mater",
+        "sitting on the Alma Mater",
+        "Dressing the Alma Mater"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Informal ritual at the statue in front of Altgeld Hall",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alma_Mater_(Illinois_sculpture)",
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family"
+      ]
+    },
+    {
+      "name": "Dads Weekend",
+      "aliases": [
+        "Dads Weekend",
+        "Dad's Weekend",
+        "Dads Day",
+        "Dad's Day"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Official family weekend, fall (November)",
+      "sources": [
+        "https://dailyillini.com/?s=dads+weekend",
+        "https://en.wikipedia.org/wiki/Marching_Illini",
+        "https://dailyillini.com/uncategorized/2015/04/07/moms-weekend-a-brief-history/"
+      ]
+    },
+    {
+      "name": "Engineering Open House",
+      "aliases": [
+        "EOH",
+        "Engineering Open House"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Student-run STEM fair, April",
+      "sources": [
+        "http://eohillinois.org/"
+      ]
+    },
+    {
+      "name": "Moms Weekend",
+      "aliases": [
+        "Moms Weekend",
+        "Mom's Weekend",
+        "Moms Day",
+        "Mom's Day"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Official family weekend, spring",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2015/04/07/moms-weekend-a-brief-history/",
+        "https://en.wikipedia.org/wiki/Marching_Illini",
+        "https://union.illinois.edu/iu-board-craft-and-vendor-fair"
+      ]
+    },
+    {
+      "name": "Orange Krush",
+      "aliases": [
+        "Orange Krush",
+        "the Krush"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Basketball student section, founded 1975",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Orange_Krush",
+        "https://dailyillini.com/life_and_culture-stories/2025/08/22/sights-sounds-welcomes-new-students-to-campus/"
+      ]
+    },
+    {
+      "name": "Spring Jam",
+      "aliases": [
+        "Spring Jam"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Free Illini Union Board spring concert, usually on the Main Quad",
+      "sources": [
+        "https://dailyillini.com/?s=spring+jam",
+        "https://dailyillini.com/uncategorized/2015/04/27/first-annual-spring-jam-concert-brings-b-o-b-timeflies/"
+      ]
+    },
+    {
+      "name": "Altgeld Chimes concerts",
+      "aliases": [
+        "Altgeld Chimes",
+        "Altgeld bells",
+        "Altgeld Bells",
+        "Chimes concert"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Weekday 12:50 to 1:00 p.m. bell concerts at Altgeld Hall, since 1920",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altgeld_Hall"
+      ]
+    },
+    {
+      "name": "Block I",
+      "aliases": [
+        "Block I"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Football student section and spirit group; card section dates to 1929",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marching_Illini",
+        "https://dailyillini.com/life_and_culture-stories/2025/08/22/sights-sounds-welcomes-new-students-to-campus/"
+      ]
+    },
+    {
+      "name": "Braggin' Rights",
+      "aliases": [
+        "Braggin' Rights",
+        "Braggin Rights",
+        "Bragging Rights",
+        "Illinois vs Missouri basketball"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Yearly men's basketball game vs Missouri in St. Louis",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Braggin%27_Rights"
+      ]
+    },
+    {
+      "name": "Chief Illiniwek",
+      "aliases": [
+        "Chief Illiniwek",
+        "The Chief",
+        "Chief"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "Former mascot and halftime performance, 1926 to 2007",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chief_Illiniwek"
+      ]
+    },
+    {
+      "name": "Commencement",
+      "aliases": [
+        "Commencement",
+        "Graduation"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Official universitywide ceremony in May",
+      "sources": [
+        "https://commencement.illinois.edu/",
+        "https://en.wikipedia.org/wiki/Altgeld_Hall"
+      ]
+    },
+    {
+      "name": "Dial-A-Carol",
+      "aliases": [
+        "Dial-A-Carol",
+        "Dial a Carol"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "University Housing, Snyder Hall, fall finals week",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dial-A-Carol",
+        "https://dailyillini.com/?s=annual"
+      ]
+    },
+    {
+      "name": "Diwali on the Quad (IGSA)",
+      "aliases": [
+        "Diwali",
+        "Diwali on the Quad",
+        "Diwali at Bardeen Quad"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Indian Graduate Students Association celebration at Bardeen Quad",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2026/11/08/bardeen-quad-diwali/"
+      ]
+    },
+    {
+      "name": "Finding the eight pineapples",
+      "aliases": [
+        "pineapples",
+        "Finding the pineapples",
+        "Eight pineapples"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus scavenger tradition: hidden pineapples on buildings, one on Foellinger's roof",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family"
+      ]
+    },
+    {
+      "name": "Grange Grove",
+      "aliases": [
+        "Grange Grove",
+        "Grange Grove tailgate"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Football tailgate zone west of Memorial Stadium, since 2015",
+      "sources": [
+        "https://dailyillini.com/sports-stories/2015/09/03/grange-grove-an-opportunity-for-new-illinois-football-tradition/",
+        "https://dailyillini.com/?s=grange+grove"
+      ]
+    },
+    {
+      "name": "HackIllinois",
+      "aliases": [
+        "HackIllinois",
+        "Hack Illinois"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Student-run hackathon, February",
+      "sources": [
+        "https://hackillinois.org/"
+      ]
+    },
+    {
+      "name": "Homecoming Parade",
+      "aliases": [
+        "Homecoming parade"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Homecoming sub-event, Friday evening",
+      "sources": [
+        "https://homecoming.illinois.edu/"
+      ]
+    },
+    {
+      "name": "ILL-INI chant",
+      "aliases": [
+        "ILL INI",
+        "I-L-L I-N-I",
+        "ILL-INI"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Call-and-response chant at games and anywhere Illini meet",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family",
+        "https://dailyillini.com/life_and_culture-stories/2025/08/22/sights-sounds-welcomes-new-students-to-campus/"
+      ]
+    },
+    {
+      "name": "IlliniThon",
+      "aliases": [
+        "IlliniThon",
+        "Illini Dance Marathon",
+        "Dance Marathon"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Student-run dance marathon benefiting St. John's Children's Hospital",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2025/04/14/illinithon-annual-dance-marathon/",
+        "https://dailyillini.com/news-stories/2014/09/29/illini-dance-marathon-rebrands-illinithon-to-boost-participation/"
+      ]
+    },
+    {
+      "name": "Japan House cherry blossoms",
+      "aliases": [
+        "cherry blossoms",
+        "Japan House cherry blossoms"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Informal spring viewing at Japan House",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2022/04/27/uiuc-cherry-blossoms/"
+      ]
+    },
+    {
+      "name": "Rubbing Lincoln's nose",
+      "aliases": [
+        "Rubbing Lincoln's nose",
+        "Lincoln's nose",
+        "Lincoln bust",
+        "Rub Lincoln's nose"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Good-luck ritual at the Lincoln bust in Lincoln Hall during exams",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family"
+      ]
+    },
+    {
+      "name": "Singing Hail to the Orange",
+      "aliases": [
+        "Hail to the Orange",
+        "alma mater song"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Song tradition at games, nights out and commencement",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family",
+        "https://en.wikipedia.org/wiki/Marching_Illini",
+        "https://en.wikipedia.org/wiki/Altgeld_Hall"
+      ]
+    },
+    {
+      "name": "Welcome Week",
+      "aliases": [
+        "Welcome Week"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Official new-student week before classes",
+      "sources": [
+        "https://newstudent.illinois.edu/orientation/welcomeweek"
+      ]
+    },
+    {
+      "name": "Diwali Night (ISA)",
+      "aliases": [
+        "Diwali Night"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Indian Student Association talent show",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/11/14/indian-student-association-to-host-diwali-night-talent-competition/"
+      ]
+    },
+    {
+      "name": "Ebertfest",
+      "aliases": [
+        "Ebertfest",
+        "Ebert Fest",
+        "Roger Ebert's Film Festival",
+        "Roger Ebert's Overlooked Film Festival",
+        "Overlooked Film Festival"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Film festival at the Virginia Theatre, 1999 to 2026",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ebertfest"
+      ]
+    },
+    {
+      "name": "Filipino Culture Night",
+      "aliases": [
+        "Filipino Culture Night",
+        "FCN"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Philippine Student Association show",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2023/04/17/filipino-culture-night/"
+      ]
+    },
+    {
+      "name": "Greek Picnic",
+      "aliases": [
+        "Greek Picnic"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Black Greek Council spring weekend",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2015/04/16/black-greek-council-presents-first-greek-picnic-weekend/"
+      ]
+    },
+    {
+      "name": "Greek Reunion",
+      "aliases": [
+        "Greek Reunion",
+        "Greek Reunion weekend"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Unofficial summer weekend at Campustown bars",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2014/07/14/traditional-greek-reunion-weekend-hosted-at-university/"
+      ]
+    },
+    {
+      "name": "Greek Week",
+      "aliases": [
+        "Greek Week"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Greek councils' fall week",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2009/09/29/greeks-share-values-traditions-during-greek-week/"
+      ]
+    },
+    {
+      "name": "Holi (Asha UIUC)",
+      "aliases": [
+        "Holi",
+        "Festival of Colors"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campus Holi celebration in spring",
+      "sources": [
+        "https://dailyillini.com/tag/holi/",
+        "https://dailyillini.com/uncategorized/2015/04/13/asha-uiuc-hosts-annual-campus-holi-celebration-saturday/"
+      ]
+    },
+    {
+      "name": "Homecoming Court",
+      "aliases": [
+        "Homecoming court",
+        "homecoming royalty",
+        "homecoming queen",
+        "homecoming king"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Homecoming sub-event",
+      "sources": [
+        "https://homecoming.illinois.edu/",
+        "https://uiaa.org/2018/10/10/38-things-we-love-about-illinois-homecoming/"
+      ]
+    },
+    {
+      "name": "Homecoming Pep Rally",
+      "aliases": [
+        "pep rally"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Homecoming sub-event, historically on the Quad after the parade",
+      "sources": [
+        "https://uiaa.org/2018/10/10/38-things-we-love-about-illinois-homecoming/",
+        "https://homecoming.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Illibuck",
+      "aliases": [
+        "Illibuck",
+        "Illibuck trophy",
+        "Battle for the Illibuck"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football rivalry trophy vs Ohio State (wooden turtle), since 1925",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illibuck"
+      ]
+    },
+    {
+      "name": "Illini 4000",
+      "aliases": [
+        "Illini 4000"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Yearly cross-country bike ride for cancer",
+      "sources": [
+        "https://illini4000.org/",
+        "https://dailyillini.com/tag/illini-4000/"
+      ]
+    },
+    {
+      "name": "Illinois Loyalty",
+      "aliases": [
+        "Illinois Loyalty"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "School song, since 1906",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marching_Illini",
+        "https://en.wikipedia.org/wiki/Altgeld_Hall"
+      ]
+    },
+    {
+      "name": "Kissing at the Eternal Flame",
+      "aliases": [
+        "Eternal Flame",
+        "Kissing at the Eternal Flame"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Couples' legend at the bench and lamp between the English Building and Lincoln Hall",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family"
+      ]
+    },
+    {
+      "name": "Midnight Madness / Illini Madness",
+      "aliases": [
+        "Midnight Madness",
+        "Illini Madness"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Basketball season kickoff event",
+      "sources": [
+        "https://dailyillini.com/?s=midnight+madness",
+        "https://dailyillini.com/uncategorized/2012/11/06/illinois-skips-out-on-midnight-madness-again/"
+      ]
+    },
+    {
+      "name": "New Student Convocation",
+      "aliases": [
+        "New Student Convocation",
+        "Convocation"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Welcome Week event at the State Farm Center",
+      "sources": [
+        "https://newstudent.illinois.edu/orientation/welcomeweek"
+      ]
+    },
+    {
+      "name": "Orange and Blue Spring Game",
+      "aliases": [
+        "Spring Game",
+        "Orange and Blue Game",
+        "spring football game"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Football spring scrimmage, April",
+      "sources": [
+        "https://dailyillini.com/?s=spring+game",
+        "https://dailyillini.com/sports-stories/2022/04/18/orange-and-blue-spring-game/"
+      ]
+    },
+    {
+      "name": "Oskee Wow-Wow",
+      "aliases": [
+        "Oskee Wow-Wow",
+        "Oskee Wow Wow"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fight song (1910) and yell (1899)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Oskee_Wow-Wow_yell"
+      ]
+    },
+    {
+      "name": "Reflections | Projections",
+      "aliases": [
+        "Reflections Projections",
+        "R|P"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "ACM@UIUC fall tech conference",
+      "sources": [
+        "https://dailyillini.com/?s=reflections+projections",
+        "https://reflectionsprojections.org/"
+      ]
+    },
+    {
+      "name": "Relay For Life",
+      "aliases": [
+        "Relay for Life"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Colleges Against Cancer fundraiser",
+      "sources": [
+        "https://dailyillini.com/?s=relay+for+life"
+      ]
+    },
+    {
+      "name": "Sights & Sounds",
+      "aliases": [
+        "Sights and Sounds"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Welcome Week spirit event at Memorial Stadium",
+      "sources": [
+        "https://newstudent.illinois.edu/orientation/welcomeweek",
+        "https://dailyillini.com/life_and_culture-stories/2025/08/22/sights-sounds-welcomes-new-students-to-campus/"
+      ]
+    },
+    {
+      "name": "Step Down",
+      "aliases": [
+        "Step Down"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Black Greek Council step show",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2015/04/16/black-greek-council-presents-first-greek-picnic-weekend/"
+      ]
+    },
+    {
+      "name": "Three-In-One",
+      "aliases": [
+        "Three in One",
+        "3-in-1"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Marching Illini halftime medley",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marching_Illini",
+        "https://en.wikipedia.org/wiki/Chief_Illiniwek"
+      ]
+    },
+    {
+      "name": "War Chant",
+      "aliases": [
+        "War Chant",
+        "Illinois War Chant"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Former athletics band chant",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chief_Illiniwek"
+      ]
+    },
+    {
+      "name": "Alumni Center Fountain Dyeing",
+      "aliases": [
+        "fountain dyeing",
+        "Fountain dyeing",
+        "dyeing the fountain orange",
+        "Homecoming Kickoff"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Homecoming kickoff at the Alice Campbell Alumni Center",
+      "sources": [
+        "https://homecoming.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Carol Concert (Choirs at Illinois)",
+      "aliases": [
+        "Carol Concert",
+        "Annual Carol Concert"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Holiday sing-along at the Krannert Center",
+      "sources": [
+        "https://dailyillini.com/?s=annual"
+      ]
+    },
+    {
+      "name": "Holiday Magic Chemistry Demonstration Show",
+      "aliases": [
+        "Holiday Magic",
+        "holiday chemistry show"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Department of Chemistry December show in Noyes Lab",
+      "sources": [
+        "https://dailyillini.com/news-stories/university-news/campus-events/2026/12/08/holiday_chemistry_show/",
+        "https://dailyillini.com/?s=annual"
+      ]
+    },
+    {
+      "name": "Illinois Homecoming Run",
+      "aliases": [
+        "Homecoming Run"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Homecoming sub-event, run/walk/roll",
+      "sources": [
+        "https://homecoming.illinois.edu/",
+        "https://homecoming.illinois.edu/homecoming-run/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "The Next Dance",
+        "reason": "Real, but held only twice and not recurring. Obscure and controversial, so most students would not accept it."
+      },
+      {
+        "name": "Midwestern Robotics Design Competition",
+        "reason": "Postponed indefinitely in 2020 (not re-fetched). Too niche for most students. Dropped the long sponsor names."
+      },
+      {
+        "name": "PuzzleCrack",
+        "reason": "No events since 2010. Dropped 'Puzzlehack', which is a different name."
+      },
+      {
+        "name": "Cozad New Venture Challenge",
+        "reason": "Real, but a competition rather than a campus tradition most students would name."
+      },
+      {
+        "name": "Silicon Valley Entrepreneurship Workshop",
+        "reason": "Niche academic program. The unsourced 'SVEW' alias is dropped."
+      },
+      {
+        "name": "Water fights",
+        "reason": "Historical and very obscure."
+      },
+      {
+        "name": "Pakistani Student Association Culture Night",
+        "reason": "Only 2015 coverage, and very niche."
+      },
+      {
+        "name": "McKinley Health Fair",
+        "reason": "Real, but too niche to count as a campus tradition. Dropped the generic 'health fair'."
+      },
+      {
+        "name": "Ellnora Guitar Festival",
+        "reason": "A Krannert arts festival rather than a student tradition. Dropped the former name, which a player is unlikely to type."
+      },
+      {
+        "name": "On The Rocks",
+        "reason": "Wikipedia describes it in the past tense, so its current status is unclear, and it is obscure."
+      },
+      {
+        "name": "The Nutcracker at Krannert",
+        "reason": "A community event, not a university tradition."
+      },
+      {
+        "name": "Pygmalion Festival",
+        "reason": "Active in 2025, with a smaller footprint that year. A local festival rather than a campus one. Dropped the unsourced 'Pyg'."
+      },
+      {
+        "name": "Illinois Marathon",
+        "reason": "A community event, not a university one (not re-fetched)."
+      },
+      {
+        "name": "Boneyard Arts Festival",
+        "reason": "A community event. Dropped the bare 'Boneyard', which is also the name of the creek."
+      },
+      {
+        "name": "Urbana Sweetcorn Festival",
+        "reason": "A town event, not a campus one (not re-fetched)."
+      },
+      {
+        "name": "Moms Weekend Craft and Vendor Fair",
+        "reason": "Verified, but it is a sub-event of Moms Weekend; better merged into Moms Weekend."
+      },
+      {
+        "name": "IU Board Winter Market",
+        "reason": "Verified but niche."
+      },
+      {
+        "name": "Illinites",
+        "reason": "A monthly programming series, not a tradition. Dropped the unsourced 'Illini Nights'."
+      },
+      {
+        "name": "IU Board Weekend Films",
+        "reason": "A recurring programming series, not a tradition (not re-fetched). Dropped the descriptive 'Movies on the Quad'."
+      },
+      {
+        "name": "GradFest",
+        "reason": "No coverage since 2014."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Alma Mater graduation photos",
+        "reason": "Duplicate of the Alma Mater statue traditions entry; merged there."
+      },
+      {
+        "name": "King Dad",
+        "reason": "An award given during Dads Weekend, not a tradition or event. Its only source is a 2021 photo caption. Players typing it could fall back to Dads Weekend."
+      },
+      {
+        "name": "Mom of the Year Award",
+        "reason": "An award given during Moms Weekend, not a tradition or event. Real (Amelia Alpiner Stern Mom of the Year), but it belongs under Moms Weekend."
+      },
+      {
+        "name": "Bronze Tablet",
+        "reason": "An academic honor (names on a tablet in the Main Library), not a tradition or event."
+      },
+      {
+        "name": "Krannert Uncorked",
+        "reason": "A weekly 21-and-over wine tasting at Krannert; not a campus tradition or annual event."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'spring game' (Orange and Blue Spring Game) vs 'spring jam' (Spring Jam)"
+    ],
+    "closed_or_uncertain": [
+      "Chief Illiniwek [closed] tier=rare",
+      "Diwali Night (ISA) [uncertain] tier=deep_cut",
+      "Ebertfest [closed] tier=deep_cut",
+      "Greek Picnic [uncertain] tier=deep_cut",
+      "Greek Reunion [uncertain] tier=deep_cut",
+      "Greek Week [uncertain] tier=deep_cut",
+      "Holi (Asha UIUC) [uncertain] tier=deep_cut",
+      "Homecoming Pep Rally [uncertain] tier=deep_cut",
+      "Midnight Madness / Illini Madness [closed] tier=deep_cut",
+      "Orange and Blue Spring Game [uncertain] tier=deep_cut",
+      "Relay For Life [uncertain] tier=deep_cut",
+      "Step Down [closed] tier=deep_cut",
+      "War Chant [closed] tier=deep_cut"
+    ],
+    "untiered": []
+  }
+}

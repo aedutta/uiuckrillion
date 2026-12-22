@@ -1,0 +1,565 @@
+{
+  "prompt": "Name a breakfast or brunch spot in Champaign-Urbana",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Sit-down or counter breakfast/brunch restaurants in Champaign-Urbana students go to. Exclude pure coffee shops unless known for breakfast. Chains count once. Tag area.",
+  "gem": {
+    "name": "Sammy's Pancake House",
+    "why": "It is open, with 1,440 Google reviews and a #4 Stacker ranking, so a handful of players who know the town will type it. It is also the satisfying insider alternative to the default answer, Original Pancake House."
+  },
+  "too_clever": [
+    "Le Peep",
+    "Sam's Cafe",
+    "Maple & Yolk",
+    "Merry Ann's Diner",
+    "Courier Cafe"
+  ],
+  "answers": [
+    {
+      "name": "Cracked",
+      "aliases": [
+        "Cracked on Green",
+        "Cracked: The Egg Came First",
+        "Cracked the Egg Came First"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown (619 E Green St)",
+      "sources": [
+        "https://crackedongreen.com/",
+        "https://dailyillini.com/?p=323921",
+        "https://hercampus.com/?p=302522",
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/",
+        "https://wanderlog.com/list/geoCategory/238025"
+      ]
+    },
+    {
+      "name": "Merry Ann's Diner",
+      "aliases": [
+        "Merry Ann's",
+        "Merry Anns",
+        "Merry-Ann's"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Champaign (1510 S Neil St)",
+      "sources": [
+        "https://www.merryannsdiner.com/locations/",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-breakfast-restaurants-champaign-area-diners",
+        "https://wanderlog.com/list/geoCategory/231454",
+        "https://www.chambanamoms.com/2018/10/11/restaurant-openings-closings/",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Original Pancake House",
+      "aliases": [
+        "The Original Pancake House",
+        "Original Pancake House Champaign"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Champaign (west, 1909 W Springfield Ave)",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-breakfast-restaurants-champaign-area-diners",
+        "https://wanderlog.com/list/geoCategory/231454",
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/"
+      ]
+    },
+    {
+      "name": "Denny's",
+      "aliases": [
+        "Dennys"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign (702 W Town Center Blvd), chain",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/238025"
+      ]
+    },
+    {
+      "name": "Le Peep",
+      "aliases": [
+        "Le Peep Restaurant",
+        "LePeep"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign (south, 2209 S Neil St)",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-breakfast-restaurants-champaign-area-diners",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://wanderlog.com/list/geoCategory/238026"
+      ]
+    },
+    {
+      "name": "Maple & Yolk",
+      "aliases": [
+        "Maple and Yolk",
+        "Maple + Yolk",
+        "Urbana Garden",
+        "Urbana Garden Family Restaurant"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana (810 W Killarney St)",
+      "sources": [
+        "https://www.chambanamoms.com/2025/06/26/restaurants-champaign-urbana-openings-closings/",
+        "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
+        "https://wanderlog.com/list/geoCategory/231454"
+      ]
+    },
+    {
+      "name": "Sam's Cafe",
+      "aliases": [
+        "Sams Cafe",
+        "Sam's"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Downtown Champaign (115 N Walnut St)",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-breakfast-restaurants-champaign-area-diners",
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://wanderlog.com/list/geoCategory/231454"
+      ]
+    },
+    {
+      "name": "Big Grove Tavern",
+      "aliases": [
+        "Big Grove"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign (1 E Main St)",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
+        "https://www.chambanamoms.com/2026/03/25/brunch-easter-champaign-urbana/",
+        "https://spoonuniversity.com/school/uiuc/12-foods-that-prove-champaign-urbana-is-better-than-evanston/",
+        "https://wanderlog.com/list/geoCategory/195767"
+      ]
+    },
+    {
+      "name": "Courier Cafe",
+      "aliases": [
+        "The Courier Cafe",
+        "Courier"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "Downtown Urbana (111 N Race St)",
+      "sources": [
+        "https://ipmnewsroom.org/building-issues-force-urbana-cafe-to-close-temporarily/",
+        "https://www.news-gazette.com/business/restaurants/urbanas-closed-courier-cafe-posted-for-sale-at-1-3-million/article_4539aa3e-c71a-45eb-8243-b2b183f2cb44.html",
+        "https://www.wcia.com/news/champaign-county/urbanas-historic-courier-cafe-is-up-for-sale/",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/"
+      ]
+    },
+    {
+      "name": "Cracker Barrel",
+      "aliases": [
+        "Cracker Barrel Old Country Store"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (2101 N Kenyon Rd), chain",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/238026",
+        "https://wanderlog.com/list/geoCategory/231454"
+      ]
+    },
+    {
+      "name": "Einstein Bros. Bagels",
+      "aliases": [
+        "Einstein Bros",
+        "Einstein Bagels",
+        "Einstein's"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campus (Illini Union, 1401 W Green St), chain",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Four Breakfast & More",
+      "aliases": [
+        "Four American Grill",
+        "Four Breakfast",
+        "Four Breakfast and More"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "Campustown (401 E Green St)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/576089",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Panera Bread",
+      "aliases": [
+        "Panera"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (1903 Convenience Pl; 1765 W Kirby Ave), chain",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/238025",
+        "https://wanderlog.com/list/geoCategory/231454"
+      ]
+    },
+    {
+      "name": "Pekara Bakery & Bistro",
+      "aliases": [
+        "Pekara",
+        "Pekara Bakery"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (811 W Springfield Ave)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/231454",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
+        "https://wanderlog.com/list/geoCategory/195767"
+      ]
+    },
+    {
+      "name": "Perkins Restaurant & Bakery",
+      "aliases": [
+        "Perkins"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (1214 W University Ave), chain",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/238026",
+        "https://wanderlog.com/list/geoCategory/231454"
+      ]
+    },
+    {
+      "name": "The Bread Company",
+      "aliases": [
+        "Bread Company",
+        "Bread Co",
+        "The Bread Co."
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus / Urbana (706 S Goodwin Ave)",
+      "sources": [
+        "https://hercampus.com/?p=302522",
+        "https://brunchbrunchbrunch-com.pages.dev/urbana-il",
+        "https://wanderlog.com/list/geoCategory/195767"
+      ]
+    },
+    {
+      "name": "The Literary",
+      "aliases": [
+        "Literary"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign (122 N Neil St)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/238025",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/"
+      ]
+    },
+    {
+      "name": "Bob Evans",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign (1813 N Neil St), chain",
+      "sources": [
+        "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/"
+      ]
+    },
+    {
+      "name": "DESTIHL Restaurant & Brew Works",
+      "aliases": [
+        "Destihl"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (301 N Neil St)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/203282",
+        "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/"
+      ]
+    },
+    {
+      "name": "Farmhouse Restaurant at Harvest Market",
+      "aliases": [
+        "Farmhouse Restaurant",
+        "Farmhouse",
+        "Harvest Market",
+        "Harvest Market Farmhouse"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (south, 2029 S Neil St)",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-breakfast-restaurants-champaign-area-diners",
+        "https://wanderlog.com/list/geoCategory/231454",
+        "https://www.chambanamoms.com/2026/03/25/brunch-easter-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Lazy Daisy Diner & Cafe",
+      "aliases": [
+        "Lazy Daisy",
+        "Lazy Daisy Diner",
+        "Lazy Daisy Cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana (140 Lincoln Square)",
+      "sources": [
+        "https://www.chambanamoms.com/2025/06/26/restaurants-champaign-urbana-openings-closings/",
+        "https://www.chambanamoms.com/2026/03/25/brunch-easter-champaign-urbana/",
+        "https://wanderlog.com/list/geoCategory/231454"
+      ]
+    },
+    {
+      "name": "Maize at the Station",
+      "aliases": [
+        "Maize",
+        "Maize Station",
+        "Maize Mexican Grill"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign (100 N Chestnut St); also an Illini Union location with breakfast items",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/",
+        "https://wanderlog.com/list/geoCategory/203282"
+      ]
+    },
+    {
+      "name": "Miga",
+      "aliases": [
+        "Miga Champaign"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign",
+      "sources": [
+        "https://spoonuniversity.com/school/uiuc/miga-offers-new-brunch-options-just-in-time-for-graduation/"
+      ]
+    },
+    {
+      "name": "Neil St. Blues",
+      "aliases": [
+        "Neil Street Blues",
+        "Neil St Blues"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign (301 N Neil St #106)",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
+        "https://www.chambanamoms.com/2026/03/25/brunch-easter-champaign-urbana/",
+        "https://wanderlog.com/list/geoCategory/378885"
+      ]
+    },
+    {
+      "name": "Sammy's Pancake House",
+      "aliases": [
+        "Sammy's",
+        "Sammys Pancake House"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (north, 1206 N Mattis Ave)",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-breakfast-restaurants-champaign-area-diners",
+        "https://wanderlog.com/list/geoCategory/231454"
+      ]
+    },
+    {
+      "name": "Silvercreek",
+      "aliases": [
+        "Silver Creek",
+        "Silvercreek Restaurant"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Urbana (402 N Race St)",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
+        "https://www.chambanamoms.com/2026/03/25/brunch-easter-champaign-urbana/",
+        "https://wanderlog.com/list/geoCategory/378885"
+      ]
+    },
+    {
+      "name": "Sun Singer",
+      "aliases": [
+        "Sunsinger",
+        "Sun Singer Restaurant & Wine Bar"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (south, 1115 W Windsor Rd)",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
+        "https://brunchbrunchbrunch-com.pages.dev/urbana-il",
+        "https://wanderlog.com/list/geoCategory/203282"
+      ]
+    },
+    {
+      "name": "Sweet Basil Cafe",
+      "aliases": [
+        "Sweet Basil"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign (103 W Marketview Dr)",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-breakfast-restaurants-champaign-area-diners",
+        "https://startpage.mapquest.com/us/illinois/sweet-basil-cafe-507631557"
+      ]
+    },
+    {
+      "name": "The Apple Dumplin'",
+      "aliases": [
+        "Apple Dumplin",
+        "Apple Dumpling"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana (2014 N High Cross Rd)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/238026",
+        "https://wanderlog.com/list/geoCategory/231454"
+      ]
+    },
+    {
+      "name": "Watson's Shack & Rail",
+      "aliases": [
+        "Watson's",
+        "Watsons",
+        "Watson's Shack and Rail"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (211 N Neil St)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/195767",
+        "https://wanderlog.com/list/geoCategory/209854",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/"
+      ]
+    },
+    {
+      "name": "Good Judy's Espresso & Bagel Bar",
+      "aliases": [
+        "Good Judy's",
+        "Good Judys"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana (2740 S Philo Rd)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/238026",
+        "https://wanderlog.com/list/geoCategory/231454"
+      ]
+    },
+    {
+      "name": "Sugar Berries Cafe",
+      "aliases": [
+        "Sugar Berries"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Champaign (103 W Marketview Dr)",
+      "sources": [
+        "https://startpage.mapquest.com/us/illinois/sweet-basil-cafe-507631557"
+      ]
+    },
+    {
+      "name": "The Space",
+      "aliases": [
+        "Space"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Downtown Champaign (1 E Main St Ste 107)",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-brunch-spots/",
+        "https://wanderlog.com/list/geoCategory/378885"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "The WheelHouse",
+        "reason": "A real brunch spot, but it is in St. Joseph, outside Champaign-Urbana."
+      },
+      {
+        "name": "The Hub",
+        "reason": "A sports bar with a bottomless mimosa brunch around 2017, and I could not verify its current status. It is mainly a bar, and 'Hub' collides with the Hub on Campus apartments, which aggregators wrongly put on breakfast lists."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Homegrown",
+        "reason": "Its only source is one aggregator, which gives no address or city. I could not tie it to a real Champaign-Urbana restaurant."
+      },
+      {
+        "name": "NAYA",
+        "reason": "The aggregator itself describes it as a fast-casual Middle Eastern shawarma and falafel place, not a breakfast or brunch spot."
+      },
+      {
+        "name": "Ko Fusion",
+        "reason": "An Asian fusion dinner restaurant. It appears on a dinner list, and I saw no evidence that it serves breakfast or brunch."
+      },
+      {
+        "name": "Baldarotta's Porketta & Sicilian Sausage",
+        "reason": "The aggregator describes it as a porketta and sausage sandwich shop. It is not a breakfast or brunch restaurant."
+      },
+      {
+        "name": "Black Dog Smoke & Ale House",
+        "reason": "A barbecue restaurant. None of the fetched sources mentions breakfast or brunch."
+      },
+      {
+        "name": "Blue Ethiopian Cuisine & Cafe",
+        "reason": "An Ethiopian restaurant that opened around December 2025. It appears on an algorithmic Wanderlog breakfast list, but no source describes it as a breakfast or brunch spot."
+      },
+      {
+        "name": "IHOP",
+        "reason": "Unverified. The only reference is a LocalWiki search snippet, and the page returned 403 when fetched. No source I saw confirms an IHOP in C-U now or in the past."
+      },
+      {
+        "name": "Radio Maria",
+        "reason": "Mis-attributed: the cited ChambanaMoms 2018 article does not mention Radio Maria. I found no source to support it."
+      },
+      {
+        "name": "Hub on Campus Champaign - Daniel",
+        "reason": "An apartment complex that Wanderlog's algorithmic breakfast lists include by mistake. It is not a restaurant. It was not a candidate, but I list it so the matcher never accepts it."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "Courier Cafe [closed] tier=rare",
+      "Einstein Bros. Bagels [uncertain] tier=rare",
+      "Four Breakfast & More [closed] tier=rare",
+      "Bob Evans [closed] tier=deep_cut",
+      "DESTIHL Restaurant & Brew Works [closed] tier=deep_cut",
+      "Miga [uncertain] tier=deep_cut",
+      "Sweet Basil Cafe [closed] tier=deep_cut",
+      "Watson's Shack & Rail [closed] tier=deep_cut",
+      "Sugar Berries Cafe [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

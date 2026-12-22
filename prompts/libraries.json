@@ -1,0 +1,434 @@
+{
+  "prompt": "Name a library at UIUC",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Libraries and library units of the University of Illinois Urbana-Champaign Library system (library.illinois.edu), current. Include student nicknames (e.g. \"UGL\", \"Grainger\", \"Funk\", \"Main Stacks\").",
+  "gem": {
+    "name": "Sousa Archives & Center for American Music",
+    "why": "It's open and active, with John Philip Sousa's own collection sitting in the Harding Band Building. Marching Illini and band kids will actually type it, and everyone else will say they had no idea it existed. That makes it a real answer, not an obscure-historical one."
+  },
+  "too_clever": [
+    "Undergraduate Library (UGL)",
+    "ACES (Funk) Library",
+    "Architecture and Art (Ricker) Library",
+    "Mathematics Library (Altgeld)",
+    "Rare Book and Manuscript Library",
+    "Main Stacks"
+  ],
+  "answers": [
+    {
+      "name": "ACES (Funk) Library",
+      "aliases": [
+        "Funk",
+        "Funk Library",
+        "ACES Library",
+        "Funk ACES Library",
+        "Funk ACES"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "ACES Library, Information and Alumni Center, 1101 S. Goodwin Ave, Urbana",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/funkaces/",
+        "https://www.library.illinois.edu/geninfo/?p=4576"
+      ]
+    },
+    {
+      "name": "Grainger Engineering Library Information Center",
+      "aliases": [
+        "Grainger",
+        "Grainger Library",
+        "Grainger Engineering Library",
+        "GELIC"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "1301 W. Springfield Ave, Urbana",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/enx/",
+        "https://www.library.illinois.edu/mtx/"
+      ]
+    },
+    {
+      "name": "Main Library",
+      "aliases": [
+        "Main"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Main Library, 1408 W. Gregory Dr, Urbana",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/geninfo/?p=4576"
+      ]
+    },
+    {
+      "name": "Architecture and Art (Ricker) Library",
+      "aliases": [
+        "Ricker",
+        "Ricker Library",
+        "Ricker Library of Architecture and Art",
+        "Architecture and Art Library"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Architecture Building, Room 208",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/arx/"
+      ]
+    },
+    {
+      "name": "Law Library",
+      "aliases": [
+        "Albert E. Jenner, Jr. Library",
+        "Jenner Library"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Law Building, 504 E. Pennsylvania Ave",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://law.illinois.edu/academics/library/"
+      ]
+    },
+    {
+      "name": "Music and Performing Arts Library (MPAL)",
+      "aliases": [
+        "MPAL",
+        "Music and Performing Arts Library",
+        "Music Library"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Music Building, Room 1300",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/mpal/"
+      ]
+    },
+    {
+      "name": "Undergraduate Library",
+      "aliases": [
+        "UGL",
+        "Undergrad Library"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "FORMER (closed May 13, 2022). The building is being converted into the Archives and Special Collections Building, with a grand opening planned for Spring 2028.",
+      "sources": [
+        "https://www.library.illinois.edu/geninfo/?p=4576",
+        "https://www.library.illinois.edu/librarytransformation/project-news/"
+      ]
+    },
+    {
+      "name": "Central Access Services (Main Stacks)",
+      "aliases": [
+        "Main Stacks",
+        "Stacks",
+        "Central Access Services"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Main Library, Room 203",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/mainstacks/"
+      ]
+    },
+    {
+      "name": "Chemistry Library",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Noyes Laboratory, Room 170",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/chx/"
+      ]
+    },
+    {
+      "name": "Mathematics Library",
+      "aliases": [
+        "Math Library"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Altgeld Hall (home space, under renovation). Bookstacks are temporarily in the Main Library Stacks; staff and reserves are at Grainger.",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/mtx/"
+      ]
+    },
+    {
+      "name": "Media Commons",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Main Library, Room 306",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/sc/"
+      ]
+    },
+    {
+      "name": "Rare Book and Manuscript Library",
+      "aliases": [
+        "RBML",
+        "Rare Book Library"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Main Library, Room 346",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/rbx/"
+      ]
+    },
+    {
+      "name": "Social Sciences, Health, and Education Library (SSHEL)",
+      "aliases": [
+        "SSHEL",
+        "Social Sciences, Health, and Education Library"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Main Library, Room 101",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/sshel/"
+      ]
+    },
+    {
+      "name": "Veterinary Medicine Library",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Veterinary Medicine Basic Sciences Building, Room 1257",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/vex/"
+      ]
+    },
+    {
+      "name": "Communications Library",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Gregory Hall, Room 122",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/cmx/"
+      ]
+    },
+    {
+      "name": "History, Philosophy, and Newspaper Library",
+      "aliases": [
+        "HPNL"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Main Library, Room 246",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/hpnl/"
+      ]
+    },
+    {
+      "name": "Illinois History and Lincoln Collections",
+      "aliases": [
+        "IHLC",
+        "Lincoln Collections"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Main Library, Room 324",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/ihx/"
+      ]
+    },
+    {
+      "name": "International and Area Studies Library",
+      "aliases": [
+        "IAS",
+        "IAS Library"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Main Library, Room 321",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/ias/"
+      ]
+    },
+    {
+      "name": "Literatures and Languages Library",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Main Library, Rooms 200 & 225",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/llx/"
+      ]
+    },
+    {
+      "name": "Map Library",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Main Library, Room 418",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/max/"
+      ]
+    },
+    {
+      "name": "Oak Street Library",
+      "aliases": [
+        "Oak Street",
+        "Oak Street Library Facility"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Oak Street Library Facility (high-density storage), Champaign",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/oak/"
+      ]
+    },
+    {
+      "name": "Sousa Archives & Center for American Music",
+      "aliases": [
+        "Sousa Archives",
+        "Sousa Archives and Center for American Music",
+        "Center for American Music"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Harding Band Building, Room 236",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/sousa/"
+      ]
+    },
+    {
+      "name": "University Archives",
+      "aliases": [
+        "Archives"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Main Library, Room 146",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "http://archives.library.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Center for Children's Books",
+      "aliases": [
+        "CCB"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "School of Information Sciences, 501 E. Daniel St, Room 24",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://ccb.ischool.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Government Information Services",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Main Library, Room 305",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/govinfo/"
+      ]
+    },
+    {
+      "name": "Illinois Fire Service Institute Library",
+      "aliases": [
+        "IFSI Library"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Learning Resource Research Center, 11 Gerty Drive",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/AllUnits"
+      ]
+    },
+    {
+      "name": "Scholarly Communication & Publishing",
+      "aliases": [
+        "Scholarly Communication and Publishing"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Main Library, Room 450P",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/scp/"
+      ]
+    },
+    {
+      "name": "Student Life and Culture Archives / Archives Research Center",
+      "aliases": [
+        "Student Life and Culture Archives",
+        "Archives Research Center"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Horticulture Field Laboratory, 1707 S. Orchard St, Room 104",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/slc"
+      ]
+    },
+    {
+      "name": "University High School Library",
+      "aliases": [
+        "Uni High Library",
+        "Uni High"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "University High School, Room 201",
+      "sources": [
+        "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+        "https://www.library.illinois.edu/uni/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": []
+  },
+  "review": {
+    "alias_collisions": [
+      "'ifsi library' (Illinois Fire Service Institute Library) vs 'ias library' (International and Area Studies Library)",
+      "'ias library' (International and Area Studies Library) vs 'law library' (Law Library)",
+      "'ias library' (International and Area Studies Library) vs 'map library' (Map Library)",
+      "'law library' (Law Library) vs 'map library' (Map Library)",
+      "'main library' (Main Library) vs 'map library' (Map Library)",
+      "'main library' (Main Library) vs 'math library' (Mathematics Library)",
+      "'map library' (Map Library) vs 'math library' (Mathematics Library)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  },
+  "official_sources": [
+    "https://libdirectory.library.illinois.edu/Api/AllUnits",
+    "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
+    "https://libdirectory.library.illinois.edu/Unit?listType=Library",
+    "https://www.library.illinois.edu/library-hours/"
+  ],
+  "official_complete": true,
+  "coverage_note": "The official list comes from the University Library's LibDirectory API. The Libraries & Hours page (library.illinois.edu/library-hours/) loads its list from https://libdirectory.library.illinois.edu/Api/UnitsInGateway, which returns 31 public-facing units. Fetched 2026-12-22, it has 28 units of type \"Library\" and 3 non-library units. The full set at /Api/AllUnits has 40 units. 28 of them are type \"Library\", and these 28 are the answers below. That count includes the Illinois Fire Service Institute Library, which appears in AllUnits but not on the hours page. These were left out because they are not libraries: Administrative Units (Mortenson Center, Preservation Services, Research Data Service, Acquisitions and Cataloging, Administration, Kolb-Proust Archive, Library IT, Office of Collections & Technical Services, Office of Library Advancement, Office of Library Communications, Staff Development and Training) and the Services Unit Teaching, Learning, and Academic Support. The Undergraduate Library (UGL) is also included, as a FORMER unit. It closed to the public on May 13, 2022, so drop it if only current units should count. Its building is being converted into the Archives and Special Collections Building. As of the Nov 25, 2026 project news, that building is 67% complete, with a grand opening planned for Spring 2028. It is not an open library yet, so it is not listed. The Mathematics Library is still an official unit, but during the Altgeld Hall renovation its bookstacks are in the Main Library Stacks and its staff and reserves are at Grainger. Aliases come from each unit's official page titles and text (fetched with curl). These include Funk, Ricker, Main Stacks, Grainger/Grainger Library/GELIC, HPNL, IHLC, IAS, RBML, Uni High, Math Library, MPAL, SSHEL and Oak Street. \"Albert E. Jenner, Jr. Library\" is from law.illinois.edu. I did not add unsourced nicknames such as \"Vet Med Library\". The web search budget ran out near the end, so I could not search for more informal student nicknames. All entries and aliases were checked on the pages I fetched."
+}

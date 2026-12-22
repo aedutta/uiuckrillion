@@ -6,12 +6,25 @@
   <title>UIUC Krillion • Campus trivia</title>
   <link rel="icon" href="assets/squirrel.png">
   <link rel="stylesheet" href="style.css">
-  <script defer src="preview.js"></script>
+  <script>
+    // Light by default; dark only if the player switched to it. Runs before first paint.
+    (function () {
+      var t = null
+      try { t = localStorage.getItem('theme') } catch (e) {}
+      document.documentElement.classList.toggle('dark', t === 'dark')
+    })()
+  </script>
+  <script defer src="config.js"></script>
+  <script defer src="matcher.js"></script>
+  <script defer src="sound.js"></script>
+  <script defer src="game.js"></script>
 </head>
 <body>
   <header>
     <strong>UIUC <span>TRIVIA</span></strong>
     <nav aria-label="Game information">
+      <button id="sound" class="icon" type="button" aria-pressed="true" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="mute" d="m16 9 6 6m0-6-6 6"/></svg></button>
+      <button id="theme" class="icon" type="button" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24"><path class="moon" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button>
       <button data-dialog="rules"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3l-1 1v1m0 2v2"/></svg>How to play</button>
       <button data-dialog="leaders"><svg viewBox="0 0 24 24"><path d="M7 3h10v7a5 5 0 0 1-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 3v5m-5 1h10"/></svg>Leaderboard</button>
     </nav>
@@ -19,31 +32,83 @@
   <main>
     <h1>UIUC <span>Krillion</span></h1>
     <p class="tagline">Think like an Illini. Pick what others miss.</p>
-    <section aria-label="Sample round">
+    <section aria-label="Today’s game">
       <div class="status">
-        <b>ROUND 1 / 7</b>
-        <span class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <b><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M9 2h6m-3 3V2m0 11V8m6-1 2-2"/></svg>25s</b>
+        <b id="round">TODAY’S FIELD</b>
+        <span class="steps" id="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <b id="clock"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M9 2h6m-3 3V2m0 11V8m6-1 2-2"/></svg>25s</b>
       </div>
-      <form id="entry">
-        <label for="answer">Name a UIUC building on the Main Quad.</label>
-        <input id="answer" maxlength="64" required pattern=".*\S.*" placeholder="Type your answer…" autocomplete="off">
-        <button class="primary">Preview result <span aria-hidden="true">→</span></button>
+      <div id="start">
+        <h2 id="count">Loading prompts…</h2>
+        <button class="primary" id="begin" disabled>Begin <span aria-hidden="true">→</span></button>
+        <button class="link" type="button" data-suggest>Got a question idea? Suggest one</button>
+      </div>
+      <form id="entry" hidden>
+        <label for="answer" id="q"></label>
+        <p id="ready">Get ready… the clock starts in a sec</p>
+        <input id="answer" maxlength="64" placeholder="Type your answer…" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <div class="timebar"><span id="timebar"></span></div>
+        <p id="hint" aria-live="polite"></p>
+        <button type="button" class="link" id="report-now" hidden></button>
+        <div id="choices"></div>
+        <button class="primary" id="submit">Plant it <span aria-hidden="true">▲</span></button>
       </form>
-      <div id="result" hidden>
-        <h2 id="response"></h2>
-        <p><strong>Campus insider · +75 pts</strong><br>Sample only. Your answer wasn’t checked.</p>
-        <button class="primary" id="reset">Try again</button>
+      <div id="grow" hidden>
+        <div id="world"></div>
+        <div class="hud"><b id="height">0 ft</b><b id="score">0 pts</b></div>
+        <div id="reveal" class="reveal" hidden aria-live="polite">
+          <strong id="rv-tier"></strong>
+          <h2 id="rv-answer"></h2>
+          <b id="rv-pts"></b>
+          <p id="rv-note"></p>
+          <div id="rv-report" class="report"></div>
+          <button class="primary" id="next">Next ▲</button>
+        </div>
       </div>
-      <small>UI preview · Sample data · Timer paused</small>
+      <div id="summary" hidden>
+        <h2 id="total"></h2>
+        <strong id="rating"></strong>
+        <div id="field" class="field" aria-label="Your cornfield: one stalk per round"></div>
+        <p id="dug"></p>
+        <ol id="log"></ol>
+        <div class="rate" id="rate">
+          <span>Was this fun?</span>
+          <button type="button" data-vote="up" aria-label="Yes, fun">👍</button>
+          <button type="button" data-vote="down" aria-label="Not really">👎</button>
+        </div>
+        <form id="rate-more" class="rate-more" hidden>
+          <input id="rate-note" maxlength="300" placeholder="What would make it better? (optional)" aria-label="Feedback">
+          <button type="submit">Send</button>
+        </form>
+        <div class="row">
+          <button id="share" type="button">Share score</button>
+          <button id="report-all" type="button" hidden></button>
+          <button type="button" data-suggest>Suggest a question</button>
+        </div>
+        <button class="primary" id="again">Play again</button>
+      </div>
+      <small>Beta · Answers are logged anonymously to tune rarity</small>
     </section>
-    <img src="assets/squirrel.png" alt="Pixel squirrel in a blue scarf holding an acorn">
+    <img src="assets/squirrel.png" alt="Pixel squirrel in a navy and orange Illini scarf and beanie">
   </main>
   <dialog id="rules" aria-labelledby="guide">
     <h2 id="guide">How to play</h2>
-    <p>Seven questions about life at Illinois. You’ll have 25 seconds each to name something that fits.</p>
-    <p>Rarer correct answers will earn more points. Think of the building your friends might forget.</p>
-    <p>This preview shows one round with a fixed example score. Nothing is saved.</p>
+    <ul class="howto">
+      <li><span aria-hidden="true">⏱️</span><p><b>7 questions</b> about life at Illinois. You get <b>25 seconds</b> each to name something that fits.</p></li>
+      <li><span aria-hidden="true">🌱</span><p>Your answer is a seed. <b>The rarer it is, the taller your corn grows.</b></p></li>
+    </ul>
+    <ol class="tiers" aria-label="Scoring">
+      <li data-tier="plankton"><span aria-hidden="true">🍿</span><b>Popcorn</b><em>Everyone said it</em><strong>10</strong></li>
+      <li data-tier="schooler"><span aria-hidden="true">🌿</span><b>Knee-High</b><em>A solid pick</em><strong>30</strong></li>
+      <li data-tier="rare"><span aria-hidden="true">🌾</span><b>Sky-High</b><em>Taller than the Alma</em><strong>60</strong></li>
+      <li data-tier="deep_cut"><span aria-hidden="true">🔔</span><b>Bell Tower</b><em>Insider knowledge</em><strong>85</strong></li>
+      <li data-tier="krillion"><span aria-hidden="true">🌽</span><b>ILLINI</b><em>One per question</em><strong>100</strong></li>
+    </ol>
+    <ul class="howto">
+      <li><span aria-hidden="true">✏️</span><p><b>Typos are fine.</b> Not recognized? Try another before time runs out, or tap <b>report</b> if you think it should count.</p></li>
+      <li><span aria-hidden="true">📅</span><p><b>Same 7 questions for everyone</b>, with a new field at midnight (Central).</p></li>
+      <li><span aria-hidden="true">🔒</span><p><b>Beta:</b> we log answers anonymously, with no names or accounts, to learn which ones are actually rare.</p></li>
+    </ul>
     <form method="dialog"><button class="primary">Got it</button></form>
   </dialog>
   <dialog id="leaders" aria-labelledby="ranking">
@@ -55,6 +120,26 @@
       <li>MorrowPlots <b>510 pts</b></li>
     </ol>
     <form method="dialog"><button class="primary">Close</button></form>
+  </dialog>
+  <dialog id="suggest" aria-labelledby="suggest-title">
+    <h2 id="suggest-title">Suggest a question</h2>
+    <form id="suggest-form">
+      <label class="field-label" for="s-prompt">Question</label>
+      <input id="s-prompt" name="prompt" maxlength="120" placeholder="Name a…" required>
+      <label class="field-label" for="s-ex1">A few answers <span>(optional)</span></label>
+      <div class="three">
+        <input id="s-ex1" name="ex1" maxlength="60" placeholder="Easy one">
+        <input name="ex2" maxlength="60" placeholder="Medium" aria-label="Second answer">
+        <input name="ex3" maxlength="60" placeholder="Deep cut" aria-label="Third answer">
+      </div>
+      <label class="field-label" for="s-note">Anything else? <span>(optional)</span></label>
+      <input id="s-note" name="note" maxlength="200" placeholder="Where would we find the full list?">
+      <p id="suggest-msg" aria-live="polite"></p>
+      <div class="row">
+        <button type="button" onclick="this.closest('dialog').close()">Cancel</button>
+        <button class="primary" type="submit">Send</button>
+      </div>
+    </form>
   </dialog>
 </body>
 </html>

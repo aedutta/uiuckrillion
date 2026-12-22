@@ -1,0 +1,1433 @@
+{
+  "prompt": "Name a famous Illinois football or basketball player (any era)",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Fighting Illini football or men's/women's basketball players from any era who have a Wikipedia article or significant coverage (All-Americans, notable pros, program legends). Tag sport and era. Public figures only.",
+  "gem": {
+    "name": "Dike Eddleman",
+    "why": "He earned 11 varsity letters, was an Olympic high jumper and was Big Ten POY in basketball while also playing football. The university's Athlete of the Year award is named for him, so a few athletics-aware students will type him, and it is a satisfying deep cut that is still current."
+  },
+  "too_clever": [
+    "George Halas",
+    "Ray Nitschke",
+    "Deron Williams",
+    "Dee Brown",
+    "Tommy DeVito",
+    "Josh Whitman",
+    "Kofi Cockburn"
+  ],
+  "answers": [
+    {
+      "name": "Ayo Dosunmu",
+      "aliases": [
+        "Ayo",
+        "Quamdeen Dosunmu",
+        "Dosunmu"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "men's basketball; 2018-21; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayo_Dosunmu",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Dick Butkus",
+      "aliases": [
+        "Butkus",
+        "Richard Butkus"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "football; 1960s; C/LB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football",
+        "https://en.wikipedia.org/wiki/Dick_Butkus",
+        "https://en.wikipedia.org/wiki/Lou_Boudreau"
+      ]
+    },
+    {
+      "name": "Keaton Wagler",
+      "aliases": [
+        "Wagler"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "men's basketball; 2025-26; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Keaton_Wagler",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Red Grange",
+      "aliases": [
+        "Harold Grange",
+        "Galloping Ghost",
+        "The Galloping Ghost",
+        "Grange",
+        "Wheaton Iceman",
+        "Wheaton Ice Man"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "football; 1920s; HB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football",
+        "https://en.wikipedia.org/wiki/Red_Grange",
+        "https://en.wikipedia.org/wiki/Lou_Boudreau"
+      ]
+    },
+    {
+      "name": "Terrence Shannon Jr.",
+      "aliases": [
+        "Terrence Shannon",
+        "TSJ",
+        "T. J. Shannon",
+        "TJ Shannon"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "men's basketball; 2022-24; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Terrence_Shannon_Jr.",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Dee Brown",
+      "aliases": [
+        "Daniel Brown",
+        "One-Man Fast Break",
+        "The One-Man Fast Break"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "men's basketball; 2002-06; PG",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dee_Brown_(basketball,_born_1984)",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Deron Williams",
+      "aliases": [
+        "D-Will",
+        "D Will"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "men's basketball; 2002-05; PG",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deron_Williams",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Devon Witherspoon",
+      "aliases": [
+        "Witherspoon"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "football; 2019-22; CB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Devon_Witherspoon",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "George Halas",
+      "aliases": [
+        "Papa Bear",
+        "Halas"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "football (also basketball, baseball); 1910s; End",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Halas",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Jer'Zhan Newton",
+      "aliases": [
+        "Johnny Newton",
+        "Jerzhan Newton",
+        "Jer'Zhan Johnny Newton"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "football; 2020-23; DT",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jer%27Zhan_Newton",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Kofi Cockburn",
+      "aliases": [
+        "Kofi",
+        "Cockburn"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "men's basketball; 2019-22; C",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kofi_Cockburn",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Luke Altmyer",
+      "aliases": [
+        "Altmyer"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "football; 2023-25; QB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luke_Altmyer"
+      ]
+    },
+    {
+      "name": "Chase Brown",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 2019-22; RB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "men's basketball; 2019-23; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Dana Howard",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 1991-94; LB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football",
+        "https://uiaa.org/2018/09/14/hall-of-fame/"
+      ]
+    },
+    {
+      "name": "Jeff George",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 1988-89; QB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jeff_George",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Josh Whitman",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 1990s; TE",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Kasparas Jakučionis",
+      "aliases": [
+        "Kasparas Jakucionis",
+        "Jakucionis",
+        "Jakučionis"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "men's basketball; 2024-25; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kasparas_Jaku%C4%8Dionis",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Kendall Gill",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "men's basketball; 1986-90; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kendall_Gill",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Kerby Joseph",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 2018-21; S",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Luther Head",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "men's basketball; 2001-05; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Makira Cook",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "women's basketball; 2022-25; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Makira_Cook"
+      ]
+    },
+    {
+      "name": "Marcus Domask",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "men's basketball; 2023-24; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Meyers Leonard",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "men's basketball; 2010-12; C",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Meyers_Leonard",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Nick Anderson",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "men's basketball; 1987-89; G/F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nick_Anderson_(basketball)",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Rashard Mendenhall",
+      "aliases": [
+        "Mendenhall"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 2005-07; RB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rashard_Mendenhall",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Ray Nitschke",
+      "aliases": [
+        "Nitschke",
+        "Raymond Nitschke"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 1950s (about 1954-57); FB/LB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ray_Nitschke",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Simeon Rice",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 1992-95; DE",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Simeon_Rice",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Tommy DeVito",
+      "aliases": [
+        "Tommy Cutlets",
+        "Tommy Two Chains",
+        "DeVito"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 2022; QB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Trent Frazier",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "men's basketball; 2017-22; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Whitney Mercilus",
+      "aliases": [
+        "Mercilus"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "football; 2010s; DE",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Whitney_Mercilus",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Will Riley",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "men's basketball; 2024-25; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Aaliyah Nye",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "women's basketball; 2020-22 (then Alabama); G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aaliyah_Nye"
+      ]
+    },
+    {
+      "name": "Alex Agase",
+      "aliases": [
+        "Agase"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1940s; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alex_Agase",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Andy Phillip",
+      "aliases": [
+        "Phillip"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1941-47; G/F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Arrelious Benn",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 2007-09; WR",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Ashley Berggren",
+      "aliases": [
+        "Berggren"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "women's basketball; 1994-98; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ashley_Berggren",
+        "https://fightingillini.com/honors/hall-of-fame/ashley-berggren/7",
+        "https://en.wikipedia.org/wiki/Category:Illinois_Fighting_Illini_women%27s_basketball_players"
+      ]
+    },
+    {
+      "name": "Bobby Mitchell",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1950s; HB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bobby_Mitchell",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Brandon Lloyd",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1999-2002; WR",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brandon_Lloyd",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Brandon Paul",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 2009-13; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Brian Cook",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1999-2003; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Bruce Douglas",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1982-86; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Buddy Young",
+      "aliases": [
+        "Claude Young",
+        "Claude Buddy Young",
+        "Bronze Bullet",
+        "The Bronze Bullet"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1940s; HB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Buddy_Young",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Cearah Parchment",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "women's basketball; 2025-present; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cearah_Parchment"
+      ]
+    },
+    {
+      "name": "Chuck Carney",
+      "aliases": [
+        "Charles Carney",
+        "Carney"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football and men's basketball; 1918-22; End/F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Cory Bradford",
+      "aliases": [
+        "Bradford"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1998-2002; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball",
+        "https://bleacherreport.com/articles/1056695-illinois-basketball-the-top-50-players-in-school-history"
+      ]
+    },
+    {
+      "name": "David Williams",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1983-85; WR",
+      "sources": [
+        "https://en.wikipedia.org/wiki/David_Williams_(wide_receiver)",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Demetri McCamey",
+      "aliases": [
+        "McCamey"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 2007-11; PG",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball",
+        "https://bleacherreport.com/articles/1056695-illinois-basketball-the-top-50-players-in-school-history"
+      ]
+    },
+    {
+      "name": "Deon Thomas",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1990-94; F/C",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Derek Harper",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1980-83; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Derek_Harper",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Dike Eddleman",
+      "aliases": [
+        "Dwight Eddleman",
+        "Thomas Dwight Eddleman",
+        "Dike"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball and football (also track); 1942-49",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dike_Eddleman",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Eddie Johnson",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1977-81; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eddie_Johnson_(basketball,_born_1959)",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Frank Williams",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1999-2002; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Howard Griffith",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1987-90; FB/RB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "J Leman",
+      "aliases": [
+        "Jeremy Leman",
+        "J. Leman",
+        "Leman"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 2003-07; LB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/J_Leman",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "J. C. Caroline",
+      "aliases": [
+        "JC Caroline",
+        "J.C. Caroline"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1953-54; HB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Jack Trudeau",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1980s; QB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "James Augustine",
+      "aliases": [
+        "Augustine"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 2002-06; F/C",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Jenna Smith",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "women's basketball; 2006-10; F/C",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jenna_Smith"
+      ]
+    },
+    {
+      "name": "Jerry Colangelo",
+      "aliases": [
+        "Colangelo"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1960-62",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Jim Grabowski",
+      "aliases": [
+        "Grabowski"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1963-65; FB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football",
+        "https://uiaa.org/2018/09/14/hall-of-fame/"
+      ]
+    },
+    {
+      "name": "Johnny \"Red\" Kerr",
+      "aliases": [
+        "Red Kerr",
+        "Johnny Kerr",
+        "John Kerr",
+        "Johnny Red Kerr"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1951-54; C",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Johnny_Kerr",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Juice Williams",
+      "aliases": [
+        "Isiah Williams",
+        "Isiah Juice Williams"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 2006-09; QB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Juice_Williams",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Ken Norman",
+      "aliases": [
+        "Snake",
+        "Kenneth Norman"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1984-87; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ken_Norman",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Kendall Bostic",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "women's basketball; 2020s; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jenna_Smith"
+      ]
+    },
+    {
+      "name": "Kenny Battle",
+      "aliases": [
+        "Battle",
+        "King of the 360s"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1987-89; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kenny_Battle",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Kevin Hardy",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1990s; LB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Kiwane Garris",
+      "aliases": [
+        "Garris"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1993-97; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Kurt Kittner",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1998-2001; QB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Lou Boudreau",
+      "aliases": [
+        "Boudreau"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1937-38",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lou_Boudreau",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Malcolm Hill",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 2013-17; F",
+      "sources": [
+        "https://www.si.com/college/illinois/basketball/illini-best-of-century-malcolm-hill-profile",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Mannie Jackson",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1958-60",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Marcus Liberty",
+      "aliases": [
+        "Liberty"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; late 1980s-1990; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball",
+        "https://bleacherreport.com/articles/1056695-illinois-basketball-the-top-50-players-in-school-history"
+      ]
+    },
+    {
+      "name": "Mikel Leshoure",
+      "aliases": [
+        "Leshoure"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 2008-10; RB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Moe Gardner",
+      "aliases": [
+        "Morris Gardner"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1987-90; DT/NT",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moe_Gardner",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Nate Hobbs",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 2017-20; CB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nate_Hobbs",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Pierre Thomas",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 2003-06; RB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pierre_Thomas_(American_football)"
+      ]
+    },
+    {
+      "name": "Roger Powell Jr.",
+      "aliases": [
+        "Roger Powell"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 2001-05; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Stephen Bardo",
+      "aliases": [
+        "Steve Bardo",
+        "Bardo"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "men's basketball; 1986-90; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Ted Karras",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 2012-15; C/OL",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Tony Eason",
+      "aliases": [
+        "Eason"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 1981-82; QB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Vontae Davis",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "football; 2006-08; CB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Al Brosky",
+      "aliases": [
+        "Brosky"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1950-52; S",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Bart Macomber",
+      "aliases": [
+        "Macomber"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1910s; HB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Bernie Shively",
+      "aliases": [
+        "Shively"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1924-26; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Bill Burrell",
+      "aliases": [
+        "Burrell"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1959; G/LB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Bill Erickson",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1947-50",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Bill Hapac",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1938-40",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Brad Hopkins",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1990s; OT",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Cindy Stein",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "women's basketball; 1981-83; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cindy_Stein"
+      ]
+    },
+    {
+      "name": "Dave Downey",
+      "aliases": [
+        "Downey"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1961-63; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Dave Scholz",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1966-69",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Don Sunderlage",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1949-51",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Donnie Freeman",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1963-66; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Doug Dieken",
+      "aliases": [
+        "Dieken"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1968-70; WR (later NFL OT)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Efrem Winters",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1982-86; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Gene Vance",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1941-47; G/F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Govoner Vaughn",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1958-60",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Jack Smiley",
+      "aliases": [
+        "Arthur Smiley"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1941-47",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Smiley",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Jim Dawson",
+      "aliases": [
+        "Jimmy Dawson"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1965-67",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Jim McMillen",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1923; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Johnny Karras",
+      "aliases": [
+        "Karras"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1951; HB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Ken Dilger",
+      "aliases": [
+        "Dilger"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1990s; TE",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Larry McCarren",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; early 1970s; C",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Lowell Hamilton",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1985-89; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Mike Davis",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 2007-11; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Nick Weatherspoon",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1970-73; F",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Perry Graves",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1910s; End",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Preston Pearson",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football (also basketball); 1960s; later NFL RB/WR/KR",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Ray Woods",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1915-17",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Rod Fletcher",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1950-52",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Scott Studwell",
+      "aliases": [
+        "Studwell"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 1970s; LB",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Shorty Ray",
+      "aliases": [
+        "Hugh Ray",
+        "Hugh Shorty Ray"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football, basketball and baseball; 1900s; later NFL rules and officiating contributor",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shorty_Ray",
+        "https://fightingillini.com/honors/hall-of-fame/hugh-shorty-ray/86",
+        "https://www.profootballhof.com/players/hugh-ray"
+      ]
+    },
+    {
+      "name": "Skip Thoren",
+      "aliases": [
+        "Duane Thoren",
+        "Duane Skip Thoren"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1963-65; C",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Steve Weatherford",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "football; 2000s; P",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_football"
+      ]
+    },
+    {
+      "name": "Tal Brody",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1963-65; G",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Walt Kirk",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "men's basketball; 1942-47",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": [
+      {
+        "name": "Sherrod Brown (alias of Dee Brown)",
+        "reason": "Wrong. Dee Brown's Wikipedia article gives his name as Daniel 'Dee' Brown, and Sherrod Brown is an Ohio politician. Removed from the aliases."
+      },
+      {
+        "name": "Ayodele Dosunmu (alias of Ayo Dosunmu)",
+        "reason": "Wrong. His birth name is Quamdeen Ayopo Dosunmu. Removed."
+      },
+      {
+        "name": "Maurice Gardner (alias of Moe Gardner)",
+        "reason": "Wrong. Wikipedia gives Morris 'Moe' Gardner Jr. Removed."
+      },
+      {
+        "name": "Spoon (alias of Devon Witherspoon)",
+        "reason": "Sourced only to one teammate quote, so not an established nickname. Removed."
+      },
+      {
+        "name": "Kas Jakucionis (alias)",
+        "reason": "Unsourced nickname. Removed."
+      },
+      {
+        "name": "Don Freeman / Kenny Norman / Skip / Juice / Moe (bare aliases)",
+        "reason": "Unsourced or too ambiguous to work as aliases. Removed."
+      },
+      {
+        "name": "Bare common-surname aliases (Mitchell, Howard, Hardy, Rice, Lloyd, Head, Cook, Gill, Anderson, Harper, Leonard)",
+        "reason": "Too ambiguous for a matcher, since they collide with other people and other answers. Removed. The entries themselves are kept."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'karras' (Johnny Karras) vs 'garris' (Kiwane Garris)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  }
+}

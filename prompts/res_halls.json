@@ -1,0 +1,672 @@
+{
+  "prompt": "Name a UIUC residence hall",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "University-owned undergraduate and graduate residence halls per housing.illinois.edu (current). Include common nicknames (e.g. \"ISR\", \"FAR\", \"PAR\", \"LAR\", \"the Six Pack\"). Private certified housing (e.g. Bromley, Hendrick House) only if the university lists it; tag as private.",
+  "gem": {
+    "name": "Shelden Hall",
+    "why": "Everyone says 'LAR', and almost nobody remembers it's two buildings, Leonard and Shelden. Shelden is open and real, and a handful of former residents will type it. That gives it the 'oh, I forgot that existed' payoff without being an unfair trivia pull."
+  },
+  "too_clever": [
+    "Illini Tower",
+    "Sherman Hall",
+    "Busey-Evans Halls",
+    "Allen Hall",
+    "Lincoln Avenue Residence Halls",
+    "Bromley Hall",
+    "Wassaja Hall"
+  ],
+  "answers": [
+    {
+      "name": "Florida Avenue Residence Halls",
+      "aliases": [
+        "FAR",
+        "Florida Avenue",
+        "Florida Ave"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "university / undergraduate complex / Urbana South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/far",
+        "https://dailyillini.com/special-sections/2015/10/04/campus-dorms-offer-an-array-of-features-for-different-preferences"
+      ]
+    },
+    {
+      "name": "Illinois Street Residence Halls",
+      "aliases": [
+        "ISR",
+        "Illinois Street",
+        "Illinois Street Residence Hall"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "university / undergraduate complex / Urbana North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/isr",
+        "https://dailyillini.com/special-sections/2015/10/04/campus-dorms-offer-an-array-of-features-for-different-preferences"
+      ]
+    },
+    {
+      "name": "Nugent Hall",
+      "aliases": [
+        "Nugent"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://dailyillini.com/uncategorized/2011/10/03/ae%CB%9Csix-packae-gets-facelift-with-newest-dormitory"
+      ]
+    },
+    {
+      "name": "Pennsylvania Avenue Residence Halls",
+      "aliases": [
+        "PAR",
+        "Pennsylvania Avenue",
+        "Penn Ave"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "university / undergraduate complex / Urbana South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/par",
+        "https://dailyillini.com/special-sections/2015/10/04/campus-dorms-offer-an-array-of-features-for-different-preferences"
+      ]
+    },
+    {
+      "name": "Allen Hall",
+      "aliases": [
+        "Allen",
+        "Unit One",
+        "Unit One/Allen Hall"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate / Urbana North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/allen"
+      ]
+    },
+    {
+      "name": "Bousfield Hall",
+      "aliases": [
+        "Bousfield"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate"
+      ]
+    },
+    {
+      "name": "Busey-Evans Halls",
+      "aliases": [
+        "Busey-Evans",
+        "Busey Evans"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate complex / Urbana North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/busey-evans"
+      ]
+    },
+    {
+      "name": "Hopkins Hall",
+      "aliases": [
+        "Hopkins"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate"
+      ]
+    },
+    {
+      "name": "Ikenberry Commons",
+      "aliases": [
+        "Ikenberry",
+        "Six Pack",
+        "Six-Pack",
+        "6 Pack"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate area (North + South)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://dailyillini.com/uncategorized/2011/10/03/ae%CB%9Csix-packae-gets-facelift-with-newest-dormitory",
+        "https://til.acm.illinois.edu/acm_uiuc/housing/"
+      ]
+    },
+    {
+      "name": "Illini Tower",
+      "aliases": [
+        "IT",
+        "International Tower"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/property/illini-tower/",
+        "https://til.acm.illinois.edu/acm_uiuc/housing/"
+      ]
+    },
+    {
+      "name": "Lincoln Avenue Residence Halls",
+      "aliases": [
+        "LAR",
+        "Lincoln Avenue",
+        "Lincoln Ave"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate complex / Urbana North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/lar"
+      ]
+    },
+    {
+      "name": "Scott Hall",
+      "aliases": [
+        "Scott"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate"
+      ]
+    },
+    {
+      "name": "Sherman Hall",
+      "aliases": [
+        "Sherman"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / graduate & upper-division",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/gud",
+        "https://housing.illinois.edu/living-communities/halls/sherman"
+      ]
+    },
+    {
+      "name": "Snyder Hall",
+      "aliases": [
+        "Snyder"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate"
+      ]
+    },
+    {
+      "name": "Taft-Van Doren Hall",
+      "aliases": [
+        "Taft-Van Doren",
+        "Taft Van Doren"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate complex / Ikenberry Commons South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/taft-van-doren"
+      ]
+    },
+    {
+      "name": "Wassaja Hall",
+      "aliases": [
+        "Wassaja"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/wassaja"
+      ]
+    },
+    {
+      "name": "Weston Hall",
+      "aliases": [
+        "Weston"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate"
+      ]
+    },
+    {
+      "name": "Barton Hall",
+      "aliases": [
+        "Barton"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/barton-lundgren"
+      ]
+    },
+    {
+      "name": "Barton-Lundgren",
+      "aliases": [
+        "Barton and Lundgren",
+        "Barton Lundgren"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate complex / Ikenberry Commons North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/barton-lundgren"
+      ]
+    },
+    {
+      "name": "Bromley Hall",
+      "aliases": [
+        "Bromley"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/property/bromley-hall/"
+      ]
+    },
+    {
+      "name": "Busey Hall",
+      "aliases": [
+        "Busey"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate / Urbana North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/busey-evans"
+      ]
+    },
+    {
+      "name": "Daniels Hall",
+      "aliases": [
+        "Daniels"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / graduate & upper-division",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/gud",
+        "https://housing.illinois.edu/living-communities/halls/daniels"
+      ]
+    },
+    {
+      "name": "Evans Hall",
+      "aliases": [
+        "Evans"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate / Urbana North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/busey-evans"
+      ]
+    },
+    {
+      "name": "Lundgren Hall",
+      "aliases": [
+        "Lundgren"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons North",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/barton-lundgren"
+      ]
+    },
+    {
+      "name": "Newman Hall",
+      "aliases": [
+        "Newman"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Oglesby Hall",
+      "aliases": [
+        "Oglesby"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate / Urbana South (FAR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/far"
+      ]
+    },
+    {
+      "name": "Presby Hall",
+      "aliases": [
+        "Presby"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Taft Hall",
+      "aliases": [
+        "Taft"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/taft-van-doren"
+      ]
+    },
+    {
+      "name": "Townsend Hall",
+      "aliases": [
+        "Townsend"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate / Urbana North (ISR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/isr"
+      ]
+    },
+    {
+      "name": "Trelease Hall",
+      "aliases": [
+        "Trelease"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate / Urbana South (FAR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/far"
+      ]
+    },
+    {
+      "name": "Van Doren Hall",
+      "aliases": [
+        "Van Doren",
+        "Vandoren"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "university / undergraduate / Ikenberry Commons South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/taft-van-doren"
+      ]
+    },
+    {
+      "name": "Armory House",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Babcock Hall",
+      "aliases": [
+        "Babcock"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "university / undergraduate / Urbana South (PAR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/par"
+      ]
+    },
+    {
+      "name": "Blaisdell Hall",
+      "aliases": [
+        "Blaisdell"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "university / undergraduate / Urbana South (PAR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/par"
+      ]
+    },
+    {
+      "name": "Carr Hall",
+      "aliases": [
+        "Carr"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "university / undergraduate / Urbana South (PAR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/par"
+      ]
+    },
+    {
+      "name": "Hendrick House",
+      "aliases": [
+        "Hendrick"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/property/hendrick-house/"
+      ]
+    },
+    {
+      "name": "Illini Chabad",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Leonard Hall",
+      "aliases": [
+        "Leonard"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "university / undergraduate / Urbana North (LAR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/lar"
+      ]
+    },
+    {
+      "name": "Shelden Hall",
+      "aliases": [
+        "Shelden"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "university / undergraduate / Urbana North (LAR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/lar"
+      ]
+    },
+    {
+      "name": "Wardall Hall",
+      "aliases": [
+        "Wardall"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "university / undergraduate / Urbana North (ISR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/isr"
+      ]
+    },
+    {
+      "name": "Bromley Commons",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Brown House on Coler",
+      "aliases": [
+        "Brown House"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Evans Scholarship Annex",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Evans Scholarship House",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Koinonia",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Nabor House",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Saunders Hall",
+      "aliases": [
+        "Saunders"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "university / undergraduate / Urbana South (PAR)",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/living-communities/halls/par"
+      ]
+    },
+    {
+      "name": "Stratford House",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    },
+    {
+      "name": "Sutton House",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "private certified housing",
+      "sources": [
+        "https://certified.housing.illinois.edu/",
+        "https://certified.housing.illinois.edu/photo-tour/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": []
+  },
+  "review": {
+    "alias_collisions": [
+      "'lar' (Lincoln Avenue Residence Halls) vs 'far' (Florida Avenue Residence Halls)",
+      "'lar' (Lincoln Avenue Residence Halls) vs 'par' (Pennsylvania Avenue Residence Halls)",
+      "'far' (Florida Avenue Residence Halls) vs 'par' (Pennsylvania Avenue Residence Halls)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  },
+  "official_sources": [
+    "https://housing.illinois.edu/living-communities/halls/undergraduate",
+    "https://housing.illinois.edu/living-communities/halls/gud",
+    "https://certified.housing.illinois.edu/",
+    "https://certified.housing.illinois.edu/photo-tour/"
+  ],
+  "official_complete": true,
+  "coverage_note": "University Housing's undergraduate halls page lists 24 individual halls, grouped into 15 entries across Urbana North, Urbana South, Ikenberry Commons North and Ikenberry Commons South. The Graduate Upper Division page adds Sherman and Daniels, for 26 halls in total. That matches the \"26 residence halls\" figure in University Housing's 2024 Residential Experience Report. I fetched the complex pages for ISR, LAR, FAR, PAR, Busey-Evans, Taft-Van Doren and Barton-Lundgren, and the pages for Allen, Wassaja, Sherman and Daniels, to confirm the individual hall names. For Hopkins, Nugent, Weston, Bousfield, Scott and Snyder, the evidence is the listing page plus each hall's link shown on it; I did not open those hall pages. University apartments (Orchard Downs, Goodwin-Green and others) are left out because they are not residence halls. Private certified housing (PCH) comes from certified.housing.illinois.edu, the university-hosted PCH site, which lists 15 properties. All 15 are tagged private. The homepage calls them \"privately owned and operated residence halls\", but some, such as Illini Chabad, Koinonia and Stratford House, are small houses, so the game may want to drop them or give them a separate rarity tier. Fraternity and sorority housing is excluded. Complex and area names that students really type (ISR, FAR, PAR, LAR, Busey-Evans, Taft-Van Doren, Barton-Lundgren, Ikenberry Commons, Six Pack) are separate entries, so the matcher can map them without alias collisions between halls. Sources disagree on which halls the \"Six Pack\" includes, and the Daily Illini ties it to Ikenberry Commons as a whole. \"Ike\" and \"TVD\" are commonly used, but I found no source for them, so they are left out. Demolished halls (Forbes, Garner) are not valid current answers."
+}

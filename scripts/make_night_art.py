@@ -1,0 +1,115 @@
+"""Builds assets/quad-night.png (dark mode background) from assets/quad.png.
+
+Night version of the same Quad: navy sky with more stars, the sun behind Foellinger turned into a
+rising moon, Altgeld's windows and Foellinger's portico lit, and warm light around each lamppost.
+Rerun after editing quad.png:  python scripts/make_night_art.py
+"""
+import random
+import sys
+from collections import Counter
+from PIL import Image
+
+src = sys.argv[1] if len(sys.argv) > 1 else 'assets/quad.png'
+dst = sys.argv[2] if len(sys.argv) > 2 else 'assets/quad-night.png'
+day = Image.open(src).convert('RGB')
+W, H = day.size
+dp = day.load()
+night = Image.new('RGB', (W, H))
+np_ = night.load()
+
+clamp = lambda v: max(0, min(255, int(round(v))))
+
+def darken(c):
+    """Moonlit version of a color: much darker, shifted toward blue."""
+    r, g, b = c
+    l = 0.3 * r + 0.59 * g + 0.11 * b
+    return (clamp(0.26 * r + 0.06 * l + 4), clamp(0.27 * g + 0.08 * l + 8), clamp(0.40 * b + 0.16 * l + 26))
+
+# --- what is sky: the per-row background color across the open middle of the picture
+HORIZON = 160
+row_sky = {y: Counter(dp[x, y] for x in range(140, 300)).most_common(1)[0][0] for y in range(HORIZON)}
+sky_colors = set(row_sky.values())
+TOP, LOW = (9, 13, 36), (46, 40, 92)   # night gradient, top → horizon
+
+def sky_at(y):
+    t = min(1, y / HORIZON) ** 1.3
+    return tuple(clamp(a + (b - a) * t) for a, b in zip(TOP, LOW))
+
+# Sun disc behind Foellinger becomes the moon.
+MOON = {(255, 246, 202): (238, 242, 255), (255, 235, 151): (214, 222, 248), (255, 221, 186): (178, 188, 228),
+        (248, 178, 166): (120, 130, 186)}
+MOON_BOX = (355, 105, 445, 170)
+moon_px = [(x, y) for x in range(MOON_BOX[0], MOON_BOX[2]) for y in range(MOON_BOX[1], MOON_BOX[3]) if dp[x, y] in MOON]
+moon_c = (sum(x for x, _ in moon_px) / len(moon_px), sum(y for _, y in moon_px) / len(moon_px)) if moon_px else None
+
+# Lamps: glass pixels (#ffffc8) clustered into heads.
+glass = [(x, y) for x in range(W) for y in range(H) if dp[x, y] == (255, 255, 200)]
+lamps = []
+for p in glass:
+    for c in lamps:
+        if abs(c[0][0] - p[0]) < 8 and abs(c[0][1] - p[1]) < 10:
+            c.append(p)
+            break
+    else:
+        lamps.append([p])
+lamps = [(sum(x for x, _ in c) / len(c), sum(y for _, y in c) / len(c)) for c in lamps]
+LAMP_KEEP = {(255, 255, 200), (255, 180, 79)}   # glass and rim; the orange glow pixels get the halo instead
+
+def near_lamp(x, y, r=7):
+    return any(abs(x - lx) <= r and abs(y - ly) <= 9 for lx, ly in lamps)
+
+# Windows and the portico.
+TOWER = (40, 95, 110, 210)
+WINDOW = (60, 41, 70)
+PORTICO = (350, 160, 442, 206)
+GAP = (81, 39, 65)
+inside = lambda b, x, y: b[0] <= x < b[2] and b[1] <= y < b[3]
+
+for y in range(H):
+    for x in range(W):
+        c = dp[x, y]
+        if y < HORIZON and c == row_sky.get(y):
+            out = sky_at(y)
+        elif y < HORIZON and min(c) > 235 and c not in MOON and not near_lamp(x, y):
+            out = (255, 255, 255)                       # existing stars
+        elif moon_c and inside(MOON_BOX, x, y) and c in MOON:
+            out = MOON[c]
+        elif c in LAMP_KEEP and near_lamp(x, y):
+            out = c                                     # lamp glass stays lit
+        elif inside(TOWER, x, y) and c == WINDOW:
+            out = (255, 196, 110) if (y % 6) else (236, 160, 84)
+        elif inside(PORTICO, x, y) and c == GAP:
+            out = (196, 122, 70)                        # lit lobby between the columns
+        elif inside(PORTICO, x, y):
+            out = tuple(clamp(v * 1.35) for v in darken(c))   # floodlit facade
+        else:
+            out = darken(c)
+        np_[x, y] = out
+
+def add_light(cx, cy, rx, ry, color, strength, only=None):
+    for y in range(max(0, int(cy - ry)), min(H, int(cy + ry) + 1)):
+        for x in range(max(0, int(cx - rx)), min(W, int(cx + rx) + 1)):
+            d = ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2
+            if d >= 1 or (only and not only(x, y)):
+                continue
+            k = strength * (1 - d ** 0.5) ** 2
+            r, g, b = np_[x, y]
+            np_[x, y] = (clamp(r + color[0] * k), clamp(g + color[1] * k), clamp(b + color[2] * k))
+
+WARM = (255, 176, 92)
+for lx, ly in lamps:
+    keep = lambda x, y: not (dp[x, y] in LAMP_KEEP and near_lamp(x, y))
+    add_light(lx, ly, 24, 24, WARM, 0.7, keep)          # halo around the head
+    add_light(lx, ly + 40, 20, 5, WARM, 0.5)            # pool of light at the base
+if moon_c:
+    add_light(moon_c[0], moon_c[1], 46, 46, (120, 140, 220), 0.35, lambda x, y: night.getpixel((x, y)) not in MOON.values())
+
+# More stars in the open sky (fixed seed so the picture never changes between builds).
+rng = random.Random(7)
+for _ in range(90):
+    x, y = rng.randrange(W), rng.randrange(0, 120)
+    if dp[x, y] == row_sky.get(y):
+        np_[x, y] = rng.choice([(255, 255, 255), (214, 222, 255), (255, 236, 190), (150, 160, 210)])
+
+night.save(dst)
+print('wrote', dst, 'lamps:', len(lamps), 'moon:', bool(moon_c))

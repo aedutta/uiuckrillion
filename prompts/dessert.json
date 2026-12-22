@@ -1,0 +1,756 @@
+{
+  "prompt": "Name a dessert spot in Champaign-Urbana",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Places in Champaign-Urbana where dessert is the main thing: ice cream, frozen yogurt, cookies, donuts, cupcakes, crepes, bakeries known for sweets. Chains count once. Tag area.",
+  "gem": {
+    "name": "El Oasis",
+    "why": "An open, top-rated Urbana paleteria (#1 on Yelp's ice cream list). A few players who've ventured off campus will type it, and it feels like a real insider pick rather than trivia."
+  },
+  "too_clever": [
+    "Jarling's Custard Cup",
+    "BakeLab",
+    "Suzu's Bakery",
+    "Paris Super Crepes",
+    "Cocomero",
+    "Caffe Bene"
+  ],
+  "answers": [
+    {
+      "name": "Cocomero",
+      "aliases": [
+        "Coco Mero",
+        "Cocomero Frozen Yogurt"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Champaign (Campustown, 709 S Wright St) - frozen yogurt",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-ice-cream-shops-champaign-diners",
+        "https://wanderlog.com/list/geoCategory/449315",
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/",
+        "https://www.hercampus.com/school/illinois/need-something-sweet-heres-the-top-places-on-campus/",
+        "https://dailyillini.com/uncategorized/2013/04/17/get-the-scoop-top-spots-for-summer-treats"
+      ]
+    },
+    {
+      "name": "Insomnia Cookies",
+      "aliases": [
+        "Insomnia"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Champaign (Campustown, 502 E John St) - cookies, chain",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-bakery/",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-dessert-shops-champaign-area-diners",
+        "https://wanderlog.com/list/geoCategory/449315",
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/",
+        "https://dailyillini.com/uncategorized/2013/04/17/get-the-scoop-top-spots-for-summer-treats"
+      ]
+    },
+    {
+      "name": "Jarling's Custard Cup",
+      "aliases": [
+        "Jarling's",
+        "Jarlings",
+        "Custard Cup"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Champaign (309 W Kirby Ave) - frozen custard, seasonal",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-ice-cream/",
+        "https://dailyillini.com/?p=335350",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-ice-cream-shops-champaign-diners",
+        "https://spoonuniversity.com/school/uiuc/4-cheat-day-sweet-spots-near-uiuc/"
+      ]
+    },
+    {
+      "name": "BakeLab",
+      "aliases": [
+        "Bake Lab",
+        "BakeLab Patisserie",
+        "BakeLab Pâtisserie and Café"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana (410 N Lincoln Ave); also Champaign (1807 S Neil St, former Lodgic space) - pâtisserie",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-bakery/",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-dessert-shops-champaign-area-diners",
+        "https://chambanamoms.com/?p=1082766",
+        "https://wanderlog.com/list/geoCategory/449315"
+      ]
+    },
+    {
+      "name": "Caffe Bene",
+      "aliases": [
+        "Caffé Bene",
+        "Caffè Bene",
+        "Cafe Bene"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana (700 S Gregory St) and Champaign (Green St) - Korean dessert cafe, chain",
+      "sources": [
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-dessert-shops-champaign-area-diners",
+        "https://www.hercampus.com/school/illinois/need-something-sweet-heres-the-top-places-on-campus/"
+      ]
+    },
+    {
+      "name": "Cold Stone Creamery",
+      "aliases": [
+        "Cold Stone",
+        "Coldstone"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign (1121 W Windsor Rd); formerly 505 E Green St - ice cream, chain",
+      "sources": [
+        "https://www.coldstonecreamery.com/stores/22162",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-ice-cream/",
+        "https://dailyillini.com/uncategorized/2013/04/17/get-the-scoop-top-spots-for-summer-treats"
+      ]
+    },
+    {
+      "name": "Crumbl Cookies",
+      "aliases": [
+        "Crumbl"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign (2005 S Neil St, former Smallcakes space) - cookies, chain",
+      "sources": [
+        "https://chambanamoms.com/?p=1082766",
+        "https://www.chambanamoms.com/2023/09/23/crumbl-cookies-coming-to-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Dairy Queen",
+      "aliases": [
+        "DQ",
+        "Dairy Queen Grill & Chill"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign (3602 N Mattis Ave), Urbana (University Ave), Savoy (1501 Lyndhurst Alley) - soft serve, chain",
+      "sources": [
+        "https://www.chambanamoms.com/events/free-cone-day-at-dairy-queen/",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-ice-cream-shops-champaign-according-yelp"
+      ]
+    },
+    {
+      "name": "Dunkin'",
+      "aliases": [
+        "Dunkin",
+        "Dunkin Donuts",
+        "Dunkin' Donuts"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign (Green St campus; 515 S Neil St) and Urbana (404 W University Ave) - doughnuts, chain",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-doughnut/",
+        "https://wanderlog.com/list/geoCategory/449315"
+      ]
+    },
+    {
+      "name": "Paris Super Crepes",
+      "aliases": [
+        "Paris Super Crepe"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign (Campustown, 601 S 6th St Ste 106) - crepes / rolled ice cream",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/449315",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-dessert-shops-champaign-area-diners",
+        "https://www.chambanamoms.com/2018/06/11/paris-super-crepes-champaign/",
+        "https://www.hercampus.com/school/illinois/need-something-sweet-heres-the-top-places-on-campus/"
+      ]
+    },
+    {
+      "name": "Suzu's Bakery",
+      "aliases": [
+        "Suzu's",
+        "Suzus"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign (downtown, 114 N Walnut St) - Japanese bakery",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-bakery/",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-dessert-shops-champaign-area-diners",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pastries/",
+        "https://wanderlog.com/list/geoCategory/449315"
+      ]
+    },
+    {
+      "name": "Hopscotch Bakery + Market",
+      "aliases": [
+        "Hopscotch",
+        "Hopscotch Bakery"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (802 W John St; also a counter inside The Literary) - bakery",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/449315",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-desserts/",
+        "https://dailyillini.com/features/2017/09/05/local-bakery-brings-nostalgia-neighborhood-corner-store"
+      ]
+    },
+    {
+      "name": "Matcha En",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (Campustown, 706 S 6th St) - Japanese matcha desserts / soft serve",
+      "sources": [
+        "https://laptopfriendlycafe.com/cafes/champaign/matcha-en"
+      ]
+    },
+    {
+      "name": "Nothing Bundt Cakes",
+      "aliases": [
+        "Nothing Bundt"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (408 W Town Center Blvd) - bundt cakes, chain",
+      "sources": [
+        "https://www.nothingbundtcakes.com/find-a-bakery/il/champaign/bakery-378.html",
+        "https://chambanamoms.com/2023/01/08/champaign-urbanas-where-find-best-cupcakes"
+      ]
+    },
+    {
+      "name": "Oberweis Ice Cream and Dairy Store",
+      "aliases": [
+        "Oberweis"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Champaign (1905 S Neil St) - ice cream, chain",
+      "sources": [
+        "https://dailyillini.com/?p=335350",
+        "https://www.chambanamoms.com/2018/04/09/champaign-oberweis-store-that-burger-joint-opening-april-11/",
+        "https://reviews.birdeye.com/d/ice-cream-frozen-yogurt/champaign-il"
+      ]
+    },
+    {
+      "name": "Paris Baguette",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (inside H Mart, 220 N Broadway Ave) - bakery, chain",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pastries/",
+        "https://wanderlog.com/list/geoCategory/449315"
+      ]
+    },
+    {
+      "name": "Parlor Doughnuts",
+      "aliases": [
+        "Parlor",
+        "Parlor Donuts"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (Old Farm Shops, 1757 W Kirby Ave) - doughnuts, chain",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-doughnut/",
+        "https://wanderlog.com/list/geoCategory/449315",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-donuts/",
+        "https://www.chambanamoms.com/2025/08/20/industrial-donut-in-savoy-to-close-this-weekend/"
+      ]
+    },
+    {
+      "name": "Pekara Bakery & Bistro",
+      "aliases": [
+        "Pekara"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (811 W Springfield Ave); former 516 E John St location closed - bakery/bistro",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/449315",
+        "https://wanderlog.com/list/geoCategory/442744/",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-desserts/"
+      ]
+    },
+    {
+      "name": "Rick's Bakery",
+      "aliases": [
+        "Rick's",
+        "Ricks",
+        "Ricks Bakery"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (124 W Main St) - bakery/pastries",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/392972",
+        "https://wanderlog.com/list/geoCategory/449315",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pastries/",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-cookies/"
+      ]
+    },
+    {
+      "name": "Royal Donut",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (1105 Windsor Rd, former Pandamonium space) - doughnuts",
+      "sources": [
+        "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-doughnut/",
+        "https://www.yahoo.com/news/danville-royal-donut-announces-expansion-181901602.html"
+      ]
+    },
+    {
+      "name": "The Main Scoop",
+      "aliases": [
+        "Main Scoop"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (133 W Main St; also inside The Yard in Urbana) - ice cream, local mini-chain",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-ice-cream/",
+        "https://www.chambanamoms.com/2023/08/20/the-main-scoop-coming-to-urbana/",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-ice-cream/"
+      ]
+    },
+    {
+      "name": "Ye Olde Donut Shoppe",
+      "aliases": [
+        "Ye Olde",
+        "Ye Olde Donut Shop"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (1401 S Neil St) - doughnuts",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/profiles/business-profiles/2025/02/13/ye-olde-donut-shoppe",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-doughnut/",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-donuts/"
+      ]
+    },
+    {
+      "name": "8°F Ice Cream & Crepe",
+      "aliases": [
+        "8°F",
+        "8 Degrees"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (Campustown, 508 E Green St) - rolled ice cream / crepes",
+      "sources": [
+        "https://dailyillini.com/features/2016/08/25/new-ice-cream-shop-offers-unique-dessert-experience/",
+        "https://spoonuniversity.com/school/uiuc/i-tried-8-f-ice-cream-crepe-and-here-why-you-should-too/"
+      ]
+    },
+    {
+      "name": "Baskin-Robbins",
+      "aliases": [
+        "Baskin Robbins",
+        "Baskin"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (515 S Neil St, with Dunkin') - ice cream, chain",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-ice-cream-shops-champaign-according-yelp",
+        "https://gargoyle.uni.illinois.edu/1686/gourmet-gargoyle/the-berry-best"
+      ]
+    },
+    {
+      "name": "Beri & Roll Model",
+      "aliases": [
+        "Beri",
+        "Beri Frozen Yogurt",
+        "Roll Model"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (Campustown, 701 S 6th St) - frozen yogurt / rolled ice cream",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/04/17/get-the-scoop-top-spots-for-summer-treats",
+        "https://reviews.birdeye.com/d/ice-cream-frozen-yogurt/champaign-il"
+      ]
+    },
+    {
+      "name": "Cream & Flutter",
+      "aliases": [
+        "Cream and Flutter",
+        "Cakes on Walnut"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign (downtown, 114 N Walnut St) - cupcakes/macarons/ice cream",
+      "sources": [
+        "https://www.chambanamoms.com/2019/11/22/cream-flutter-champaign-closes/",
+        "https://reviews.birdeye.com/d/ice-cream-frozen-yogurt/champaign-il"
+      ]
+    },
+    {
+      "name": "El Oasis",
+      "aliases": [
+        "El Oasis Ice Cream"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana (510 N Cunningham Ave) - Mexican ice cream / paletas",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-ice-cream-shops-champaign-diners",
+        "https://www.hercampus.com/?p=316188",
+        "https://gargoyle.uni.illinois.edu/1686/gourmet-gargoyle/the-berry-best",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-ice-cream/"
+      ]
+    },
+    {
+      "name": "Fannie May",
+      "aliases": [
+        "Fannie May Chocolates"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (402 S Neil St) - chocolate shop, chain",
+      "sources": [
+        "https://locations.fanniemay.com/il/champaign/chocolate-store-410.html"
+      ]
+    },
+    {
+      "name": "Heavy Spoon Co.",
+      "aliases": [
+        "Heavy Spoon"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign (downtown, 118 N Neil St) - ice cream and cereal bar",
+      "sources": [
+        "https://wanderlog.com/place/details/10699771",
+        "https://www.prospectusnews.com/cereal-and-ice-cream-a-match-made-in-heaven-and-now-the-heavy-spoon-co"
+      ]
+    },
+    {
+      "name": "Industrial Donut",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Savoy - doughnuts and coffee",
+      "sources": [
+        "https://www.chambanamoms.com/2025/08/20/industrial-donut-in-savoy-to-close-this-weekend/"
+      ]
+    },
+    {
+      "name": "Marble Slab Creamery",
+      "aliases": [
+        "Marble Slab"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Savoy - ice cream, chain",
+      "sources": [
+        "https://www.hercampus.com/?p=316188"
+      ]
+    },
+    {
+      "name": "Mirabelle Fine Pastries",
+      "aliases": [
+        "Mirabelle"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Urbana (124 W Main St) - bakery",
+      "sources": [
+        "https://enjoyillinois.com/explore/listing/mirabelle-fine-pastries",
+        "https://wanderlog.com/list/geoCategory/449315"
+      ]
+    },
+    {
+      "name": "Moo of I",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Illini Union Underground food court, on campus - ice cream",
+      "sources": [
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/"
+      ]
+    },
+    {
+      "name": "Pandamonium Doughnuts",
+      "aliases": [
+        "Pandamonium",
+        "Pandamonium Donuts",
+        "Pandemonium Doughnuts"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign (1105 Windsor Rd) - doughnuts",
+      "sources": [
+        "https://ipmnewsroom.org/pandamonium-doughnuts-fries-its-last-dough/",
+        "https://wanderlog.com/list/geoCategory/442744/",
+        "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/"
+      ]
+    },
+    {
+      "name": "Prairie Fruits Farm & Creamery",
+      "aliases": [
+        "Prairie Fruits Farm",
+        "Prairie Fruits"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (rural farm) - goat-milk gelato/sorbet, pastries",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-ice-cream/",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pastries/"
+      ]
+    },
+    {
+      "name": "Quad Cones",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Illini Union (southwest entrance), on campus - ice cream",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/04/17/get-the-scoop-top-spots-for-summer-treats"
+      ]
+    },
+    {
+      "name": "Smallcakes Cupcakery and Creamery",
+      "aliases": [
+        "Smallcakes"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign (2005 S Neil St) - cupcakes/ice cream, chain",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/449315",
+        "https://www.chambanamoms.com/2018/06/26/smallcakes-cupcakery-and-creamery-coming-to-champaign/",
+        "https://www.chambanamoms.com/2023/09/23/crumbl-cookies-coming-to-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Snow Meets Coffee",
+      "aliases": [
+        "Snow Meets"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (downtown, 1 E Main St #108) - Taiwanese snow ice and coffee",
+      "sources": [
+        "https://reviews.birdeye.com/d/ice-cream-frozen-yogurt/champaign-il",
+        "https://spoonuniversity.com/school/uiuc/champaigns-taste-winter-year-round-snow-meets-coffee/"
+      ]
+    },
+    {
+      "name": "TCBY",
+      "aliases": [
+        "TCBY Old Farm"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (Old Farm Shops, 1731 W Kirby Ave) - frozen yogurt, chain",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-ice-cream-shops-champaign-diners",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-dessert-shops-champaign-area-diners",
+        "https://www.hercampus.com/?p=316188"
+      ]
+    },
+    {
+      "name": "Tastee Freez",
+      "aliases": [
+        "Tastee Freeze"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (2102 W Springfield Ave) - soft serve, chain",
+      "sources": [
+        "https://reviews.birdeye.com/d/ice-cream-frozen-yogurt/champaign-il"
+      ]
+    },
+    {
+      "name": "The New Sweet Indulgence",
+      "aliases": [
+        "Sweet Indulgence"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (2149 S Neil St; formerly 111 W Windsor Rd) - bakery/cupcakes",
+      "sources": [
+        "https://www.chambanamoms.com/2020/01/22/sweet-indulgence-moving-to-great-harvest-site-in-champaign/",
+        "https://chambanamoms.com/2023/01/08/champaign-urbanas-where-find-best-cupcakes"
+      ]
+    },
+    {
+      "name": "Hunny Bunny Bakes",
+      "aliases": [
+        "Hunny Bunny"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign (S Neil St, next to CU Flower House) - custom cakes/cookies/cupcakes",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-cookies/",
+        "https://chambanamoms.com/2023/01/08/champaign-urbanas-where-find-best-cupcakes"
+      ]
+    },
+    {
+      "name": "ISHI & Kaori's Oven",
+      "aliases": [
+        "Kaori's Oven"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Champaign (305 Cedar St) - bakery",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/442744/"
+      ]
+    },
+    {
+      "name": "La Michoacana Express",
+      "aliases": [
+        "La Michoacana"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana (1508 N Cunningham Ave) - ice cream / paletas",
+      "sources": [
+        "https://chambanamoms.com/2020/10/06/la-michoacana-express-urbana",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-ice-cream/"
+      ]
+    },
+    {
+      "name": "Panaderia San Miguel",
+      "aliases": [
+        "Panaderia San Miguel Bakery",
+        "San Miguel Bakery"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana (next to El Oasis, N Cunningham Ave) - Mexican bakery",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-donuts/"
+      ]
+    },
+    {
+      "name": "Red Bicycle Ice Cream",
+      "aliases": [
+        "Red Bicycle"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Urbana (2740 S Philo Rd) - small-batch ice cream, seasonal",
+      "sources": [
+        "https://dailyillini.com/features/2017/07/10/using-local-milk-new-ice-cream-shop-offers-wide-variety-flavors/",
+        "https://www.hercampus.com/?p=316188",
+        "https://gargoyle.uni.illinois.edu/1686/gourmet-gargoyle/the-berry-best"
+      ]
+    },
+    {
+      "name": "RegCakes",
+      "aliases": [
+        "Reg Cakes"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Savoy - gluten-free bakery",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pastries/",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-cookies/",
+        "https://chambanamoms.com/2023/01/08/champaign-urbanas-where-find-best-cupcakes"
+      ]
+    },
+    {
+      "name": "Tasty Tart",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Champaign (405 S Neil St Ste C) - tart bakery and tea",
+      "sources": [
+        "https://www.chambanamoms.com/2020/04/30/tasty-tart-opens-in-champaign-on-may-1/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Art Mart",
+        "reason": "Known for its oatmeal fudgie, but it is a gourmet and gift store, so few students would call it a dessert spot."
+      },
+      {
+        "name": "Caffe Paradiso",
+        "reason": "Primarily a coffee shop, though Yelp tags it as a dessert shop."
+      },
+      {
+        "name": "Latea Bubble Tea Lounge",
+        "reason": "A bubble tea shop that Yelp lists as dessert. Borderline."
+      },
+      {
+        "name": "Central Illinois Bakehouse",
+        "reason": "Mostly a wholesale bread bakery. It sells croughnuts only on Fridays and Saturdays."
+      },
+      {
+        "name": "Martinelli's Market - Bakery & Deli",
+        "reason": "A combined deli and market, so it is borderline."
+      },
+      {
+        "name": "Curtis Orchard",
+        "reason": "An orchard rather than a dessert shop. Open about July 20 to Dec 20. I dropped the unsourced alias 'Curtis Orchard Donuts'."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Altgeld DQ / Altgeld Dairy Queen (proposed alias of Dairy Queen)",
+        "reason": "A fictional campus joke: LAS says there is no Dairy Queen in Altgeld Hall. The only real event is a one-day Illini Union Board pop-up (April 22, 2024). Accept it as an easter egg if you want, but it should not be an alias of a real place."
+      },
+      {
+        "name": "Niece's Pieces Brownies",
+        "reason": "No address and only 1 Google review on Wanderlog. Not a dessert spot a player could visit."
+      },
+      {
+        "name": "Sugga Shaii's Sweets",
+        "reason": "Chambanamoms describes it as a home confection seller working through farmers markets and Facebook, with no storefront. Wrong kind of thing."
+      },
+      {
+        "name": "Chikondi Craft Chocolate",
+        "reason": "Bean-to-bar maker that sells at pop-ups, online and at CU Flower House. It has no storefront of its own."
+      },
+      {
+        "name": "Berries and Flour",
+        "reason": "Chambanamoms says 'There is no storefront.' It takes orders only."
+      },
+      {
+        "name": "The Cake Artist's Studio",
+        "reason": "Not on the cited Chambanamoms desserts page when fetched, and no other source was found. Unverified."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "Oberweis Ice Cream and Dairy Store [uncertain] tier=rare",
+      "8°F Ice Cream & Crepe [uncertain] tier=deep_cut",
+      "Baskin-Robbins [uncertain] tier=deep_cut",
+      "Beri & Roll Model [uncertain] tier=deep_cut",
+      "Cream & Flutter [closed] tier=deep_cut",
+      "Heavy Spoon Co. [closed] tier=deep_cut",
+      "Industrial Donut [closed] tier=deep_cut",
+      "Marble Slab Creamery [uncertain] tier=deep_cut",
+      "Mirabelle Fine Pastries [closed] tier=deep_cut",
+      "Pandamonium Doughnuts [closed] tier=deep_cut",
+      "Quad Cones [uncertain] tier=deep_cut",
+      "Smallcakes Cupcakery and Creamery [closed] tier=deep_cut",
+      "Snow Meets Coffee [uncertain] tier=deep_cut",
+      "Tastee Freez [uncertain] tier=deep_cut",
+      "ISHI & Kaori's Oven [uncertain] tier=krillion",
+      "Red Bicycle Ice Cream [uncertain] tier=krillion",
+      "Tasty Tart [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

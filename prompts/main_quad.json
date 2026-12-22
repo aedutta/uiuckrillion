@@ -1,0 +1,482 @@
+{
+  "prompt": "Name something on the Main Quad",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Buildings, statues, landmarks, and fixtures physically on or bordering the UIUC Main Quad (between Green St and Foellinger Auditorium, Wright St and Mathews Ave). Buildings that front the Quad count. Tag what kind of thing it is.",
+  "gem": {
+    "name": "Echo spot",
+    "why": "It is open and real, it rewards people who have stood at Foellinger and tried the whisper trick, and a few players will actually type it. That makes it more satisfying than the big buildings and more reachable than Gregory's grave or the Quad Cam."
+  },
+  "too_clever": [
+    "Eternal Flame",
+    "Altgeld Chimes",
+    "Lincoln bust",
+    "Noyes Laboratory",
+    "Lincoln Hall"
+  ],
+  "answers": [
+    {
+      "name": "Alma Mater",
+      "aliases": [
+        "Alma Mater statue",
+        "Alma Mater sculpture",
+        "Alma"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "statue - Wright & Green, between Altgeld Hall and the Illini Union",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alma_Mater_(Illinois_sculpture)",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Altgeld Hall",
+      "aliases": [
+        "Altgeld",
+        "Law Building"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "building - NW corner of Main Quad at Wright & Green",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altgeld_Hall",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/",
+        "https://fs.illinois.edu/illini-hall-replacement-and-altgeld-hall-renovation-project/"
+      ]
+    },
+    {
+      "name": "Foellinger Auditorium",
+      "aliases": [
+        "Foellinger",
+        "University Auditorium",
+        "the Auditorium",
+        "Foellinger Aud"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "building - south end of Main Quad, 709 S Mathews Ave",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Foellinger_Auditorium",
+        "https://admissions.illinois.edu/self-guided-quad-tour/",
+        "https://blogs.illinois.edu/view/6231/711795221",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Illini Union",
+      "aliases": [
+        "the Union",
+        "Union",
+        "Illini Union Building"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "building - north end of Main Quad, 1401 W Green St",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illini_Union",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://union.illinois.edu/",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "English Building",
+      "aliases": [
+        "English",
+        "Woman's Building",
+        "Women's Building"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "building - west side of Main Quad, between Lincoln Hall and Henry Administration Building",
+      "sources": [
+        "https://en.wikipedia.org/wiki/English_Building",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Gregory Hall",
+      "aliases": [
+        "Gregory"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "building - west of Foellinger, fronting the SW Quad on Wright St",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Lincoln Hall",
+      "aliases": [
+        "Lincoln"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "building - SW part of Main Quad, 702 S Wright St",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_Hall_(University_of_Illinois_Urbana-Champaign)",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Noyes Laboratory",
+      "aliases": [
+        "Noyes Lab",
+        "Noyes",
+        "Noyes Laboratory of Chemistry",
+        "William Albert Noyes Laboratory of Chemistry",
+        "New Chemical Laboratory"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "building - east side of Main Quad, 505 S Mathews Ave",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Noyes_Laboratory",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Altgeld Chimes",
+      "aliases": [
+        "Senior Memorial Chime",
+        "Altgeld bells",
+        "Altgeld Hall chimes",
+        "Altgeld chimes",
+        "the chimes",
+        "Altgeld bell tower"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "fixture - 15-bell chime in Altgeld Hall's tower",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altgeld_Chimes",
+        "https://en.wikipedia.org/wiki/Altgeld_Hall",
+        "https://admissions.illinois.edu/self-guided-quad-tour/",
+        "https://las.illinois.edu/news/2026-08-27/rhyming-and-chiming-bells"
+      ]
+    },
+    {
+      "name": "Davenport Hall",
+      "aliases": [
+        "Davenport"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "building - east side of Main Quad, south of Noyes and the Chemistry Annex",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Echo spot",
+      "aliases": [
+        "echo spot",
+        "Foellinger echo spot"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "fixture - round medallion on Foellinger Auditorium's forecourt/lower patio",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Foellinger_Auditorium",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Eternal Flame",
+      "aliases": [
+        "the Eternal Flame",
+        "Class of 1912 Eternal Flame",
+        "Class of 1912 memorial"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "monument - pillar between Lincoln Hall and the English Building",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://blogs.illinois.edu/view/6231/711795221",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Henry Administration Building",
+      "aliases": [
+        "Henry Admin Building",
+        "Henry Administration",
+        "Henry Admin",
+        "David Dodds Henry Administration Building"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "building - west side of Main Quad, north of the English Building and south of Altgeld",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/",
+        "https://en.wikipedia.org/wiki/English_Building"
+      ]
+    },
+    {
+      "name": "Literatures, Cultures & Linguistics Building",
+      "aliases": [
+        "Literatures Cultures and Linguistics Building",
+        "Foreign Languages Building",
+        "Foreign Language Building",
+        "LCLB",
+        "FLB"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "building - SE side of Main Quad, south of Davenport Hall",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Natural History Building",
+      "aliases": [
+        "Natural History",
+        "NHB"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "building - NE corner of Main Quad, 1301 W Green St",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natural_History_Building",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Smith Memorial Hall",
+      "aliases": [
+        "Smith Hall",
+        "Tina Weedon Smith Memorial Hall",
+        "Smith Memorial"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "building - just off the SE corner of the Quad, beside Foellinger, 805 S Mathews Ave",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Smith_Memorial_Hall",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Alma Mater Plaza",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "landmark - flowerbed from the Alma Mater statue to Green & Wright",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alma_Mater_(Illinois_sculpture)"
+      ]
+    },
+    {
+      "name": "Chemistry Annex",
+      "aliases": [
+        "Chem Annex"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "building - east side of Main Quad, attached to the north side of Davenport Hall",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Harker Hall",
+      "aliases": [
+        "Harker"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "building - north side of Main Quad, east of the Union, 1305 W Green St",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harker_Hall",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Lincoln bust",
+      "aliases": [
+        "Abraham Lincoln bust",
+        "Abe Lincoln bust",
+        "Lincoln's nose"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "statue - inside the east entrance of Lincoln Hall",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_Hall_(University_of_Illinois_Urbana-Champaign)",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "University Hall",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "former building - stood on the site of today's Illini Union",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://en.wikipedia.org/wiki/Illini_Union"
+      ]
+    },
+    {
+      "name": "Woolly mammoth statue",
+      "aliases": [
+        "mammoth statue",
+        "mammoth",
+        "woolly mammoth"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "statue - entrance of the Natural History Building",
+      "sources": [
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Anniversary Plaza",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "landmark - plaza at the north end of the Main Quad, in front of the Illini Union",
+      "sources": [
+        "https://fs.web.illinois.edu/Insider/?p=807",
+        "https://www.dailyillini.com/tag/anniversary-plaza/"
+      ]
+    },
+    {
+      "name": "Illini Union cupola, clock and bell",
+      "aliases": [
+        "Union clock",
+        "Union cupola",
+        "Union bell",
+        "University Hall bell"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "fixture - on the Illini Union",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "John Milton Gregory's grave",
+      "aliases": [
+        "Gregory's grave",
+        "Gregory grave",
+        "John Milton Gregory grave"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "memorial - grove between the Henry Administration Building and Altgeld Hall",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2014/11/10/john-milton-gregory-the-universitys-father/",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    },
+    {
+      "name": "Quad Cam",
+      "aliases": [
+        "Quad webcam"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "fixture - camera atop Foellinger Auditorium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Foellinger_Auditorium",
+        "https://admissions.illinois.edu/self-guided-quad-tour/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Lincoln Hall Theater",
+        "reason": "Real, and restored in the renovation. It is an interior room, not a Quad landmark, so it is out of scope for most players."
+      },
+      {
+        "name": "Gettysburg Address plaque",
+        "reason": "Real per Wikipedia. It is an indoor, very obscure fixture."
+      },
+      {
+        "name": "Mathematics Library",
+        "reason": "Real, with Newton Alonzo Wells murals. The Altgeld interior renovation runs through winter 2028, so whether the library is operating in place is unclear. It is an interior space."
+      },
+      {
+        "name": "Illini Union Rec Room",
+        "reason": "Real, but an interior venue. I dropped the bare 'bowling alley' alias as too generic."
+      },
+      {
+        "name": "Courtyard Cafe",
+        "reason": "Real, but an interior venue. I dropped 'the Courtyard' and 'Illini Union Courtyard' as unverified."
+      },
+      {
+        "name": "Illini Union Hotel",
+        "reason": "Real, but inside the Union and not a Quad landmark."
+      },
+      {
+        "name": "Quad Shop",
+        "reason": "Listed on the Union homepage. It is an interior shop with very low recognition."
+      },
+      {
+        "name": "Chemistry Learning Center",
+        "reason": "Real, but an interior tutoring room, not a Quad landmark."
+      },
+      {
+        "name": "Main Library",
+        "reason": "The campus article lists it under 'Nearby buildings', south of Gregory Hall and outside the Green St-to-Foellinger bounds. I dropped the unsourced 'Main Stacks' alias."
+      },
+      {
+        "name": "Undergraduate Library",
+        "reason": "Closed to students since May 13, 2022 for conversion to the Archives and Special Collections building, per the campus article. It is also outside the Quad bounds. I dropped the 'Archives and Special Collections building' alias, which names the successor and not the UGL."
+      },
+      {
+        "name": "Morrow Plots",
+        "reason": "Real and famous, but outside the Main Quad bounds; it is a stop on the broader tour."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Learning (Alma Mater figure)",
+        "reason": "Merged into Alma Mater. It is a component figure of the statue, and 'Learning' alone is not something a player would type for a Quad landmark."
+      },
+      {
+        "name": "Labor (Alma Mater figure)",
+        "reason": "Merged into Alma Mater. It is a component figure of the statue, not a standalone landmark."
+      },
+      {
+        "name": "Quad Day",
+        "reason": "Wrong kind of thing: an annual student-org fair held on the Quad, not a building, statue, landmark or fixture."
+      },
+      {
+        "name": "Quad squirrels",
+        "reason": "Wrong kind of thing: wildlife, not a structure or fixture. The admissions tour does confirm the 1901 Draper/Rolfe squirrel story if the designer wants a joke answer."
+      },
+      {
+        "name": "Quad preachers",
+        "reason": "Wrong kind of thing: people, not a physical feature. The Daily Illini (2016) confirms George Edward Smock Jr. ('Brother Jed') preaches there, but people are out of scope for this prompt."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "University Hall [closed] tier=deep_cut"
+    ],
+    "untiered": []
+  }
+}

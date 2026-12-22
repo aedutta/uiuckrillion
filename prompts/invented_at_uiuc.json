@@ -1,0 +1,1663 @@
+{
+  "prompt": "Name something invented or created at UIUC",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Inventions, technologies, software, discoveries, or creations made at UIUC or by UIUC people while at UIUC. Tag each with origin: \"made_at_uiuc\" (created on campus) or \"by_alumni_later\" (created by alumni after leaving, e.g. YouTube). Be precise about history; check claims (e.g. the visible LED was invented by Nick Holonyak at GE in 1962, before he joined UIUC).",
+  "gem": {
+    "name": "American Football (band)",
+    "why": "The band is active, and its Urbana house on the album cover is a real local landmark. Midwest-emo fans on campus will type it, and everyone else will say \"oh yeah\" when they see it."
+  },
+  "too_clever": [
+    "Mosaic web browser",
+    "PLATO",
+    "Homecoming",
+    "LED (visible light-emitting diode)",
+    "Netscape",
+    "PayPal",
+    "LLVM"
+  ],
+  "answers": [
+    {
+      "name": "LED (visible light-emitting diode)",
+      "aliases": [
+        "LED",
+        "light-emitting diode",
+        "light emitting diode",
+        "visible LED",
+        "red LED"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "by_alumni_later | electronics",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nick_Holonyak",
+        "https://dailyillini.com/uncategorized/2024/12/06/ui-inventions/",
+        "https://stratcom.illinois.edu/?p=864"
+      ]
+    },
+    {
+      "name": "Mosaic web browser",
+      "aliases": [
+        "Mosaic",
+        "NCSA Mosaic",
+        "Mosaic browser",
+        "xmosaic"
+      ],
+      "tier": "plankton",
+      "status": "closed",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://en.wikipedia.org/wiki/Mosaic_(web_browser)",
+        "https://en.wikipedia.org/wiki/Netscape_Navigator"
+      ]
+    },
+    {
+      "name": "Unofficial St. Patrick's Day",
+      "aliases": [
+        "Unofficial",
+        "Unofficial Saint Patrick's Day",
+        "Shamrock Stagger"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "made_at_uiuc (by Campustown bars) | campus tradition",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Unofficial_Saint_Patrick%27s_Day"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "aliases": [
+        "YT"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "by_alumni_later | company/website",
+      "sources": [
+        "https://en.wikipedia.org/wiki/YouTube",
+        "https://en.wikipedia.org/wiki/Jawed_Karim",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Alma Mater statue",
+      "aliases": [
+        "Alma Mater",
+        "Alma Mater sculpture",
+        "Alma"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "by_alumni_later | campus art",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alma_Mater_(Illinois_sculpture)"
+      ]
+    },
+    {
+      "name": "Homecoming",
+      "aliases": [
+        "first homecoming",
+        "Illinois Homecoming"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "made_at_uiuc (contested claim) | tradition",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Homecoming",
+        "https://en.wikipedia.org/wiki/Marching_Illini"
+      ]
+    },
+    {
+      "name": "Morrow Plots",
+      "aliases": [
+        "Morrow Plot"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "made_at_uiuc | agriculture",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Morrow_Plots"
+      ]
+    },
+    {
+      "name": "Netscape",
+      "aliases": [
+        "Netscape Navigator",
+        "Mosaic Communications"
+      ],
+      "tier": "schooler",
+      "status": "closed",
+      "area": "by_alumni_later | company/software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Netscape_Navigator",
+        "https://en.wikipedia.org/wiki/Marc_Andreessen"
+      ]
+    },
+    {
+      "name": "PLATO",
+      "aliases": [
+        "PLATO system",
+        "PLATO IV",
+        "PLATO computer"
+      ],
+      "tier": "schooler",
+      "status": "closed",
+      "area": "made_at_uiuc | computing/education",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
+      ]
+    },
+    {
+      "name": "PayPal",
+      "aliases": [
+        "Confinity"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Max_Levchin",
+        "https://en.wikipedia.org/wiki/Russel_Simmons"
+      ]
+    },
+    {
+      "name": "AMD",
+      "aliases": [
+        "Advanced Micro Devices"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jerry_Sanders_(businessman)"
+      ]
+    },
+    {
+      "name": "Aerosol whipped cream",
+      "aliases": [
+        "Instantwhip",
+        "canned whipped cream",
+        "spray whipped cream"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | food",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2024/12/06/ui-inventions/"
+      ]
+    },
+    {
+      "name": "American Football (band)",
+      "aliases": [
+        "American Football"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | band",
+      "sources": [
+        "https://en.wikipedia.org/wiki/American_Football_(band)"
+      ]
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "aliases": [
+        "a16z"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marc_Andreessen"
+      ]
+    },
+    {
+      "name": "Archaea",
+      "aliases": [
+        "third domain of life",
+        "archaebacteria",
+        "three-domain system",
+        "three domains of life"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | biology discovery",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://en.wikipedia.org/wiki/Carl_Woese"
+      ]
+    },
+    {
+      "name": "BCS theory of superconductivity",
+      "aliases": [
+        "BCS theory",
+        "theory of superconductivity"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | physics",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://en.wikipedia.org/wiki/BCS_theory"
+      ]
+    },
+    {
+      "name": "Block I card section",
+      "aliases": [
+        "Block I"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc (claim) | tradition",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marching_Illini"
+      ]
+    },
+    {
+      "name": "Chicago Bears",
+      "aliases": [
+        "Bears"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | sports franchise",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "College disability services program (DRES)",
+      "aliases": [
+        "DRES",
+        "disability services"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | accessibility",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Timothy_Nugent"
+      ]
+    },
+    {
+      "name": "Curb cuts",
+      "aliases": [
+        "curb cut",
+        "curb ramps"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc (claim) | accessibility",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Timothy_Nugent"
+      ]
+    },
+    {
+      "name": "Dad's Day",
+      "aliases": [
+        "Dads Day"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc (claim) | tradition",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marching_Illini"
+      ]
+    },
+    {
+      "name": "Ebertfest",
+      "aliases": [
+        "Roger Ebert's Overlooked Film Festival",
+        "Ebert Fest"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "made_at_uiuc | film event",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ebertfest"
+      ]
+    },
+    {
+      "name": "Football halftime show",
+      "aliases": [
+        "halftime show",
+        "first halftime show",
+        "marching band halftime show"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc (band's own claim) | tradition",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marching_Illini"
+      ]
+    },
+    {
+      "name": "FreeCell",
+      "aliases": [
+        "Free Cell",
+        "FreeCell solitaire"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | game",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FreeCell",
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
+      ]
+    },
+    {
+      "name": "ILLIAC",
+      "aliases": [
+        "Illiac",
+        "ILLIAC I",
+        "Illiac 1",
+        "ILLIAC II",
+        "ILLIAC III",
+        "ILLIAC IV",
+        "Illiac 4",
+        "Illiac computer"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "made_at_uiuc | computing hardware",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://en.wikipedia.org/wiki/ILLIAC"
+      ]
+    },
+    {
+      "name": "Illinois Loyalty",
+      "aliases": [
+        "We're Loyal to You Illinois",
+        "Illinois Loyalty song"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | song",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Loyalty"
+      ]
+    },
+    {
+      "name": "Integrated circuit",
+      "aliases": [
+        "IC",
+        "microchip",
+        "computer chip"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | electronics",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Kilby"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "aliases": [
+        "JS"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | programming language",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brendan_Eich",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "LLVM",
+      "aliases": [
+        "LLVM compiler",
+        "Low Level Virtual Machine"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/LLVM",
+        "https://en.wikipedia.org/wiki/Chris_Lattner"
+      ]
+    },
+    {
+      "name": "Mathematica",
+      "aliases": [
+        "Wolfram Mathematica"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc (faculty; released by Wolfram Research, Champaign) | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stephen_Wolfram",
+        "https://en.wikipedia.org/wiki/Wolfram_Mathematica"
+      ]
+    },
+    {
+      "name": "Mom's Day",
+      "aliases": [
+        "Moms Day"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc (claim) | tradition",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marching_Illini"
+      ]
+    },
+    {
+      "name": "Mortal Kombat",
+      "aliases": [
+        "MK"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | video game",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ed_Boon",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Oracle",
+      "aliases": [
+        "Oracle Corporation"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later (founder attended, did not graduate) | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Larry_Ellison"
+      ]
+    },
+    {
+      "name": "Oskee Wow-Wow",
+      "aliases": [
+        "Oskee Wow Wow"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | song",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illinois_Loyalty"
+      ]
+    },
+    {
+      "name": "PLATO IV touchscreen",
+      "aliases": [
+        "touchscreen",
+        "touch screen",
+        "touch panel"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | hardware",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)",
+        "https://en.wikipedia.org/wiki/Touchscreen"
+      ]
+    },
+    {
+      "name": "PLATO emoji (Parello pictograms)",
+      "aliases": [
+        "emoji",
+        "emojis",
+        "first emoji"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | digital culture",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Emoji",
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
+      ]
+    },
+    {
+      "name": "Plasma display",
+      "aliases": [
+        "plasma screen",
+        "plasma TV",
+        "plasma display panel",
+        "plasma panel"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | display technology",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Donald_Bitzer",
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)",
+        "https://en.wikipedia.org/wiki/Plasma_display"
+      ]
+    },
+    {
+      "name": "Playboy",
+      "aliases": [
+        "Playboy magazine"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hugh_Hefner"
+      ]
+    },
+    {
+      "name": "Project Gutenberg",
+      "aliases": [
+        "Gutenberg"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | digital library",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Project_Gutenberg"
+      ]
+    },
+    {
+      "name": "REO Speedwagon",
+      "aliases": [
+        "REO"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "made_at_uiuc | band",
+      "sources": [
+        "https://en.wikipedia.org/wiki/REO_Speedwagon"
+      ]
+    },
+    {
+      "name": "Self-healing polymer",
+      "aliases": [
+        "self-healing material",
+        "self-healing plastic"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | materials science",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nancy_Sottos",
+        "https://en.wikipedia.org/wiki/Self-healing_material"
+      ]
+    },
+    {
+      "name": "Siebel Systems",
+      "aliases": [
+        "Siebel"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Siebel"
+      ]
+    },
+    {
+      "name": "Sound-on-film",
+      "aliases": [
+        "sound on film",
+        "optical soundtrack",
+        "optical sound",
+        "sound film"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | film technology",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://dailyillini.com/uncategorized/2024/12/06/ui-inventions/"
+      ]
+    },
+    {
+      "name": "Supersweet corn",
+      "aliases": [
+        "super sweet corn",
+        "Illini Xtra Sweet",
+        "Illini Xtra-Sweet",
+        "Illini Supersweet"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | agriculture",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://aces.illinois.edu/research/history/supersweet",
+        "https://news.illinois.edu/supersweet-sweet-corn-50-years-in-the-making/"
+      ]
+    },
+    {
+      "name": "Swift (programming language)",
+      "aliases": [
+        "Swift"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | programming language",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chris_Lattner"
+      ]
+    },
+    {
+      "name": "Tesla",
+      "aliases": [
+        "Tesla Motors"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Martin_Eberhard"
+      ]
+    },
+    {
+      "name": "Willis Tower",
+      "aliases": [
+        "Sears Tower"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | architecture/structural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fazlur_Rahman_Khan",
+        "https://dailyillini.com/uncategorized/2024/12/06/ui-inventions/"
+      ]
+    },
+    {
+      "name": "Wolfram Research",
+      "aliases": [
+        "Wolfram"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc (founded in Champaign by a faculty member) | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stephen_Wolfram"
+      ]
+    },
+    {
+      "name": "Yelp",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jeremy_Stoppelman",
+        "https://en.wikipedia.org/wiki/Russel_Simmons",
+        "https://en.wikipedia.org/wiki/Yelp"
+      ]
+    },
+    {
+      "name": "Affirm",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Max_Levchin"
+      ]
+    },
+    {
+      "name": "All Elite Wrestling",
+      "aliases": [
+        "AEW"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Avatar (PLATO game)",
+      "aliases": [
+        "Avatar"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "made_at_uiuc | game",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avatar_(1979_video_game)",
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
+      ]
+    },
+    {
+      "name": "B-tree",
+      "aliases": [
+        "B tree"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | computer science",
+      "sources": [
+        "https://en.wikipedia.org/wiki/B-tree",
+        "https://en.wikipedia.org/wiki/Rudolf_Bayer"
+      ]
+    },
+    {
+      "name": "Betatron",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | physics",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Betatron"
+      ]
+    },
+    {
+      "name": "Bio-bots",
+      "aliases": [
+        "biobots"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | bioengineering",
+      "sources": [
+        "https://ece.illinois.edu/about/history"
+      ]
+    },
+    {
+      "name": "Burj Khalifa",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | architecture/structural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_F._Baker_(engineer)",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "C3.ai",
+      "aliases": [
+        "C3 AI"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Siebel"
+      ]
+    },
+    {
+      "name": "Clang",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chris_Lattner"
+      ]
+    },
+    {
+      "name": "College concert band",
+      "aliases": [
+        "concert band"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc (claim) | music",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marching_Illini"
+      ]
+    },
+    {
+      "name": "Common Gateway Interface",
+      "aliases": [
+        "CGI"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | web standard",
+      "sources": [
+        "https://en.wikipedia.org/wiki/NCSA_HTTPd"
+      ]
+    },
+    {
+      "name": "DSL",
+      "aliases": [
+        "digital subscriber line",
+        "ADSL"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | telecom",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_M._Cioffi"
+      ]
+    },
+    {
+      "name": "Eudora",
+      "aliases": [
+        "Eudora email",
+        "Eudora email client"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eudora_(email_client)"
+      ]
+    },
+    {
+      "name": "Girls Who Code",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | organization",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Hamming code",
+      "aliases": [
+        "Hamming codes"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | computer science",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Richard_Hamming"
+      ]
+    },
+    {
+      "name": "Handheld calculator",
+      "aliases": [
+        "pocket calculator"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | electronics",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Kilby"
+      ]
+    },
+    {
+      "name": "Hierarchical Data Format",
+      "aliases": [
+        "HDF",
+        "HDF5",
+        "HDF4"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hierarchical_Data_Format"
+      ]
+    },
+    {
+      "name": "Illiac Suite",
+      "aliases": [
+        "computer-generated music",
+        "computer music"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | music",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://en.wikipedia.org/wiki/Illiac_Suite"
+      ]
+    },
+    {
+      "name": "John Hancock Center",
+      "aliases": [
+        "Hancock Center"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | architecture/structural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fazlur_Rahman_Khan"
+      ]
+    },
+    {
+      "name": "Light-emitting transistor",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | electronics",
+      "sources": [
+        "https://ece.illinois.edu/about/history"
+      ]
+    },
+    {
+      "name": "Lincoln Memorial",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later (architect attended briefly) | architecture",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Henry_Bacon",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Lotus Notes",
+      "aliases": [
+        "IBM Notes",
+        "HCL Notes"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/HCL_Notes",
+        "https://en.wikipedia.org/wiki/Ray_Ozzie"
+      ]
+    },
+    {
+      "name": "Malwarebytes",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc (launched by a student) | software/company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Malwarebytes",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Microsoft Flight Simulator",
+      "aliases": [
+        "Flight Simulator",
+        "subLOGIC Flight Simulator"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | game/software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bruce_Artwick"
+      ]
+    },
+    {
+      "name": "Moment distribution method",
+      "aliases": [
+        "moment distribution"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | structural engineering",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hardy_Cross",
+        "https://en.wikipedia.org/wiki/Moment_distribution_method"
+      ]
+    },
+    {
+      "name": "NAMD",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/NAMD"
+      ]
+    },
+    {
+      "name": "NCSA HTTPd",
+      "aliases": [
+        "HTTPd",
+        "NCSA web server"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/NCSA_HTTPd",
+        "https://www.ncsa.illinois.edu/about/history/"
+      ]
+    },
+    {
+      "name": "NCSA Telnet",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Center_for_Supercomputing_Applications",
+        "https://www.ncsa.illinois.edu/about/history/"
+      ]
+    },
+    {
+      "name": "National Wheelchair Basketball Association",
+      "aliases": [
+        "NWBA",
+        "collegiate wheelchair basketball",
+        "Gizz Kids"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | adaptive sports",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Timothy_Nugent"
+      ]
+    },
+    {
+      "name": "Newmark-beta method",
+      "aliases": [
+        "Newmark method"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | structural engineering",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newmark-beta_method"
+      ]
+    },
+    {
+      "name": "Nylon",
+      "aliases": [
+        "nylon 6-6",
+        "polyamide 6-6"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | chemistry",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wallace_Carothers"
+      ]
+    },
+    {
+      "name": "PLATO Notes",
+      "aliases": [
+        "online message board",
+        "message board",
+        "online forum"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)",
+        "https://en.wikipedia.org/wiki/HCL_Notes"
+      ]
+    },
+    {
+      "name": "Palantir",
+      "aliases": [
+        "Palantir Technologies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Palantir_Technologies",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "PowerWorld Simulator",
+      "aliases": [
+        "PowerWorld"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://ece.illinois.edu/about/history"
+      ]
+    },
+    {
+      "name": "Quantum well laser",
+      "aliases": [
+        "quantum-well laser"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | photonics",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://en.wikipedia.org/wiki/Quantum_well_laser"
+      ]
+    },
+    {
+      "name": "Red-black tree",
+      "aliases": [
+        "red black tree"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | computer science",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Red%E2%80%93black_tree",
+        "https://en.wikipedia.org/wiki/Rudolf_Bayer"
+      ]
+    },
+    {
+      "name": "Spyglass Mosaic",
+      "aliases": [
+        "Spyglass",
+        "Spyglass Inc."
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "UIUC spin-off in Champaign | company/software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spyglass,_Inc."
+      ]
+    },
+    {
+      "name": "THX",
+      "aliases": [
+        "THX sound system"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | audio technology",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tomlinson_Holman"
+      ]
+    },
+    {
+      "name": "Talkomatic",
+      "aliases": [
+        "chat room",
+        "online chat room"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Talkomatic"
+      ]
+    },
+    {
+      "name": "Thermal printer",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | electronics",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Kilby"
+      ]
+    },
+    {
+      "name": "Transistor laser",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | electronics",
+      "sources": [
+        "https://ece.illinois.edu/about/history",
+        "https://en.wikipedia.org/wiki/Nick_Holonyak"
+      ]
+    },
+    {
+      "name": "Triangle Fraternity",
+      "aliases": [
+        "Triangle"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | student org",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Triangle_Fraternity"
+      ]
+    },
+    {
+      "name": "Tube structural system",
+      "aliases": [
+        "tube structure",
+        "tube system",
+        "bundled tube",
+        "framed tube",
+        "tubular system"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | structural engineering",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fazlur_Rahman_Khan",
+        "https://dailyillini.com/uncategorized/2024/12/06/ui-inventions/"
+      ]
+    },
+    {
+      "name": "Wheelchair lift buses",
+      "aliases": [
+        "wheelchair accessible bus",
+        "accessible buses"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc (claim) | accessibility",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Timothy_Nugent"
+      ]
+    },
+    {
+      "name": "Aeron chair",
+      "aliases": [
+        "Aeron",
+        "Herman Miller Aeron"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | design",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bill_Stumpf"
+      ]
+    },
+    {
+      "name": "Airfight",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "made_at_uiuc | game",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airfight",
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
+      ]
+    },
+    {
+      "name": "BET",
+      "aliases": [
+        "Black Entertainment Television"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | media",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Robert_L._Johnson"
+      ]
+    },
+    {
+      "name": "Chloramphenicol",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc (per campus list) | medicine",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864",
+        "https://en.wikipedia.org/wiki/Chloramphenicol"
+      ]
+    },
+    {
+      "name": "Coronary artery bypass surgery",
+      "aliases": [
+        "bypass surgery",
+        "CABG"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | medicine",
+      "sources": [
+        "https://en.wikipedia.org/wiki/W._Dudley_Johnson",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Cyclothem",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | geology",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864"
+      ]
+    },
+    {
+      "name": "Delta Air Lines",
+      "aliases": [
+        "Delta"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/C._E._Woolman"
+      ]
+    },
+    {
+      "name": "Four Theories of the Press",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | media theory",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864"
+      ]
+    },
+    {
+      "name": "Gooch Synthetic Woodwind",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "made_at_uiuc | music tech",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
+      ]
+    },
+    {
+      "name": "Hook echo (first radar-documented tornado)",
+      "aliases": [
+        "hook echo",
+        "tornado radar"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc (Illinois State Water Survey) | meteorology discovery",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hook_echo",
+        "https://stateclimatologist.isws.illinois.edu/2015/04/09/on-this-date-in-1953-first-documented-tornado-hook-echo-captured-on-radar/"
+      ]
+    },
+    {
+      "name": "Illinois Test of Psycholinguistic Abilities",
+      "aliases": [
+        "ITPA",
+        "learning disabilities"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | psychology/education",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864"
+      ]
+    },
+    {
+      "name": "Interspecies hydrogen transfer",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | microbiology",
+      "sources": [
+        "https://stratcom.illinois.edu/?p=864"
+      ]
+    },
+    {
+      "name": "Kullback-Leibler divergence",
+      "aliases": [
+        "KL divergence"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | mathematics",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Log-periodic antenna",
+      "aliases": [
+        "log periodic antenna"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | electrical engineering",
+      "sources": [
+        "https://ece.illinois.edu/about/history"
+      ]
+    },
+    {
+      "name": "Lucy (fossil)",
+      "aliases": [
+        "Lucy"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | discovery",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Donald_Johanson"
+      ]
+    },
+    {
+      "name": "Mandrake the Magician",
+      "aliases": [
+        "Mandrake"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc (begun while creator was a student) | comics",
+      "sources": [
+        "https://comicskingdom.com/trending/blog/2014/03/14/master-magician-an-interview-with-lee-falk-part-one",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Mersenne primes found on ILLIAC II",
+      "aliases": [
+        "Mersenne primes"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | math discovery",
+      "sources": [
+        "https://en.wikipedia.org/wiki/ILLIAC"
+      ]
+    },
+    {
+      "name": "Molecular beam epitaxy",
+      "aliases": [
+        "MBE"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | materials/electronics",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Neoprene",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | chemistry",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wallace_Carothers"
+      ]
+    },
+    {
+      "name": "ORDVAC",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "made_at_uiuc | computing hardware",
+      "sources": [
+        "https://en.wikipedia.org/wiki/ILLIAC"
+      ]
+    },
+    {
+      "name": "Optimizely",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | company",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Optimizely",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Petronas Towers",
+      "aliases": [
+        "Petronas Twin Towers"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | architecture",
+      "sources": [
+        "https://en.wikipedia.org/wiki/C%C3%A9sar_Pelli"
+      ]
+    },
+    {
+      "name": "Rocket eBook",
+      "aliases": [
+        "NuvoMedia Rocket eBook"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "by_alumni_later | device",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Martin_Eberhard"
+      ]
+    },
+    {
+      "name": "Spasim",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "made_at_uiuc | game",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spasim"
+      ]
+    },
+    {
+      "name": "Susan G. Komen",
+      "aliases": [
+        "Susan G. Komen for the Cure",
+        "Komen"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | organization",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "TUTOR programming language",
+      "aliases": [
+        "TUTOR"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "made_at_uiuc | software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/TUTOR",
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
+      ]
+    },
+    {
+      "name": "The Phantom (comic)",
+      "aliases": [
+        "The Phantom"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | comics",
+      "sources": [
+        "https://comicskingdom.com/trending/blog/2014/03/14/master-magician-an-interview-with-lee-falk-part-one"
+      ]
+    },
+    {
+      "name": "Threonine",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | biochemistry discovery",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_Cumming_Rose",
+        "https://en.wikipedia.org/wiki/Threonine"
+      ]
+    },
+    {
+      "name": "Transamerica Pyramid",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | architecture",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_Pereira"
+      ]
+    },
+    {
+      "name": "pH meter",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "by_alumni_later | scientific instrument",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arnold_Orville_Beckman"
+      ]
+    },
+    {
+      "name": "pedit5",
+      "aliases": [
+        "pedit 5"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "made_at_uiuc | game",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pedit5",
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Empire (PLATO game)",
+        "reason": "John Daleske, an Iowa State student, wrote it on the PLATO network. Neither origin tag fits."
+      },
+      {
+        "name": "Blue Waters",
+        "reason": "Cray built it for NCSA, so UIUC hosted it rather than invented it. Decommissioned at the end of 2021."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "ILLIAC IV (separate entry)",
+        "reason": "Duplicate. Merged into ILLIAC."
+      },
+      {
+        "name": "Apache HTTP Server",
+        "reason": "Built by the independent Apache Group from NCSA HTTPd code after 1994, not at UIUC or by a UIUC group. Also removed the Apache aliases from NCSA HTTPd."
+      },
+      {
+        "name": "Internet Explorer / IE (alias on Spyglass)",
+        "reason": "Microsoft made IE from licensed Spyglass code. It was not a UIUC creation."
+      },
+      {
+        "name": "Transistor",
+        "reason": "Mis-attributed. It was invented at Bell Labs in 1947, and Bardeen joined UIUC only in 1951 and was not an alumnus, so neither origin tag applies."
+      },
+      {
+        "name": "MRI",
+        "reason": "Mis-attributed. Lauterbur did the work at Stony Brook in the 1970s and joined UIUC in 1985 as a non-alumnus, so neither origin tag fits. UIUC and The Daily Illini still promote it, so consider a manual 'close but no' response."
+      },
+      {
+        "name": "Delta supercomputer",
+        "reason": "An NSF-funded system that NCSA hosts, bought from a vendor rather than invented at UIUC. It is also not well known."
+      },
+      {
+        "name": "HAL 9000",
+        "reason": "Fictional. HAL's 'birth' in Urbana comes from the film 2001: A Space Odyssey."
+      },
+      {
+        "name": "Wolfram Alpha (alias)",
+        "reason": "Unsourced alias, and it was launched in 2009, long after Wolfram left UIUC."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'namd' (NAMD) vs 'amd' (AMD)"
+    ],
+    "closed_or_uncertain": [
+      "Mosaic web browser [closed] tier=plankton",
+      "Netscape [closed] tier=schooler",
+      "PLATO [closed] tier=schooler",
+      "Ebertfest [closed] tier=rare",
+      "ILLIAC [closed] tier=rare",
+      "REO Speedwagon [uncertain] tier=rare",
+      "Siebel Systems [closed] tier=rare",
+      "Avatar (PLATO game) [closed] tier=deep_cut",
+      "Eudora [closed] tier=deep_cut",
+      "NCSA HTTPd [closed] tier=deep_cut",
+      "NCSA Telnet [closed] tier=deep_cut",
+      "PLATO Notes [closed] tier=deep_cut",
+      "Spyglass Mosaic [closed] tier=deep_cut",
+      "Talkomatic [closed] tier=deep_cut",
+      "Airfight [closed] tier=krillion",
+      "Gooch Synthetic Woodwind [closed] tier=krillion",
+      "ORDVAC [closed] tier=krillion",
+      "Rocket eBook [closed] tier=krillion",
+      "Spasim [closed] tier=krillion",
+      "TUTOR programming language [closed] tier=krillion",
+      "pedit5 [closed] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

@@ -1,0 +1,3065 @@
+[
+  {
+    "prompt": "Name a bar on campus",
+    "key": "bars",
+    "answers": [
+      {
+        "name": "KAMS",
+        "aliases": [
+          "Kams",
+          "Kam's",
+          "KAM's",
+          "KAMs",
+          "Kams Bar",
+          "Kammies"
+        ],
+        "area": "Campustown",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Daily Illini Best On-Campus Bar 2022; #1 on Wanderlog's Champaign bars list (Google 3.0, 315 reviews); named in Her Campus campus-bar guide; Oct 2024 Daily Illini story on its new dance floor; on the ExperienceCU map current as of July 1, 2026 at 102 E. Green St.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://dailyillini.com/best-of-cu/2022/11/05/best-on-campus-bar-kams",
+          "https://dailyillini.com/?p=347109",
+          "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/",
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://dailyillini.com/news/2019/10/21/kams-bids-daniel-street-bar-farewell/"
+        ],
+        "reason": "Confirmed open at 102 E. Green St. (2026 map). It moved there from Daniel St. in 2019-20. Aliases trimmed: I dropped 'Stan's', 'Gridiron', 'Stan Wallace's Gridiron', 'Second Chance' and '2nd Chance'. UIAA lists those as separate historic bars (Gridiron 1959-75; Second Chance 1971-77). A 2019 plan put their names on spaces inside the new KAMS building, but no current source confirms they operate, and 'Gridiron' is a generic word that would collide. I also dropped the slogan 'Home of the Drinking Illini' and the bare typos 'Kam', 'Cams' and 'Kahms', which should be left to fuzzy matching. 'Kammies' has no source; keep it only if the team has student evidence. Clear top answer.",
+        "tier": "plankton",
+        "votes": [
+          "plankton",
+          "plankton",
+          "plankton"
+        ],
+        "tier_why": "The default Green St. bar. Won Daily Illini Best On-Campus Bar 2022 and is #1 on Wanderlog. Everyone types it first."
+      },
+      {
+        "name": "The Red Lion",
+        "aliases": [
+          "Red Lion",
+          "Lion",
+          "The Lion",
+          "Redlion",
+          "TRL",
+          "Station",
+          "Station 211",
+          "Red Lion Inn"
+        ],
+        "area": "Campustown",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 3.3 (446 reviews); Her Campus campus-bar guide gives the nicknames 'Station' (alumni) and 'TRL'; Daily Illini Oct 2024 covered its club-lighting upgrade and $30 cover; on the July 2026 map at 211 E. Green St.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/",
+          "https://dailyillini.com/?p=347109",
+          "https://dailyillini.com/?p=123617",
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "Confirmed open. The Daily Illini reports that Station was rebranded as The Red Lion. UIAA lists a historic Red Lion Inn (1966-81) at the same 211 E. Green St. address, so 'Red Lion Inn' is kept as an alias for the same site. I dropped the typo 'Red Lyon'.",
+        "tier": "plankton",
+        "votes": [
+          "plankton",
+          "plankton",
+          "schooler"
+        ],
+        "tier_why": "Core Green St. club bar with heavy recent coverage. Needs aliases for 'Red Lion', 'TRL' and 'Station'."
+      },
+      {
+        "name": "Joe's Brewery",
+        "aliases": [
+          "Joe's",
+          "Joes",
+          "Joes Brewery",
+          "Joe's Bar",
+          "Joe's Brew"
+        ],
+        "area": "Campustown",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.0 (420 reviews); in the Her Campus 5-bar campus guide; UIAA hangouts list (1991-); on the July 2026 map at 706 S. 5th St.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/",
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "Confirmed open on the 2026 map. Core campus bar.",
+        "tier": "plankton",
+        "votes": [
+          "plankton",
+          "plankton",
+          "schooler"
+        ],
+        "tier_why": "One of the big five campus bars in the Her Campus guide, with 420 reviews. Undergrads reach for it right after KAMS and Red Lion."
+      },
+      {
+        "name": "Murphy's Pub",
+        "aliases": [
+          "Murphy's",
+          "Murphys",
+          "Murphs",
+          "Murph's"
+        ],
+        "area": "Campustown",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.3 (1,105 reviews), the most reviews of any Campustown bar; won a Daily Illini 'Best on-campus bar' (undated edition); UIAA (1969-); 2026 map at 604 E. Green St.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://dailyillini.com/?p=267787"
+        ],
+        "reason": "Confirmed open on Green St. I dropped 'Murphy's Pub Champaign' because no one types it.",
+        "tier": "schooler",
+        "votes": [
+          "schooler",
+          "schooler",
+          "plankton"
+        ],
+        "tier_why": "Has the most reviews of any Campustown bar (1,105). Older students and locals name it first, while freshmen think of the club bars."
+      },
+      {
+        "name": "Legends Bar & Grill",
+        "aliases": [
+          "Legends",
+          "Legend's",
+          "Legends Bar"
+        ],
+        "area": "Campustown",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.2 (749 reviews); UIAA (1998-); 2026 map at 522 E. Green St.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://www.enjoyillinois.com/explore/listing/legends-bar-and-grill/"
+        ],
+        "reason": "Confirmed open. I dropped 'Legs' because the harvester admitted it was a guess with no source.",
+        "tier": "schooler",
+        "votes": [
+          "schooler",
+          "schooler",
+          "schooler"
+        ],
+        "tier_why": "Green St. staple since 1998 with 749 reviews. Well known, though rarely anyone's first answer."
+      },
+      {
+        "name": "Brothers Bar & Grill",
+        "aliases": [
+          "Brothers",
+          "Brother's",
+          "It's Brothers",
+          "Its Brothers",
+          "Brothers Bar"
+        ],
+        "area": "Campustown",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.2 (462 reviews); in the Her Campus campus-bar guide; UIAA lists It's Brothers (2001-); 2026 map lists 'Brother's Bar and Grill, 601 S. 1st St.' under Campustown.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://www.smilepolitely.com/splog/brothers-new-location-now-open-in-champaign/",
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/"
+        ],
+        "reason": "Confirmed open at 601 S. 1st St., the former Hub space at First & Green, after leaving 613 E. Green St. I dropped 'Bros' because it collides with Pour Bros.",
+        "tier": "schooler",
+        "votes": [
+          "schooler",
+          "schooler",
+          "rare"
+        ],
+        "tier_why": "In the Her Campus 5-bar guide with 462 reviews. A common second or third answer for undergrads."
+      },
+      {
+        "name": "Illini Inn",
+        "aliases": [
+          "The Illini Inn",
+          "I-Inn"
+        ],
+        "area": "Campustown",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.2 (168 reviews); its Mug Club passed 100,000 members (Daily Illini 2019); UIAA (1970-); 2026 map at 901 S. 4th St.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://dailyillini.com/life_and_culture/2019/10/02/cheers-the-illini-inn-mug-club-celebrates-100000-members"
+        ],
+        "reason": "Confirmed open. I dropped 'The Inn', which collides with Tumble Inn, and the typo aliases (Illini In, Ilini Inn, Illinin), which should be left to fuzzy matching. 'I-Inn' has no source and is optional.",
+        "tier": "schooler",
+        "votes": [
+          "rare",
+          "schooler",
+          "schooler"
+        ],
+        "tier_why": "Its Mug Club has over 100k members and it's been open since 1970. Seniors know it well. It sits on the edge of campus, so freshmen are less likely to name it."
+      },
+      {
+        "name": "Green Street Cafe",
+        "aliases": [
+          "Green Street Café",
+          "Green St Cafe",
+          "Green Street Hookah"
+        ],
+        "area": "Campustown (west end, 35 E. Green St.)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Daily Illini 2005 profile ('boasts a full bar'); Foursquare category Hookah Bar; listed on the 2026 map. No review counts found.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://dailyillini.com/?p=2645"
+        ],
+        "reason": "Listed on the 2026 map. It is a hookah bar, and I could not confirm it still serves alcohol (the only full-bar evidence is from 2005). Borderline but acceptable; a Deep Cut at most. I dropped 'GSC' because no source uses it. 'Green Street Hookah' is a guess at what players would type and can be removed.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "On campus, but students know it as a hookah cafe, not a bar. Few will think to type it. It's valid but marginal."
+      },
+      {
+        "name": "The Canopy Club",
+        "aliases": [
+          "Canopy",
+          "Canopy Club",
+          "the Canopy"
+        ],
+        "area": "Campustown (Urbana side, 708 S. Goodwin Ave.)",
+        "status": "uncertain",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 3.8 (190 reviews); UIAA (1998-); a well-known campus concert venue.",
+        "source_urls": [
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://www.songkick.com/venues/33610-canopy-club",
+          "https://www.concertarchives.org/venues/canopy-club",
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "Wanderlog marks it Temporarily Closed. Songkick shows 0 upcoming concerts, and the last listed shows were May 1-2, 2026. I found no closure announcement, and the Ticketfairy page the harvester cited does not actually state a closure. Probably not operating as of Dec 2026, but unconfirmed. Scope call for the team: it is a music venue with a bar.",
+        "tier": "rare",
+        "votes": [
+          "rare",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "An on-campus concert venue that has a bar. Students know it, but they file it as a venue rather than a bar, so it rarely comes to mind in 25 seconds. Its open status is uncertain and needs checking."
+      },
+      {
+        "name": "Tumble Inn Tavern",
+        "aliases": [
+          "Tumble Inn",
+          "Tumble In",
+          "Tumbleinn"
+        ],
+        "area": "downtown Champaign (302 S. Neil St., just south of downtown)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Its punch won the Daily Illini's 2024 Best Off-Campus Drink; listed on the 2026 map. No review count found.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://localwiki.org/cu/The_Tumble_Inn",
+          "https://dailyillini.com/?p=335135"
+        ],
+        "reason": "Confirmed on the July 2026 map as 'Tumble Inn, 302 S. Neil St.' Mostly a locals' bar; good Deep Cut. I dropped 'The Tumble' because it has no source.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "Its punch won Best Off-Campus Drink 2024, so it has real student word-of-mouth even though it's off campus with no review count found."
+      },
+      {
+        "name": "Blind Pig Brewpub",
+        "aliases": [
+          "Blind Pig",
+          "The Blind Pig",
+          "Blind Pig Brewpub",
+          "Blind Pig Kitchen & Tap",
+          "Blind Pig Brewery",
+          "the Pig"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.6 (122 reviews) at 301 N. Neil St. #101; the old Blind Pig Brewery won the Daily Illini's 2022 Best Off-Campus Bar; UIAA lists The Blind Pig (1990-2024) and The Blind Pig Brewery (2009-2024).",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://www.chambanamoms.com/2025/07/30/blind-pig-brewpub-in-soft-opening-phase/",
+          "https://dailyillini.com/best-of-cu/2022/11/04/the-blind-pig-brewery",
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "SPLIT from the harvester's 'Hound's Court' entry, which wrongly merged three separate businesses. The 2026 map and the June 2026 dining guide list Blind Pig Brewpub (301 N. Neil St., the former DESTIHL), Hound's Court (120 N. Neil St.) and Hound's Rest (120 N. Walnut St.) as separate entries. The brewpub is the only place still using the 'Blind Pig' name, so 'Blind Pig' resolves here by default. ALIAS COLLISION: older students may mean the former Blind Pig Co. (now Hound's Rest) or the former Blind Pig Brewery bar (now Hound's Court). I dropped 'Destihl', which was a different, now-closed brewery (Wanderlog: permanently closed).",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "schooler"
+        ],
+        "tier_why": "A legacy downtown name that won Best Off-Campus Bar 2022. Grads remember 'The Blind Pig'. Needs alias handling against Hound's Court and Hound's Rest."
+      },
+      {
+        "name": "Hound's Court",
+        "aliases": [
+          "Hounds Court",
+          "The Hound"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "The predecessor bar at the same address, The Blind Pig Brewery (120 N. Neil St.), had 256 Google reviews on Wanderlog (now marked permanently closed) and won the Daily Illini's 2022 Best Off-Campus Bar. No count found for the new name.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://smilepolitely.com/?p=215811"
+        ],
+        "reason": "Split out of the merged entry. The 2026 map lists it at 120 N. Neil St. The June 2026 guide says 'The Hound has an array of draft beers, including house brews.' It is the renamed former Blind Pig Brewery taproom. 'The Hound' is ambiguous with Hound's Rest.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "New name at the old Blind Pig Brewery address. Most people still call it the Blind Pig, so the new name will be uncommon."
+      },
+      {
+        "name": "Hound's Rest",
+        "aliases": [
+          "Hounds Rest"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "The predecessor, the Blind Pig Co. (1990-2024), was a long-running downtown beer bar (UIAA). No count found for the new name.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://smilepolitely.com/?p=215811",
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "Split out of the merged entry. The 2026 map lists it at 120 N. Walnut St.; the June 2026 guide calls it 'A beer bar related to the Hound's Court with over 27 taps.' Renamed from the Blind Pig Co. by new owners.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "Successor to the Blind Pig Co. Same rebrand problem as Hound's Court."
+      },
+      {
+        "name": "Seven Saints",
+        "aliases": [
+          "7 Saints",
+          "7Saints"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.6 (2,407 reviews); 3rd for the Daily Illini's 2024 Best Off-Campus Bar; in the June 2026 dining guide.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://dailyillini.com/?p=334120"
+        ],
+        "reason": "Confirmed at 32 E. Chester St. ('American tavern'). I dropped 'Seven Saint's'.",
+        "tier": "rare",
+        "votes": [
+          "rare",
+          "rare",
+          "schooler"
+        ],
+        "tier_why": "Very popular downtown (2,407 reviews), but off campus. Upperclassmen and locals name it."
+      },
+      {
+        "name": "Esquire Lounge",
+        "aliases": [
+          "Esquire",
+          "The Esquire",
+          "Esky"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.4 (1,422 reviews); the June 2026 guide calls it 'A local favorite' known for its pineapple margarita.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Confirmed at 106 N. Walnut St. 'Esky' has no source; keep it only if students use it.",
+        "tier": "rare",
+        "votes": [
+          "rare",
+          "rare",
+          "schooler"
+        ],
+        "tier_why": "A downtown local favorite with 1,422 reviews, known for its pineapple margarita. Grads and locals name it; undergrads rarely do for 'on campus'."
+      },
+      {
+        "name": "Rose Bowl Tavern",
+        "aliases": [
+          "Rose Bowl",
+          "The Rose Bowl",
+          "Rosebowl"
+        ],
+        "area": "downtown Urbana",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.7 (443 reviews); won the Daily Illini's 2024 Best Off-Campus Bar; UIAA (1946-); 2026 map.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://dailyillini.com/?p=334120",
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "Confirmed at 106 N. Race St., Urbana. Watch for answers meaning the football game.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "schooler"
+        ],
+        "tier_why": "Won Daily Illini Best Off-Campus Bar 2024 and has been open since 1946. Locals know it well; freshmen don't."
+      },
+      {
+        "name": "Barrelhouse 34",
+        "aliases": [
+          "Barrelhouse",
+          "Barrel House 34",
+          "Barrel House"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "2nd for the Daily Illini's 2024 Best Off-Campus Bar; in the June 2026 guide ('craft beer and craft spirits bar with a rooftop patio').",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://dailyillini.com/?p=334120"
+        ],
+        "reason": "Confirmed at 34 E. Main St.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "Came 2nd for Best Off-Campus Bar 2024 and has a rooftop patio. Known to upperclassmen."
+      },
+      {
+        "name": "Cowboy Monkey",
+        "aliases": [
+          "The Monkey",
+          "Cowboy Monkey Champaign"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.2 (345 reviews); UIAA (2003-); 2026 map.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "Confirmed (2026 map lists 8 Taylor St.; Wanderlog lists 6 Taylor St.). I dropped 'CoMo' (no source) and the typo 'Cowboy Monkee'.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "Long-running downtown dance and music bar (since 2003) with 345 reviews. It has a memorable name but is off campus."
+      },
+      {
+        "name": "Jupiter's Pizza & Billiards",
+        "aliases": [
+          "Jupiter's",
+          "Jupiters",
+          "Jupiter's Pizza"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.3 (789 reviews); the June 2026 guide calls it a 'Sports-minded pub'.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Confirmed at 39 E. Main St. A pub with pool tables, so acceptable as a bar.",
+        "tier": "rare",
+        "votes": [
+          "rare",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "Downtown pool and pizza spot with 789 reviews. Students go there, but it's off campus and not thought of mainly as a bar."
+      },
+      {
+        "name": "Brass Rail",
+        "aliases": [
+          "The Brass Rail",
+          "Brassrail"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "The June 2026 guide calls it a 'popular dive bar'. No review count found.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+        ],
+        "reason": "Confirmed at 15 E. University Ave.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "A popular downtown dive with no review count found. Mostly known to locals and grads."
+      },
+      {
+        "name": "Bentley's Pub",
+        "aliases": [
+          "Bentley's",
+          "Bentleys"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.5 (260 reviews).",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Confirmed at 419 N. Neil St.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "Downtown pub with 260 reviews and little student coverage."
+      },
+      {
+        "name": "Punch! Bar & Lounge",
+        "aliases": [
+          "Punch",
+          "Punch Bar",
+          "Punch!",
+          "Punch Lounge"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.8 (236 reviews).",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Confirmed at 217 N. Neil St. (Hyatt Place). Cocktail lounge.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "Well rated (4.8, 236 reviews) but has almost no student mindshare. It may also get confused with Tumble Inn's punch."
+      },
+      {
+        "name": "Quality",
+        "aliases": [
+          "Quality Beer",
+          "Quality Bar"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Listed in the June 2026 guide ('Rustic-modern bar'). No review count found.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+        ],
+        "reason": "Confirmed at 110 N. Neil St. Only 'Quality Bar' or 'Quality Beer' should match, because bare 'Quality' is a generic word.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "Only listed in the 2026 guide. The generic name makes it hard to recall and hard to validate."
+      },
+      {
+        "name": "Collective Pour",
+        "aliases": [
+          "Collective",
+          "Collective Pour Champaign"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.6 (324 reviews).",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Confirmed at 340 N. Neil St. I dropped 'Smith Burger', which is the separate restaurant sharing the space.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "Downtown taproom with 324 reviews. A niche pick."
+      },
+      {
+        "name": "Pour Bros. Craft Taproom",
+        "aliases": [
+          "Pour Bros",
+          "Pour Brothers",
+          "Pour Bros Taproom"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.5 (448 reviews).",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Confirmed at 40 E. University Ave.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "Downtown self-pour taproom with 448 reviews. A niche pick."
+      },
+      {
+        "name": "The Axe Bar",
+        "aliases": [
+          "Axe Bar",
+          "The Axe"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Daily Illini 2022 Best Unique Experience; in the June 2026 guide.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://dailyillini.com/best-of-cu/2022/11/05/best-unique-experience-the-axe-bar"
+        ],
+        "reason": "Confirmed at 114 S. Neil St. Has 'bar' in its name, so acceptable. I dropped 'Axe Throwing Bar'.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "deep_cut"
+        ],
+        "tier_why": "Won Best Unique Experience 2022, so it's known as an activity, but people don't think of it as a bar."
+      },
+      {
+        "name": "Amy's Place",
+        "aliases": [
+          "Amys Place",
+          "Amy's"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "New (opened April 2026); covered by Chambana Moms June 2026; partners with a campus group on Thursdays; on the 2026 map. No review count found.",
+        "source_urls": [
+          "https://www.chambanamoms.com/2026/06/22/amys-place-champaign-urbana-gay-bar/",
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+        ],
+        "reason": "Confirmed dive and gay bar at 120 N. First St. Deep Cut.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "Opened April 2026. A campus group's Thursday partnership gives it a small student base."
+      },
+      {
+        "name": "Bunny's Tavern",
+        "aliases": [
+          "Bunny's",
+          "Bunnys"
+        ],
+        "area": "downtown Urbana",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.6 (1,071 reviews).",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Confirmed at 119 W. Water St., Urbana. I dropped 'Bunnies', a generic word.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "Lots of reviews (1,071), but it's a downtown Urbana local hangout rather than a student one."
+      },
+      {
+        "name": "Gallery Art Bar",
+        "aliases": [
+          "Gallery",
+          "Art Bar",
+          "The Gallery"
+        ],
+        "area": "downtown Urbana",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Hosts arts events (the Urbana Arts 2026 sneak peek; a Sept 2026 concert listing). No review count found.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/place/details/8696696/gallery-art-bar"
+        ],
+        "reason": "Real cocktail and art bar at 119 W. Main St., Urbana (some listings say 120 or 121). Deep Cut. The bare 'Gallery' alias is generic, so consider requiring 'Art Bar'.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "Urbana arts-event bar known to arts and music people."
+      },
+      {
+        "name": "Analog Wine Library",
+        "aliases": [
+          "Analog",
+          "Analog Wine Bar"
+        ],
+        "area": "downtown Urbana",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "none found beyond the 2026 map listing",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+        ],
+        "reason": "On the 2026 map at 129 N. Race St. It is a wine bar and a very deep cut. I did not independently confirm details beyond the map.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "No signal found beyond the map listing. An Urbana wine bar that is almost unknown to students."
+      },
+      {
+        "name": "25 O'Clock Brewing Company",
+        "aliases": [
+          "25 O'Clock",
+          "25 Oclock",
+          "Twenty Five O'Clock"
+        ],
+        "area": "downtown Urbana",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "none found beyond the 2026 map listing",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+        ],
+        "reason": "On the 2026 map at 208 W. Griggs St. It is a brewery taproom, borderline as a bar, and a deep cut.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "No signal found beyond the map listing. Only Urbana locals would name it."
+      },
+      {
+        "name": "Watson's Shack & Rail",
+        "aliases": [
+          "Watson's",
+          "Watsons"
+        ],
+        "area": "downtown Champaign",
+        "status": "uncertain",
+        "fits_scope": false,
+        "popularity_signal": "Wanderlog Google 4.5 (1,453 reviews), but marked Permanently Closed there.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Sources conflict. Wanderlog says permanently closed, but the 2026 map ('current as of July 1, 2026') still lists it at 211 N. Neil St., and the June 2026 guide includes a chicken-and-cocktails entry. It describes itself as a chicken restaurant with a bar, so it is a restaurant first and fails the 'restaurant that serves beer' rule.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Big Grove Tavern",
+        "aliases": [
+          "Big Grove"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "Wanderlog Google 4.2 (1,259 reviews).",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Open at 1 E. Main St. The guide calls it 'A popular restaurant with craft cocktails'. 'Tavern' is in the name, but it is a restaurant first; the team decides.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Black Dog Smoke & Ale House",
+        "aliases": [
+          "Black Dog",
+          "Blackdog"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "Wanderlog Google 4.6 (3,648 reviews), ranked #2 on its bars list.",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Open at 320 N. Chestnut St. The guide describes a BBQ restaurant ('one of the best BBQ restaurants in America') with craft beer, so it fails the restaurant rule. I dropped 'Black Dog BBQ'.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "The Literary Book Bar",
+        "aliases": [
+          "The Literary",
+          "Literary",
+          "Literary Book Bar"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "Wanderlog Google 4.6 (527 reviews).",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Open at 122 N. Neil St. It is a bookstore and coffee shop first ('Artisan roasted coffee... plus wine and crafted cocktails'). Borderline; I lean reject for this prompt.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Farren's at the Inman",
+        "aliases": [
+          "Farren's",
+          "Farrens",
+          "Farren's Pub"
+        ],
+        "area": "downtown Champaign",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+          "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf"
+        ],
+        "reason": "Now listed as 'Farren's at the Inman, 17 E. University Ave.' (2026 map and guide), which emphasizes burgers. A restaurant first.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Encanto Restaurant & Bar",
+        "aliases": [
+          "Encanto"
+        ],
+        "area": "downtown Urbana",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+        ],
+        "reason": "On the 2026 map at 115 W. Main St. (the former Crane Alley). A restaurant first.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "A Plus VIP Lounge",
+        "aliases": [
+          "A Plus Lounge",
+          "A+ VIP Lounge"
+        ],
+        "area": "downtown Urbana",
+        "status": "uncertain",
+        "fits_scope": false,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+        ],
+        "reason": "The only evidence is the 2026 map line '214 W. Main St.' I could not confirm what kind of place it is or any student use, so it should be excluded unless more evidence turns up.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Anthem",
+        "aliases": [
+          "Anthem Champaign"
+        ],
+        "area": "downtown Champaign",
+        "status": "uncertain",
+        "fits_scope": true,
+        "popularity_signal": "none found (no review counts); covered as an opening by Smile Politely.",
+        "source_urls": [
+          "https://www.smilepolitely.com/splog/inclusive-new-bar-and-dance-club-called-anthem-opening-in-downtown-champaign/",
+          "https://www.experiencecu.org/media-library/documents/Food%E2%80%93Drink-Downtown_2025.pdf"
+        ],
+        "reason": "LGBTQ+ bar and dance club in the former Soma space on N. Neil St. It is in the 2025 downtown guide but missing from both the June 2026 dining guide and the July 2026 map. I found no closure report, so the status is uncertain and it may have closed.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "krillion"
+        ],
+        "tier_why": "Status uncertain and no reviews. Only an opening write-up exists. Hard to validate."
+      },
+      {
+        "name": "Riggs Beer Company",
+        "aliases": [
+          "Riggs",
+          "Riggs Brewery",
+          "Riggs Beer"
+        ],
+        "area": "elsewhere (east Urbana, 1901 S. High Cross Rd.)",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "Taproom seats about 95 (MapQuest); UIAA hangouts list (2016-); founded by a UIUC CS alum.",
+        "source_urls": [
+          "https://www.enjoyillinois.com/explore/listing/riggs-beer-company",
+          "https://experiencecu.org/experiences/food-and-drink?id=531451",
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "Address confirmed at 1901 S. High Cross Rd., Urbana. A brewery taproom far from campus, so outside the core scope.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Pia's Sports Bar & Grill",
+        "aliases": [
+          "Pia's",
+          "Pias"
+        ],
+        "area": "elsewhere (west Champaign, 1609 W. Springfield Ave.)",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "Birdeye 4.2 (459 reviews, older data).",
+        "source_urls": [
+          "https://experiencecu.org/experiences/food-and-drink?id=524615",
+          "https://reviews.birdeye.com/pias-sports-bar-grill-159475201212050"
+        ],
+        "reason": "Address is 1609 W. Springfield Ave., not 1605 as the harvester said. A neighborhood sports bar, not a student bar. I dropped 'Pia's Business Office'.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Huber's",
+        "aliases": [
+          "Hubers",
+          "Huber's West End Store"
+        ],
+        "area": "elsewhere (west Champaign, 1312 W. Church St.)",
+        "status": "uncertain",
+        "fits_scope": false,
+        "popularity_signal": "In business since 1918 per Smile Politely; one of Champaign's oldest bars.",
+        "source_urls": [
+          "https://smilepolitely.com/food/hubers_has_been_serving_up_a_century_of_local_comfort_and_counting/"
+        ],
+        "reason": "Real neighborhood tavern, but I found no dated 2026 evidence that it is open. Not a student bar.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "The City Center / Fat City Bar & Grill",
+        "aliases": [
+          "Fat City",
+          "City Center"
+        ],
+        "area": "elsewhere (505 S. Chestnut St., south of downtown Champaign)",
+        "status": "uncertain",
+        "fits_scope": false,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://phoenix.aws.mapquest.com/us/illinois/the-city-center-360142644",
+          "https://s51dev.smilepolitely.com/?p=75430"
+        ],
+        "reason": "Listings share the address with an event venue. I found no current status, and it is not a student bar.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "The Park Bar & Grill",
+        "aliases": [
+          "Park Bar"
+        ],
+        "area": "elsewhere (1906 W. Bradley Ave., Champaign)",
+        "status": "uncertain",
+        "fits_scope": false,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://www.smilepolitely.com/splog/a-peek-inside-the-park-bar-grill/",
+          "https://www.yahoo.com/news/champaign-bar-closed-safety-concerns-001322863.html"
+        ],
+        "reason": "The city ordered it closed on May 3 over safety concerns, and I found no reopening report. Not a student bar. I dropped 'The Park', a generic word.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Firehaus",
+        "aliases": [
+          "Fire Haus",
+          "Firehouse"
+        ],
+        "area": "Campustown",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.1 (196 reviews, marked Permanently Closed); UIAA (2005-2018).",
+        "source_urls": [
+          "https://dailyillini.com/news-stories/2018/08/10/firehaus-clys-closing-in-september/?print=true",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "Closed Sept 2018 (Daily Illini), and the site was redeveloped into a high-rise. Historic only. I dropped 'Haus' and 'Fire House' as too generic.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "Closed in 2018. It was a Green St. bar that alumni still remember."
+      },
+      {
+        "name": "The Clybourne",
+        "aliases": [
+          "Cly's",
+          "Clys",
+          "Clybourne"
+        ],
+        "area": "Campustown",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "In the Her Campus campus-bar guide ('Clys'); Wanderlog 2.8 (49 reviews, Permanently Closed); UIAA (1995-2018).",
+        "source_urls": [
+          "https://dailyillini.com/news-stories/2018/08/10/firehaus-clys-closing-in-september/?print=true",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/"
+        ],
+        "reason": "Closed Sept 2018. Historic only. I dropped 'Cly' and the typo 'Clybourn'.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "Closed in 2018, but 'Clys' is still in the Her Campus guide. Nostalgic alumni pick."
+      },
+      {
+        "name": "White Horse Inn",
+        "aliases": [
+          "White Horse",
+          "Whitehorse"
+        ],
+        "area": "Campustown",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog 4.3 (8 reviews, Permanently Closed); UIAA (1972-2010).",
+        "source_urls": [
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://dailyillini.com/news/2010/02/25/white-horse-inn-will-close-its-doors"
+        ],
+        "reason": "Closed in 2010. The address conflicts: UIAA says 112 E. Green St. and Wanderlog says 510 E. John St.; both are in Campustown. I dropped 'the Horse' because it has no source.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "Closed in 2010. Only alumni from the 2000s would remember it."
+      },
+      {
+        "name": "Chester Street Bar",
+        "aliases": [
+          "C-Street",
+          "C Street",
+          "Chester Street"
+        ],
+        "area": "downtown Champaign",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog 4.4 (45 reviews, Permanently Closed); UIAA (1978-2017); the City of Champaign recognized its history.",
+        "source_urls": [
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://wanderlog.com/list/geoCategory/252112/bars",
+          "https://champaignil.gov/2021/06/26/partial-building-collapse-63-chester-st/",
+          "https://www.chambanamoms.com/2026/06/22/amys-place-champaign-urbana-gay-bar/"
+        ],
+        "reason": "Closed in 2017. Correction: the building partially COLLAPSED in June 2021 (City of Champaign); it did not burn down. I dropped 'theBar' and '63 Chester'.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "Closed in 2017. A historic downtown bar that locals remember."
+      },
+      {
+        "name": "Mike 'N' Molly's",
+        "aliases": [
+          "Mike N Molly's",
+          "Mike and Molly's",
+          "Mike n Mollys"
+        ],
+        "area": "downtown Champaign",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog 4.0 (10 reviews, Permanently Closed); UIAA (1996-2016).",
+        "source_urls": [
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Closed in 2016. Historic only.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "Closed in 2016. Local memory only."
+      },
+      {
+        "name": "Crane Alley",
+        "aliases": [
+          "Crane Alley Urbana"
+        ],
+        "area": "downtown Urbana",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "Wanderlog Google 4.6 (858 reviews, Permanently Closed).",
+        "source_urls": [
+          "https://www.chambanamoms.com/2022/06/05/crane-alley-urbana-to-close/",
+          "https://wanderlog.com/list/geoCategory/252112/bars"
+        ],
+        "reason": "Closed in 2022; the space is now Encanto. I dropped 'Crane', which is generic.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "Closed, but it was well loved (858 reviews). Grads and locals still remember it."
+      },
+      {
+        "name": "Boltini Lounge",
+        "aliases": [
+          "Boltini"
+        ],
+        "area": "downtown Champaign",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://localwiki.org/cu/Boltini_Lounge",
+          "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+        ],
+        "reason": "Inferred closed. Its old address, 211 N. Neil St., is occupied by Watson's Shack & Rail on the 2026 map, and Boltini appears in no 2025-2026 guide. I found no explicit closure article.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "Closed, no signal found. Local memory only."
+      },
+      {
+        "name": "Soma Ultralounge",
+        "aliases": [
+          "Soma"
+        ],
+        "area": "downtown Champaign",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://www.smilepolitely.com/splog/inclusive-new-bar-and-dance-club-called-anthem-opening-in-downtown-champaign/"
+        ],
+        "reason": "Closed; Anthem opened in the former Soma Ultralounge space. Historic only.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "krillion"
+        ],
+        "tier_why": "Closed, no signal found. Almost no one will type it."
+      },
+      {
+        "name": "The High Dive",
+        "aliases": [
+          "High Dive",
+          "Highdive"
+        ],
+        "area": "downtown Champaign (51 E. Main St.)",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "UIAA hangouts list (1999-2015).",
+        "source_urls": [
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://dailyillini.com/life_and_culture/2016/02/23/from-the-high-dive-to-the-accord-an-origin-of-compromise"
+        ],
+        "reason": "Closed in Dec 2015 and replaced by The Accord at 51 E. Main St. (Daily Illini 2016), which confirms the downtown Champaign area. A music venue and bar; historic only.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "Downtown music venue that closed in 2015. Remembered only by locals."
+      },
+      {
+        "name": "Iron Post",
+        "aliases": [
+          "The Iron Post"
+        ],
+        "area": "downtown Urbana",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://folkandroots.org/iron-post-update/",
+          "https://www.yahoo.com/news/entertainment-space-could-transform-urbana-203353670.html"
+        ],
+        "reason": "Its building at 120 S. Race St. was bought for redevelopment in Oct 2021, and the business is gone. Historic only.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "Closed Urbana jazz bar. Local memory only."
+      },
+      {
+        "name": "C.O. Daniel's",
+        "aliases": [
+          "CO Daniels",
+          "CO's",
+          "C.O.'s"
+        ],
+        "area": "Campustown",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "UIAA (1982-2009); in the Spoon University 'legendary bars no longer around' list.",
+        "source_urls": [
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://spoonuniversity.com/school/uiuc/four-legendary-uiuc-bars-that-are-no-longer-around/"
+        ],
+        "reason": "Closed in 2009. Historic only. I dropped 'Cochrane on Daniel's' and 'CODs', which have no source.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "Closed in 2009. On the Spoon 'legendary bars' list, so it's alumni lore."
+      },
+      {
+        "name": "Cochrane's",
+        "aliases": [
+          "Cochranes"
+        ],
+        "area": "Campustown",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "UIAA (1978-1998); Spoon University legendary-bars list.",
+        "source_urls": [
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://spoonuniversity.com/school/uiuc/four-legendary-uiuc-bars-that-are-no-longer-around/"
+        ],
+        "reason": "Closed in 1998 according to UIAA. I dropped 'Orchid' and 'Tonic', which were successor businesses rather than names for Cochrane's.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "krillion"
+        ],
+        "tier_why": "Closed in 1998. Only very old alumni lore."
+      },
+      {
+        "name": "Mabel's",
+        "aliases": [
+          "Mabels"
+        ],
+        "area": "Campustown",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "UIAA (1978-2001); Spoon University legendary-bars list.",
+        "source_urls": [
+          "https://uiaa.org/2024/09/19/hangouts/",
+          "https://spoonuniversity.com/school/uiuc/four-legendary-uiuc-bars-that-are-no-longer-around/"
+        ],
+        "reason": "Closed in 2001; it was at 613 E. Green St. Historic only.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "Closed in 2001. A legendary Campustown music bar that only alumni and locals know."
+      },
+      {
+        "name": "DeLuxe Lunch & Billiards",
+        "aliases": [
+          "DeLuxe",
+          "Deluxe"
+        ],
+        "area": "Campustown",
+        "status": "closed",
+        "fits_scope": false,
+        "popularity_signal": "UIAA (1933-1996).",
+        "source_urls": [
+          "https://uiaa.org/2024/09/19/hangouts/"
+        ],
+        "reason": "Closed in 1996; it was at 522 E. Green St., now Legends. A lunch counter and billiards hall rather than clearly a bar, and very historic.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Mid Summer Lounge",
+        "reason": "The only evidence is a food-and-drink map line (623 E. Green St.) and a Wanderlog blurb praising its 'bowl of noodle soup'. I found no evidence it serves alcohol or that anyone calls it a bar; it appears to be a restaurant despite 'Lounge' in the name."
+      },
+      {
+        "name": "Hound's Court as a single merged entry (with Blind Pig/Destihl aliases)",
+        "reason": "The harvester merged three separate businesses. Rebuilt as Blind Pig Brewpub (301 N. Neil), Hound's Court (120 N. Neil) and Hound's Rest (120 N. Walnut), which the 2026 map and June 2026 guide list separately. 'Destihl' was a different brewery that is now closed (Wanderlog: permanently closed) and is not an alias of any of them."
+      },
+      {
+        "name": "Stan Wallace's Gridiron / Second Chance (as KAMS aliases)",
+        "reason": "UIAA lists these as separate historic bars (1959-75 and 1971-77). A 2019 report said their names would be used for spaces inside the new KAMS building, but no current source confirms that, so they were removed from KAMS's accepted aliases."
+      }
+    ],
+    "gem": {
+      "name": "The Canopy Club",
+      "why": "It's actually on campus, so it fits the prompt with no dispute. Every student knows it, but as a concert venue, so few think to call it a bar in 25 seconds. A few players will still type it, and everyone else will think 'oh, right.' That reaction is what Krillion goes for. Its open status is uncertain, so confirm it before shipping. If it has closed, use Tumble Inn Tavern instead: its punch won Best Off-Campus Drink 2024, which gives it real student word-of-mouth, but it's off campus."
+    },
+    "too_clever": [
+      "Murphy's Pub",
+      "Illini Inn",
+      "Seven Saints",
+      "Esquire Lounge",
+      "Blind Pig",
+      "Legends Bar & Grill"
+    ],
+    "alias_collisions": [
+      {
+        "a": "KAMS",
+        "a_text": "kams",
+        "b": "Amy's Place",
+        "b_text": "amys",
+        "distance": 2
+      },
+      {
+        "a": "KAMS",
+        "a_text": "kams",
+        "b": "Amy's Place",
+        "b_text": "amys",
+        "distance": 2
+      },
+      {
+        "a": "KAMS",
+        "a_text": "kams",
+        "b": "Amy's Place",
+        "b_text": "amys",
+        "distance": 2
+      },
+      {
+        "a": "KAMS",
+        "a_text": "kams",
+        "b": "Amy's Place",
+        "b_text": "amys",
+        "distance": 2
+      },
+      {
+        "a": "KAMS",
+        "a_text": "kams",
+        "b": "Amy's Place",
+        "b_text": "amys",
+        "distance": 2
+      },
+      {
+        "a": "The Axe Bar",
+        "a_text": "axe bar",
+        "b": "Gallery Art Bar",
+        "b_text": "art bar",
+        "distance": 2
+      },
+      {
+        "a": "The Axe Bar",
+        "a_text": "axe bar",
+        "b": "Gallery Art Bar",
+        "b_text": "art bar",
+        "distance": 2
+      },
+      {
+        "a": "Amy's Place",
+        "a_text": "amys",
+        "b": "The Clybourne",
+        "b_text": "clys",
+        "distance": 2
+      },
+      {
+        "a": "Amy's Place",
+        "a_text": "amys",
+        "b": "The Clybourne",
+        "b_text": "clys",
+        "distance": 2
+      }
+    ]
+  },
+  {
+    "prompt": "Name a place to get coffee at UIUC",
+    "key": "coffee",
+    "answers": [
+      {
+        "name": "Espresso Royale",
+        "aliases": [
+          "Espresso Royale",
+          "ER",
+          "Espresso Royal",
+          "Expresso Royale",
+          "Espresso Royale Cafe",
+          "Royale",
+          "Grainger Espresso Royale",
+          "Espresso Royale R&D Lab",
+          "Espresso Gies",
+          "Espresso Grainger"
+        ],
+        "area": "Campustown + on campus (Daniel St, CIF, Gies, Grainger Library, Siebel, Oregon St/Krannertview, plus S Neil and Village Green off campus)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "8 locations on the chain's own ordering site. Google review counts via Crema/Wanderlog: Oregon St 445-446, S Neil 346-355, Village Green 335-344, Daniel St 229, Grainger 70, Gies 31, CIF 11. Named in the LAS 'best coffee shops' blog, the ChambanaMoms coffee list, and the Daily Illini study-spot guide. Likely the top answer.",
+        "source_urls": [
+          "https://espressoroyale.order.tryperdiem.com/locations",
+          "https://www.library.illinois.edu/news/new-coffee-spot-in-the-main-library/",
+          "https://las.illinois.edu/news/blog/las-insider/2023-12-08/best-coffee-shops-university-illinois",
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://wanderlog.com/list/geoCategory/294369",
+          "https://dailyillini.com/?p=323031"
+        ],
+        "reason": "Verified on the chain's ordering site. Chain counts once. Dropped aliases: 'Espresso' (generic; would match any espresso answer), 'ERC', 'Espresso UGL' (no UGL location exists), 'Espresso BIF/CIF', 'Espresso R&D Lab'. The Main Library 'R&D Lab' was a pilot that ran Mar 2 to May 15, 2026, and I found no sign it continued. The Daniel St store closed in May 2019 (Siebel news item) but is listed again now. The Gies cafe appears under the Espresso Royale brand, which overlaps with Cafe Kopi.",
+        "tier": "plankton",
+        "votes": [
+          "plankton",
+          "plankton",
+          "plankton"
+        ],
+        "tier_why": "It has 8 locations, including inside Grainger, Gies, CIF and Siebel, and shows up in every guide. Everyone passes one, so it should be the top answer."
+      },
+      {
+        "name": "Starbucks",
+        "aliases": [
+          "Starbucks",
+          "Starbs",
+          "Sbux",
+          "Starbies",
+          "Starbuck",
+          "Starbuck's",
+          "Union Starbucks",
+          "Starbucks Union"
+        ],
+        "area": "Illini Union (Courtyard Cafe + Bookstore), plus off-campus stores",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Two university-owned stores in the Illini Union per the Union food page, one of them in the Courtyard Cafe on the main level. National chain with several C-U stores (S Neil, N Prospect, Springfield Ave). Named in the UIAA alumni piece and the Her Campus guide.",
+        "source_urls": [
+          "https://union.illinois.edu/food",
+          "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/",
+          "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/",
+          "https://www.chambanamoms.com/tag/coffee/"
+        ],
+        "reason": "Union stores verified. Chain counts once. Dropped 'Bucks' (too generic) and 'Starbucks Green Street'. The 503 E Green St store comes only from older listings and its current status is unverified.",
+        "tier": "plankton",
+        "votes": [
+          "plankton",
+          "plankton",
+          "schooler"
+        ],
+        "tier_why": "It's the default chain reflex, and there are two stores in the Illini Union. Older students lean toward local spots, but it stays near the top."
+      },
+      {
+        "name": "Caffe Bene",
+        "aliases": [
+          "Caffe Bene",
+          "Cafe Bene",
+          "Caffé Bene",
+          "Caffè Bene",
+          "Caffebene",
+          "Bene",
+          "Caffe Bene Green",
+          "Cafe Benny"
+        ],
+        "area": "Campustown (524 E Green St) + Urbana (700 S Gregory St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Green St store has 356-357 Google reviews and the Urbana store 447-455 (Crema/Wanderlog). The Daily Illini's 2023 Green St guide calls it a study spot. On mycoffeeexplorer's May 2026 list.",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://dailyillini.com/?p=323921",
+          "https://wanderlog.com/list/geoCategory/294369"
+        ],
+        "reason": "The Green St store is confirmed by a May 2026 guide. One MapQuest listing marks the Gregory St store 'Closed', but this is unconfirmed. Counts as one answer either way.",
+        "tier": "schooler",
+        "votes": [
+          "schooler",
+          "schooler",
+          "rare"
+        ],
+        "tier_why": "It's on Green St, it's a known study spot, and its two stores have about 800 reviews between them. A lot of undergrads would name it."
+      },
+      {
+        "name": "BrewLab Coffee",
+        "aliases": [
+          "BrewLab",
+          "Brew Lab",
+          "Brewlab",
+          "BrewLab Coffee"
+        ],
+        "area": "Campustown (630 S 5th St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "459-474 Google reviews (Crema/Wanderlog). Appears in the LAS best-coffee blog, the Daily Illini study-spot guide, the UIAA alumni piece and the ChambanaMoms list.",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://las.illinois.edu/news/blog/las-insider/2023-12-08/best-coffee-shops-university-illinois",
+          "https://dailyillini.com/?p=323031"
+        ],
+        "reason": "Verified. A separate answer from BakeLab, though the two are related businesses.",
+        "tier": "schooler",
+        "votes": [
+          "rare",
+          "schooler",
+          "schooler"
+        ],
+        "tier_why": "It has about 470 reviews and is in almost every best-coffee list. It's the local Campustown answer upperclassmen are proud to give."
+      },
+      {
+        "name": "Caffe Paradiso",
+        "aliases": [
+          "Caffe Paradiso",
+          "Paradiso",
+          "Cafe Paradiso",
+          "Caffé Paradiso",
+          "Caffè Paradiso",
+          "Caffe Paradisio"
+        ],
+        "area": "Urbana campus edge (801 S Lincoln Ave)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "599-618 Google reviews plus 33 on TripAdvisor (Crema/Wanderlog). Named Daily Illini Best Coffee in 2022. In the LAS blog, UIAA alumni piece and Her Campus guide. An August 2025 review is the latest sign of activity.",
+        "source_urls": [
+          "https://las.illinois.edu/news/blog/las-insider/2023-12-08/best-coffee-shops-university-illinois",
+          "https://mycoffeeexplorer.com/guides/urbana-il",
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://wanderlog.com/list/geoCategory/294369",
+          "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/"
+        ],
+        "reason": "Verified. Dropped the alias 'Paradise', which is a different word that players are unlikely to type for this place.",
+        "tier": "schooler",
+        "votes": [
+          "rare",
+          "schooler",
+          "plankton"
+        ],
+        "tier_why": "It has the most reviews of any open campus-area shop (about 600) and won Daily Illini Best Coffee. It's the classic Urbana grad and local pick."
+      },
+      {
+        "name": "Sinclaire's Coffee",
+        "aliases": [
+          "Sinclaire's",
+          "Sinclaires",
+          "Sinclair's",
+          "Sinclairs",
+          "Sinclaire's Coffee",
+          "Sinclairs Coffee",
+          "Law Cafe",
+          "Law school cafe"
+        ],
+        "area": "Campustown (410 E Daniel St, McKinley Foundation) + College of Law Huizenga Commons",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Daniel St has 48 Google reviews and the Law Building 15 (Crema). Ranked #2 on mycoffeeexplorer's Champaign list (4.8, May 2026).",
+        "source_urls": [
+          "https://law.illinois.edu/about/law-cafe/",
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/champaign"
+        ],
+        "reason": "The Law page names Sinclaire's as operator and posts winter 2026-27 hours (closed Dec 18 to Jan 18). Not well known; a mid-rarity answer.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "It has a small review footprint (48 + 15), but it's highly rated and sits on Daniel St and in the Law building. Law students and Daniel St regulars will name it."
+      },
+      {
+        "name": "Cafe Kopi",
+        "aliases": [
+          "Cafe Kopi",
+          "Café Kopi",
+          "Kopi",
+          "Kopi Cafe",
+          "Kopi BIF",
+          "Copi"
+        ],
+        "area": "Downtown Champaign (closed) / Gies BIF (disputed)",
+        "status": "uncertain",
+        "fits_scope": true,
+        "popularity_signal": "637 Google reviews plus 52 on TripAdvisor for the downtown flagship (Wanderlog). In the Daily Illini 2023 study-spot guide. The Library FAQ points to it as the coffee nearest the Main Library.",
+        "source_urls": [
+          "https://dailyillini.com/?p=348541",
+          "https://wanderlog.com/list/geoCategory/294369",
+          "https://faq.library.illinois.edu/faq/149456",
+          "https://espressoroyale.order.tryperdiem.com/locations",
+          "https://cremaapp.com/coffee/illinois/champaign"
+        ],
+        "reason": "The downtown flagship closed permanently on Dec 15, 2024 (Daily Illini, Nov 9, 2024; Wanderlog lists it as permanently closed). The Gies/BIF branch was meant to stay open, but Espresso Royale's own ordering site and Crema now list the Gies cafe as Espresso Royale, so the Kopi brand probably no longer operates. Kept because students will still type 'Kopi'.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "schooler"
+        ],
+        "tier_why": "This was the beloved downtown flagship (637 reviews) and the Library FAQ pointed to it. Its status is uncertain or closed, so newer students won't think of it, but older students still remember it."
+      },
+      {
+        "name": "Yummy Future",
+        "aliases": [
+          "Yummy Future",
+          "Yummy",
+          "Yummy Future Coffee",
+          "Yummy Future Matcha House",
+          "robot coffee",
+          "robot cafe",
+          "robot barista"
+        ],
+        "area": "Campustown (609 E Green St + 401 E Green St Ste B)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Matcha House has 337 Google reviews and 609 E Green has 153-156 (Crema/Wanderlog). Covered by the News-Gazette, Smile Politely and the Daily Illini 2023 Green St guide.",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://aol.com/yummy-futures-second-location-now-184600525.html",
+          "https://dailyillini.com/?p=323921"
+        ],
+        "reason": "Verified, two locations, counted once. Dropped 'Mozart' (the robot's name; players won't type it).",
+        "tier": "schooler",
+        "votes": [
+          "schooler",
+          "schooler",
+          "rare"
+        ],
+        "tier_why": "It has two Green St locations and about 490 reviews combined, and it's very popular with undergrads. Some will count matcha as coffee."
+      },
+      {
+        "name": "Dunkin'",
+        "aliases": [
+          "Dunkin",
+          "Dunkin'",
+          "Dunkin Donuts",
+          "Dunkin' Donuts",
+          "Dunks"
+        ],
+        "area": "Campustown (607 E Green St) + other C-U stores",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Green St storefront named in the Daily Illini 2023 Green St guide and the Her Campus coffee guide. National chain.",
+        "source_urls": [
+          "https://dailyillini.com/?p=323921",
+          "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+        ],
+        "reason": "Chain counts once. Dropped 'DD' (ambiguous). The Dunkin locator was geo-blocked, so I could not confirm the Green St store's 2026 status; the national chain is clearly still operating.",
+        "tier": "schooler",
+        "votes": [
+          "schooler",
+          "schooler",
+          "rare"
+        ],
+        "tier_why": "The Green St storefront is in plain sight, and it's a national chain people say on reflex. Fewer people say it than Starbucks."
+      },
+      {
+        "name": "Cotti Coffee",
+        "aliases": [
+          "Cotti",
+          "Cotti Coffee",
+          "Cotti Coffee UIUC"
+        ],
+        "area": "Campustown (509 E Green St Ste C)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "28 Google reviews (Crema). 5.0 from 19 on Uber Eats.",
+        "source_urls": [
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://www.ubereats.com/store/cotti-coffee-uiuc/EmrcjFlsRT-sFlElXkwQLw"
+        ],
+        "reason": "Real Green St storefront, supported by listings only. Low review count, so a rare answer. Dropped 'Koti'.",
+        "tier": "deep_cut",
+        "votes": [
+          "rare",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "It's on Green St but small (28 reviews). It's a newer Chinese chain known mostly to some international students."
+      },
+      {
+        "name": "Flying Machine Avionics",
+        "aliases": [
+          "Avionics",
+          "Flying Machine",
+          "Flying Machine Coffee",
+          "Flying Machine Avionics",
+          "Page Roasting",
+          "Page Roasting Company"
+        ],
+        "area": "Midtown/downtown Champaign (202 S 1st St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "316-321 Google reviews (Crema/Wanderlog). Page Roasting, in the same space, has a separate listing with 46. In the Daily Illini study-spot guide and the ChambanaMoms list.",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/",
+          "https://dailyillini.com/?p=323031"
+        ],
+        "reason": "Merged Page Roasting Company (same address) into this answer. Dropped 'FMC'.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "schooler"
+        ],
+        "tier_why": "It has about 320 reviews and appears in study-spot and ChambanaMoms lists. It's a downtown specialty pick that grads and locals know and freshmen rarely do."
+      },
+      {
+        "name": "Columbia Street Roastery",
+        "aliases": [
+          "Columbia Street Roastery",
+          "Columbia Street",
+          "Columbia St Roastery",
+          "Columbia St Cafe",
+          "Columbia Street Cafe",
+          "Columbia St. Cafe"
+        ],
+        "area": "Downtown Champaign (24 E Columbia Ave) + The Yard on Broadway, Urbana",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "305-307 Google reviews for the roastery and 10 for the Yard cafe (Crema). #1 on mycoffeeexplorer's Champaign list (4.9, May 2026). Also supplies the Champaign Public Library cafe.",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/",
+          "https://champaign.org/visit/cafe"
+        ],
+        "reason": "Verified. Merged the Columbia St. Cafe at The Yard (opened June 2025) into this answer. Dropped 'CSR'.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "It's ranked #1 on one list and has about 300 reviews, but it's downtown, away from campus. Coffee nerds and grads will name it."
+      },
+      {
+        "name": "Mad Goat Coffee",
+        "aliases": [
+          "Mad Goat",
+          "Madgoat",
+          "Mad Goat Coffee"
+        ],
+        "area": "Downtown Champaign (57 E Main St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "252-275 Google reviews (Crema/Wanderlog). On mycoffeeexplorer's May 2026 list. ChambanaMoms says it opened in 2024.",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+        ],
+        "reason": "Verified.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "It opened downtown in 2024 and already has about 260 reviews. It's fairly well known in the downtown crowd but not a campus name."
+      },
+      {
+        "name": "The Caffeine Rx",
+        "aliases": [
+          "Caffeine Rx",
+          "The Caffeine Rx",
+          "Caffeine RX",
+          "Caffeine Prescription"
+        ],
+        "area": "Downtown Champaign (107 N Walnut St, former Cafe Kopi space)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "44 Google reviews (Crema). On mycoffeeexplorer's May 2026 list.",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://wixy.com/news/298892-coming-soon-in-downtown-champaign-the-caffeine-rx-set-to-open-november-1",
+          "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-spots-to-enjoy-coffee/"
+        ],
+        "reason": "Verified. Grand opening was on a Friday, Nov 1, which matches 2024 (Nov 1, 2025 was a Saturday), so not Nov 2025. Dropped 'Rx' (too generic) and 'The Caffeine Prescription'.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "krillion"
+        ],
+        "tier_why": "It's a newer shop (44 reviews) in the old Cafe Kopi space downtown."
+      },
+      {
+        "name": "The Literary",
+        "aliases": [
+          "The Literary",
+          "Literary",
+          "The Literary Bookbar"
+        ],
+        "area": "Downtown Champaign (122 N Neil St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "490 Google reviews (Crema). In the Daily Illini 2023 study-spot guide.",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://dailyillini.com/?p=323031"
+        ],
+        "reason": "Bookstore, bar and cafe, listed as a coffee shop. Dropped 'The Lit' and 'Literary bookstore'.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "This downtown bookstore cafe has 490 reviews and is in the Daily Illini study-spot guide. It's a familiar weekend study-trip spot for upperclassmen."
+      },
+      {
+        "name": "BakeLab",
+        "aliases": [
+          "BakeLab",
+          "Bake Lab",
+          "BakeLab Patisserie"
+        ],
+        "area": "Urbana (410 N Lincoln Ave, Yugo) + S Champaign (1807 S Neil St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "333 Google reviews for Urbana and 77 for S Neil (Crema).",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/urbana-il",
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://dailyillini.com/?p=264171"
+        ],
+        "reason": "Verified. A separate answer from BrewLab (different name and storefront).",
+        "tier": "rare",
+        "votes": [
+          "rare",
+          "rare",
+          "deep_cut"
+        ],
+        "tier_why": "The Urbana store at Yugo has 333 reviews, so students who live in or near Yugo know it. It's mostly thought of as a bakery, which keeps it from being a common coffee answer."
+      },
+      {
+        "name": "Dutch Bros",
+        "aliases": [
+          "Dutch Bros",
+          "Dutch Brothers",
+          "Dutch Bros Coffee",
+          "Dutch"
+        ],
+        "area": "Urbana (809 W Green St at Lincoln Ave), drive-thru",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Opened Dec 15, 2025 as the second Dutch Bros in Illinois, with Fox32 and Secret Chicago coverage. Next to campus.",
+        "source_urls": [
+          "https://www.chambanamoms.com/2025/12/14/dutch-bros-urbana/",
+          "https://secretchicago.com/dutch-bros-urbana-illinois-opening-december-2025/",
+          "https://www.fox32chicago.com/news/dutch-bros-coffee-opens-second-illinois-location"
+        ],
+        "reason": "Verified.",
+        "tier": "rare",
+        "votes": [
+          "schooler",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "It opened in Dec 2025 right at Green and Lincoln with lots of buzz. Freshmen who like trendy chains will type it, but it hasn't been around long enough to be common."
+      },
+      {
+        "name": "7 Brew",
+        "aliases": [
+          "7 Brew",
+          "Seven Brew",
+          "7Brew",
+          "7brew",
+          "7 Brew Coffee"
+        ],
+        "area": "Champaign (Springfield Ave, S Neil) + Urbana (N Broadway), drive-thru",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Three C-U drive-thrus. ChambanaMoms covered the Urbana opening (Nov 30, 2023 post). No review counts found.",
+        "source_urls": [
+          "https://locations.7brew.com/il/champaign/1805-south-neil-street",
+          "https://www.chambanamoms.com/tag/seven-brew/",
+          "https://7brew.com/location/illinois-champaign-000778"
+        ],
+        "reason": "Drive-thru chain, counted once.",
+        "tier": "deep_cut",
+        "votes": [
+          "rare",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "It has three drive-thrus, but none near campus, and most students don't have cars."
+      },
+      {
+        "name": "The Caffeinator",
+        "aliases": [
+          "Caffeinator",
+          "The Caffeinator",
+          "Caffinator",
+          "Ike cafe"
+        ],
+        "area": "On campus (Ikenberry Commons, SDRP 2nd floor)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Listed on the University Housing dining page. Serves the largest dorm complex. No review counts found.",
+        "source_urls": [
+          "https://housing.illinois.edu/dine/locations"
+        ],
+        "reason": "Verified on Housing's site. Dropped 'Caff' (too generic).",
+        "tier": "rare",
+        "votes": [
+          "schooler",
+          "rare",
+          "deep_cut"
+        ],
+        "tier_why": "It's in the largest dorm complex, so Ikenberry freshmen know it well. Older students have moved off campus and forget it."
+      },
+      {
+        "name": "Corner Cafe",
+        "aliases": [
+          "Corner Cafe",
+          "Corner Café",
+          "FAR Corner Cafe",
+          "FAR cafe"
+        ],
+        "area": "On campus (Florida Avenue Residence Halls)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Listed on the University Housing dining page (specialty coffee). No review counts found.",
+        "source_urls": [
+          "https://housing.illinois.edu/dine/locations"
+        ],
+        "reason": "Verified. Removed a duplicate alias and 'Corner' (too generic).",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "krillion"
+        ],
+        "tier_why": "It's a FAR dorm cafe. Only FAR residents and alumni will remember it."
+      },
+      {
+        "name": "InfiniTEA",
+        "aliases": [
+          "InfiniTEA",
+          "Infinitea",
+          "Infinity Tea",
+          "ISR cafe"
+        ],
+        "area": "On campus (Illinois Street Residence Halls, 1st floor)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "2 Google reviews (Crema). Listed on the Housing dining page.",
+        "source_urls": [
+          "https://housing.illinois.edu/dine/locations",
+          "https://cremaapp.com/coffee/illinois/urbana"
+        ],
+        "reason": "Housing says it serves fair-trade coffee, so it fits despite the tea name. Deep cut.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "krillion"
+        ],
+        "tier_why": "It's in the ISR dorm and has 2 reviews. It's tea-branded, but ISR freshmen get coffee there."
+      },
+      {
+        "name": "Array Cafe",
+        "aliases": [
+          "Array Cafe",
+          "Array Café",
+          "IGB Cafe",
+          "IGB coffee"
+        ],
+        "area": "On campus (Carl R. Woese Institute for Genomic Biology, 1206 W Gregory Dr)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "37 Google reviews (Crema).",
+        "source_urls": [
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://www.igb.illinois.edu/index.php/facilities-services/array-cafe"
+        ],
+        "reason": "Listed in Crema's current Urbana coffee list. Dropped 'Array' alone (too generic). Deep cut.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "It's in the IGB (37 reviews), so mostly life-science grad students go there."
+      },
+      {
+        "name": "Daily Byte Café",
+        "aliases": [
+          "Daily Byte",
+          "Daily Byte Cafe",
+          "Daily Bite",
+          "ECEB cafe",
+          "ECE cafe"
+        ],
+        "area": "On campus (ECE Building lobby, 306 N Wright St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "45 Google reviews (Crema).",
+        "source_urls": [
+          "https://ece.illinois.edu/about/dailybyte",
+          "https://cremaapp.com/coffee/illinois/urbana"
+        ],
+        "reason": "The ECE page lists weekday hours of 7:30am-6pm and a coffee menu. Deep cut.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "deep_cut"
+        ],
+        "tier_why": "It's in the ECE building lobby (45 reviews). ECE students go there every day, and almost nobody else knows it."
+      },
+      {
+        "name": "Ted's Café",
+        "aliases": [
+          "Ted's Cafe",
+          "Teds Cafe",
+          "Ted's",
+          "Beckman Cafe",
+          "Beckman"
+        ],
+        "area": "On campus (Beckman Institute, 405 N Mathews Ave)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "49 Google reviews (Crema).",
+        "source_urls": [
+          "https://beckman.illinois.edu/cafe",
+          "https://cremaapp.com/coffee/illinois/urbana"
+        ],
+        "reason": "Verified. Formerly the Beckman Cafe. Closed for winter break (Dec 14 to Jan 6) but operating.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "It's in the Beckman Institute lobby (49 reviews), a spot for grad students and researchers."
+      },
+      {
+        "name": "Intermezzo Cafe",
+        "aliases": [
+          "Intermezzo",
+          "Intermezzo Cafe",
+          "Krannert cafe",
+          "Krannert Center cafe",
+          "KCPA cafe"
+        ],
+        "area": "On campus (Krannert Center lobby, 500 S Goodwin Ave)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "31 Google reviews (Crema).",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/urbana-il",
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://krannertcenter.com/tags/intermezzo"
+        ],
+        "reason": "Krannert pages list weekday 8am-3pm hours and online ordering. I found no closure report.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "It's in the Krannert Center lobby (31 reviews). Music, theater and dance students know it, and so does anyone who goes to shows."
+      },
+      {
+        "name": "Bevier Cafe",
+        "aliases": [
+          "Bevier Cafe",
+          "Bevier Café",
+          "Bevier",
+          "Bevier Hall cafe"
+        ],
+        "area": "On campus (Bevier Hall, 905 S Goodwin Ave)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "38 Google reviews (Crema). Daily Illini feature, Dec 2025.",
+        "source_urls": [
+          "https://beviercafe.illinois.edu/",
+          "https://dailyillini.com/life_and_culture-stories/education-campus-life/2025/12/09/bevier-cafe-affordable-meals",
+          "https://cremaapp.com/coffee/illinois/urbana"
+        ],
+        "reason": "Student-run meal cafe that Crema lists as a coffee spot. Borderline but acceptable.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "It's on campus in Bevier Hall (38 reviews) and got a Daily Illini feature in Dec 2025. ACES and hospitality students know it."
+      },
+      {
+        "name": "Etc. Coffeehouse",
+        "aliases": [
+          "Etc",
+          "Etc.",
+          "The Etc",
+          "Etc Coffeehouse",
+          "Etc Coffee House",
+          "Etcetera",
+          "Etcetera Coffeehouse",
+          "Wesley coffeehouse"
+        ],
+        "area": "Campus edge (Wesley Foundation, 1203 W Green St, Urbana)",
+        "status": "uncertain",
+        "fits_scope": true,
+        "popularity_signal": "61 Google reviews, rated 4.9 (Crema). Named in the Her Campus guide.",
+        "source_urls": [
+          "https://cremaapp.com/shop/6c6ed36c-ef86-4364-ad31-43f5f8aa05d0",
+          "https://localwiki.org/cu/Etc._Coffeehouse",
+          "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+        ],
+        "reason": "Donation-based, self-serve coffeehouse run by volunteers. Crema lists it as operating, but I found no dated 2025-26 primary source, so status is uncertain.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "It's in the Wesley Foundation, rated 4.9 with 61 reviews. A niche community spot, and its status is uncertain."
+      },
+      {
+        "name": "The Library Café",
+        "aliases": [
+          "Library Cafe",
+          "The Library Cafe",
+          "Champaign Public Library cafe",
+          "Champaign Library cafe"
+        ],
+        "area": "Downtown Champaign (Champaign Public Library, 200 W Green St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "36 Google reviews (Crema). On mycoffeeexplorer's May 2026 list.",
+        "source_urls": [
+          "https://champaign.org/visit/cafe",
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/urbana"
+        ],
+        "reason": "Library staff run it and serve Columbia Street coffee. A city library, not a campus one. This space was formerly the Champaign library's Latte Da cafe.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "It's in the Champaign Public Library (36 reviews), so only locals would name it."
+      },
+      {
+        "name": "Hopscotch Bakery + Market",
+        "aliases": [
+          "Hopscotch",
+          "Hopscotch Bakery"
+        ],
+        "area": "West Champaign (802 W John St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "On mycoffeeexplorer's May 2026 list (4.5) and the ChambanaMoms coffee list. No review count found.",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+        ],
+        "reason": "Bakery-cafe that appears in coffee guides.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "It's a West Champaign bakery that locals know and students rarely do."
+      },
+      {
+        "name": "Pekara Bakery & Bistro",
+        "aliases": [
+          "Pekara",
+          "Pekara Bakery"
+        ],
+        "area": "Champaign (811 W Springfield Ave)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "365 Google reviews (Crema).",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/champaign"
+        ],
+        "reason": "Bakery-cafe that appears in coffee guides.",
+        "tier": "rare",
+        "votes": [
+          "deep_cut",
+          "rare",
+          "rare"
+        ],
+        "tier_why": "It has 365 reviews and is on Springfield near campus, but it's seen as a bakery-bistro, so only some players will think of it for coffee."
+      },
+      {
+        "name": "Tasty Tart",
+        "aliases": [
+          "Tasty Tart",
+          "The Tasty Tart",
+          "Tasty Tart Bakery"
+        ],
+        "area": "Downtown Champaign (405 S Neil St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "185 Google reviews (Crema).",
+        "source_urls": [
+          "https://mycoffeeexplorer.com/guides/champaign-il",
+          "https://cremaapp.com/coffee/illinois/champaign"
+        ],
+        "reason": "Bakery with coffee, listed in coffee guides. Deep cut.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "It's a downtown bakery (185 reviews), and coffee isn't what it's known for."
+      },
+      {
+        "name": "Elm City Coffee",
+        "aliases": [
+          "Elm City",
+          "Elm City Coffee"
+        ],
+        "area": "Downtown Urbana (208 W Main St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "55 Google reviews (Crema). On the current ChambanaMoms coffee list.",
+        "source_urls": [
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-spots-to-enjoy-coffee/",
+          "https://www.yahoo.com/news/food-drink-shopping-options-popping-023610019.html"
+        ],
+        "reason": "Opened Dec 13, 2024. The MapQuest 'Closed' label is undated and unconfirmed. Dropped 'Elm City Roastery' (the roastery is in Jacksonville, IL).",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "It's in downtown Urbana with 55 reviews, a local-only pick."
+      },
+      {
+        "name": "Good Judys Espresso & Bagel Bar",
+        "aliases": [
+          "Good Judys",
+          "Good Judy's",
+          "Good Judys Bagels"
+        ],
+        "area": "SE Urbana (2740 S Philo Rd Ste D)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "127 Google reviews (Crema). Daily Illini 'Humans of CU' profile, Apr 2025.",
+        "source_urls": [
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://dailyillini.com/life_and_culture-stories/profiles/humans-of-cu/2025/04/10/cu-humans-2025-good-judys",
+          "https://www.chambanamoms.com/2024/08/22/good-judys-bagels-opening-shop-at-the-pines-in-urbana/"
+        ],
+        "reason": "No closure report found. The MapQuest 'Closed' label is undated. Far from campus, so a rare answer.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "It's on Philo Rd in SE Urbana, far from campus. Only a few locals would name it."
+      },
+      {
+        "name": "Farmhouse Coffee Bar",
+        "aliases": [
+          "Farmhouse",
+          "Farmhouse Coffee Bar",
+          "Harvest Market coffee"
+        ],
+        "area": "South Champaign (inside Harvest Market, S Neil St)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "Named on the ChambanaMoms coffee list. No review count found.",
+        "source_urls": [
+          "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+        ],
+        "reason": "Real place, but far from campus.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "It's inside Harvest Market in south Champaign, and no review count was found."
+      },
+      {
+        "name": "Lazy Daisy Diner + Cafe",
+        "aliases": [
+          "Lazy Daisy",
+          "Lazy Daisy Cafe"
+        ],
+        "area": "Downtown Urbana (Lincoln Square)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "181 Google reviews (Crema). On the ChambanaMoms coffee list.",
+        "source_urls": [
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+        ],
+        "reason": "Diner-cafe that coffee guides list. Borderline but acceptable.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "It's in Lincoln Square in Urbana (181 reviews). People think of it for brunch first."
+      },
+      {
+        "name": "Art Mart",
+        "aliases": [
+          "Art Mart",
+          "Artmart",
+          "Art Mart cafe"
+        ],
+        "area": "South Champaign (1705 S Prospect Ave)",
+        "status": "open",
+        "fits_scope": true,
+        "popularity_signal": "456 Google reviews (Crema).",
+        "source_urls": [
+          "https://cremaapp.com/coffee/illinois/urbana"
+        ],
+        "reason": "Gift and kitchen shop with an espresso bar. Borderline; Crema lists it as a coffee spot.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "deep_cut"
+        ],
+        "tier_why": "It has 456 reviews but is a south Champaign gourmet market, mostly for locals."
+      },
+      {
+        "name": "Courier Cafe",
+        "aliases": [
+          "Courier Cafe",
+          "The Courier",
+          "Courier",
+          "Courier Café",
+          "The Courier Cafe"
+        ],
+        "area": "Downtown Urbana (111 N Race St)",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "1,920 Google reviews plus 362 on TripAdvisor (Wanderlog). The best-known Urbana diner-cafe.",
+        "source_urls": [
+          "https://ipmnewsroom.org/building-issues-force-urbana-cafe-to-close-temporarily/",
+          "https://wanderlog.com/list/geoCategory/294369",
+          "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-spots-to-enjoy-coffee/"
+        ],
+        "reason": "Closed for brick facade problems (IPM, Dec 20, 2025). The 2026 ChambanaMoms list still says 'temporarily closed', and Wanderlog marks it permanently closed. I found no reopening.",
+        "tier": "deep_cut",
+        "votes": [
+          "deep_cut",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "This famous Urbana diner (1,920 reviews) is now closed. It's well remembered, but as a diner more than a coffee stop."
+      },
+      {
+        "name": "Cafeteria & Company",
+        "aliases": [
+          "Cafeteria & Company",
+          "Cafeteria and Company",
+          "Cafeteria & Co",
+          "Caf & Co"
+        ],
+        "area": "Downtown Urbana (208 W Main St)",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "155 Google reviews (Wanderlog, marked permanently closed).",
+        "source_urls": [
+          "https://wanderlog.com/list/geoCategory/294369",
+          "https://www.yahoo.com/news/food-drink-shopping-options-popping-023610019.html"
+        ],
+        "reason": "Permanently closed. Elm City Coffee took over the space in Dec 2024. Legacy answer.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "This closed downtown Urbana cafe (155 reviews) would only come from longtime locals."
+      },
+      {
+        "name": "Aroma Cafe",
+        "aliases": [
+          "Aroma",
+          "Aroma Cafe",
+          "Aroma Coffee"
+        ],
+        "area": "Downtown Champaign (6 Taylor St)",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "347 Google reviews plus 40 on TripAdvisor (Wanderlog, marked permanently closed).",
+        "source_urls": [
+          "https://wanderlog.com/list/geoCategory/294369"
+        ],
+        "reason": "Permanently closed. Legacy answer.",
+        "tier": "deep_cut",
+        "votes": [
+          "krillion",
+          "deep_cut",
+          "rare"
+        ],
+        "tier_why": "This closed downtown cafe (347 reviews) is still remembered by grads and locals."
+      },
+      {
+        "name": "Cafe Zojo",
+        "aliases": [
+          "Cafe Zojo",
+          "Café Zojo",
+          "Zojo"
+        ],
+        "area": "SE Urbana (2740 S Philo Rd Ste D)",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://localwiki.org/cu/Cafe_Zojo",
+          "https://cremaapp.com/coffee/illinois/urbana"
+        ],
+        "reason": "Closure is inferred: Good Judys has occupied the same suite (2740 S Philo Rd Ste D) since Dec 2024. Legacy answer and far from campus.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "krillion"
+        ],
+        "tier_why": "It's closed, it was in SE Urbana, and there's no popularity signal at all."
+      },
+      {
+        "name": "Pandamonium Doughnuts",
+        "aliases": [
+          "Pandamonium",
+          "Pandamonium Doughnuts",
+          "Panda donuts"
+        ],
+        "area": "South Champaign (1105 Windsor Rd)",
+        "status": "closed",
+        "fits_scope": false,
+        "popularity_signal": "290 Google reviews (Wanderlog, permanently closed). Voted best C-U donuts 2017-22.",
+        "source_urls": [
+          "https://www.yahoo.com/news/pandamonium-doughnuts-champaign-closing-near-022122409.html",
+          "https://wanderlog.com/list/geoCategory/294369",
+          "https://www.yahoo.com/news/danville-royal-donut-announces-expansion-181901602.html"
+        ],
+        "reason": "Closed June 28, 2025, and Royal Donut took over the space. A doughnut shop, not a coffee answer.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Hammerhead Coffee",
+        "aliases": [
+          "Hammerhead",
+          "Hammerhead Coffee"
+        ],
+        "area": "Campustown (608 E University Ave)",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "Daily Illini opening coverage in 2016 and an ownership story in 2018. No current listing.",
+        "source_urls": [
+          "https://dailyillini.com/?p=138181",
+          "https://dailyillini.com/features/2018/08/27/hammerhead-coffee-owner-junior",
+          "https://www.smilepolitely.com/splog/bearology-bubble-tea-on-university-avenue-has-closed/"
+        ],
+        "reason": "Smile Politely says the space was Hammerhead from 2016 to 2019, then Bearology (also closed). Hey Bobo now occupies the address. Legacy answer.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "This closed Campustown shop was covered by the Daily Illini in 2016 and 2018. Only alumni from that era would remember it."
+      },
+      {
+        "name": "Biggby Coffee",
+        "aliases": [
+          "Biggby",
+          "Biggby Coffee",
+          "Biggby's",
+          "Bigby"
+        ],
+        "area": "North Champaign",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "none found (no current listing)",
+        "source_urls": [
+          "https://www.chambanamoms.com/2019/10/17/biggby-coffee-leaves-champaign-urbana/",
+          "https://biggby.com/biggby-coffee-comes-to-champaign-illinois/"
+        ],
+        "reason": "The last C-U store closed Oct 20, 2019, leaving Biggby with no Illinois locations. Legacy answer.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "krillion"
+        ],
+        "tier_why": "This closed north Champaign location has no current listing."
+      },
+      {
+        "name": "Bar Guiliani",
+        "aliases": [
+          "Bar Guiliani",
+          "Bar Giuliani",
+          "Guiliani",
+          "Giuliani"
+        ],
+        "area": "Campustown (Green St)",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "Mentioned in the UIAA alumni nostalgia piece.",
+        "source_urls": [
+          "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/"
+        ],
+        "reason": "UIAA says it closed permanently the night before a 2008 graduation. Legacy answer only.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "This closed Green St spot only shows up in an alumni nostalgia piece."
+      },
+      {
+        "name": "The Daily Grind",
+        "aliases": [
+          "Daily Grind",
+          "The Daily Grind"
+        ],
+        "area": "Campustown",
+        "status": "closed",
+        "fits_scope": true,
+        "popularity_signal": "Mentioned in the UIAA alumni nostalgia piece.",
+        "source_urls": [
+          "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/"
+        ],
+        "reason": "Alumni say they miss it, which implies it closed; the article does not state a date. Legacy answer only.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "This closed Campustown spot only shows up in an alumni nostalgia piece."
+      },
+      {
+        "name": "Latte Da",
+        "aliases": [
+          "Latte Da",
+          "Latte Da!",
+          "Latté Da!",
+          "Latte Da Cafe"
+        ],
+        "area": "Formerly Lincoln Hall, VetMed and both public libraries",
+        "status": "uncertain",
+        "fits_scope": true,
+        "popularity_signal": "87 Google reviews on an old listing at the Champaign Public Library address (Crema).",
+        "source_urls": [
+          "https://dailyillini.com/uncategorized/2013/09/09/latte-da-cafe-coffee-bar-opens-6th-location-in-lincoln-hall/",
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://champaign.org/visit/cafe"
+        ],
+        "reason": "The Champaign Public Library cafe is now 'The Library Café', run by library staff with Columbia Street coffee, so that Latte Da location is gone. I found no current evidence for Lincoln Hall or VetMed. Probably defunct.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "It used to be in Lincoln Hall, VetMed and the libraries, and only an old listing remains. Long-ago students would remember it."
+      },
+      {
+        "name": "Einstein Bros Bagels",
+        "aliases": [
+          "Einstein Bros",
+          "Einstein's",
+          "Einsteins",
+          "Einstein",
+          "Einstein Bagels",
+          "Einstein Brothers"
+        ],
+        "area": "Urbana (901 W University Ave)",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "Official locator lists one Urbana store. Campus stores at Siebel/VetMed (2016) and the Union (2013) are not current.",
+        "source_urls": [
+          "https://locations.einsteinbros.com/us/il/urbana",
+          "https://news.illinois.edu/einstein-bros-bagels-opens-at-siebel-center-and-vet-med/",
+          "https://union.illinois.edu/food"
+        ],
+        "reason": "A bagel shop more than a coffee place. The Union food page no longer lists it. Leave the scope call to the team.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Caribou Coffee",
+        "aliases": [
+          "Caribou",
+          "Caribou Coffee",
+          "Caribou Cafe"
+        ],
+        "area": "Formerly inside Einstein Bros (N Prospect; University & Lincoln)",
+        "status": "uncertain",
+        "fits_scope": true,
+        "popularity_signal": "none found (no current listing)",
+        "source_urls": [
+          "https://www.chambanamoms.com/2018/07/09/caribou-coffee-einstein-bagels/",
+          "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+        ],
+        "reason": "Only 2018 sources describe these in-Einstein kiosks, and I found no current Caribou listing in C-U. Probably defunct.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "It used to be inside Einstein Bros and has no current listing. Midwesterners might guess it as a chain name."
+      },
+      {
+        "name": "Gloria Jean's Coffees",
+        "aliases": [
+          "Gloria Jean's",
+          "Gloria Jeans"
+        ],
+        "area": "North Champaign (Market Place mall, 2000 N Neil St)",
+        "status": "uncertain",
+        "fits_scope": true,
+        "popularity_signal": "43 Google reviews, rated 3.1 (Crema).",
+        "source_urls": [
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://www.ubereats.com/store/gloria-jeans-coffee-2000-north-neil-street/99NnrzfJX8aj3cZx1DupjQ"
+        ],
+        "reason": "Crema still lists it, but MapQuest shows 'Closed' (undated). Far from campus; a rare answer.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "krillion"
+        ],
+        "tier_why": "It's a mall kiosk at Market Place, rated 3.1 with 43 reviews, and almost nobody thinks of it."
+      },
+      {
+        "name": "Panera Bread",
+        "aliases": [
+          "Panera",
+          "Panera Bread"
+        ],
+        "area": "Campustown (616 E Green St, status unclear)",
+        "status": "uncertain",
+        "fits_scope": false,
+        "popularity_signal": "Green St store opened in 2009. National chain.",
+        "source_urls": [
+          "https://www.groupon.com/biz/champaign-il/panera-bread",
+          "https://dailyillini.com/news-stories/2009/05/29/panera-set-to-open-june-8-4/"
+        ],
+        "reason": "A bakery-cafe chain, not a coffee answer. I could not confirm the Green St store's 2026 status (the Panera locator would not load), and the Kirby Ave store is marked closed.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "The Bread Company",
+        "aliases": [
+          "Bread Company",
+          "The Bread Company",
+          "Bread Co"
+        ],
+        "area": "Urbana near campus (706 S Goodwin Ave)",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "Listed in the Daily Illini 2023 study-spot guide.",
+        "source_urls": [
+          "https://dailyillini.com/?p=323031",
+          "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/"
+        ],
+        "reason": "A sandwich and European restaurant-bakery. A student study spot, but not a coffee shop. Borderline.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Hey Bobo Cafe",
+        "aliases": [
+          "Hey Bobo",
+          "Hey Bobo Cafe"
+        ],
+        "area": "Campustown (608 E University Ave)",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "45 Google reviews (Crema).",
+        "source_urls": [
+          "https://cremaapp.com/shop/45f7d577-a4ca-4906-a41a-13294c91a3e7",
+          "https://cremaapp.com/coffee/illinois/champaign"
+        ],
+        "reason": "A dessert and boba cafe (known for matcha snow ice). Borderline for a coffee prompt. Dropped 'Bobo'.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Strawberry Fields Cafe",
+        "aliases": [
+          "Strawberry Fields"
+        ],
+        "area": "Urbana (306 W Springfield Ave)",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "270-272 Google reviews (Crema). Mentioned by UIAA alumni.",
+        "source_urls": [
+          "https://cremaapp.com/coffee/illinois/urbana",
+          "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/"
+        ],
+        "reason": "A natural-foods grocery with a cafe. Borderline.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Common Ground Food Co-op",
+        "aliases": [
+          "Common Ground",
+          "Common Ground Co-op",
+          "the Co-op"
+        ],
+        "area": "Downtown Urbana (Lincoln Square)",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "none found",
+        "source_urls": [
+          "https://cremaapp.com/shop/1441d5aa-6d46-4653-ba1c-d0c7c646e162",
+          "https://www.happycow.net/reviews/common-ground-food-co-op-urbana-4399"
+        ],
+        "reason": "A grocery co-op with a deli/coffee counter. Most students would not accept it as a coffee place.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "NitroCup",
+        "aliases": [
+          "NitroCup",
+          "Nitro Cup"
+        ],
+        "area": "Mobile (Urbana Market at the Square)",
+        "status": "uncertain",
+        "fits_scope": false,
+        "popularity_signal": "Older Smile Politely and Mahomet Daily coverage only.",
+        "source_urls": [
+          "https://mahometdaily.com/?p=9109"
+        ],
+        "reason": "A nitro cold brew vendor selling from a tricycle, not a fixed cafe. I found no recent activity; probably defunct.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      },
+      {
+        "name": "Bevande",
+        "aliases": [
+          "Bevande",
+          "Bevande Cafe"
+        ],
+        "area": "Engineering Quad (105 S Mathews Ave)",
+        "status": "uncertain",
+        "fits_scope": true,
+        "popularity_signal": "none found beyond an older Her Campus guide",
+        "source_urls": [
+          "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+        ],
+        "reason": "Appears in only one undated, older guide, with no current listing. Probably closed. Legacy answer only.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "deep_cut"
+        ],
+        "tier_why": "It only appears in an older Her Campus guide, and its status is unverified."
+      },
+      {
+        "name": "The Toasted Bean",
+        "aliases": [
+          "Toasted Bean",
+          "The Toasted Bean"
+        ],
+        "area": "Campustown (706 S Sixth St)",
+        "status": "uncertain",
+        "fits_scope": true,
+        "popularity_signal": "none found beyond an older Her Campus guide",
+        "source_urls": [
+          "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+        ],
+        "reason": "Appears in only one undated, older guide, with no current listing. Probably closed. Legacy answer only.",
+        "tier": "krillion",
+        "votes": [
+          "krillion",
+          "krillion",
+          "krillion"
+        ],
+        "tier_why": "It only appears in an older Her Campus guide, and its status is unverified."
+      },
+      {
+        "name": "Cocomero",
+        "aliases": [
+          "Cocomero"
+        ],
+        "area": "Campustown (709 S Wright St)",
+        "status": "open",
+        "fits_scope": false,
+        "popularity_signal": "623 Google reviews (Crema's Champaign coffee list). On Wright St since 2009.",
+        "source_urls": [
+          "https://cremaapp.com/coffee/illinois/champaign",
+          "https://localwiki.org/cu/Cocomero_Frozen_Yogurt"
+        ],
+        "reason": "MISSING candidate, added. Crema lists it as a coffee shop, but it is mainly frozen yogurt and bubble tea. Players may type it, so the team should decide whether to accept it or explicitly reject it.",
+        "tier": null,
+        "votes": null,
+        "tier_why": null
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Brien's Bistro",
+        "reason": "The Illini Union food page describes it as a locally owned American restaurant serving burgers, fries and sandwiches. It is not a coffee place."
+      },
+      {
+        "name": "Huey's Coffee (Urbana)",
+        "reason": "Not a harvester candidate; noting it to prevent a false add. It came up in search but is in Urbana, Ohio (Springfield News-Sun), not Urbana, IL."
+      },
+      {
+        "name": "Coffee Hound Roasters (407 N Main St)",
+        "reason": "Not a harvester candidate. Crema's Champaign list includes it, but 407 N Main St appears to be a Bloomington-Normal address rather than C-U. Do not add without verification."
+      }
+    ],
+    "gem": {
+      "name": "Bevier Cafe",
+      "why": "It's on campus and student-run by Bevier Hall's hospitality and food science program, and it got a Daily Illini feature in Dec 2025. ACES students and anyone who has had a class in Bevier will type it, so a few players get it and everyone else says 'oh yeah, that place.' That's better than a closed or downtown-only answer nobody can confirm."
+    },
+    "too_clever": [
+      "Caffe Paradiso",
+      "BrewLab Coffee",
+      "Cafe Kopi",
+      "Yummy Future",
+      "Dutch Bros"
+    ],
+    "alias_collisions": [
+      {
+        "a": "Sinclaire's Coffee",
+        "a_text": "law cafe",
+        "b": "Corner Cafe",
+        "b_text": "far cafe",
+        "distance": 2
+      },
+      {
+        "a": "Cafe Kopi",
+        "a_text": "kopi cafe",
+        "b": "Intermezzo Cafe",
+        "b_text": "kcpa cafe",
+        "distance": 2
+      },
+      {
+        "a": "Cafe Kopi",
+        "a_text": "copi",
+        "b": "Cotti Coffee",
+        "b_text": "cotti",
+        "distance": 2
+      },
+      {
+        "a": "The Caffeinator",
+        "a_text": "ike cafe",
+        "b": "InfiniTEA",
+        "b_text": "isr cafe",
+        "distance": 2
+      },
+      {
+        "a": "The Caffeinator",
+        "a_text": "ike cafe",
+        "b": "Array Cafe",
+        "b_text": "igb cafe",
+        "distance": 2
+      },
+      {
+        "a": "The Caffeinator",
+        "a_text": "ike cafe",
+        "b": "Daily Byte Café",
+        "b_text": "ece cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "corner cafe",
+        "b": "Courier Cafe",
+        "b_text": "courier cafe",
+        "distance": 2
+      },
+      {
+        "a": "Corner Cafe",
+        "a_text": "far cafe",
+        "b": "InfiniTEA",
+        "b_text": "isr cafe",
+        "distance": 2
+      },
+      {
+        "a": "InfiniTEA",
+        "a_text": "isr cafe",
+        "b": "Array Cafe",
+        "b_text": "igb cafe",
+        "distance": 2
+      }
+    ]
+  }
+]

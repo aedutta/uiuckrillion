@@ -8,11 +8,19 @@ For local development with Python 3, run this from the checkout and visit http:/
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Preview
+## Playtest
 
-Type a building name and press Enter or **Preview result**. Every nonblank entry gets the same example score. **Try again** clears the field. **How to play** explains the proposed format and **Leaderboard** shows fictional players.
+Press **Begin** to play today's seven prompts, 25 seconds each. Everyone gets the same set each day, with a new one at midnight Central. Prompts come from `prompts/manifest.json` in a shuffled deck, so none repeats until the deck runs out; adding prompts reshuffles future days. After the daily game, players can practice with random prompts. Answers are matched with typo tolerance (`matcher.js`). Each answer grows a cornstalk, and rarer answers grow taller, past the Alma Mater (13 ft) and the Altgeld bell tower (132 ft). Tiers: Popcorn 10, Knee-High 30, Sky-High 60, Bell Tower 85. Each prompt's one gem answer scores Illini, 100. (The data files keep the tier keys `plankton`, `schooler`, `rare`, `deep_cut` and `krillion`.) Unrecognized guesses can be retried until time runs out. The results screen shows the seven stalks as a cornfield and can copy a share grid. Add `?prompt=bars` to play one prompt.
 
-The working title, seven daily prompts, 25 seconds per prompt and rarity scoring are proposals. Only one screen is mocked up. The clock stays paused. There is no answer matching, actual scoring, daily rotation, storage, authentication, backend, analytics or advertising.
+Sounds are synthesized in `sound.js` with Web Audio; there are no audio files. The speaker button mutes them, and the choice is remembered on that device.
+
+Answer lists are drafts. There is no daily rotation, accounts, analytics or advertising yet. **Leaderboard** still shows fictional players.
+
+## Playtest feedback
+
+The beta logs anonymously to the Google Sheet in `config.js`. Each round becomes a row in **plays**: every guess, the final answer, its tier and time taken. These rows are the data for re-tiering answers by how often people really give them. Each finished game becomes a row in **games**, and the results screen's thumbs up/down and comment go to **ratings**. Players are identified only by a random id stored in their browser.
+
+After a round, players can report something they typed that wasn't recognized, or a match they didn't mean. **Suggest a question** sends new prompt ideas. To collect these in a Google Sheet, follow the setup steps at the top of `scripts/feedback_apps_script.gs` and paste the web-app URL into `config.js` as `feedbackUrl`. Until then, reports stay in the player's browser and the results screen offers to copy them. Reports contain only the prompt, the typed text, the matched answer, a build label and a timestamp.
 
 ## Design notes
 
@@ -20,10 +28,11 @@ The fun is comparing different correct answers to the same question. [Berkrillio
 
 ## Editing and checks
 
-- Edit the sample content and native dialogs in `index.html`, responsive layout in `style.css`, and temporary transitions in `preview.js`.
-- Original pixel artwork lives in `assets/`. Jersey 10 is bundled under the [SIL Open Font License](assets/OFL.txt).
-- Run `node --check preview.js` with Node.js for syntax. No lint or automated test suite is configured.
-- On desktop and a narrow phone, check empty input, answer preview, reset focus, and opening and dismissing both dialogs.
+- Markup and dialogs live in `index.html`, layout in `style.css`, the game loop in `game.js`, answer matching in `matcher.js`, sounds in `sound.js` and team settings in `config.js`.
+- Each prompt is a JSON file in `prompts/` and must be listed in `prompts/manifest.json`. `scripts/build_classes.py` regenerates `prompts/classes.json`.
+- Original pixel artwork lives in `assets/`. Dark mode uses `assets/quad-night.png`, generated from `quad.png` by `python scripts/make_night_art.py`; rerun it after editing the day art. Jersey 10 is bundled under the [SIL Open Font License](assets/OFL.txt).
+- Run `node --test tests/` for matcher tests and `node scripts/eval_matcher.js` for the typo stress test across every prompt.
+- On desktop and a narrow phone, play a full game: typo matching, the "did you mean" choices, timeout, results, and both dialogs.
 
 ## Next steps
 

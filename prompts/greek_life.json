@@ -1,0 +1,1489 @@
+{
+  "prompt": "Name a UIUC fraternity or sorority",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Fraternities and sororities currently recognized at UIUC per the Office of Fraternity & Sorority Affairs (or the councils' official sites). Include Greek-letter names and common nicknames (e.g. \"Sig Ep\", \"Pike\"). Tag council (IFC, Panhellenic, NPHC, MGC, etc.).",
+  "gem": {
+    "name": "Triangle Fraternity",
+    "why": "Active engineering, architecture and science fraternity founded at the University of Illinois in 1907. It's a satisfying one-word answer that only STEM-minded or history-aware students will type."
+  },
+  "too_clever": [
+    "Phi Gamma Delta International Fraternity",
+    "Alpha Epsilon Pi Fraternity",
+    "Zeta Beta Tau Fraternity",
+    "Alpha Phi Alpha Fraternity, Inc.",
+    "Alpha Kappa Alpha Sorority, Inc.",
+    "Delta Upsilon International Fraternity",
+    "Alpha Gamma Rho Fraternity"
+  ],
+  "answers": [
+    {
+      "name": "Alpha Phi Fraternity",
+      "aliases": [
+        "Alpha Phi"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaPhi"
+      ]
+    },
+    {
+      "name": "Kappa Kappa Gamma Fraternity",
+      "aliases": [
+        "Kappa Kappa Gamma",
+        "Kappa",
+        "KKG"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/KappaKappaGamma"
+      ]
+    },
+    {
+      "name": "Pi Kappa Alpha Fraternity",
+      "aliases": [
+        "Pi Kappa Alpha",
+        "Pike",
+        "Pikes"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PiKappaAlpha"
+      ]
+    },
+    {
+      "name": "Sigma Alpha Epsilon Fraternity",
+      "aliases": [
+        "Sigma Alpha Epsilon",
+        "SAE"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/SigmaAlphaEpsilon"
+      ]
+    },
+    {
+      "name": "Sigma Chi Fraternity",
+      "aliases": [
+        "Sigma Chi",
+        "Sig Chi"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/SigmaChi"
+      ]
+    },
+    {
+      "name": "Alpha Chi Omega Fraternity",
+      "aliases": [
+        "Alpha Chi Omega",
+        "Alpha Chi",
+        "AChiO",
+        "AXO"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaChiOmega"
+      ]
+    },
+    {
+      "name": "Alpha Delta Pi Sorority",
+      "aliases": [
+        "Alpha Delta Pi",
+        "ADPi",
+        "AD Pi"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaDeltaPi"
+      ]
+    },
+    {
+      "name": "Alpha Epsilon Pi Fraternity",
+      "aliases": [
+        "Alpha Epsilon Pi",
+        "AEPi",
+        "AE Pi"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/AlphaEpsilonPi"
+      ]
+    },
+    {
+      "name": "Alpha Kappa Alpha Sorority, Inc.",
+      "aliases": [
+        "Alpha Kappa Alpha",
+        "AKA"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "BGC (Black Greek Council / NPHC) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaKappaAlpha"
+      ]
+    },
+    {
+      "name": "Alpha Phi Alpha Fraternity, Inc.",
+      "aliases": [
+        "Alpha Phi Alpha",
+        "Alpha",
+        "Alphas"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "BGC (Black Greek Council / NPHC) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/AlphaPhiAlpha",
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaPiSigma"
+      ]
+    },
+    {
+      "name": "Beta Theta Pi Fraternity",
+      "aliases": [
+        "Beta Theta Pi",
+        "Beta"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/BetaThetaPi"
+      ]
+    },
+    {
+      "name": "Chi Omega Fraternity",
+      "aliases": [
+        "Chi Omega",
+        "ChiO",
+        "Chi O"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/ChiOmega"
+      ]
+    },
+    {
+      "name": "Delta Delta Delta Fraternity",
+      "aliases": [
+        "Delta Delta Delta",
+        "Tri Delta",
+        "Tri Delt",
+        "Tri-Delta",
+        "DDD"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/DeltaDeltaDelta"
+      ]
+    },
+    {
+      "name": "Delta Gamma Fraternity",
+      "aliases": [
+        "Delta Gamma",
+        "DG"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/DeltaGamma"
+      ]
+    },
+    {
+      "name": "Delta Upsilon International Fraternity",
+      "aliases": [
+        "Delta Upsilon",
+        "DU"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/DeltaUpsilon"
+      ]
+    },
+    {
+      "name": "Gamma Phi Beta Sorority",
+      "aliases": [
+        "Gamma Phi Beta",
+        "Gamma Phi",
+        "Gphi",
+        "G Phi"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/GammaPhiBeta"
+      ]
+    },
+    {
+      "name": "Kappa Alpha Theta Fraternity",
+      "aliases": [
+        "Kappa Alpha Theta",
+        "Theta"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/KappaAlphaTheta"
+      ]
+    },
+    {
+      "name": "Kappa Sigma Fraternity",
+      "aliases": [
+        "Kappa Sigma",
+        "Kappa Sig"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/KappaSigma"
+      ]
+    },
+    {
+      "name": "Phi Gamma Delta International Fraternity",
+      "aliases": [
+        "Phi Gamma Delta",
+        "Fiji",
+        "Phi Gam"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PhiGammaDelta"
+      ]
+    },
+    {
+      "name": "Phi Kappa Psi Fraternity",
+      "aliases": [
+        "Phi Kappa Psi",
+        "Phi Psi"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PhiKappaPsi"
+      ]
+    },
+    {
+      "name": "Pi Beta Phi Fraternity for Women",
+      "aliases": [
+        "Pi Beta Phi",
+        "Pi Phi"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/PiBetaPhi"
+      ]
+    },
+    {
+      "name": "Sigma Nu Fraternity",
+      "aliases": [
+        "Sigma Nu"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/SigmaNu"
+      ]
+    },
+    {
+      "name": "Sigma Phi Epsilon Fraternity",
+      "aliases": [
+        "Sigma Phi Epsilon",
+        "SigEp",
+        "Sig Ep"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/SigmaPhiEpsilon"
+      ]
+    },
+    {
+      "name": "Theta Chi Fraternity",
+      "aliases": [
+        "Theta Chi"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/ThetaChi"
+      ]
+    },
+    {
+      "name": "Zeta Beta Tau Fraternity",
+      "aliases": [
+        "Zeta Beta Tau",
+        "ZBT"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/ZetaBetaTau"
+      ]
+    },
+    {
+      "name": "Acacia Fraternity",
+      "aliases": [
+        "Acacia"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/Acacia"
+      ]
+    },
+    {
+      "name": "Alpha Delta Phi Fraternity",
+      "aliases": [
+        "Alpha Delta Phi",
+        "Alpha Delts",
+        "Alpha Delt",
+        "ADPhi"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/AlphaDeltaPhi"
+      ]
+    },
+    {
+      "name": "Alpha Epsilon Phi Sorority",
+      "aliases": [
+        "Alpha Epsilon Phi",
+        "AEPhi",
+        "AE Phi"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaEpsilonPhi"
+      ]
+    },
+    {
+      "name": "Alpha Gamma Delta Fraternity",
+      "aliases": [
+        "Alpha Gamma Delta",
+        "AGD",
+        "Alpha Gam"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaGammaDelta"
+      ]
+    },
+    {
+      "name": "Alpha Gamma Rho Fraternity",
+      "aliases": [
+        "Alpha Gamma Rho",
+        "AGR",
+        "Aggers"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/AlphaGammaRho"
+      ]
+    },
+    {
+      "name": "Alpha Omicron Pi Fraternity",
+      "aliases": [
+        "Alpha Omicron Pi",
+        "AOPi",
+        "AO Pi",
+        "AOII"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaOmicronPi"
+      ]
+    },
+    {
+      "name": "Alpha Tau Omega National Fraternity",
+      "aliases": [
+        "Alpha Tau Omega",
+        "ATO"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/AlphaTauOmega"
+      ]
+    },
+    {
+      "name": "Alpha Xi Delta Fraternity",
+      "aliases": [
+        "Alpha Xi Delta",
+        "AXiD",
+        "Alpha Xi"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaXiDelta"
+      ]
+    },
+    {
+      "name": "Chi Psi Fraternity",
+      "aliases": [
+        "Chi Psi"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/ChiPsi"
+      ]
+    },
+    {
+      "name": "Delta Chi Fraternity",
+      "aliases": [
+        "Delta Chi",
+        "D-Chi",
+        "DChi"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/DeltaChi"
+      ]
+    },
+    {
+      "name": "Delta Kappa Epsilon Fraternity",
+      "aliases": [
+        "Delta Kappa Epsilon",
+        "Deke",
+        "DKE"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/DeltaKappaEpsilon"
+      ]
+    },
+    {
+      "name": "Delta Sigma Theta Sorority, Inc.",
+      "aliases": [
+        "Delta Sigma Theta",
+        "Delta",
+        "Deltas",
+        "DST"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "BGC (Black Greek Council / NPHC) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/DeltaSigmaTheta"
+      ]
+    },
+    {
+      "name": "Delta Zeta Sorority",
+      "aliases": [
+        "Delta Zeta",
+        "DZ"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/DeltaZeta"
+      ]
+    },
+    {
+      "name": "FarmHouse International Fraternity",
+      "aliases": [
+        "FarmHouse",
+        "Farm House"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/FarmHouse"
+      ]
+    },
+    {
+      "name": "Kappa Delta Sorority",
+      "aliases": [
+        "Kappa Delta",
+        "KD"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/KappaDelta"
+      ]
+    },
+    {
+      "name": "Lambda Phi Epsilon International Fraternity, Inc.",
+      "aliases": [
+        "Lambda Phi Epsilon",
+        "LPhiE",
+        "Lambda Phi"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/LambdaPhiEpsilon"
+      ]
+    },
+    {
+      "name": "Omega Psi Phi Fraternity, Inc.",
+      "aliases": [
+        "Omega Psi Phi",
+        "Omegas",
+        "Ques"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "BGC (Black Greek Council / NPHC) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/OmegaPsiPhi"
+      ]
+    },
+    {
+      "name": "Phi Kappa Tau Fraternity",
+      "aliases": [
+        "Phi Kappa Tau",
+        "Phi Tau"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PhiKappaTau"
+      ]
+    },
+    {
+      "name": "Phi Kappa Theta Fraternity",
+      "aliases": [
+        "Phi Kappa Theta",
+        "Phi Kap"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PhiKappaTheta"
+      ]
+    },
+    {
+      "name": "Phi Sigma Kappa Fraternity",
+      "aliases": [
+        "Phi Sigma Kappa",
+        "Phi Sig"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PhiSigmaKappa",
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/PhiSigmaSigma"
+      ]
+    },
+    {
+      "name": "Pi Kappa Phi Fraternity",
+      "aliases": [
+        "Pi Kappa Phi",
+        "Pi Kapp",
+        "Pi Kap"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PiKappaPhi"
+      ]
+    },
+    {
+      "name": "Sigma Alpha Mu Fraternity",
+      "aliases": [
+        "Sigma Alpha Mu",
+        "SAMMY",
+        "Sammy",
+        "SAM"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/SigmaAlphaMu"
+      ]
+    },
+    {
+      "name": "Sigma Delta Tau National Sorority",
+      "aliases": [
+        "Sigma Delta Tau",
+        "SDT"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/SigmaDeltaTau"
+      ]
+    },
+    {
+      "name": "Zeta Psi Fraternity",
+      "aliases": [
+        "Zeta Psi",
+        "Zete"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/ZetaPsi"
+      ]
+    },
+    {
+      "name": "alpha Kappa Delta Phi International Sorority, Inc.",
+      "aliases": [
+        "alpha Kappa Delta Phi",
+        "Alpha Kappa Delta Phi",
+        "aKDPhi"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaKappaDeltaPhi"
+      ]
+    },
+    {
+      "name": "Alpha Gamma Sigma National Agricultural Fraternity",
+      "aliases": [
+        "Alpha Gamma Sigma",
+        "AGS",
+        "AgSig",
+        "Ag Sig"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/AlphaGammaSigma"
+      ]
+    },
+    {
+      "name": "Alpha Kappa Lambda Fraternity",
+      "aliases": [
+        "Alpha Kappa Lambda",
+        "AKL"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/AlphaKappaLambda"
+      ]
+    },
+    {
+      "name": "Alpha Omega Epsilon International Engineering & Technical Science Sorority",
+      "aliases": [
+        "Alpha Omega Epsilon",
+        "AOE"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaOmegaEpsilon"
+      ]
+    },
+    {
+      "name": "Alpha Sigma Phi Fraternity",
+      "aliases": [
+        "Alpha Sigma Phi",
+        "Alpha Sig"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/AlphaSigmaPhi"
+      ]
+    },
+    {
+      "name": "Beta Chi Theta National Fraternity, Inc.",
+      "aliases": [
+        "Beta Chi Theta"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/BetaChiTheta"
+      ]
+    },
+    {
+      "name": "Beta Sigma Psi, The National Lutheran Fraternity",
+      "aliases": [
+        "Beta Sigma Psi",
+        "Beta Sig"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/BetaSigmaPsi"
+      ]
+    },
+    {
+      "name": "Delta Phi Omega Sorority, Inc.",
+      "aliases": [
+        "Delta Phi Omega",
+        "DPOmega"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/DeltaPhiOmega"
+      ]
+    },
+    {
+      "name": "Gamma Phi Omega International Sorority, Inc.",
+      "aliases": [
+        "Gamma Phi Omega",
+        "GPhiO"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/GammaPhiOmega"
+      ]
+    },
+    {
+      "name": "Iota Phi Theta Fraternity, Inc.",
+      "aliases": [
+        "Iota Phi Theta",
+        "Iotas"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "BGC (Black Greek Council / NPHC) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/IotaPhiTheta"
+      ]
+    },
+    {
+      "name": "Kappa Phi Lambda Sorority, Inc.",
+      "aliases": [
+        "Kappa Phi Lambda",
+        "KPL"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/KappaPhiLambda"
+      ]
+    },
+    {
+      "name": "Kappa Pi Beta Fraternity, Inc.",
+      "aliases": [
+        "Kappa Pi Beta",
+        "KPiB"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/KappaPiBeta"
+      ]
+    },
+    {
+      "name": "Lambda Theta Alpha Latin Sorority, Inc.",
+      "aliases": [
+        "Lambda Theta Alpha",
+        "LTA"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/LambdaThetaAlpha"
+      ]
+    },
+    {
+      "name": "Lambda Theta Phi Latin Fraternity, Inc.",
+      "aliases": [
+        "Lambda Theta Phi",
+        "Lambdas"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/LambdaThetaPhi"
+      ]
+    },
+    {
+      "name": "Omega Delta Phi Fraternity, Inc.",
+      "aliases": [
+        "Omega Delta Phi",
+        "ODPhi"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/OmegaDeltaPhi"
+      ]
+    },
+    {
+      "name": "Phi Beta Sigma Fraternity, Inc.",
+      "aliases": [
+        "Phi Beta Sigma",
+        "Sigma",
+        "Sigmas"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "BGC (Black Greek Council / NPHC) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PhiBetaSigma"
+      ]
+    },
+    {
+      "name": "Phi Iota Alpha Fraternity, Inc.",
+      "aliases": [
+        "Phi Iota Alpha",
+        "Phiota"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PhiIotaAlpha"
+      ]
+    },
+    {
+      "name": "Phi Kappa Sigma International Fraternity",
+      "aliases": [
+        "Phi Kappa Sigma",
+        "Skulls"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/PhiKappaSigma"
+      ]
+    },
+    {
+      "name": "Phi Sigma Rho National Engineering Sorority",
+      "aliases": [
+        "Phi Sigma Rho",
+        "PhiSigRho",
+        "Phi Sig Rho"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/PhiSigmaRho"
+      ]
+    },
+    {
+      "name": "Sigma Alpha Sorority",
+      "aliases": [
+        "Sigma Alpha"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/SigmaAlpha"
+      ]
+    },
+    {
+      "name": "Sigma Gamma Rho Sorority, Inc.",
+      "aliases": [
+        "Sigma Gamma Rho",
+        "SGRho",
+        "SGR"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "BGC (Black Greek Council / NPHC) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/SigmaGammaRho"
+      ]
+    },
+    {
+      "name": "Sigma Lambda Beta International Fraternity, Inc.",
+      "aliases": [
+        "Sigma Lambda Beta",
+        "SLB",
+        "Betas"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/SigmaLambdaBeta"
+      ]
+    },
+    {
+      "name": "Sigma Lambda Gamma National Sorority, Inc.",
+      "aliases": [
+        "Sigma Lambda Gamma",
+        "Gammas"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/SigmaLambdaGamma"
+      ]
+    },
+    {
+      "name": "Sigma Phi Delta Fraternity",
+      "aliases": [
+        "Sigma Phi Delta",
+        "SPD"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/SigmaPhiDelta"
+      ]
+    },
+    {
+      "name": "Sigma Psi Zeta Sorority, Inc.",
+      "aliases": [
+        "Sigma Psi Zeta",
+        "SYZ"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/SigmaPsiZeta"
+      ]
+    },
+    {
+      "name": "Triangle Fraternity",
+      "aliases": [
+        "Triangle"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/Triangle"
+      ]
+    },
+    {
+      "name": "Zeta Phi Beta Sorority, Inc.",
+      "aliases": [
+        "Zeta Phi Beta",
+        "Zeta",
+        "Zetas"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "BGC (Black Greek Council / NPHC) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/ZetaPhiBeta"
+      ]
+    },
+    {
+      "name": "4H House Cooperative Sorority",
+      "aliases": [
+        "4H House",
+        "4H",
+        "4-H House",
+        "Four H House"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/4HHouse"
+      ]
+    },
+    {
+      "name": "Alpha Phi Gamma National Sorority, Inc.",
+      "aliases": [
+        "Alpha Phi Gamma",
+        "APhiG"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaPhiGamma"
+      ]
+    },
+    {
+      "name": "Alpha Psi Lambda National, Inc.",
+      "aliases": [
+        "Alpha Psi Lambda",
+        "A Psi",
+        "APsi"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - coed",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/AlphaPsiLambda"
+      ]
+    },
+    {
+      "name": "Alpha Sigma Omega Latina Sorority, Inc.",
+      "aliases": [
+        "Alpha Sigma Omega",
+        "ASO",
+        "Tigris",
+        "Celestial Womyn"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaSigmaOmega"
+      ]
+    },
+    {
+      "name": "Chi Sigma Tau National Fraternity, Inc.",
+      "aliases": [
+        "Chi Sigma Tau",
+        "Chi Sigs",
+        "Chi Sig",
+        "CST"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/ChiSigmaTau"
+      ]
+    },
+    {
+      "name": "Delta Kappa Delta Sorority, Inc.",
+      "aliases": [
+        "Delta Kappa Delta",
+        "DKD"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/DeltaKappaDelta"
+      ]
+    },
+    {
+      "name": "Delta Xi Phi Multicultural Sorority, Inc.",
+      "aliases": [
+        "Delta Xi Phi",
+        "DXP"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "TBD (council listed as TBD) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/DeltaXiPhi"
+      ]
+    },
+    {
+      "name": "Hermandad de Sigma Iota Alpha, Inc.",
+      "aliases": [
+        "Sigma Iota Alpha",
+        "SIA"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/SigmaIotaAlpha"
+      ]
+    },
+    {
+      "name": "Kappa Delta Chi Sorority, Inc.",
+      "aliases": [
+        "Kappa Delta Chi",
+        "KDChi"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/KappaDeltaChi"
+      ]
+    },
+    {
+      "name": "Kappa Phi Gamma Sorority, Inc.",
+      "aliases": [
+        "Kappa Phi Gamma",
+        "KPhiG"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/KappaPhiGamma"
+      ]
+    },
+    {
+      "name": "La Unidad Latina, Lambda Upsilon Lambda Fraternity, Inc.",
+      "aliases": [
+        "Lambda Upsilon Lambda",
+        "La Unidad Latina",
+        "LUL"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/LambdaUpsilonLambda"
+      ]
+    },
+    {
+      "name": "Lambda Sigma Upsilon Latin Fraternity, Inc.",
+      "aliases": [
+        "Lambda Sigma Upsilon",
+        "LSU",
+        "Upsilons"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "TBD (council listed as TBD) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/LambdaSigmaUpsilon"
+      ]
+    },
+    {
+      "name": "Mu Sigma Upsilon",
+      "aliases": [
+        "Mu Sigma Upsilon",
+        "The MUs",
+        "MUs",
+        "Mews"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "TBD (council listed as TBD) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/MuSigmaUpsilon"
+      ]
+    },
+    {
+      "name": "Omega Delta National Fraternity, Inc.",
+      "aliases": [
+        "Omega Delta",
+        "OD"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "IFC - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/OmegaDelta"
+      ]
+    },
+    {
+      "name": "Pi Lambda Chi Latina Sorority, Inc.",
+      "aliases": [
+        "Pi Lambda Chi",
+        "PLC",
+        "Golden Chis",
+        "G-Chis",
+        "The Finest"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/PiLambdaChi"
+      ]
+    },
+    {
+      "name": "Sigma Beta Rho Fraternity, Inc.",
+      "aliases": [
+        "Sigma Beta Rho",
+        "SBRho",
+        "SigRho",
+        "Sig Rho"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/SigmaBetaRho"
+      ]
+    },
+    {
+      "name": "Tau Epsilon Phi Fraternity",
+      "aliases": [
+        "Tau Epsilon Phi",
+        "TEP"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "TBD (council listed as TBD) - fraternity",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities",
+        "https://fsaffairs.illinois.edu/organizations/fraternities/TauEpsilonPhi"
+      ]
+    },
+    {
+      "name": "Alpha Pi Sigma Sorority, Incorporated",
+      "aliases": [
+        "Alpha Pi Sigma",
+        "APS",
+        "Alphas"
+      ],
+      "tier": "deep_cut",
+      "tier_source": "manual fix (was merged into Alpha Phi Alpha Fraternity, Inc.)",
+      "status": "open",
+      "area": "UGC (United Greek Council / multicultural) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/AlphaPiSigma"
+      ]
+    },
+    {
+      "name": "Phi Sigma Sigma Fraternity",
+      "aliases": [
+        "Phi Sigma Sigma",
+        "Phi Sig"
+      ],
+      "tier": "rare",
+      "tier_source": "manual fix (was merged into Phi Sigma Kappa Fraternity)",
+      "status": "open",
+      "area": "PHC (Panhellenic Council) - sorority",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/sororities",
+        "https://fsaffairs.illinois.edu/organizations/sororities/PhiSigmaSigma"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": []
+  },
+  "review": {
+    "alias_collisions": [
+      "'alpha delta phi' (Alpha Delta Phi Fraternity) vs 'alpha delta pi' (Alpha Delta Pi Sorority)",
+      "'adphi' (Alpha Delta Phi Fraternity) vs 'odphi' (Omega Delta Phi Fraternity, Inc.)",
+      "'adphi' (Alpha Delta Phi Fraternity) vs 'adpi' (Alpha Delta Pi Sorority)",
+      "'adphi' (Alpha Delta Phi Fraternity) vs 'aephi' (Alpha Epsilon Phi Sorority)",
+      "'adphi' (Alpha Delta Phi Fraternity) vs 'akdphi' (alpha Kappa Delta Phi International Sorority, Inc.)",
+      "'alpha epsilon pi' (Alpha Epsilon Pi Fraternity) vs 'alpha epsilon phi' (Alpha Epsilon Phi Sorority)",
+      "'aepi' (Alpha Epsilon Pi Fraternity) vs 'adpi' (Alpha Delta Pi Sorority)",
+      "'aepi' (Alpha Epsilon Pi Fraternity) vs 'aephi' (Alpha Epsilon Phi Sorority)",
+      "'aepi' (Alpha Epsilon Pi Fraternity) vs 'aopi' (Alpha Omicron Pi Fraternity)",
+      "'ae pi' (Alpha Epsilon Pi Fraternity) vs 'ad pi' (Alpha Delta Pi Sorority)",
+      "'ae pi' (Alpha Epsilon Pi Fraternity) vs 'ae phi' (Alpha Epsilon Phi Sorority)",
+      "'ae pi' (Alpha Epsilon Pi Fraternity) vs 'ao pi' (Alpha Omicron Pi Fraternity)",
+      "'agr' (Alpha Gamma Rho Fraternity) vs 'ags' (Alpha Gamma Sigma National Agricultural Fraternity)",
+      "'agr' (Alpha Gamma Rho Fraternity) vs 'agd' (Alpha Gamma Delta Fraternity)",
+      "'agr' (Alpha Gamma Rho Fraternity) vs 'sgr' (Sigma Gamma Rho Sorority, Inc.)",
+      "'ags' (Alpha Gamma Sigma National Agricultural Fraternity) vs 'aps' (Alpha Phi Alpha Fraternity, Inc.)",
+      "'ags' (Alpha Gamma Sigma National Agricultural Fraternity) vs 'agd' (Alpha Gamma Delta Fraternity)",
+      "'akl' (Alpha Kappa Lambda Fraternity) vs 'aka' (Alpha Kappa Alpha Sorority, Inc.)",
+      "'aps' (Alpha Phi Alpha Fraternity, Inc.) vs 'apsi' (Alpha Psi Lambda National, Inc.)",
+      "'alpha sig' (Alpha Sigma Phi Fraternity) vs 'alpha xi' (Alpha Xi Delta Fraternity)",
+      "'ato' (Alpha Tau Omega National Fraternity) vs 'axo' (Alpha Chi Omega Fraternity)",
+      "'ato' (Alpha Tau Omega National Fraternity) vs 'aso' (Alpha Sigma Omega Latina Sorority, Inc.)",
+      "'beta' (Beta Theta Pi Fraternity) vs 'betas' (Sigma Lambda Beta International Fraternity, Inc.)",
+      "'beta' (Beta Theta Pi Fraternity) vs 'zeta' (Zeta Phi Beta Sorority, Inc.)",
+      "'chi psi' (Chi Psi Fraternity) vs 'chi sig' (Chi Sigma Tau National Fraternity, Inc.)",
+      "'chi psi' (Chi Psi Fraternity) vs 'phi psi' (Phi Kappa Psi Fraternity)",
+      "'chi sigs' (Chi Sigma Tau National Fraternity, Inc.) vs 'phi sig' (Phi Sigma Kappa Fraternity)",
+      "'chi sig' (Chi Sigma Tau National Fraternity, Inc.) vs 'phi sig' (Phi Sigma Kappa Fraternity)",
+      "'cst' (Chi Sigma Tau National Fraternity, Inc.) vs 'dst' (Delta Sigma Theta Sorority, Inc.)",
+      "'dchi' (Delta Chi Fraternity) vs 'kdchi' (Kappa Delta Chi Sorority, Inc.)",
+      "'dke' (Delta Kappa Epsilon Fraternity) vs 'dkd' (Delta Kappa Delta Sorority, Inc.)",
+      "'du' (Delta Upsilon International Fraternity) vs 'dg' (Delta Gamma Fraternity)",
+      "'du' (Delta Upsilon International Fraternity) vs 'dz' (Delta Zeta Sorority)",
+      "'od' (Omega Delta National Fraternity, Inc.) vs 'kd' (Kappa Delta Sorority)",
+      "'phi gam' (Phi Gamma Delta International Fraternity) vs 'phi tau' (Phi Kappa Tau Fraternity)",
+      "'phi gam' (Phi Gamma Delta International Fraternity) vs 'phi kap' (Phi Kappa Theta Fraternity)",
+      "'phiota' (Phi Iota Alpha Fraternity, Inc.) vs 'phi tau' (Phi Kappa Tau Fraternity)",
+      "'phi kappa psi fraternity' (Phi Kappa Psi Fraternity) vs 'pi kappa phi fraternity' (Pi Kappa Phi Fraternity)",
+      "'phi kappa psi' (Phi Kappa Psi Fraternity) vs 'pi kappa phi' (Pi Kappa Phi Fraternity)",
+      "'phi psi' (Phi Kappa Psi Fraternity) vs 'phi sig' (Phi Sigma Kappa Fraternity)",
+      "'phi psi' (Phi Kappa Psi Fraternity) vs 'pi phi' (Pi Beta Phi Fraternity for Women)",
+      "'phi tau' (Phi Kappa Tau Fraternity) vs 'phi kap' (Phi Kappa Theta Fraternity)",
+      "'phi kap' (Phi Kappa Theta Fraternity) vs 'pi kapp' (Pi Kappa Phi Fraternity)",
+      "'phi kap' (Phi Kappa Theta Fraternity) vs 'pi kap' (Pi Kappa Phi Fraternity)",
+      "'sae' (Sigma Alpha Epsilon Fraternity) vs 'sam' (Sigma Alpha Mu Fraternity)",
+      "'sbrho' (Sigma Beta Rho Fraternity, Inc.) vs 'sgrho' (Sigma Gamma Rho Sorority, Inc.)",
+      "'sigrho' (Sigma Beta Rho Fraternity, Inc.) vs 'sgrho' (Sigma Gamma Rho Sorority, Inc.)",
+      "'sig rho' (Sigma Beta Rho Fraternity, Inc.) vs 'sig chi' (Sigma Chi Fraternity)",
+      "'betas' (Sigma Lambda Beta International Fraternity, Inc.) vs 'zetas' (Zeta Phi Beta Sorority, Inc.)",
+      "'zete' (Zeta Psi Fraternity) vs 'zeta' (Zeta Phi Beta Sorority, Inc.)",
+      "'alpha chi' (Alpha Chi Omega Fraternity) vs 'alpha phi' (Alpha Phi Fraternity)",
+      "'alpha chi' (Alpha Chi Omega Fraternity) vs 'alpha xi' (Alpha Xi Delta Fraternity)",
+      "'achio' (Alpha Chi Omega Fraternity) vs 'chio' (Chi Omega Fraternity)",
+      "'axo' (Alpha Chi Omega Fraternity) vs 'aso' (Alpha Sigma Omega Latina Sorority, Inc.)",
+      "'adpi' (Alpha Delta Pi Sorority) vs 'aopi' (Alpha Omicron Pi Fraternity)",
+      "'ad pi' (Alpha Delta Pi Sorority) vs 'ao pi' (Alpha Omicron Pi Fraternity)",
+      "'ae phi' (Alpha Epsilon Phi Sorority) vs 'akdphi' (alpha Kappa Delta Phi International Sorority, Inc.)",
+      "'ae phi' (Alpha Epsilon Phi Sorority) vs 'pi phi' (Pi Beta Phi Fraternity for Women)",
+      "'alpha phi' (Alpha Phi Fraternity) vs 'alpha xi' (Alpha Xi Delta Fraternity)",
+      "'aphig' (Alpha Phi Gamma National Sorority, Inc.) vs 'kphig' (Kappa Phi Gamma Sorority, Inc.)",
+      "'ddd' (Delta Delta Delta Fraternity) vs 'dkd' (Delta Kappa Delta Sorority, Inc.)",
+      "'dg' (Delta Gamma Fraternity) vs 'dz' (Delta Zeta Sorority)",
+      "'dkd' (Delta Kappa Delta Sorority, Inc.) vs 'kd' (Kappa Delta Sorority)",
+      "'gphi' (Gamma Phi Beta Sorority) vs 'gphio' (Gamma Phi Omega International Sorority, Inc.)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  },
+  "official_sources": [
+    "https://fsaffairs.illinois.edu/organizations/fraternities",
+    "https://fsaffairs.illinois.edu/organizations/sororities",
+    "https://fsaffairs.illinois.edu/organizations/councils",
+    "https://www.illinoisifc.com/chapters"
+  ],
+  "official_complete": true,
+  "coverage_note": "The list comes from the Office of Fraternity & Sorority Affairs (fsaffairs.illinois.edu). I downloaded the raw HTML of both directory tables and parsed every row. Neither page is paginated. The fraternities page has 52 rows and the sororities page has 44. Alpha Psi Lambda (coed, UGC) appears on both pages, so it is listed once here, giving 95 unique organizations. Councils use the page's own key: BGC = Black Greek Council (UIUC's NPHC-style council; its member orgs are NPHC organizations), IFC = Interfraternity Council, PHC = Panhellenic Council, and UGC = United Greek Council (UIUC's multicultural council, equivalent to an MGC). Four groups are marked TBD for council: Lambda Sigma Upsilon, Tau Epsilon Phi, Delta Xi Phi and Mu Sigma Upsilon. TEP and Mu Sigma Upsilon are flagged as new or returning to Illinois. Aliases come mostly from the 'Nickname:' field on each chapter's own FS Affairs page, which I fetched for all 95. I also added the short name without suffixes like 'Fraternity' or ', Inc.', and spacing variants of official nicknames (e.g. 'Sig Ep' for 'SigEp'). Nothing comes from unofficial sources. Note that FS Affairs gives the same nickname 'Phi Sig' to both Phi Sigma Kappa and Phi Sigma Sigma. 'Alpha', 'Delta', 'Sigma', 'Zeta', 'Beta', 'Theta' and 'Kappa' are official nicknames for several organizations, and the matcher should handle those collisions. The IFC chapters page links to 25 of the IFC groups. FS Affairs lists 34 IFC rows, so I treated FS Affairs as authoritative."
+}

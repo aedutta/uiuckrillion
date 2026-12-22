@@ -1,0 +1,930 @@
+{
+  "prompt": "Name a place to get coffee at UIUC",
+  "status": "draft - needs team review",
+  "built": "2026-12-22 by pipeline run; raw evidence in prompts/runs/2026-12-22-bars-coffee.json",
+  "gem": {
+    "name": "Bevier Cafe",
+    "why": "It's on campus and student-run by Bevier Hall's hospitality and food science program, and it got a Daily Illini feature in Dec 2025. ACES students and anyone who has had a class in Bevier will type it, so a few players get it and everyone else says 'oh yeah, that place.' That's better than a closed or downtown-only answer nobody can confirm."
+  },
+  "too_clever": [
+    "Caffe Paradiso",
+    "BrewLab Coffee",
+    "Cafe Kopi",
+    "Yummy Future",
+    "Dutch Bros"
+  ],
+  "answers": [
+    {
+      "name": "Espresso Royale",
+      "aliases": [
+        "Espresso Royale",
+        "ER",
+        "Espresso Royal",
+        "Expresso Royale",
+        "Espresso Royale Cafe",
+        "Royale",
+        "Grainger Espresso Royale",
+        "Espresso Royale R&D Lab",
+        "Espresso Gies",
+        "Espresso Grainger"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown + on campus (Daniel St, CIF, Gies, Grainger Library, Siebel, Oregon St/Krannertview, plus S Neil and Village Green off campus)",
+      "sources": [
+        "https://espressoroyale.order.tryperdiem.com/locations",
+        "https://www.library.illinois.edu/news/new-coffee-spot-in-the-main-library/",
+        "https://las.illinois.edu/news/blog/las-insider/2023-12-08/best-coffee-shops-university-illinois",
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://wanderlog.com/list/geoCategory/294369",
+        "https://dailyillini.com/?p=323031"
+      ]
+    },
+    {
+      "name": "Starbucks",
+      "aliases": [
+        "Starbucks",
+        "Starbs",
+        "Sbux",
+        "Starbies",
+        "Starbuck",
+        "Starbuck's",
+        "Union Starbucks",
+        "Starbucks Union"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Illini Union (Courtyard Cafe + Bookstore), plus off-campus stores",
+      "sources": [
+        "https://union.illinois.edu/food",
+        "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/",
+        "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/",
+        "https://www.chambanamoms.com/tag/coffee/"
+      ]
+    },
+    {
+      "name": "BrewLab Coffee",
+      "aliases": [
+        "BrewLab",
+        "Brew Lab",
+        "Brewlab",
+        "BrewLab Coffee"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown (630 S 5th St)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://las.illinois.edu/news/blog/las-insider/2023-12-08/best-coffee-shops-university-illinois",
+        "https://dailyillini.com/?p=323031"
+      ]
+    },
+    {
+      "name": "Caffe Bene",
+      "aliases": [
+        "Caffe Bene",
+        "Cafe Bene",
+        "Caffé Bene",
+        "Caffè Bene",
+        "Caffebene",
+        "Bene",
+        "Caffe Bene Green",
+        "Cafe Benny"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown (524 E Green St) + Urbana (700 S Gregory St)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://dailyillini.com/?p=323921",
+        "https://wanderlog.com/list/geoCategory/294369"
+      ]
+    },
+    {
+      "name": "Caffe Paradiso",
+      "aliases": [
+        "Caffe Paradiso",
+        "Paradiso",
+        "Cafe Paradiso",
+        "Caffé Paradiso",
+        "Caffè Paradiso",
+        "Caffe Paradisio"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana campus edge (801 S Lincoln Ave)",
+      "sources": [
+        "https://las.illinois.edu/news/blog/las-insider/2023-12-08/best-coffee-shops-university-illinois",
+        "https://mycoffeeexplorer.com/guides/urbana-il",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://wanderlog.com/list/geoCategory/294369",
+        "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/"
+      ]
+    },
+    {
+      "name": "Dunkin'",
+      "aliases": [
+        "Dunkin",
+        "Dunkin'",
+        "Dunkin Donuts",
+        "Dunkin' Donuts",
+        "Dunks"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown (607 E Green St) + other C-U stores",
+      "sources": [
+        "https://dailyillini.com/?p=323921",
+        "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+      ]
+    },
+    {
+      "name": "Yummy Future",
+      "aliases": [
+        "Yummy Future",
+        "Yummy",
+        "Yummy Future Coffee",
+        "Yummy Future Matcha House",
+        "robot coffee",
+        "robot cafe",
+        "robot barista"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown (609 E Green St + 401 E Green St Ste B)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://aol.com/yummy-futures-second-location-now-184600525.html",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "BakeLab",
+      "aliases": [
+        "BakeLab",
+        "Bake Lab",
+        "BakeLab Patisserie"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (410 N Lincoln Ave, Yugo) + S Champaign (1807 S Neil St)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/urbana-il",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://dailyillini.com/?p=264171"
+      ]
+    },
+    {
+      "name": "Cafe Kopi",
+      "aliases": [
+        "Cafe Kopi",
+        "Café Kopi",
+        "Kopi",
+        "Kopi Cafe",
+        "Kopi BIF",
+        "Copi"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Downtown Champaign (closed) / Gies BIF (disputed)",
+      "sources": [
+        "https://dailyillini.com/?p=348541",
+        "https://wanderlog.com/list/geoCategory/294369",
+        "https://faq.library.illinois.edu/faq/149456",
+        "https://espressoroyale.order.tryperdiem.com/locations",
+        "https://cremaapp.com/coffee/illinois/champaign"
+      ]
+    },
+    {
+      "name": "Columbia Street Roastery",
+      "aliases": [
+        "Columbia Street Roastery",
+        "Columbia Street",
+        "Columbia St Roastery",
+        "Columbia St Cafe",
+        "Columbia Street Cafe",
+        "Columbia St. Cafe"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign (24 E Columbia Ave) + The Yard on Broadway, Urbana",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/",
+        "https://champaign.org/visit/cafe"
+      ]
+    },
+    {
+      "name": "Dutch Bros",
+      "aliases": [
+        "Dutch Bros",
+        "Dutch Brothers",
+        "Dutch Bros Coffee",
+        "Dutch"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (809 W Green St at Lincoln Ave), drive-thru",
+      "sources": [
+        "https://www.chambanamoms.com/2025/12/14/dutch-bros-urbana/",
+        "https://secretchicago.com/dutch-bros-urbana-illinois-opening-december-2025/",
+        "https://www.fox32chicago.com/news/dutch-bros-coffee-opens-second-illinois-location"
+      ]
+    },
+    {
+      "name": "Flying Machine Avionics",
+      "aliases": [
+        "Avionics",
+        "Flying Machine",
+        "Flying Machine Coffee",
+        "Flying Machine Avionics",
+        "Page Roasting",
+        "Page Roasting Company"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Midtown/downtown Champaign (202 S 1st St)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/",
+        "https://dailyillini.com/?p=323031"
+      ]
+    },
+    {
+      "name": "Mad Goat Coffee",
+      "aliases": [
+        "Mad Goat",
+        "Madgoat",
+        "Mad Goat Coffee"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign (57 E Main St)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Pekara Bakery & Bistro",
+      "aliases": [
+        "Pekara",
+        "Pekara Bakery"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (811 W Springfield Ave)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/champaign"
+      ]
+    },
+    {
+      "name": "Sinclaire's Coffee",
+      "aliases": [
+        "Sinclaire's",
+        "Sinclaires",
+        "Sinclair's",
+        "Sinclairs",
+        "Sinclaire's Coffee",
+        "Sinclairs Coffee",
+        "Law Cafe",
+        "Law school cafe"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown (410 E Daniel St, McKinley Foundation) + College of Law Huizenga Commons",
+      "sources": [
+        "https://law.illinois.edu/about/law-cafe/",
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/champaign"
+      ]
+    },
+    {
+      "name": "The Caffeinator",
+      "aliases": [
+        "Caffeinator",
+        "The Caffeinator",
+        "Caffinator",
+        "Ike cafe"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "On campus (Ikenberry Commons, SDRP 2nd floor)",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations"
+      ]
+    },
+    {
+      "name": "The Literary",
+      "aliases": [
+        "The Literary",
+        "Literary",
+        "The Literary Bookbar"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Downtown Champaign (122 N Neil St)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://dailyillini.com/?p=323031"
+      ]
+    },
+    {
+      "name": "7 Brew",
+      "aliases": [
+        "7 Brew",
+        "Seven Brew",
+        "7Brew",
+        "7brew",
+        "7 Brew Coffee"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (Springfield Ave, S Neil) + Urbana (N Broadway), drive-thru",
+      "sources": [
+        "https://locations.7brew.com/il/champaign/1805-south-neil-street",
+        "https://www.chambanamoms.com/tag/seven-brew/",
+        "https://7brew.com/location/illinois-champaign-000778"
+      ]
+    },
+    {
+      "name": "Aroma Cafe",
+      "aliases": [
+        "Aroma",
+        "Aroma Cafe",
+        "Aroma Coffee"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (6 Taylor St)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/294369"
+      ]
+    },
+    {
+      "name": "Array Cafe",
+      "aliases": [
+        "Array Cafe",
+        "Array Café",
+        "IGB Cafe",
+        "IGB coffee"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "On campus (Carl R. Woese Institute for Genomic Biology, 1206 W Gregory Dr)",
+      "sources": [
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://www.igb.illinois.edu/index.php/facilities-services/array-cafe"
+      ]
+    },
+    {
+      "name": "Art Mart",
+      "aliases": [
+        "Art Mart",
+        "Artmart",
+        "Art Mart cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "South Champaign (1705 S Prospect Ave)",
+      "sources": [
+        "https://cremaapp.com/coffee/illinois/urbana"
+      ]
+    },
+    {
+      "name": "Bevier Cafe",
+      "aliases": [
+        "Bevier Cafe",
+        "Bevier Café",
+        "Bevier",
+        "Bevier Hall cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "On campus (Bevier Hall, 905 S Goodwin Ave)",
+      "sources": [
+        "https://beviercafe.illinois.edu/",
+        "https://dailyillini.com/life_and_culture-stories/education-campus-life/2025/12/09/bevier-cafe-affordable-meals",
+        "https://cremaapp.com/coffee/illinois/urbana"
+      ]
+    },
+    {
+      "name": "Corner Cafe",
+      "aliases": [
+        "Corner Cafe",
+        "Corner Café",
+        "FAR Corner Cafe",
+        "FAR cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "On campus (Florida Avenue Residence Halls)",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations"
+      ]
+    },
+    {
+      "name": "Cotti Coffee",
+      "aliases": [
+        "Cotti",
+        "Cotti Coffee",
+        "Cotti Coffee UIUC"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campustown (509 E Green St Ste C)",
+      "sources": [
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://www.ubereats.com/store/cotti-coffee-uiuc/EmrcjFlsRT-sFlElXkwQLw"
+      ]
+    },
+    {
+      "name": "Courier Cafe",
+      "aliases": [
+        "Courier Cafe",
+        "The Courier",
+        "Courier",
+        "Courier Café",
+        "The Courier Cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Urbana (111 N Race St)",
+      "sources": [
+        "https://ipmnewsroom.org/building-issues-force-urbana-cafe-to-close-temporarily/",
+        "https://wanderlog.com/list/geoCategory/294369",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-spots-to-enjoy-coffee/"
+      ]
+    },
+    {
+      "name": "Daily Byte Café",
+      "aliases": [
+        "Daily Byte",
+        "Daily Byte Cafe",
+        "Daily Bite",
+        "ECEB cafe",
+        "ECE cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "On campus (ECE Building lobby, 306 N Wright St)",
+      "sources": [
+        "https://ece.illinois.edu/about/dailybyte",
+        "https://cremaapp.com/coffee/illinois/urbana"
+      ]
+    },
+    {
+      "name": "Etc. Coffeehouse",
+      "aliases": [
+        "Etc",
+        "Etc.",
+        "The Etc",
+        "Etc Coffeehouse",
+        "Etc Coffee House",
+        "Etcetera",
+        "Etcetera Coffeehouse",
+        "Wesley coffeehouse"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campus edge (Wesley Foundation, 1203 W Green St, Urbana)",
+      "sources": [
+        "https://cremaapp.com/shop/6c6ed36c-ef86-4364-ad31-43f5f8aa05d0",
+        "https://localwiki.org/cu/Etc._Coffeehouse",
+        "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+      ]
+    },
+    {
+      "name": "Hopscotch Bakery + Market",
+      "aliases": [
+        "Hopscotch",
+        "Hopscotch Bakery"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "West Champaign (802 W John St)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "InfiniTEA",
+      "aliases": [
+        "InfiniTEA",
+        "Infinitea",
+        "Infinity Tea",
+        "ISR cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "On campus (Illinois Street Residence Halls, 1st floor)",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://cremaapp.com/coffee/illinois/urbana"
+      ]
+    },
+    {
+      "name": "Intermezzo Cafe",
+      "aliases": [
+        "Intermezzo",
+        "Intermezzo Cafe",
+        "Krannert cafe",
+        "Krannert Center cafe",
+        "KCPA cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "On campus (Krannert Center lobby, 500 S Goodwin Ave)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/urbana-il",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://krannertcenter.com/tags/intermezzo"
+      ]
+    },
+    {
+      "name": "Lazy Daisy Diner + Cafe",
+      "aliases": [
+        "Lazy Daisy",
+        "Lazy Daisy Cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Urbana (Lincoln Square)",
+      "sources": [
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Tasty Tart",
+      "aliases": [
+        "Tasty Tart",
+        "The Tasty Tart",
+        "Tasty Tart Bakery"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign (405 S Neil St)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/champaign"
+      ]
+    },
+    {
+      "name": "Ted's Café",
+      "aliases": [
+        "Ted's Cafe",
+        "Teds Cafe",
+        "Ted's",
+        "Beckman Cafe",
+        "Beckman"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "On campus (Beckman Institute, 405 N Mathews Ave)",
+      "sources": [
+        "https://beckman.illinois.edu/cafe",
+        "https://cremaapp.com/coffee/illinois/urbana"
+      ]
+    },
+    {
+      "name": "The Caffeine Rx",
+      "aliases": [
+        "Caffeine Rx",
+        "The Caffeine Rx",
+        "Caffeine RX",
+        "Caffeine Prescription"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign (107 N Walnut St, former Cafe Kopi space)",
+      "sources": [
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://wixy.com/news/298892-coming-soon-in-downtown-champaign-the-caffeine-rx-set-to-open-november-1",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-spots-to-enjoy-coffee/"
+      ]
+    },
+    {
+      "name": "Bar Guiliani",
+      "aliases": [
+        "Bar Guiliani",
+        "Bar Giuliani",
+        "Guiliani",
+        "Giuliani"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Campustown (Green St)",
+      "sources": [
+        "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/"
+      ]
+    },
+    {
+      "name": "Bevande",
+      "aliases": [
+        "Bevande",
+        "Bevande Cafe"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Engineering Quad (105 S Mathews Ave)",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+      ]
+    },
+    {
+      "name": "Biggby Coffee",
+      "aliases": [
+        "Biggby",
+        "Biggby Coffee",
+        "Biggby's",
+        "Bigby"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "North Champaign",
+      "sources": [
+        "https://www.chambanamoms.com/2019/10/17/biggby-coffee-leaves-champaign-urbana/",
+        "https://biggby.com/biggby-coffee-comes-to-champaign-illinois/"
+      ]
+    },
+    {
+      "name": "Cafe Zojo",
+      "aliases": [
+        "Cafe Zojo",
+        "Café Zojo",
+        "Zojo"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "SE Urbana (2740 S Philo Rd Ste D)",
+      "sources": [
+        "https://localwiki.org/cu/Cafe_Zojo",
+        "https://cremaapp.com/coffee/illinois/urbana"
+      ]
+    },
+    {
+      "name": "Cafeteria & Company",
+      "aliases": [
+        "Cafeteria & Company",
+        "Cafeteria and Company",
+        "Cafeteria & Co",
+        "Caf & Co"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Downtown Urbana (208 W Main St)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/294369",
+        "https://www.yahoo.com/news/food-drink-shopping-options-popping-023610019.html"
+      ]
+    },
+    {
+      "name": "Caribou Coffee",
+      "aliases": [
+        "Caribou",
+        "Caribou Coffee",
+        "Caribou Cafe"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Formerly inside Einstein Bros (N Prospect; University & Lincoln)",
+      "sources": [
+        "https://www.chambanamoms.com/2018/07/09/caribou-coffee-einstein-bagels/",
+        "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+      ]
+    },
+    {
+      "name": "Elm City Coffee",
+      "aliases": [
+        "Elm City",
+        "Elm City Coffee"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Downtown Urbana (208 W Main St)",
+      "sources": [
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-spots-to-enjoy-coffee/",
+        "https://www.yahoo.com/news/food-drink-shopping-options-popping-023610019.html"
+      ]
+    },
+    {
+      "name": "Farmhouse Coffee Bar",
+      "aliases": [
+        "Farmhouse",
+        "Farmhouse Coffee Bar",
+        "Harvest Market coffee"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "South Champaign (inside Harvest Market, S Neil St)",
+      "sources": [
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Gloria Jean's Coffees",
+      "aliases": [
+        "Gloria Jean's",
+        "Gloria Jeans"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "North Champaign (Market Place mall, 2000 N Neil St)",
+      "sources": [
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://www.ubereats.com/store/gloria-jeans-coffee-2000-north-neil-street/99NnrzfJX8aj3cZx1DupjQ"
+      ]
+    },
+    {
+      "name": "Good Judys Espresso & Bagel Bar",
+      "aliases": [
+        "Good Judys",
+        "Good Judy's",
+        "Good Judys Bagels"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "SE Urbana (2740 S Philo Rd Ste D)",
+      "sources": [
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "https://dailyillini.com/life_and_culture-stories/profiles/humans-of-cu/2025/04/10/cu-humans-2025-good-judys",
+        "https://www.chambanamoms.com/2024/08/22/good-judys-bagels-opening-shop-at-the-pines-in-urbana/"
+      ]
+    },
+    {
+      "name": "Hammerhead Coffee",
+      "aliases": [
+        "Hammerhead",
+        "Hammerhead Coffee"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Campustown (608 E University Ave)",
+      "sources": [
+        "https://dailyillini.com/?p=138181",
+        "https://dailyillini.com/features/2018/08/27/hammerhead-coffee-owner-junior",
+        "https://www.smilepolitely.com/splog/bearology-bubble-tea-on-university-avenue-has-closed/"
+      ]
+    },
+    {
+      "name": "Latte Da",
+      "aliases": [
+        "Latte Da",
+        "Latte Da!",
+        "Latté Da!",
+        "Latte Da Cafe"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Formerly Lincoln Hall, VetMed and both public libraries",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/09/09/latte-da-cafe-coffee-bar-opens-6th-location-in-lincoln-hall/",
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://champaign.org/visit/cafe"
+      ]
+    },
+    {
+      "name": "The Daily Grind",
+      "aliases": [
+        "Daily Grind",
+        "The Daily Grind"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Campustown",
+      "sources": [
+        "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/"
+      ]
+    },
+    {
+      "name": "The Library Café",
+      "aliases": [
+        "Library Cafe",
+        "The Library Cafe",
+        "Champaign Public Library cafe",
+        "Champaign Library cafe"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Downtown Champaign (Champaign Public Library, 200 W Green St)",
+      "sources": [
+        "https://champaign.org/visit/cafe",
+        "https://mycoffeeexplorer.com/guides/champaign-il",
+        "https://cremaapp.com/coffee/illinois/urbana"
+      ]
+    },
+    {
+      "name": "The Toasted Bean",
+      "aliases": [
+        "Toasted Bean",
+        "The Toasted Bean"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Campustown (706 S Sixth St)",
+      "sources": [
+        "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Pandamonium Doughnuts",
+        "reason": "Closed June 28, 2025, and Royal Donut took over the space. A doughnut shop, not a coffee answer."
+      },
+      {
+        "name": "Einstein Bros Bagels",
+        "reason": "A bagel shop more than a coffee place. The Union food page no longer lists it. Leave the scope call to the team."
+      },
+      {
+        "name": "Panera Bread",
+        "reason": "A bakery-cafe chain, not a coffee answer. I could not confirm the Green St store's 2026 status (the Panera locator would not load), and the Kirby Ave store is marked closed."
+      },
+      {
+        "name": "The Bread Company",
+        "reason": "A sandwich and European restaurant-bakery. A student study spot, but not a coffee shop. Borderline."
+      },
+      {
+        "name": "Hey Bobo Cafe",
+        "reason": "A dessert and boba cafe (known for matcha snow ice). Borderline for a coffee prompt. Dropped 'Bobo'."
+      },
+      {
+        "name": "Strawberry Fields Cafe",
+        "reason": "A natural-foods grocery with a cafe. Borderline."
+      },
+      {
+        "name": "Common Ground Food Co-op",
+        "reason": "A grocery co-op with a deli/coffee counter. Most students would not accept it as a coffee place."
+      },
+      {
+        "name": "NitroCup",
+        "reason": "A nitro cold brew vendor selling from a tricycle, not a fixed cafe. I found no recent activity; probably defunct."
+      },
+      {
+        "name": "Cocomero",
+        "reason": "MISSING candidate, added. Crema lists it as a coffee shop, but it is mainly frozen yogurt and bubble tea. Players may type it, so the team should decide whether to accept it or explicitly reject it."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Brien's Bistro",
+        "reason": "The Illini Union food page describes it as a locally owned American restaurant serving burgers, fries and sandwiches. It is not a coffee place."
+      },
+      {
+        "name": "Huey's Coffee (Urbana)",
+        "reason": "Not a harvester candidate; noting it to prevent a false add. It came up in search but is in Urbana, Ohio (Springfield News-Sun), not Urbana, IL."
+      },
+      {
+        "name": "Coffee Hound Roasters (407 N Main St)",
+        "reason": "Not a harvester candidate. Crema's Champaign list includes it, but 407 N Main St appears to be a Bloomington-Normal address rather than C-U. Do not add without verification."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'law cafe' (Sinclaire's Coffee) vs 'far cafe' (Corner Cafe)",
+      "'kopi cafe' (Cafe Kopi) vs 'kcpa cafe' (Intermezzo Cafe)",
+      "'copi' (Cafe Kopi) vs 'cotti' (Cotti Coffee)",
+      "'ike cafe' (The Caffeinator) vs 'isr cafe' (InfiniTEA)",
+      "'ike cafe' (The Caffeinator) vs 'igb cafe' (Array Cafe)",
+      "'ike cafe' (The Caffeinator) vs 'ece cafe' (Daily Byte Café)",
+      "'corner cafe' (Corner Cafe) vs 'courier cafe' (Courier Cafe)",
+      "'far cafe' (Corner Cafe) vs 'isr cafe' (InfiniTEA)",
+      "'isr cafe' (InfiniTEA) vs 'igb cafe' (Array Cafe)"
+    ],
+    "closed_or_uncertain": [
+      "Cafe Kopi [uncertain] tier=rare",
+      "Aroma Cafe [closed] tier=deep_cut",
+      "Courier Cafe [closed] tier=deep_cut",
+      "Etc. Coffeehouse [uncertain] tier=deep_cut",
+      "Bar Guiliani [closed] tier=krillion",
+      "Bevande [uncertain] tier=krillion",
+      "Biggby Coffee [closed] tier=krillion",
+      "Cafe Zojo [closed] tier=krillion",
+      "Cafeteria & Company [closed] tier=krillion",
+      "Caribou Coffee [uncertain] tier=krillion",
+      "Gloria Jean's Coffees [uncertain] tier=krillion",
+      "Hammerhead Coffee [closed] tier=krillion",
+      "Latte Da [uncertain] tier=krillion",
+      "The Daily Grind [closed] tier=krillion",
+      "The Toasted Bean [uncertain] tier=krillion"
+    ]
+  }
+}

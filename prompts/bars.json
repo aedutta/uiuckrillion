@@ -1,0 +1,812 @@
+{
+  "prompt": "Name a bar on campus",
+  "status": "draft - needs team review",
+  "built": "2026-12-22 by pipeline run; raw evidence in prompts/runs/2026-12-22-bars-coffee.json",
+  "gem": {
+    "name": "Tumble Inn Tavern",
+    "why": "Judge's fallback pick: The Canopy Club looks closed (Wanderlog says temporarily closed, no shows since May 2026). Tumble Inn's punch won Daily Illini Best Off-Campus Drink 2024, so real students know it, but few will type it first.",
+    "replaced": "The Canopy Club"
+  },
+  "too_clever": [
+    "Murphy's Pub",
+    "Illini Inn",
+    "Seven Saints",
+    "Esquire Lounge",
+    "Blind Pig",
+    "Legends Bar & Grill"
+  ],
+  "answers": [
+    {
+      "name": "Joe's Brewery",
+      "aliases": [
+        "Joe's",
+        "Joes",
+        "Joes Brewery",
+        "Joe's Bar",
+        "Joe's Brew"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/",
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "KAMS",
+      "aliases": [
+        "Kams",
+        "Kam's",
+        "KAM's",
+        "KAMs",
+        "Kams Bar",
+        "Kammies"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://dailyillini.com/best-of-cu/2022/11/05/best-on-campus-bar-kams",
+        "https://dailyillini.com/?p=347109",
+        "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://dailyillini.com/news/2019/10/21/kams-bids-daniel-street-bar-farewell/"
+      ]
+    },
+    {
+      "name": "The Red Lion",
+      "aliases": [
+        "Red Lion",
+        "Lion",
+        "The Lion",
+        "Redlion",
+        "TRL",
+        "Station",
+        "Station 211",
+        "Red Lion Inn"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/",
+        "https://dailyillini.com/?p=347109",
+        "https://dailyillini.com/?p=123617",
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Brothers Bar & Grill",
+      "aliases": [
+        "Brothers",
+        "Brother's",
+        "It's Brothers",
+        "Its Brothers",
+        "Brothers Bar"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://www.smilepolitely.com/splog/brothers-new-location-now-open-in-champaign/",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/"
+      ]
+    },
+    {
+      "name": "Illini Inn",
+      "aliases": [
+        "The Illini Inn",
+        "I-Inn"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://dailyillini.com/life_and_culture/2019/10/02/cheers-the-illini-inn-mug-club-celebrates-100000-members"
+      ]
+    },
+    {
+      "name": "Legends Bar & Grill",
+      "aliases": [
+        "Legends",
+        "Legend's",
+        "Legends Bar"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://www.enjoyillinois.com/explore/listing/legends-bar-and-grill/"
+      ]
+    },
+    {
+      "name": "Murphy's Pub",
+      "aliases": [
+        "Murphy's",
+        "Murphys",
+        "Murphs",
+        "Murph's"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://dailyillini.com/?p=267787"
+      ]
+    },
+    {
+      "name": "Barrelhouse 34",
+      "aliases": [
+        "Barrelhouse",
+        "Barrel House 34",
+        "Barrel House"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=334120"
+      ]
+    },
+    {
+      "name": "Blind Pig Brewpub",
+      "aliases": [
+        "Blind Pig",
+        "The Blind Pig",
+        "Blind Pig Brewpub",
+        "Blind Pig Kitchen & Tap",
+        "Blind Pig Brewery",
+        "the Pig"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://www.chambanamoms.com/2025/07/30/blind-pig-brewpub-in-soft-opening-phase/",
+        "https://dailyillini.com/best-of-cu/2022/11/04/the-blind-pig-brewery",
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Cowboy Monkey",
+      "aliases": [
+        "The Monkey",
+        "Cowboy Monkey Champaign"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Esquire Lounge",
+      "aliases": [
+        "Esquire",
+        "The Esquire",
+        "Esky"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars"
+      ]
+    },
+    {
+      "name": "Jupiter's Pizza & Billiards",
+      "aliases": [
+        "Jupiter's",
+        "Jupiters",
+        "Jupiter's Pizza"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars"
+      ]
+    },
+    {
+      "name": "Rose Bowl Tavern",
+      "aliases": [
+        "Rose Bowl",
+        "The Rose Bowl",
+        "Rosebowl"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "downtown Urbana",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://dailyillini.com/?p=334120",
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Seven Saints",
+      "aliases": [
+        "7 Saints",
+        "7Saints"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://dailyillini.com/?p=334120"
+      ]
+    },
+    {
+      "name": "The Canopy Club",
+      "aliases": [
+        "Canopy",
+        "Canopy Club",
+        "the Canopy"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campustown (Urbana side, 708 S. Goodwin Ave.)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://www.songkick.com/venues/33610-canopy-club",
+        "https://www.concertarchives.org/venues/canopy-club",
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Tumble Inn Tavern",
+      "aliases": [
+        "Tumble Inn",
+        "Tumble In",
+        "Tumbleinn"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "downtown Champaign (302 S. Neil St., just south of downtown)",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://localwiki.org/cu/The_Tumble_Inn",
+        "https://dailyillini.com/?p=335135"
+      ]
+    },
+    {
+      "name": "Amy's Place",
+      "aliases": [
+        "Amys Place",
+        "Amy's"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.chambanamoms.com/2026/06/22/amys-place-champaign-urbana-gay-bar/",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Bentley's Pub",
+      "aliases": [
+        "Bentley's",
+        "Bentleys"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars"
+      ]
+    },
+    {
+      "name": "Brass Rail",
+      "aliases": [
+        "The Brass Rail",
+        "Brassrail"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Bunny's Tavern",
+      "aliases": [
+        "Bunny's",
+        "Bunnys"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Urbana",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars"
+      ]
+    },
+    {
+      "name": "Collective Pour",
+      "aliases": [
+        "Collective",
+        "Collective Pour Champaign"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars"
+      ]
+    },
+    {
+      "name": "Crane Alley",
+      "aliases": [
+        "Crane Alley Urbana"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "downtown Urbana",
+      "sources": [
+        "https://www.chambanamoms.com/2022/06/05/crane-alley-urbana-to-close/",
+        "https://wanderlog.com/list/geoCategory/252112/bars"
+      ]
+    },
+    {
+      "name": "Firehaus",
+      "aliases": [
+        "Fire Haus",
+        "Firehouse"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Campustown",
+      "sources": [
+        "https://dailyillini.com/news-stories/2018/08/10/firehaus-clys-closing-in-september/?print=true",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Gallery Art Bar",
+      "aliases": [
+        "Gallery",
+        "Art Bar",
+        "The Gallery"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Urbana",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://wanderlog.com/place/details/8696696/gallery-art-bar"
+      ]
+    },
+    {
+      "name": "Green Street Cafe",
+      "aliases": [
+        "Green Street Café",
+        "Green St Cafe",
+        "Green Street Hookah"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campustown (west end, 35 E. Green St.)",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=2645"
+      ]
+    },
+    {
+      "name": "Hound's Court",
+      "aliases": [
+        "Hounds Court",
+        "The Hound"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://smilepolitely.com/?p=215811"
+      ]
+    },
+    {
+      "name": "Hound's Rest",
+      "aliases": [
+        "Hounds Rest"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://smilepolitely.com/?p=215811",
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Pour Bros. Craft Taproom",
+      "aliases": [
+        "Pour Bros",
+        "Pour Brothers",
+        "Pour Bros Taproom"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars"
+      ]
+    },
+    {
+      "name": "Punch! Bar & Lounge",
+      "aliases": [
+        "Punch",
+        "Punch Bar",
+        "Punch!",
+        "Punch Lounge"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://wanderlog.com/list/geoCategory/252112/bars"
+      ]
+    },
+    {
+      "name": "Quality",
+      "aliases": [
+        "Quality Beer",
+        "Quality Bar"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "The Axe Bar",
+      "aliases": [
+        "Axe Bar",
+        "The Axe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/Downtown_Dining_Guide_626.pdf",
+        "https://dailyillini.com/best-of-cu/2022/11/05/best-unique-experience-the-axe-bar"
+      ]
+    },
+    {
+      "name": "The Clybourne",
+      "aliases": [
+        "Cly's",
+        "Clys",
+        "Clybourne"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Campustown",
+      "sources": [
+        "https://dailyillini.com/news-stories/2018/08/10/firehaus-clys-closing-in-september/?print=true",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://www.hercampus.com/school/illinois/what-your-favorite-campus-bar-says-about-you/"
+      ]
+    },
+    {
+      "name": "25 O'Clock Brewing Company",
+      "aliases": [
+        "25 O'Clock",
+        "25 Oclock",
+        "Twenty Five O'Clock"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "downtown Urbana",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Analog Wine Library",
+      "aliases": [
+        "Analog",
+        "Analog Wine Bar"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "downtown Urbana",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Anthem",
+      "aliases": [
+        "Anthem Champaign"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.smilepolitely.com/splog/inclusive-new-bar-and-dance-club-called-anthem-opening-in-downtown-champaign/",
+        "https://www.experiencecu.org/media-library/documents/Food%E2%80%93Drink-Downtown_2025.pdf"
+      ]
+    },
+    {
+      "name": "Boltini Lounge",
+      "aliases": [
+        "Boltini"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://localwiki.org/cu/Boltini_Lounge",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "C.O. Daniel's",
+      "aliases": [
+        "CO Daniels",
+        "CO's",
+        "C.O.'s"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Campustown",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://spoonuniversity.com/school/uiuc/four-legendary-uiuc-bars-that-are-no-longer-around/"
+      ]
+    },
+    {
+      "name": "Chester Street Bar",
+      "aliases": [
+        "C-Street",
+        "C Street",
+        "Chester Street"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://champaignil.gov/2021/06/26/partial-building-collapse-63-chester-st/",
+        "https://www.chambanamoms.com/2026/06/22/amys-place-champaign-urbana-gay-bar/"
+      ]
+    },
+    {
+      "name": "Cochrane's",
+      "aliases": [
+        "Cochranes"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Campustown",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://spoonuniversity.com/school/uiuc/four-legendary-uiuc-bars-that-are-no-longer-around/"
+      ]
+    },
+    {
+      "name": "Iron Post",
+      "aliases": [
+        "The Iron Post"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "downtown Urbana",
+      "sources": [
+        "https://folkandroots.org/iron-post-update/",
+        "https://www.yahoo.com/news/entertainment-space-could-transform-urbana-203353670.html"
+      ]
+    },
+    {
+      "name": "Mabel's",
+      "aliases": [
+        "Mabels"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Campustown",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://spoonuniversity.com/school/uiuc/four-legendary-uiuc-bars-that-are-no-longer-around/"
+      ]
+    },
+    {
+      "name": "Mike 'N' Molly's",
+      "aliases": [
+        "Mike N Molly's",
+        "Mike and Molly's",
+        "Mike n Mollys"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://wanderlog.com/list/geoCategory/252112/bars"
+      ]
+    },
+    {
+      "name": "Soma Ultralounge",
+      "aliases": [
+        "Soma"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "downtown Champaign",
+      "sources": [
+        "https://www.smilepolitely.com/splog/inclusive-new-bar-and-dance-club-called-anthem-opening-in-downtown-champaign/"
+      ]
+    },
+    {
+      "name": "The High Dive",
+      "aliases": [
+        "High Dive",
+        "Highdive"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "downtown Champaign (51 E. Main St.)",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://dailyillini.com/life_and_culture/2016/02/23/from-the-high-dive-to-the-accord-an-origin-of-compromise"
+      ]
+    },
+    {
+      "name": "White Horse Inn",
+      "aliases": [
+        "White Horse",
+        "Whitehorse"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Campustown",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://wanderlog.com/list/geoCategory/252112/bars",
+        "https://dailyillini.com/news/2010/02/25/white-horse-inn-will-close-its-doors"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Watson's Shack & Rail",
+        "reason": "Sources conflict. Wanderlog says permanently closed, but the 2026 map ('current as of July 1, 2026') still lists it at 211 N. Neil St., and the June 2026 guide includes a chicken-and-cocktails entry. It describes itself as a chicken restaurant with a bar, so it is a restaurant first and fails the 'restaurant that serves beer' rule."
+      },
+      {
+        "name": "Big Grove Tavern",
+        "reason": "Open at 1 E. Main St. The guide calls it 'A popular restaurant with craft cocktails'. 'Tavern' is in the name, but it is a restaurant first; the team decides."
+      },
+      {
+        "name": "Black Dog Smoke & Ale House",
+        "reason": "Open at 320 N. Chestnut St. The guide describes a BBQ restaurant ('one of the best BBQ restaurants in America') with craft beer, so it fails the restaurant rule. I dropped 'Black Dog BBQ'."
+      },
+      {
+        "name": "The Literary Book Bar",
+        "reason": "Open at 122 N. Neil St. It is a bookstore and coffee shop first ('Artisan roasted coffee... plus wine and crafted cocktails'). Borderline; I lean reject for this prompt."
+      },
+      {
+        "name": "Farren's at the Inman",
+        "reason": "Now listed as 'Farren's at the Inman, 17 E. University Ave.' (2026 map and guide), which emphasizes burgers. A restaurant first."
+      },
+      {
+        "name": "Encanto Restaurant & Bar",
+        "reason": "On the 2026 map at 115 W. Main St. (the former Crane Alley). A restaurant first."
+      },
+      {
+        "name": "A Plus VIP Lounge",
+        "reason": "The only evidence is the 2026 map line '214 W. Main St.' I could not confirm what kind of place it is or any student use, so it should be excluded unless more evidence turns up."
+      },
+      {
+        "name": "Riggs Beer Company",
+        "reason": "Address confirmed at 1901 S. High Cross Rd., Urbana. A brewery taproom far from campus, so outside the core scope."
+      },
+      {
+        "name": "Pia's Sports Bar & Grill",
+        "reason": "Address is 1609 W. Springfield Ave., not 1605 as the harvester said. A neighborhood sports bar, not a student bar. I dropped 'Pia's Business Office'."
+      },
+      {
+        "name": "Huber's",
+        "reason": "Real neighborhood tavern, but I found no dated 2026 evidence that it is open. Not a student bar."
+      },
+      {
+        "name": "The City Center / Fat City Bar & Grill",
+        "reason": "Listings share the address with an event venue. I found no current status, and it is not a student bar."
+      },
+      {
+        "name": "The Park Bar & Grill",
+        "reason": "The city ordered it closed on May 3 over safety concerns, and I found no reopening report. Not a student bar. I dropped 'The Park', a generic word."
+      },
+      {
+        "name": "DeLuxe Lunch & Billiards",
+        "reason": "Closed in 1996; it was at 522 E. Green St., now Legends. A lunch counter and billiards hall rather than clearly a bar, and very historic."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Mid Summer Lounge",
+        "reason": "The only evidence is a food-and-drink map line (623 E. Green St.) and a Wanderlog blurb praising its 'bowl of noodle soup'. I found no evidence it serves alcohol or that anyone calls it a bar; it appears to be a restaurant despite 'Lounge' in the name."
+      },
+      {
+        "name": "Hound's Court as a single merged entry (with Blind Pig/Destihl aliases)",
+        "reason": "The harvester merged three separate businesses. Rebuilt as Blind Pig Brewpub (301 N. Neil), Hound's Court (120 N. Neil) and Hound's Rest (120 N. Walnut), which the 2026 map and June 2026 guide list separately. 'Destihl' was a different brewery that is now closed (Wanderlog: permanently closed) and is not an alias of any of them."
+      },
+      {
+        "name": "Stan Wallace's Gridiron / Second Chance (as KAMS aliases)",
+        "reason": "UIAA lists these as separate historic bars (1959-75 and 1971-77). A 2019 report said their names would be used for spaces inside the new KAMS building, but no current source confirms that, so they were removed from KAMS's accepted aliases."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'kams' (KAMS) vs 'amys' (Amy's Place)",
+      "'axe bar' (The Axe Bar) vs 'art bar' (Gallery Art Bar)",
+      "'amys' (Amy's Place) vs 'clys' (The Clybourne)"
+    ],
+    "closed_or_uncertain": [
+      "The Canopy Club [uncertain] tier=rare",
+      "Crane Alley [closed] tier=deep_cut",
+      "Firehaus [closed] tier=deep_cut",
+      "The Clybourne [closed] tier=deep_cut",
+      "Anthem [uncertain] tier=krillion",
+      "Boltini Lounge [closed] tier=krillion",
+      "C.O. Daniel's [closed] tier=krillion",
+      "Chester Street Bar [closed] tier=krillion",
+      "Cochrane's [closed] tier=krillion",
+      "Iron Post [closed] tier=krillion",
+      "Mabel's [closed] tier=krillion",
+      "Mike 'N' Molly's [closed] tier=krillion",
+      "Soma Ultralounge [closed] tier=krillion",
+      "The High Dive [closed] tier=krillion",
+      "White Horse Inn [closed] tier=krillion"
+    ]
+  }
+}

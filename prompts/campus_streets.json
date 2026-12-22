@@ -1,0 +1,934 @@
+{
+  "prompt": "Name a street in Campustown",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Streets and avenues that run through or border Campustown and the main UIUC campus in Champaign and Urbana (roughly University Ave to Kirby/Florida, Neil St to Lincoln Ave). Include numbered streets (e.g. \"Sixth Street\"); aliases should include \"6th\", \"sixth st\". Tag Champaign/Urbana.",
+  "gem": {
+    "name": "Healey Street",
+    "why": "Healey is still open and packed with student apartments. Anyone who lived there will type it, but most players forget it in 25 seconds. That makes it a satisfying 'I actually lived here' answer and not a random map pick."
+  },
+  "too_clever": [
+    "Daniel Street",
+    "Chalmers Street",
+    "John Street",
+    "Armory Avenue",
+    "Fourth Street",
+    "Springfield Avenue"
+  ],
+  "answers": [
+    {
+      "name": "Green Street",
+      "aliases": [
+        "Green St",
+        "E Green St",
+        "East Green Street",
+        "W Green St",
+        "Green"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Champaign/Urbana",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown_(Champaign,_Illinois)",
+        "https://dailyillini.com/life_and_culture/2007/07/22/all-roads-lead-to-green",
+        "https://fs.illinois.edu/Projects/mcore",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Sixth Street",
+      "aliases": [
+        "6th Street",
+        "6th St",
+        "Sixth St",
+        "S Sixth St",
+        "6th",
+        "sixth st"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Wright Street",
+      "aliases": [
+        "Wright St",
+        "S Wright St",
+        "Wright"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Champaign/Urbana",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown_(Champaign,_Illinois)",
+        "https://fs.illinois.edu/Projects/mcore",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://jsmliving.com/buildings"
+      ]
+    },
+    {
+      "name": "Armory Avenue",
+      "aliases": [
+        "Armory Ave",
+        "E Armory Ave",
+        "Armory",
+        "Armory Street"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://fs.illinois.edu/Projects/mcore",
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Champaign-FINAL_0.pdf",
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Chalmers Street",
+      "aliases": [
+        "Chalmers St",
+        "E Chalmers St",
+        "Chalmers"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown_(Champaign,_Illinois)",
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Daniel Street",
+      "aliases": [
+        "Daniel St",
+        "E Daniel St",
+        "Daniel",
+        "Daniels Street"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Champaign-FINAL_0.pdf",
+        "https://parking.illinois.edu/sites/default/files/2025-12/Campus%20Parking_mapdec2025.pdf"
+      ]
+    },
+    {
+      "name": "Fifth Street",
+      "aliases": [
+        "5th Street",
+        "5th St",
+        "Fifth St",
+        "S Fifth St",
+        "5th",
+        "fifth st"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown_(Champaign,_Illinois)",
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "First Street",
+      "aliases": [
+        "1st Street",
+        "1st St",
+        "First St",
+        "S First St",
+        "1st",
+        "first st"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Champaign-FINAL_0.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Fourth Street",
+      "aliases": [
+        "4th Street",
+        "4th St",
+        "Fourth St",
+        "S Fourth St",
+        "4th",
+        "fourth st"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown_(Champaign,_Illinois)",
+        "https://fs.illinois.edu/Projects/mcore",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "John Street",
+      "aliases": [
+        "John St",
+        "E John St",
+        "John"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown_(Champaign,_Illinois)",
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Lincoln Avenue",
+      "aliases": [
+        "Lincoln Ave",
+        "S Lincoln Ave",
+        "Lincoln"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://jsmliving.com/buildings"
+      ]
+    },
+    {
+      "name": "Springfield Avenue",
+      "aliases": [
+        "Springfield Ave",
+        "E Springfield Ave",
+        "W Springfield Ave",
+        "Springfield"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign/Urbana",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown_(Champaign,_Illinois)",
+        "https://fs.illinois.edu/Projects/mcore",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "University Avenue",
+      "aliases": [
+        "University Ave",
+        "Univ Ave",
+        "W University Ave",
+        "E University Ave",
+        "University"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign/Urbana",
+      "sources": [
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Florida Avenue",
+      "aliases": [
+        "Florida Ave",
+        "W Florida Ave",
+        "Florida"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Goodwin Avenue",
+      "aliases": [
+        "Goodwin Ave",
+        "S Goodwin Ave",
+        "Goodwin"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://dailyillini.com/news-stories/2009/06/05/goodwin-avenue-construction-to-aid-pedestrians-bikers-improve-traffic-2/",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Gregory Drive",
+      "aliases": [
+        "Gregory Dr",
+        "E Gregory Dr",
+        "W Gregory Dr",
+        "Gregory"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign/Urbana",
+      "sources": [
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Champaign-FINAL_0.pdf",
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://dailyillini.com/news-stories/2009/06/05/goodwin-avenue-construction-to-aid-pedestrians-bikers-improve-traffic-2/",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Illinois Street",
+      "aliases": [
+        "Illinois St",
+        "W Illinois St"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://dailyillini.com/news-stories/2009/06/05/goodwin-avenue-construction-to-aid-pedestrians-bikers-improve-traffic-2/",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Kirby Avenue",
+      "aliases": [
+        "Kirby Ave",
+        "Kirby"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Champaign-FINAL_0.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Mathews Avenue",
+      "aliases": [
+        "Mathews Ave",
+        "S Mathews Ave",
+        "Mathews",
+        "Matthews Avenue",
+        "Matthews"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://fs.illinois.edu/News/mathews-avenue-closure-2",
+        "https://dailyillini.com/news/2017/08/28/changes-summer-construction-can-noticed-around-campus-students-return/",
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Neil Street",
+      "aliases": [
+        "Neil St",
+        "S Neil St",
+        "Neil",
+        "US Route 45",
+        "US 45",
+        "Route 45"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://fs.illinois.edu/Projects/mcore",
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Oregon Street",
+      "aliases": [
+        "Oregon St",
+        "W Oregon St"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://fs.illinois.edu/News/mathews-avenue-closure-2"
+      ]
+    },
+    {
+      "name": "Peabody Drive",
+      "aliases": [
+        "Peabody Dr",
+        "E Peabody Dr",
+        "W Peabody Dr",
+        "Peabody"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign/Urbana",
+      "sources": [
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Champaign-FINAL_0.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Pennsylvania Avenue",
+      "aliases": [
+        "Pennsylvania Ave",
+        "W Pennsylvania Ave",
+        "Pennsylvania"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Second Street",
+      "aliases": [
+        "2nd Street",
+        "2nd St",
+        "Second St",
+        "S Second St",
+        "2nd",
+        "second st"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "https://fs.illinois.edu/Projects/mcore",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Stadium Drive",
+      "aliases": [
+        "Stadium Dr"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://nominatim.openstreetmap.org/search?street=Stadium%20Drive&county=Champaign%20County&state=Illinois&format=json"
+      ]
+    },
+    {
+      "name": "Third Street",
+      "aliases": [
+        "3rd Street",
+        "3rd St",
+        "Third St",
+        "S Third St",
+        "3rd",
+        "third st"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown_(Champaign,_Illinois)",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Clark Street",
+      "aliases": [
+        "Clark St",
+        "E Clark St",
+        "W Clark St",
+        "Clark"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign/Urbana",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Gregory Street",
+      "aliases": [
+        "Gregory St",
+        "S Gregory St",
+        "N Gregory St"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://nominatim.openstreetmap.org/search?q=Gregory%20Street%2C%20Urbana%2C%20Illinois&format=json&limit=12"
+      ]
+    },
+    {
+      "name": "Harvey Street",
+      "aliases": [
+        "Harvey St",
+        "N Harvey St"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://nominatim.openstreetmap.org/search?q=Harvey%20Street%2C%20Urbana%2C%20Illinois&format=json&limit=12"
+      ]
+    },
+    {
+      "name": "Healey Street",
+      "aliases": [
+        "Healey St",
+        "E Healey St",
+        "Healey"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Lorado Taft Drive",
+      "aliases": [
+        "Lorado Taft Dr",
+        "W Lorado Taft Dr",
+        "Lorado Taft"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://parking.illinois.edu/sites/default/files/2025-12/Campus%20Parking_mapdec2025.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://nominatim.openstreetmap.org/search?q=Lorado%20Taft%20Drive%2C%20Illinois&format=json"
+      ]
+    },
+    {
+      "name": "Main Street",
+      "aliases": [
+        "Main St",
+        "W Main St"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Maryland Street",
+      "aliases": [
+        "Maryland St",
+        "Maryland Drive",
+        "Maryland Dr",
+        "Maryland Avenue",
+        "Maryland Ave"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://hep.physics.illinois.edu/hepg/S2I2-HEP-CS-WKSHP/assets/img/portfolio/uiuc_map.pdf",
+        "https://nominatim.openstreetmap.org/search?q=Maryland%20Drive%2C%20Urbana%2C%20Illinois&format=json&limit=12"
+      ]
+    },
+    {
+      "name": "Nevada Street",
+      "aliases": [
+        "Nevada St",
+        "W Nevada St"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://jsmliving.com/buildings"
+      ]
+    },
+    {
+      "name": "Oak Street",
+      "aliases": [
+        "Oak St",
+        "S Oak St"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Stoughton Street",
+      "aliases": [
+        "Stoughton St",
+        "E Stoughton St",
+        "W Stoughton St",
+        "Stoughton"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign/Urbana",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "White Street",
+      "aliases": [
+        "White St",
+        "E White St",
+        "White"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://fs.illinois.edu/Projects/mcore",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Arbor Street",
+      "aliases": [
+        "Arbor St"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://nominatim.openstreetmap.org/search?street=Arbor%20Street&county=Champaign%20County&state=Illinois&format=json"
+      ]
+    },
+    {
+      "name": "Chestnut Street",
+      "aliases": [
+        "Chestnut St"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://parking.illinois.edu/sites/default/files/2025-12/Campus%20Parking_mapdec2025.pdf"
+      ]
+    },
+    {
+      "name": "College Court",
+      "aliases": [
+        "College Ct",
+        "W College Ct"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://nominatim.openstreetmap.org/search?q=College%20Court%2C%20Urbana%2C%20Illinois&format=json&limit=12"
+      ]
+    },
+    {
+      "name": "Dorner Drive",
+      "aliases": [
+        "Dorner Dr"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://housing.illinois.edu/sites/default/files/2025-06/FY26-Map_Mailer_Urbana-FINAL_0.pdf",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Euclid Street",
+      "aliases": [
+        "Euclid St",
+        "S Euclid St",
+        "Euclid"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2023/02/Main-Campus-Map.pdf",
+        "https://nominatim.openstreetmap.org/search?street=Euclid%20Street&county=Champaign%20County&state=Illinois&format=json"
+      ]
+    },
+    {
+      "name": "Locust Street",
+      "aliases": [
+        "Locust St",
+        "S Locust St"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://hep.physics.illinois.edu/hepg/S2I2-HEP-CS-WKSHP/assets/img/portfolio/uiuc_map.pdf",
+        "https://parking.illinois.edu/sites/default/files/2025-12/Campus%20Parking_mapdec2025.pdf"
+      ]
+    },
+    {
+      "name": "Logan Street",
+      "aliases": [
+        "Logan St"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://nominatim.openstreetmap.org/search?q=Logan%20Street%2C%20Champaign%2C%20Illinois&format=json&limit=10"
+      ]
+    },
+    {
+      "name": "Virginia Drive",
+      "aliases": [
+        "Virginia Dr"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://nominatim.openstreetmap.org/search?q=Virginia%20Drive%2C%20Urbana%2C%20Illinois&format=json&limit=12"
+      ]
+    },
+    {
+      "name": "Water Street",
+      "aliases": [
+        "Water St",
+        "S Water St"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Western Avenue",
+      "aliases": [
+        "Western Ave"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana",
+      "sources": [
+        "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf",
+        "https://parking.illinois.edu/sites/default/files/2025-12/Campus%20Parking_mapdec2025.pdf",
+        "https://nominatim.openstreetmap.org/search?q=Western%20Avenue%2C%20Urbana%2C%20Illinois&format=json&limit=12"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Chester Street",
+        "reason": "It is a real street between Neil and First that curves to meet University near First. City notices cover 'Chester Street between Neil and Walnut'. Students know it as a downtown Champaign street (Chester Street Bar), not Campustown, so it is marked out of scope. Accept it only under a loose box rule."
+      },
+      {
+        "name": "Market Street",
+        "reason": "Real. It is a downtown Champaign street that only grazes the northwest corner of the box near University and Logan. A student would not call it Campustown."
+      },
+      {
+        "name": "Walnut Street",
+        "reason": "Real. It is a downtown Champaign street just east of Neil, at the far northwest corner. It is not Campustown."
+      },
+      {
+        "name": "Marshall Street",
+        "reason": "Real. OpenStreetMap tags it 'Downtown, Champaign' (a short street by Neil, south of University). It is technically in the box, but a student would not accept it as Campustown."
+      },
+      {
+        "name": "Willow Street",
+        "reason": "Real. It has short Downtown and Midtown segments between Neil and First. It is at the fringe and not Campustown."
+      },
+      {
+        "name": "Bailey Street",
+        "reason": "Real. The parking map shows 'Bailey Street', and OpenStreetMap shows short Downtown/Midtown Champaign segments just south of University by Neil. It is at the fringe. Do not confuse it with Bailey Drive on south campus."
+      },
+      {
+        "name": "Busey Avenue",
+        "reason": "Real, but about one block east of Lincoln, outside the Neil-to-Lincoln scope. It is the strongest borderline candidate, so accept it if the scope is loosened. It is not the same as Busey Hall (W Nevada St)."
+      },
+      {
+        "name": "Coler Avenue",
+        "reason": "Real, but east of Lincoln in West Urbana, outside the scope."
+      },
+      {
+        "name": "Race Street",
+        "reason": "Real, but well east of Lincoln, toward downtown Urbana. Out of scope."
+      },
+      {
+        "name": "Iowa Street",
+        "reason": "Real. OpenStreetMap shows W Iowa St starting at Lincoln and running east into West Urbana, so it does not enter campus."
+      },
+      {
+        "name": "Ohio Street",
+        "reason": "Real. It starts at Lincoln and runs east (West Urbana)."
+      },
+      {
+        "name": "Indiana Avenue",
+        "reason": "Real. It starts at Lincoln and runs east. Out of scope."
+      },
+      {
+        "name": "Michigan Avenue",
+        "reason": "Real. It starts at Lincoln and runs east. Out of scope."
+      },
+      {
+        "name": "Delaware Avenue",
+        "reason": "Real. The F&S map labels 'W Delaware Avenue' east of Lincoln. Out of scope."
+      },
+      {
+        "name": "Vermont Avenue",
+        "reason": "Real. It starts at Lincoln and runs east. Out of scope."
+      },
+      {
+        "name": "California Avenue",
+        "reason": "Real. It starts at Lincoln and runs east. Out of scope."
+      },
+      {
+        "name": "Washington Street",
+        "reason": "Real, but east of Lincoln. OpenStreetMap's westernmost segment does not reach Lincoln. Out of scope."
+      },
+      {
+        "name": "Elm Street",
+        "reason": "Real. It is in West Urbana, starting just east of Lincoln. Out of scope."
+      },
+      {
+        "name": "High Street",
+        "reason": "Real. It is in West Urbana, east of Lincoln. Out of scope."
+      },
+      {
+        "name": "Romine Street",
+        "reason": "Real. OpenStreetMap has N Romine St running north from University Ave (lat 40.1164 and up), so it is north of the scope."
+      },
+      {
+        "name": "Park Street",
+        "reason": "Real, but north of University Ave. Out of scope."
+      },
+      {
+        "name": "Church Street",
+        "reason": "Real, but north of University Ave (OpenStreetMap lat about 40.118). Out of scope."
+      },
+      {
+        "name": "St. Mary's Road",
+        "reason": "Real, but south of Kirby/Florida on south campus (lat about 40.0945). Out of scope."
+      },
+      {
+        "name": "Hazelwood Drive",
+        "reason": "Real, but south of Kirby/Florida. OpenStreetMap has a Champaign segment and an Orchard Downs (Urbana) segment, so the area tag is corrected to both cities. Out of scope."
+      },
+      {
+        "name": "George Huff Drive",
+        "reason": "Real, but OpenStreetMap places it in Southeast Urbana (lat about 40.092), far outside the scope. The harvest's 'Champaign (campus drive)' tag was wrong and is corrected to Urbana. Dropped the unsourced alias 'Huff Drive'."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "PAR (alias on Pennsylvania Avenue)",
+        "reason": "This is the name of the Pennsylvania Avenue Residence Halls complex, not a street name. Removed from the aliases."
+      },
+      {
+        "name": "FAR (alias on Florida Avenue)",
+        "reason": "This is the name of the Florida Avenue Residence Halls complex, not a street name. Removed from the aliases."
+      },
+      {
+        "name": "ISR (alias on Illinois Street)",
+        "reason": "This is the name of the Illinois Street Residence Halls complex, not a street name. Removed from the aliases."
+      },
+      {
+        "name": "Penn Ave (alias on Pennsylvania Avenue)",
+        "reason": "No source found. A search turned up only 'Pennsylvania Ave'. Removed."
+      },
+      {
+        "name": "Taft Drive (alias on Lorado Taft Drive)",
+        "reason": "Unsourced, and the harvester flagged it too. Every map says 'Lorado Taft Drive/Dr.' Removed."
+      },
+      {
+        "name": "Huff Drive (alias on George Huff Drive)",
+        "reason": "Unsourced short form. Removed."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'armory street' (Armory Avenue) vs 'arbor street' (Arbor Street)",
+      "'sixth street' (Sixth Street) vs 'fifth street' (Fifth Street)",
+      "'6th street' (Sixth Street) vs '4th street' (Fourth Street)",
+      "'6th street' (Sixth Street) vs '5th street' (Fifth Street)",
+      "'6th st' (Sixth Street) vs '4th st' (Fourth Street)",
+      "'6th st' (Sixth Street) vs '5th st' (Fifth Street)",
+      "'sixth st' (Sixth Street) vs 'fifth st' (Fifth Street)",
+      "'s sixth st' (Sixth Street) vs 's fifth st' (Fifth Street)",
+      "'6th' (Sixth Street) vs '4th' (Fourth Street)",
+      "'6th' (Sixth Street) vs '5th' (Fifth Street)",
+      "'gregory dr' (Gregory Drive) vs 'gregory st' (Gregory Street)",
+      "'2nd street' (Second Street) vs '3rd street' (Third Street)",
+      "'2nd st' (Second Street) vs '3rd st' (Third Street)",
+      "'4th street' (Fourth Street) vs '5th street' (Fifth Street)",
+      "'4th st' (Fourth Street) vs '5th st' (Fifth Street)",
+      "'4th' (Fourth Street) vs '5th' (Fifth Street)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  }
+}

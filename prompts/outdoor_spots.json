@@ -1,0 +1,1480 @@
+{
+  "prompt": "Name a park or outdoor hangout in Champaign-Urbana",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Parks, gardens, trails, and outdoor places in Champaign-Urbana (plus university outdoor spaces) where students hang out. Include campus outdoor spaces like the Main Quad and South Quad only if students treat them as hangouts. Tag area.",
+  "gem": {
+    "name": "Busey Woods",
+    "why": "It's open, it's real, and it's 10 minutes from campus: a boardwalk through old-growth woods at the north end of Crystal Lake Park. Students who explore Urbana do know it, and LAS Insider and Her Campus have both recommended it, so a handful of players will type it. Most players stop at \"Crystal Lake\", so naming the woods behind it feels earned."
+  },
+  "too_clever": [
+    "Robert Allerton Park",
+    "University of Illinois Arboretum",
+    "Japan House gardens",
+    "Curtis Orchard",
+    "Boneyard Creek",
+    "South Quad",
+    "Meadowbrook Park",
+    "Kickapoo Rail Trail"
+  ],
+  "answers": [
+    {
+      "name": "Crystal Lake Park",
+      "aliases": [
+        "Crystal Lake",
+        "Cannonball Hill",
+        "Lake House",
+        "Crystal Lake Lake House"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Urbana - Urbana Park District, 206 W. Park St",
+      "sources": [
+        "https://urbanaparks.org/parks/crystal-lake-park",
+        "https://urbanaparks.org/about-us",
+        "https://chambanamoms.com/2025/01/05/best-sledding-hills",
+        "https://dailyillini.com/opinions-stories/2006/07/23/getting-out-of-the-cornfield",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Main Quad",
+      "aliases": [
+        "The Quad",
+        "Quad",
+        "Main Quadrangle"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "UIUC campus (Urbana/Champaign)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://dailyillini.com/?p=308492",
+        "https://www.hercampus.com/?p=1209556",
+        "https://netmath.illinois.edu/10-best-study-spots-campus"
+      ]
+    },
+    {
+      "name": "Robert Allerton Park",
+      "aliases": [
+        "Allerton Park",
+        "Allerton",
+        "Allerton Park and Retreat Center"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "University-owned, near Monticello (about 30 minutes from campus)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Robert_Allerton_Park",
+        "https://wellness.illinois.edu/outdoor-adventures",
+        "https://www.hercampus.com/?p=1209556",
+        "https://experiencecu.org/experiences/outdoors",
+        "https://news.illinois.edu/campus-offers-abundance-of-activities-in-your-own-backyard/"
+      ]
+    },
+    {
+      "name": "University of Illinois Arboretum",
+      "aliases": [
+        "Arboretum",
+        "The Arboretum",
+        "UI Arboretum",
+        "Illinois Arboretum"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "UIUC campus (Urbana) - south campus garden",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Arboretum",
+        "https://wellness.illinois.edu/outdoor-adventures",
+        "https://www.hercampus.com/?p=1209556",
+        "https://dailyillini.com/uncategorized/2013/07/23/best-adventure-walks-in-c-u"
+      ]
+    },
+    {
+      "name": "Bardeen Quad",
+      "aliases": [
+        "Engineering Quad",
+        "Bardeen Engineering Quad",
+        "North Engineering Quad",
+        "Bardeen Quadrangle"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC campus (Urbana) - Engineering",
+      "sources": [
+        "https://grainger.illinois.edu/about/self-guided-tour/bardeen-quad",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://dailyillini.com/?p=263578",
+        "https://dailyillini.com/uncategorized/2013/07/23/best-adventure-walks-in-c-u",
+        "https://financeadmin.illinois.edu/facility-scheduling-and-resources/reservable-spaces/outdoor-spaces/"
+      ]
+    },
+    {
+      "name": "Boneyard Creek",
+      "aliases": [
+        "Boneyard",
+        "Boneyard Creek Trail",
+        "Boneyard Trail"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign/UIUC campus/Urbana - creek and trail",
+      "sources": [
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://archives.library.illinois.edu/blog/boneyard-creek/",
+        "https://experiencecu.org/experiences/outdoors",
+        "https://www.chambanamoms.com/2018/05/11/best-kept-secret-decorated-drainage-basins-in-champaign-urbana-better-than-it-sounds/",
+        "https://champaignparks.org/places/bristol-park/"
+      ]
+    },
+    {
+      "name": "Curtis Orchard",
+      "aliases": [
+        "Curtis Orchard and Pumpkin Patch",
+        "Curtis Orchard & Pumpkin Patch",
+        "Curtis Orchards"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign - 3902 S. Duncan Rd (private farm)",
+      "sources": [
+        "https://www.enjoyillinois.com/explore/listing/curtis-orchard/",
+        "https://www.chambanamoms.com/play/curtis-orchard/",
+        "https://las.illinois.edu/news/blog/las-insider/2024-04-25/my-favorite-things-do-urbana-champaign-area"
+      ]
+    },
+    {
+      "name": "Illini Grove",
+      "aliases": [
+        "The Grove"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC campus (Urbana) - Campus Rec, Lincoln & Pennsylvania Aves",
+      "sources": [
+        "https://campusrec.illinois.edu/facilities/outdoor/illini-grove",
+        "https://uiaa.org/2025/08/28/memory-lane-feelin-grovey/",
+        "https://dailyillini.com/?p=308492",
+        "https://news.illinois.edu/campus-offers-abundance-of-activities-in-your-own-backyard/"
+      ]
+    },
+    {
+      "name": "Japan House gardens",
+      "aliases": [
+        "Japan House",
+        "Japan House garden",
+        "Japan House Garden",
+        "Japan House tea garden",
+        "Japan House dry garden",
+        "Tea Garden",
+        "Dry Garden"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC campus (Urbana) - in the Arboretum, 2000 S. Lincoln Ave",
+      "sources": [
+        "https://japanhouse.illinois.edu/about/the-grounds",
+        "https://www.hercampus.com/?p=1209556",
+        "https://wellness.illinois.edu/outdoor-adventures",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Arboretum"
+      ]
+    },
+    {
+      "name": "Meadowbrook Park",
+      "aliases": [
+        "Meadowbrook",
+        "Prairie Play",
+        "PrairiePlay"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana - Urbana Park District, 2808 S. Race St",
+      "sources": [
+        "https://www.urbanaparks.org/parks/natural-areas",
+        "https://dailyillini.com/?p=308492",
+        "https://dailyillini.com/opinions-stories/2006/07/23/getting-out-of-the-cornfield",
+        "https://cms3.revize.com/revize/champaigncountyrpc/Document%20Center/Divisions/Planning%20And%20Development/Project%20&%20Documents/Transportation%20pdf%20with%20Content/UTMP-Report-Ch-3-Existing-Conditions-and-Analysis.pdf",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "South Quad",
+      "aliases": [
+        "South Quadrangle"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "UIUC campus (Urbana)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://www.hercampus.com/?p=1209556",
+        "https://netmath.illinois.edu/10-best-study-spots-campus",
+        "https://dailyillini.com/uncategorized/2013/07/23/best-adventure-walks-in-c-u",
+        "https://financeadmin.illinois.edu/facility-scheduling-and-resources/reservable-spaces/outdoor-spaces/"
+      ]
+    },
+    {
+      "name": "Busey Woods",
+      "aliases": [
+        "Busey Woods Boardwalk"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana - natural area at the north end of Crystal Lake Park",
+      "sources": [
+        "https://www.urbanaparks.org/parks/natural-areas",
+        "https://las.illinois.edu/news/blog/las-insider/2021-09-30/five-under-radar-places-visit-champaign-urbana",
+        "https://www.hercampus.com/?p=1209556",
+        "https://experiencecu.org/experiences/outdoors"
+      ]
+    },
+    {
+      "name": "Centennial Park",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Centennial_Park_(Champaign,_Illinois)",
+        "https://champaignparks.org/parks/",
+        "https://chambanamoms.com/2025/01/05/best-sledding-hills"
+      ]
+    },
+    {
+      "name": "Hessel Park",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - 1400 Grandview Dr",
+      "sources": [
+        "https://champaignparks.org/places/hessel-park/",
+        "https://en.wikipedia.org/wiki/Champaign_Park_District",
+        "https://www.chambanamoms.com/parks/",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Ikenberry Commons Quad",
+      "aliases": [
+        "Ike Quad",
+        "IKE Quad",
+        "Ikenberry Commons lawn"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC campus (Champaign, residence halls)",
+      "sources": [
+        "https://calendars.illinois.edu/detail/8091/33525572",
+        "https://www.mackeymitchell.com/blog/2011/07/14/new-neighborhood-for-u-of-i-students/"
+      ]
+    },
+    {
+      "name": "Kickapoo Rail Trail",
+      "aliases": [
+        "KRT"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (Weaver Park) to St. Joseph - rail trail",
+      "sources": [
+        "https://experiencecu.org/experiences/outdoors",
+        "https://dailyillini.com/?p=308492",
+        "https://www.urbanaparks.org/parks/natural-areas",
+        "https://ccrpc.org/transportation/weaver_park_and_east_urbana_krt_connectivity_study.php"
+      ]
+    },
+    {
+      "name": "Scott Park",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - 207 E. Springfield Ave (Campustown edge)",
+      "sources": [
+        "https://champaignparks.org/places/scott-park/",
+        "https://dailyillini.com/local/2009/07/08/scott-park-construction-coming-to-end",
+        "https://www.landscapeperformance.org/case-study-briefs/boneyard-creek-restoration"
+      ]
+    },
+    {
+      "name": "Sen Cherry Tree Allée",
+      "aliases": [
+        "Sen Cherry Tree Allee",
+        "Cherry Tree Allee",
+        "Japan House cherry blossoms"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC campus (Japan House/Arboretum)",
+      "sources": [
+        "https://dailyillini.com/?p=306157",
+        "https://dailyillini.com/uncategorized/2013/07/23/best-adventure-walks-in-c-u",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Arboretum"
+      ]
+    },
+    {
+      "name": "West Side Park",
+      "aliases": [
+        "Westside Park"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - downtown, 400 W. University Ave",
+      "sources": [
+        "https://champaignparks.org/places/west-side-park/",
+        "https://en.wikipedia.org/wiki/Champaign_Park_District",
+        "https://dailyillini.com/opinions-stories/2006/07/23/getting-out-of-the-cornfield"
+      ]
+    },
+    {
+      "name": "Blair Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - Urbana Park District, 1406 S. Broadway Ave",
+      "sources": [
+        "https://urbanaparks.org/parks/blair-park",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Business Quad",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC campus (Champaign)",
+      "sources": [
+        "https://financeadmin.illinois.edu/facility-scheduling-and-resources/reservable-spaces/outdoor-spaces/"
+      ]
+    },
+    {
+      "name": "Carle Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - Urbana Park District, 400 W. Indiana Ave",
+      "sources": [
+        "https://www.urbanaparks.org/location/carle-park",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Complex Fields",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC campus (Florida & Lincoln Aves)",
+      "sources": [
+        "https://wellness.illinois.edu/outdoor-adventures",
+        "https://news.illinois.edu/campus-offers-abundance-of-activities-in-your-own-backyard/"
+      ]
+    },
+    {
+      "name": "Crystal Lake Family Aquatic Center",
+      "aliases": [
+        "Crystal Lake Park Family Aquatic Center",
+        "Crystal Lake pool"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - Crystal Lake Park",
+      "sources": [
+        "https://urbanaparks.org/about-us",
+        "https://urbanaparks.org/parks/crystal-lake-park"
+      ]
+    },
+    {
+      "name": "Dodds Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/places/dodds-park/",
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Douglass Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/places/douglass-splash-pad/",
+        "https://champaignparks.org/parks/",
+        "https://chambanamoms.com/2025/01/05/best-sledding-hills"
+      ]
+    },
+    {
+      "name": "Idea Garden",
+      "aliases": [
+        "Master Gardeners' Idea Garden",
+        "Champaign County Idea Garden"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC campus (Urbana) - in the Arboretum",
+      "sources": [
+        "https://news.illinois.edu/idea-garden-provides-inspiration-as-well-as-meditation/",
+        "https://japanhouse.illinois.edu/about/the-grounds",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Arboretum"
+      ]
+    },
+    {
+      "name": "Kaufman Lake",
+      "aliases": [
+        "Kaufman Lake Park",
+        "Kaufman Park"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/places/kaufman-lake/",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Leal Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - 303 W. University Ave",
+      "sources": [
+        "https://www.urbanaparks.org/location/leal-park",
+        "https://www.urbanaparks.org/parks/natural-areas"
+      ]
+    },
+    {
+      "name": "Prairie Farm",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - in Centennial Park",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://en.wikipedia.org/wiki/Centennial_Park_(Champaign,_Illinois)"
+      ]
+    },
+    {
+      "name": "Second Street Basin",
+      "aliases": [
+        "Second Street Detention Basin",
+        "2nd Street Basin",
+        "Boneyard Creek Second Street Basin"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - City of Champaign stormwater park at 2nd & White Sts",
+      "sources": [
+        "https://las.illinois.edu/news/blog/las-insider/2021-09-30/five-under-radar-places-visit-champaign-urbana",
+        "https://www.landscapeperformance.org/case-study-briefs/boneyard-creek-restoration",
+        "https://www.chambanamoms.com/2018/05/11/best-kept-secret-decorated-drainage-basins-in-champaign-urbana-better-than-it-sounds/"
+      ]
+    },
+    {
+      "name": "Sholem Aquatic Center",
+      "aliases": [
+        "Sholem",
+        "Sholem Pool",
+        "Sholem Water Park"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - in Centennial Park",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://en.wikipedia.org/wiki/Centennial_Park_(Champaign,_Illinois)",
+        "https://dailyillini.com/opinions-stories/2006/07/23/getting-out-of-the-cornfield"
+      ]
+    },
+    {
+      "name": "Wandell Sculpture Garden",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - inside Meadowbrook Park",
+      "sources": [
+        "https://www.urbanaparks.org/parks/natural-areas",
+        "https://experiencecu.org/experiences/outdoors",
+        "https://dailyillini.com/opinions-stories/2006/07/23/getting-out-of-the-cornfield"
+      ]
+    },
+    {
+      "name": "AMBUCS Park",
+      "aliases": [
+        "Ambucs Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 1200 E. University Ave",
+      "sources": [
+        "https://www.urbanaparks.org/location/ambucs-park",
+        "https://experiencecu.org/experiences/outdoors",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Anniversary Plaza",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC campus (Main Quad)",
+      "sources": [
+        "https://dailyillini.com/?p=308492"
+      ]
+    },
+    {
+      "name": "Bannon Mini Park",
+      "aliases": [
+        "Bannon Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Beardsley Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 1006 N. Walnut St",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Bian Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Binkerd's Grove",
+      "aliases": [
+        "Binkerd Grove"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Urbana - Urbana Park District",
+      "sources": [
+        "https://cms3.revize.com/revize/champaigncountyrpc/Document%20Center/Divisions/Planning%20And%20Development/Project%20&%20Documents/Transportation%20pdf%20with%20Content/UTMP-Report-Ch-3-Existing-Conditions-and-Analysis.pdf"
+      ]
+    },
+    {
+      "name": "Boulware Trail",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District trail",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Bristol Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 1300 N. Market St",
+      "sources": [
+        "https://champaignparks.org/places/bristol-park/"
+      ]
+    },
+    {
+      "name": "Canaday Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 300 S. Lierman Ave",
+      "sources": [
+        "https://www.urbanaparks.org/location/canaday-park"
+      ]
+    },
+    {
+      "name": "Carle at the Fields Trail",
+      "aliases": [
+        "Carle at the Fields"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - by the Stephens Family YMCA",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/2018/05/11/best-kept-secret-decorated-drainage-basins-in-champaign-urbana-better-than-it-sounds/"
+      ]
+    },
+    {
+      "name": "Champaign Bark District",
+      "aliases": [
+        "Bark District"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District dog park",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Chief Shemauger Park",
+      "aliases": [
+        "Shemauger Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 1001 E. Kerr Ave",
+      "sources": [
+        "https://www.urbanaparks.org/location/chief-shemauger-park",
+        "https://urbanaparks.org/about-us"
+      ]
+    },
+    {
+      "name": "Clark Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 900 S. McKinley Ave",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Commissioners Park",
+      "aliases": [
+        "Commissioner's Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 902 Glen Abbey Dr",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Crestview Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 1802 S. Cottage Grove Ave",
+      "sources": [
+        "https://www.urbanaparks.org/location/crestview-park",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Davidson Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Eisner Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 1301 W. Church St",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://en.wikipedia.org/wiki/Champaign_Park_District",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Firefighter's Park",
+      "aliases": [
+        "Firefighters Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "First Street Trail",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District trail",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Friendship Grove Nature Playscape",
+      "aliases": [
+        "Friendship Grove"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - outside Anita Purves Nature Center",
+      "sources": [
+        "https://www.chambanamoms.com/parks/",
+        "https://urbanaparks.org/about-us"
+      ]
+    },
+    {
+      "name": "Garden Hills Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Glenn Park",
+      "aliases": [
+        "Glenn Park Basin"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 400 N. Mattis Ave",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/2018/05/11/best-kept-secret-decorated-drainage-basins-in-champaign-urbana-better-than-it-sounds/"
+      ]
+    },
+    {
+      "name": "Greenbelt Bikeway Trail",
+      "aliases": [
+        "Greenbelt Bikeway",
+        "Greenbelt Trail"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Dodds to Heritage to Kaufman parks",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/",
+        "https://champaignparks.org/places/dodds-park/"
+      ]
+    },
+    {
+      "name": "Hallbeck Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Cherry Hills",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://chambanamoms.com/2025/01/05/best-sledding-hills"
+      ]
+    },
+    {
+      "name": "Harris Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Hartley Selections Garden",
+      "aliases": [
+        "Miles C. Hartley Selections Garden",
+        "Hartley Garden"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC campus (Urbana) - in the Arboretum",
+      "sources": [
+        "https://japanhouse.illinois.edu/about/the-grounds",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Arboretum",
+        "https://news.illinois.edu/campus-offers-abundance-of-activities-in-your-own-backyard/"
+      ]
+    },
+    {
+      "name": "Hazel Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Hedge Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Helms Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Henry Michael Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 3802 Freedom Blvd",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Heritage Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District (Greenbelt Bikeway)",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Hosier Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Hosta Garden",
+      "aliases": [
+        "American Hosta Society National Display Garden"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC campus (Urbana) - in the Arboretum",
+      "sources": [
+        "https://japanhouse.illinois.edu/about/the-grounds",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Arboretum"
+      ]
+    },
+    {
+      "name": "Human Kinetics Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 1515 N. Market St",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Johnston Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "King Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 915 W. Wascher Dr",
+      "sources": [
+        "https://www.urbanaparks.org/location/king-park",
+        "https://www.urbanaparks.org/parks/natural-areas"
+      ]
+    },
+    {
+      "name": "Larson Park",
+      "aliases": [
+        "Wheatfield Park",
+        "Larson (Wheatfield) Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 1105 E. McHenry St",
+      "sources": [
+        "https://www.urbanaparks.org/location/larson-park",
+        "https://urbanaparks.org/about-us"
+      ]
+    },
+    {
+      "name": "Lohmann Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 1803 E. Florida Ave",
+      "sources": [
+        "https://www.urbanaparks.org/location/lohmann-park",
+        "https://udisc.com/courses/lohmann-park-disc-golf-course-VhtX/details"
+      ]
+    },
+    {
+      "name": "Martin Luther King Trail",
+      "aliases": [
+        "MLK Trail"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - from Wesley Park",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Mattis Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Mayfair Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "McCollum Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Meadows Square Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Millage Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Mini V Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Moore Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Morrissey Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 1209 Harrington Dr",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://chambanamoms.com/2025/01/05/best-sledding-hills"
+      ]
+    },
+    {
+      "name": "Mullikin Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 4506 Stonebridge Dr",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Noel Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 1134 Sterling Dr",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Orchard Downs",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Urbana (UIUC family housing, Florida & Orchard)",
+      "sources": [
+        "https://chambanamoms.com/2025/01/05/best-sledding-hills"
+      ]
+    },
+    {
+      "name": "Patterson Parklet",
+      "aliases": [
+        "Patterson Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 401 W. Main St",
+      "sources": [
+        "https://www.urbanaparks.org/location/patterson-parklet",
+        "https://urbanaparks.org/about-us"
+      ]
+    },
+    {
+      "name": "Perkins Road Wet Prairie",
+      "aliases": [
+        "Perkins Road"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Urbana - Urbana Park District natural area",
+      "sources": [
+        "https://www.urbanaparks.org/parks/natural-areas"
+      ]
+    },
+    {
+      "name": "Pipeline Trail",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District trail",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Powell Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Prairie Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - Urbana Park District",
+      "sources": [
+        "https://www.urbanaparks.org/location/prairie-park"
+      ]
+    },
+    {
+      "name": "Preservation Pond",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Washington & Russell Sts",
+      "sources": [
+        "https://www.chambanamoms.com/2018/05/11/best-kept-secret-decorated-drainage-basins-in-champaign-urbana-better-than-it-sounds/"
+      ]
+    },
+    {
+      "name": "Red Oak Rain Garden",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC campus",
+      "sources": [
+        "https://wellness.illinois.edu/outdoor-adventures"
+      ]
+    },
+    {
+      "name": "Robert C. Porter Family Park",
+      "aliases": [
+        "Porter Family Park",
+        "Porter Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 2310 S. Rising Rd",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Robeson Meadows Trail",
+      "aliases": [
+        "Robeson Meadow Trail"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - south of Windsor, west of Duncan",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Robeson Meadows West Park",
+      "aliases": [
+        "Robeson Meadows West"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Robeson Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Roby Trail",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - from Robeson Park to Mattis Ave",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Skelton Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "South Ridge Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 3008 S. Myra Ridge Dr",
+      "sources": [
+        "https://www.urbanaparks.org/location/south-ridge-park",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Spalding Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Stampofski Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Sunnycrest Tot Lot",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - 503 Sunnycrest Ct",
+      "sources": [
+        "https://www.chambanamoms.com/parks/",
+        "https://cms3.revize.com/revize/champaigncountyrpc/Document%20Center/Divisions/Planning%20And%20Development/Project%20&%20Documents/Transportation%20pdf%20with%20Content/UTMP-Report-Ch-3-Existing-Conditions-and-Analysis.pdf"
+      ]
+    },
+    {
+      "name": "Sunset Ridge Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 3907 Boulder Ridge Dr",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/",
+        "https://chambanamoms.com/2025/01/05/best-sledding-hills"
+      ]
+    },
+    {
+      "name": "Thompson Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Toalson Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Trevett-Finch Park",
+      "aliases": [
+        "Trevett Finch Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Turnberry Ridge Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 910 Cobblefield Rd",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    },
+    {
+      "name": "Urbana Park District Dog Park",
+      "aliases": [
+        "Urbana Dog Park",
+        "Perkins Road Dog Park"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - Perkins Road site",
+      "sources": [
+        "https://www.urbanaparks.org/parks/natural-areas"
+      ]
+    },
+    {
+      "name": "Victory Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - Urbana Park District",
+      "sources": [
+        "https://www.urbanaparks.org/location/victory-park"
+      ]
+    },
+    {
+      "name": "Washington Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Weaver Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - Urbana Park District, 2205 E. Main St",
+      "sources": [
+        "https://www.urbanaparks.org/location/weaver-park",
+        "https://www.urbanaparks.org/parks/natural-areas"
+      ]
+    },
+    {
+      "name": "Wesley Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 1001 N. 3rd St",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/2025/05/18/walking-paths-around-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Willis Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Wisegarver Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - Champaign Park District",
+      "sources": [
+        "https://champaignparks.org/parks/"
+      ]
+    },
+    {
+      "name": "Zahnd Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign - 2502 S. Staley Rd",
+      "sources": [
+        "https://champaignparks.org/parks/",
+        "https://www.chambanamoms.com/parks/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Morrow Plots",
+        "reason": "Famous landmark, but it is a fenced experimental crop field that people look at, not a hangout. The game designer may accept it leniently."
+      },
+      {
+        "name": "Anita Purves Nature Center",
+        "reason": "Indoor nature center that serves as the Busey Woods trailhead, so it is borderline. Dropped the generic 'Nature Center'."
+      },
+      {
+        "name": "Judge Webber Park",
+        "reason": "Real 24-acre park, but leased for archery and 'generally not open to the public', so it is not a hangout."
+      },
+      {
+        "name": "Sustainable Student Farm",
+        "reason": "Real, but it is a working farm for education and volunteering, not a hangout."
+      },
+      {
+        "name": "Kickapoo State Recreation Area",
+        "reason": "Outside C-U and not university-owned. Dropped the bare 'Kickapoo', which collides with Kickapoo Rail Trail."
+      },
+      {
+        "name": "Lake of the Woods Forest Preserve",
+        "reason": "Outside C-U."
+      },
+      {
+        "name": "Homer Lake Forest Preserve",
+        "reason": "Outside C-U."
+      },
+      {
+        "name": "River Bend Forest Preserve",
+        "reason": "Outside C-U."
+      },
+      {
+        "name": "Colbert Park",
+        "reason": "Real, but in Savoy, not Champaign-Urbana."
+      },
+      {
+        "name": "Prairie Fields Park",
+        "reason": "Real, but in Savoy."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Lake House (Crystal Lake Park)",
+        "reason": "Not a separate answer: merged into Crystal Lake Park, with 'Lake House' and 'Crystal Lake Lake House' added as aliases. Dropped the unsourced 'Crystal Lake boathouse'."
+      },
+      {
+        "name": "Boneyard Creek Trail",
+        "reason": "Duplicate: merged into the 'Boneyard Creek' entry, whose aliases now include it."
+      },
+      {
+        "name": "Perkins Road Park / Judge Webber Park",
+        "reason": "Wrong merge: these are different sites. Split into 'Perkins Road Wet Prairie' (natural area under restoration) and 'Judge Webber Park' (24-acre archery site that Urbana Park District says is generally not open to the public). The dog park is a separate entry."
+      },
+      {
+        "name": "Financial Aid amphitheater (between Turner Student Services Building and Illini Hall)",
+        "reason": "Real (Daily Illini 2021 editors' pick), but it has no official name. The Daily Illini only describes it as an amphitheater near the Office of Student Financial Aid, and the aliases are invented descriptions that no player would type."
+      },
+      {
+        "name": "Pollinatarium",
+        "reason": "Wrong kind of thing: a small indoor science center (Japan House grounds page), not a park or outdoor hangout."
+      },
+      {
+        "name": "Market at the Square",
+        "reason": "Wrong kind of thing: a recurring Saturday farmers market held in a Lincoln Square parking lot, not a park or outdoor place."
+      },
+      {
+        "name": "Champaign Farmers Market",
+        "reason": "Wrong kind of thing: a recurring Tuesday market in a downtown parking lot, not a park or outdoor place."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'tea garden' (Japan House gardens) vs 'idea garden' (Idea Garden)",
+      "'prairie park' (Prairie Park) vs 'prairie farm' (Prairie Farm)"
+    ],
+    "closed_or_uncertain": [
+      "Binkerd's Grove [uncertain] tier=krillion",
+      "Orchard Downs [uncertain] tier=krillion",
+      "Perkins Road Wet Prairie [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

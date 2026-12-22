@@ -1,0 +1,1008 @@
+{
+  "prompt": "Name a campus building by its nickname or abbreviation",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Nicknames and abbreviations UIUC students use for campus buildings and places (e.g. BIF, UGL, ARC, CRCE, ECEB, FAR, PAR, ISR, DCL, KCPA). The canonical answer is the nickname; include the full building name in the note. Must be used by students or official sources, not invented.",
+  "gem": {
+    "name": "DCL",
+    "why": "It's open and still used every day for CS labs and CBTF exams, so a real group of players will type it. Most people won't think of it. It was the original CS building and housed ILLIAC I, so getting it feels like a real insider answer."
+  },
+  "too_clever": [
+    "Grainger",
+    "Siebel",
+    "ECEB",
+    "CRCE",
+    "Foellinger",
+    "KCPA",
+    "the Union",
+    "CIF"
+  ],
+  "answers": [
+    {
+      "name": "ARC",
+      "aliases": [
+        "Activities and Recreation Center",
+        "Activities & Recreation Center",
+        "the ARC",
+        "IMPE",
+        "Intramural Physical Education Building"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Activities and Recreation Center (Campus Recreation). Opened 1971 as IMPE and renamed ARC in 2008",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Activities_and_Recreation_Center",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/",
+        "https://campusrec.illinois.edu/facilities"
+      ]
+    },
+    {
+      "name": "BIF",
+      "aliases": [
+        "Business Instructional Facility",
+        "Gies Business Instructional Facility"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Business Instructional Facility (Gies College of Business), 515 E. Gregory Dr.; opened for classes August 2008",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Business_Instructional_Facility",
+        "https://dailyillini.com/special-sections/2016/05/25/campus-study-spaces/"
+      ]
+    },
+    {
+      "name": "Ike",
+      "aliases": [
+        "Ikenberry",
+        "Ikenberry Commons",
+        "Ikenberry Dining Center",
+        "Ike Dining Center"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Ikenberry Commons, the Champaign-side residence area, and its Ikenberry Dining Center",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations/locations",
+        "https://housing.illinois.edu/living-communities/halls/undergraduate"
+      ]
+    },
+    {
+      "name": "UGL",
+      "aliases": [
+        "Undergraduate Library",
+        "Undergrad Library"
+      ],
+      "tier": "plankton",
+      "status": "closed",
+      "area": "Undergraduate Library, the underground library south of the Main Quad",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://dailyillini.com/news-stories/longform/2021/05/06/ui-library-to-undergo-long-overdue-renovations/"
+      ]
+    },
+    {
+      "name": "CRCE",
+      "aliases": [
+        "Campus Recreation Center East",
+        "Campus Recreation Center - East"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campus Recreation Center – East, on Gregory Drive east of Freer Hall",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/"
+      ]
+    },
+    {
+      "name": "ECEB",
+      "aliases": [
+        "ECE Building",
+        "Electrical and Computer Engineering Building"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Electrical and Computer Engineering Building, 306 N. Wright St.; opened 2014 and is net-zero energy",
+      "sources": [
+        "https://community.openstreetmap.org/t/tagging-banner-building-codes-on-uiuc-campus/147125",
+        "https://ece.illinois.edu/about/buildings",
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus"
+      ]
+    },
+    {
+      "name": "FAR",
+      "aliases": [
+        "Florida Avenue Residence Halls",
+        "Florida Avenue"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Florida Avenue Residence Halls (Oglesby and Trelease), Urbana South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/"
+      ]
+    },
+    {
+      "name": "Foellinger",
+      "aliases": [
+        "Foellinger Auditorium",
+        "Foellinger Great Hall"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Foellinger Auditorium, the largest lecture hall, at the south end of the Main Quad",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Foellinger_Auditorium"
+      ]
+    },
+    {
+      "name": "Grainger",
+      "aliases": [
+        "Grainger Library",
+        "Grainger Engineering Library",
+        "GELIC",
+        "Grainger Engineering Library Information Center",
+        "GELIB"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Grainger Engineering Library Information Center, 1301 W. Springfield Ave., Bardeen Quad",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grainger_Engineering_Library",
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/",
+        "https://community.openstreetmap.org/t/tagging-banner-building-codes-on-uiuc-campus/147125",
+        "https://dailyillini.com/special-sections/2016/05/25/campus-study-spaces/"
+      ]
+    },
+    {
+      "name": "ISR",
+      "aliases": [
+        "Illinois Street Residence Halls",
+        "ISR Dining Center",
+        "Illinois Street Dining Center"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Illinois Street Residence Halls (Townsend and Wardall), Urbana North, plus the ISR Dining Center",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/dine/locations/locations",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/"
+      ]
+    },
+    {
+      "name": "Memorial Stadium",
+      "aliases": [
+        "Gies Memorial Stadium",
+        "Zuppke Field"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Football stadium, renamed Gies Memorial Stadium on September 9, 2025; the playing surface is Zuppke Field",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Memorial_Stadium_(Champaign,_Illinois)",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/"
+      ]
+    },
+    {
+      "name": "PAR",
+      "aliases": [
+        "Pennsylvania Avenue Residence Halls",
+        "PAR Dining Hall",
+        "Pennsylvania Avenue Dining Hall"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Pennsylvania Avenue Residence Halls (Babcock, Blaisdell, Carr, Saunders), Urbana South, plus the PAR Dining Hall",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/dine/locations/locations",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/"
+      ]
+    },
+    {
+      "name": "Siebel",
+      "aliases": [
+        "Siebel Center",
+        "Siebel Center for Computer Science",
+        "Thomas M. Siebel Center"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Thomas M. Siebel Center for Computer Science, 201 N. Goodwin Ave.; opened 2004",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus",
+        "https://ece.illinois.edu/about/buildings",
+        "https://cbtf.illinois.edu/"
+      ]
+    },
+    {
+      "name": "the Quad",
+      "aliases": [
+        "Main Quad",
+        "Main Quadrangle",
+        "Quad"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Main Quadrangle, between the Illini Union and Foellinger",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/"
+      ]
+    },
+    {
+      "name": "the Union",
+      "aliases": [
+        "Illini Union",
+        "Union"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Illini Union, north end of the Main Quad; dedicated November 1, 1941",
+      "sources": [
+        "https://union.illinois.edu/",
+        "https://en.wikipedia.org/wiki/Illini_Union",
+        "https://dailyillini.com/special-sections/2016/05/25/campus-study-spaces/"
+      ]
+    },
+    {
+      "name": "Altgeld",
+      "aliases": [
+        "Altgeld Hall",
+        "AH"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Altgeld Hall (Mathematics), home of the Altgeld Chimes",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altgeld_Hall",
+        "https://community.openstreetmap.org/t/tagging-banner-building-codes-on-uiuc-campus/147125"
+      ]
+    },
+    {
+      "name": "Assembly Hall",
+      "aliases": [
+        "State Farm Center",
+        "SFC"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "State Farm Center, the basketball arena, called Assembly Hall from 1963 to 2013",
+      "sources": [
+        "https://en.wikipedia.org/wiki/State_Farm_Center"
+      ]
+    },
+    {
+      "name": "Beckman",
+      "aliases": [
+        "Beckman Institute",
+        "Beckman Institute for Advanced Science and Technology"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Beckman Institute for Advanced Science and Technology; opened 1989",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beckman_Institute_for_Advanced_Science_and_Technology",
+        "https://ece.illinois.edu/about/buildings"
+      ]
+    },
+    {
+      "name": "Busey-Evans",
+      "aliases": [
+        "Busey",
+        "Busey Evans"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Busey–Evans Residence Halls, Urbana North. Busey was the first university residence hall",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/"
+      ]
+    },
+    {
+      "name": "CBTF",
+      "aliases": [
+        "Computer-Based Testing Facility",
+        "Computer Based Testing Facility"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Computer-Based Testing Facility, with labs in Grainger Library 057, Siebel 0403A, the 2nd-floor Chemistry Annex and DCL L520",
+      "sources": [
+        "https://cbtf.illinois.edu/"
+      ]
+    },
+    {
+      "name": "CIF",
+      "aliases": [
+        "Campus Instructional Facility"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus Instructional Facility, a 5-floor classroom building on the engineering campus; opened fall 2021",
+      "sources": [
+        "https://cif.illinois.edu/",
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus"
+      ]
+    },
+    {
+      "name": "DCL",
+      "aliases": [
+        "Digital Computer Laboratory",
+        "Digital Computer Lab"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Digital Computer Laboratory, 1304 W. Springfield Ave.; the original home of CS, built in 1958, which housed ILLIAC I",
+      "sources": [
+        "https://ece.illinois.edu/about/buildings",
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus",
+        "https://cbtf.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Engineering Quad",
+      "aliases": [
+        "Bardeen Quad",
+        "Bardeen Quadrangle",
+        "Engineering Quadrangle"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Bardeen Quadrangle, the center of the Engineering Campus",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/"
+      ]
+    },
+    {
+      "name": "Funk",
+      "aliases": [
+        "Funk Library",
+        "ACES Library",
+        "Funk ACES Library",
+        "Funk ACES",
+        "Funk Family ACES Library"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Funk Family ACES Library, 1101 S. Goodwin Ave., South Quad",
+      "sources": [
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/",
+        "https://dailyillini.com/special-sections/2016/05/25/campus-study-spaces/"
+      ]
+    },
+    {
+      "name": "Huff Gym",
+      "aliases": [
+        "Huff Hall",
+        "Huff Gymnasium",
+        "New Gymnasium"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Huff Hall: volleyball, wrestling and gymnastics. Named 'New Gymnasium' 1925–37 and 'Huff Gym' 1937–92",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Huff_Hall"
+      ]
+    },
+    {
+      "name": "KCPA",
+      "aliases": [
+        "Krannert Center",
+        "Krannert Center for the Performing Arts",
+        "Krannert"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Krannert Center for the Performing Arts",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+      ]
+    },
+    {
+      "name": "LAR",
+      "aliases": [
+        "Lincoln Avenue Residence Halls",
+        "LAR Dining Hall",
+        "Lincoln Avenue Dining Hall"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Lincoln Avenue Residence Halls (Leonard and Shelden), Urbana North, plus the LAR Dining Hall",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/undergraduate",
+        "https://housing.illinois.edu/dine/locations/locations",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Loomis",
+      "aliases": [
+        "Loomis Lab",
+        "Loomis Laboratory"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Loomis Laboratory of Physics",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus"
+      ]
+    },
+    {
+      "name": "Main Library",
+      "aliases": [
+        "Main"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Main Library, 1408 W. Gregory Dr.",
+      "sources": [
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/"
+      ]
+    },
+    {
+      "name": "NCSA",
+      "aliases": [
+        "National Center for Supercomputing Applications",
+        "NCSA Building"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "National Center for Supercomputing Applications building, 1205 W. Clark St.",
+      "sources": [
+        "https://ece.illinois.edu/about/buildings",
+        "https://en.wikipedia.org/wiki/National_Center_for_Supercomputing_Applications"
+      ]
+    },
+    {
+      "name": "NHB",
+      "aliases": [
+        "Natural History Building"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Natural History Building, Main Quad. Closed in 2010 for structural problems and reopened in August 2017 after a $79M renovation",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natural_History_Building"
+      ]
+    },
+    {
+      "name": "Noyes Lab",
+      "aliases": [
+        "Noyes",
+        "Noyes Laboratory",
+        "Noyes Laboratory of Chemistry"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "William Albert Noyes Laboratory of Chemistry, completed 1902 as the 'New Chemical Laboratory'",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Noyes_Laboratory",
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/"
+      ]
+    },
+    {
+      "name": "Psych building",
+      "aliases": [
+        "Psych",
+        "Psychology Building"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Psychology Building",
+      "sources": [
+        "https://dailyillini.com/special-sections/2016/05/25/campus-study-spaces/"
+      ]
+    },
+    {
+      "name": "SDRP",
+      "aliases": [
+        "Student Dining and Residential Programs Building"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Student Dining and Residential Programs Building in Ikenberry Commons; opened 2010",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/taft-van-doren",
+        "https://housing.illinois.edu/living-communities/halls/wassaja",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Six Pack",
+      "aliases": [],
+      "tier": "rare",
+      "status": "closed",
+      "area": "Former nickname for six identical connected halls: Forbes, Garner and Hopkins on Gregory Drive, and Scott, Snyder and Weston on Peabody Drive",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://dailyillini.com/uncategorized/2014/02/11/a-tale-of-two-cities-champaign-vs-urbana/"
+      ]
+    },
+    {
+      "name": "TVD",
+      "aliases": [
+        "Taft-Van Doren",
+        "Taft Van Doren"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Taft–Van Doren Residence Halls, Ikenberry Commons South",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/taft-van-doren"
+      ]
+    },
+    {
+      "name": "Unit One",
+      "aliases": [
+        "Allen Hall",
+        "Allen",
+        "Unit One/Allen Hall"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Allen Hall, Urbana North, home of the Unit One living-learning community",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/allen",
+        "https://housing.illinois.edu/living-communities/halls/undergraduate"
+      ]
+    },
+    {
+      "name": "the Echo Spot",
+      "aliases": [
+        "echo spot"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Semicircular forecourt in front of Foellinger Auditorium, Main Quad",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Foellinger_Auditorium"
+      ]
+    },
+    {
+      "name": "Area 51",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Open area on the first floor of Engineering Hall used for engineering social events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Engineering_Hall_(University_of_Illinois_Urbana-Champaign)"
+      ]
+    },
+    {
+      "name": "CSL",
+      "aliases": [
+        "Coordinated Science Laboratory",
+        "Coordinated Science Lab"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Coordinated Science Laboratory, 1308 W. Main St.",
+      "sources": [
+        "https://ece.illinois.edu/about/buildings",
+        "https://csl.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Com West",
+      "aliases": [
+        "Commerce West"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Original name of the building now called Wohlers Hall",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "DKH",
+      "aliases": [
+        "David Kinley Hall"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "David Kinley Hall (Political Science and Economics)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "ESB",
+      "aliases": [
+        "Engineering Sciences Building"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Engineering Sciences Building, 1101 W. Springfield Ave.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus"
+      ]
+    },
+    {
+      "name": "EWS",
+      "aliases": [
+        "Engineering Work Stations",
+        "Engineering Workstations"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Engineering Work Stations computer labs, e.g. on Engineering Hall's 4th floor",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Engineering_Hall_(University_of_Illinois_Urbana-Champaign)"
+      ]
+    },
+    {
+      "name": "Everitt",
+      "aliases": [
+        "Everitt Lab",
+        "Everitt Laboratory"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Everitt Laboratory: former ECE home, now Bioengineering",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus",
+        "https://ece.illinois.edu/about/buildings"
+      ]
+    },
+    {
+      "name": "HMNTL",
+      "aliases": [
+        "MNTL",
+        "Holonyak Micro and Nanotechnology Laboratory",
+        "Holonyak Micro and Nanotechnology Lab",
+        "Micro and Nanotechnology Laboratory",
+        "Micro and Nanotechnology Lab"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Holonyak Micro & Nanotechnology Lab, 208 N. Wright St.",
+      "sources": [
+        "https://hmntl.illinois.edu/",
+        "https://ece.illinois.edu/about/buildings",
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus"
+      ]
+    },
+    {
+      "name": "Harker",
+      "aliases": [
+        "Harker Hall"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Harker Hall, east of the Union on the Main Quad",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "IGB",
+      "aliases": [
+        "Institute for Genomic Biology",
+        "Carl R. Woese Institute for Genomic Biology"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Carl R. Woese Institute for Genomic Biology (called the Institute for Genomic Biology until 2015)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carl_R._Woese_Institute_for_Genomic_Biology",
+        "https://www.igb.illinois.edu/"
+      ]
+    },
+    {
+      "name": "KAM",
+      "aliases": [
+        "Krannert Art Museum"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Krannert Art Museum",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krannert_Art_Museum"
+      ]
+    },
+    {
+      "name": "Kenney Gym",
+      "aliases": [
+        "Kenney",
+        "Kenney Gymnasium",
+        "Kenney Gym Annex",
+        "Men's Old Gym",
+        "Men's Gymnasium",
+        "Military Drill Hall and Men's Gymnasium"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kenney Gym and Annex, at Springfield Ave. and Wright St.; listed on the NRHP",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kenney_Gym",
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus"
+      ]
+    },
+    {
+      "name": "MEB",
+      "aliases": [
+        "Sidney Lu MEB",
+        "Sidney Lu Mechanical Engineering Building",
+        "Mechanical Engineering Building",
+        "LuMEB",
+        "LUMEB"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Sidney Lu Mechanical Engineering Building, 1206 W. Green St.",
+      "sources": [
+        "https://mechse.illinois.edu/",
+        "https://community.openstreetmap.org/t/tagging-banner-building-codes-on-uiuc-campus/147125",
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus"
+      ]
+    },
+    {
+      "name": "MEL",
+      "aliases": [
+        "Mechanical Engineering Lab",
+        "Mechanical Engineering Laboratory"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Mechanical Engineering Lab (MechSE); renovated in 2002 and houses the John Deere Pavilion",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus",
+        "https://mechse.illinois.edu/"
+      ]
+    },
+    {
+      "name": "MSEB",
+      "aliases": [
+        "Materials Science and Engineering Building"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Materials Science and Engineering Building",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus",
+        "https://matse.illinois.edu/"
+      ]
+    },
+    {
+      "name": "McFarland Bell Tower",
+      "aliases": [
+        "McFarland Carillon",
+        "McFarland Memorial Bell Tower"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McFarland Memorial Bell Tower, a 185-foot carillon tower on the South Quad",
+      "sources": [
+        "https://en.wikipedia.org/wiki/McFarland_Memorial_Bell_Tower"
+      ]
+    },
+    {
+      "name": "RAL",
+      "aliases": [
+        "Roger Adams Lab",
+        "Roger Adams Laboratory"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Roger Adams Laboratory, 600 S. Mathews Ave. (Chemistry), built 1948–51 and renamed in 1972",
+      "sources": [
+        "https://scs.illinois.edu/roger-adams-laboratory",
+        "https://chemistry.illinois.edu/system/files/2022-02/Chemistry%20Offices%20%26%20Facilities%20Booklet_1.pdf",
+        "https://scs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Ricker",
+      "aliases": [
+        "Ricker Library",
+        "Ricker Library of Architecture and Art"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Ricker Library of Architecture and Art, Architecture Building, Room 208",
+      "sources": [
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "SCD",
+      "aliases": [
+        "Siebel Center for Design"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Siebel Center for Design (a separate building from the Siebel Center for Computer Science)",
+      "sources": [
+        "https://designcenter.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Smith Hall",
+      "aliases": [
+        "Smith Memorial Hall",
+        "Tina Weedon Smith Memorial Hall"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Tina Weedon Smith Memorial Hall (music), between the Foreign Languages Building and Foellinger",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Smith_Memorial_Hall",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "South Quad",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "South Quad, south of Gregory Drive (the ACES area)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Talbot",
+      "aliases": [
+        "Talbot Lab",
+        "Talbot Laboratory"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Talbot Laboratory (Aerospace; Nuclear, Plasma and Radiological Engineering on the 2nd floor)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus"
+      ]
+    },
+    {
+      "name": "Uni High",
+      "aliases": [
+        "Uni",
+        "University Laboratory High School"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "University Laboratory High School, 1212 W. Springfield Ave., on the engineering campus",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_Laboratory_High_School_(Urbana,_Illinois)"
+      ]
+    },
+    {
+      "name": "Vet Med",
+      "aliases": [
+        "Veterinary Medicine Basic Sciences Building",
+        "Vet Med Building"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Veterinary Medicine Basic Sciences Building, 2001 S. Lincoln Ave.",
+      "sources": [
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/",
+        "https://vetmed.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Hydrosystems Lab",
+      "aliases": [
+        "Hydrosystems",
+        "Ven Te Chow Hydrosystems Laboratory"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Ven Te Chow Hydrosystems Laboratory",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus"
+      ]
+    },
+    {
+      "name": "MRL",
+      "aliases": [
+        "Materials Research Lab",
+        "Materials Research Laboratory"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Illinois Materials Research Laboratory, 104 S. Goodwin Ave.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UIUC_Engineering_Campus",
+        "https://mrl.illinois.edu/"
+      ]
+    },
+    {
+      "name": "RBML",
+      "aliases": [
+        "Rare Book & Manuscript Library",
+        "Rare Book and Manuscript Library"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Rare Book & Manuscript Library, inside the Main Library",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "SACAM",
+      "aliases": [
+        "Sousa Archives",
+        "Sousa Archives and Center for American Music"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Sousa Archives and Center for American Music, Harding Band Building",
+      "sources": [
+        "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/"
+      ]
+    },
+    {
+      "name": "TBAG",
+      "aliases": [
+        "Temple Buell Architecture Gallery"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Temple Buell Architecture Gallery, in Temple Hoyne Buell Hall",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Wassaja",
+        "reason": "Real hall, but 'Wassaja' is the official name with 'Hall' dropped, not a nickname. Dropped the alias 'Carlos Montezuma Hall' because neither Housing nor Wikipedia uses it."
+      },
+      {
+        "name": "AeroLab",
+        "reason": "Real nickname ('commonly known as the \"AeroLab\"'), but it names a single room, not a building or campus place."
+      },
+      {
+        "name": "English Building",
+        "reason": "A real building, but 'English Building' is its official name, not a nickname or abbreviation. Dropped 'Bevier Hall' because that name now belongs to a different building."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "IMPE",
+        "reason": "Duplicate. It is the pre-2008 name of the ARC, so it was merged into ARC as a historical alias."
+      },
+      {
+        "name": "Men's Old Gym",
+        "reason": "Duplicate. Merged into 'Kenney Gym', the current name, with 'Men's Old Gym' kept as a historical alias."
+      },
+      {
+        "name": "LOPE",
+        "reason": "Wrong kind of thing. LOPE is a research lab that moved into the ECE Building in 2016 (lope.ece.illinois.edu; ece.illinois.edu/news/3633), not a building. Even the ECE buildings page does not use the abbreviation."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'bif' (BIF) vs 'cif' (CIF)",
+      "'far' (FAR) vs 'par' (PAR)",
+      "'far' (FAR) vs 'lar' (LAR)",
+      "'par' (PAR) vs 'lar' (LAR)",
+      "'par dining hall' (PAR) vs 'lar dining hall' (LAR)",
+      "'isr dining center' (ISR) vs 'ike dining center' (Ike)",
+      "'mrl' (MRL) vs 'mel' (MEL)",
+      "'mseb' (MSEB) vs 'meb' (MEB)",
+      "'meb' (MEB) vs 'mel' (MEL)"
+    ],
+    "closed_or_uncertain": [
+      "UGL [closed] tier=plankton",
+      "Six Pack [closed] tier=rare",
+      "Com West [closed] tier=deep_cut",
+      "RBML [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

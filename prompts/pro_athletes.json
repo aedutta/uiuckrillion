@@ -1,0 +1,1212 @@
+{
+  "prompt": "Name a former Illinois athlete who plays professionally",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Former Fighting Illini varsity athletes (any sport) who are on a professional roster as of December 22, 2026 (NBA, WNBA, NFL, MLB, NHL, MLS, NWSL, G League, major overseas leagues, pro volleyball, pro golf tours, etc.). Tag sport and league. Must cite a current roster or recent news. Public figures only.",
+  "gem": {
+    "name": "Brandin Podziemski",
+    "why": "He is a well-known Golden State Warriors player and active now. Most people forget his single quiet season at Illinois, but dedicated Illini fans will type him, and everyone else reacts with 'wait, he went here?'."
+  },
+  "too_clever": [
+    "Kofi Cockburn",
+    "Tommy DeVito",
+    "Kendrick Nunn",
+    "Chase Brown",
+    "Devon Witherspoon",
+    "Luke Altmyer"
+  ],
+  "answers": [
+    {
+      "name": "Ayo Dosunmu",
+      "aliases": [
+        "Ayo",
+        "Dosunmu"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Basketball - NBA (Minnesota Timberwolves; formerly Chicago Bulls)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayo_Dosunmu",
+        "https://www.si.com/college/illinois/basketball/former-illini-in-nba-will-riley-thriving-ayo-dosunmu-adjusting-in-minnesota"
+      ]
+    },
+    {
+      "name": "Keaton Wagler",
+      "aliases": [
+        "Wagler"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Basketball - NBA (Los Angeles Clippers)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Keaton_Wagler",
+        "https://www.si.com/college/illinois/basketball/former-illini-nba-summer-league-grades-keaton-wagler-others"
+      ]
+    },
+    {
+      "name": "Terrence Shannon Jr.",
+      "aliases": [
+        "Terrence Shannon",
+        "TSJ",
+        "TJ Shannon",
+        "Shannon"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Basketball - NBA (Minnesota Timberwolves)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Terrence_Shannon_Jr.",
+        "https://www.si.com/college/illinois/basketball/illini-in-the-nba-kasparas-jakucionis-first-bucket-ayo-dosunmu-thriving"
+      ]
+    },
+    {
+      "name": "Chase Brown",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Football - NFL (Cincinnati Bengals, RB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chase_Brown",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Devon Witherspoon",
+      "aliases": [
+        "Witherspoon",
+        "Spoon"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Football - NFL (Seattle Seahawks, CB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Devon_Witherspoon",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Kasparas Jakučionis",
+      "aliases": [
+        "Kasparas Jakucionis",
+        "Jakucionis",
+        "Jakučionis"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Basketball - NBA (Milwaukee Bucks)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kasparas_Jaku%C4%8Dionis",
+        "https://www.nba.com/news/bucks-state-after-reported-giannis-antetokounmpo-trade",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-06-23/report-mil-acquires-kasparas-jakucionis-from-heat"
+      ]
+    },
+    {
+      "name": "Kofi Cockburn",
+      "aliases": [
+        "Kofi",
+        "Cockburn"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Basketball - Japan B.League (Hiroshima Dragonflies)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kofi_Cockburn",
+        "https://www.livesport.com/en/player/cockburn-kofi/hruYW6Vh/"
+      ]
+    },
+    {
+      "name": "Kylan Boswell",
+      "aliases": [
+        "Boswell"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Basketball - NBA two-way (Charlotte Hornets) / G League (Greensboro Swarm)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kylan_Boswell",
+        "https://greensboro.gleague.nba.com/news/charlotte-hornets-sign-ajayi-and-boswell-to-two-way-contracts"
+      ]
+    },
+    {
+      "name": "Luke Altmyer",
+      "aliases": [
+        "Altmyer"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Football - NFL (Detroit Lions, QB, practice squad)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luke_Altmyer",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Morez Johnson Jr.",
+      "aliases": [
+        "Morez Johnson",
+        "Morez"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Basketball - NBA (Dallas Mavericks)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Morez_Johnson_Jr.",
+        "https://www.nba.com/mavs/news/mavericks-select-morez-johnson-jr-with-the-ninth-pick-in-the-2026-nba-draft",
+        "https://www.nba.com/mavs/news/mavericks-sign-morez-johnson-jr"
+      ]
+    },
+    {
+      "name": "Tommy DeVito",
+      "aliases": [
+        "DeVito",
+        "Tommy Cutlets"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Football - NFL (New England Patriots, QB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Will Riley",
+      "aliases": [
+        "Riley"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Basketball - NBA (Washington Wizards)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Will_Riley",
+        "https://www.si.com/college/illinois/basketball/former-illini-in-nba-will-riley-thriving-ayo-dosunmu-adjusting-in-minnesota"
+      ]
+    },
+    {
+      "name": "Ben Humrichous",
+      "aliases": [
+        "Humrichous"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Basketball - NBA G League (Long Island Nets)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ben_Humrichous",
+        "https://www.statscrew.com/minorbasketball/stats/t-DLGLIN/y-2026"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "aliases": [
+        "Hawkins"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Basketball - NBA G League (Grand Rapids Gold)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Coleman_Hawkins_(basketball)",
+        "https://www.statscrew.com/minorbasketball/stats/t-GLGGRG/y-2026"
+      ]
+    },
+    {
+      "name": "Dain Dainja",
+      "aliases": [
+        "Dainja"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Basketball - EuroLeague / Liga ACB (FC Barcelona)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dain_Dainja",
+        "https://www.eurohoops.net/en/euroleague/2050034/dain-dainja-to-barcelona-euroleague-2/",
+        "https://www.fcbarcelona.es/es/noticias/4623666/dain-dainja-refuerza-la-pintura-del-barca-de-baloncesto"
+      ]
+    },
+    {
+      "name": "Gabe Jacas",
+      "aliases": [
+        "Jacas"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Football - NFL (New England Patriots, OLB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gabe_Jacas",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Giorgi Bezhanishvili",
+      "aliases": [
+        "Giorgi",
+        "Bezhanishvili"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Basketball - NBA G League (College Park Skyhawks)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Giorgi_Bezhanishvili",
+        "https://statscrew.com/minorbasketball/stats/p-bezhagio001"
+      ]
+    },
+    {
+      "name": "Isaiah Williams",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Football - NFL (New York Jets, WR/KR)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Isaiah_Williams_(wide_receiver,_born_2001)",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Johnny Newton",
+      "aliases": [
+        "Jer'Zhan Newton",
+        "Jerzhan Newton",
+        "Jer'Zhan 'Johnny' Newton"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Football - NFL (Washington Commanders, DT)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jer%27Zhan_Newton",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Kendrick Nunn",
+      "aliases": [
+        "Nunn"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Basketball - EuroLeague / Greek League (Panathinaikos)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kendrick_Nunn",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_basketball"
+      ]
+    },
+    {
+      "name": "Kerby Joseph",
+      "aliases": [
+        "Kerby"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Football - NFL (Detroit Lions, S)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kerby_Joseph",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Marcus Domask",
+      "aliases": [
+        "Domask"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Basketball - ABA League / EuroCup (KK Bosna)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marcus_Domask"
+      ]
+    },
+    {
+      "name": "Nate Hobbs",
+      "aliases": [
+        "Hobbs"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Football - NFL (San Francisco 49ers, CB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nate_Hobbs",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Pat Bryant",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Football - NFL (Denver Broncos, WR)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pat_Bryant",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Sydney Brown",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Football - NFL (Atlanta Falcons, S)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sydney_Brown_(American_football)",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Trent Frazier",
+      "aliases": [
+        "Frazier"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Basketball - EuroLeague / Italian LBA (Virtus Bologna)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Trent_Frazier"
+      ]
+    },
+    {
+      "name": "Aaliyah Nye",
+      "aliases": [
+        "Nye"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - WNBA (Los Angeles Sparks)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aaliyah_Nye",
+        "https://sparks.wnba.com/news/los-angeles-sparks-claim-aaliyah-nye-off-waivers"
+      ]
+    },
+    {
+      "name": "Alex Palczewski",
+      "aliases": [
+        "Palczewski",
+        "Palcho"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (Denver Broncos, OT)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alex_Palczewski",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Alfonso Plummer",
+      "aliases": [
+        "Plummer"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - China CBA (Shandong Hi-Speed Kirin)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alfonso_Plummer"
+      ]
+    },
+    {
+      "name": "André Curbelo",
+      "aliases": [
+        "Andre Curbelo",
+        "Curbelo"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - Mexico LNBP (Panteras de Aguascalientes)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andr%C3%A9_Curbelo"
+      ]
+    },
+    {
+      "name": "Andrés Feliz",
+      "aliases": [
+        "Andres Feliz",
+        "Feliz"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - EuroLeague / Liga ACB (Real Madrid)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andr%C3%A9s_Feliz"
+      ]
+    },
+    {
+      "name": "Brandin Podziemski",
+      "aliases": [
+        "Podz",
+        "Podziemski"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - NBA (Golden State Warriors)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brandin_Podziemski"
+      ]
+    },
+    {
+      "name": "Del'Shawn Phillips",
+      "aliases": [
+        "Delshawn Phillips",
+        "Del Shawn Phillips"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (Los Angeles Chargers, LB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Del%27Shawn_Phillips",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Isaiah Adams",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (Arizona Cardinals, G)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Isaiah_Adams",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "J. C. Davis",
+      "aliases": [
+        "JC Davis",
+        "J.C. Davis"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (New York Giants, OL)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/J._C._Davis_(American_football)",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Jacob Grandison",
+      "aliases": [
+        "Grandison"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - France LNB Elite (Elan Chalon)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jacob_Grandison"
+      ]
+    },
+    {
+      "name": "Jordyn Poulter",
+      "aliases": [
+        "Poulter"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Volleyball - LOVB Pro (LOVB Salt Lake, setter)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jordyn_Poulter",
+        "https://www.lovb.com/news/202627-roster-brings-championship-pedigree-rising-firepower-to-lovb-salt-lake"
+      ]
+    },
+    {
+      "name": "Justin Harmon",
+      "aliases": [
+        "Harmon"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - NBA G League (Salt Lake City Stars)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Justin_Harmon",
+        "https://www.statscrew.com/minorbasketball/stats/p-harmojus001",
+        "https://www.nba.com/jazz/news/utah-jazz-waive-diallo-and-harmon"
+      ]
+    },
+    {
+      "name": "Malcolm Hill",
+      "aliases": [
+        "Malcolm Hill"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - Romania LNBM / ABA League / EuroCup (U-BT Cluj-Napoca)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Malcolm_Hill_(basketball)"
+      ]
+    },
+    {
+      "name": "Miles Scott",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (Denver Broncos, S, practice squad)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miles_Scott_(American_football)",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Nick Allegretti",
+      "aliases": [
+        "Allegretti"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (Washington Commanders, G/C)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nick_Allegretti",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Quan Martin",
+      "aliases": [
+        "Jartavius Martin",
+        "Jartavius Quan Martin"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (Washington Commanders, S)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quan_Martin",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Quincy Guerrier",
+      "aliases": [
+        "Guerrier"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - Romania Liga Nationala (CSM Oradea)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quincy_Guerrier"
+      ]
+    },
+    {
+      "name": "RJ Meléndez",
+      "aliases": [
+        "RJ Melendez",
+        "Melendez"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Basketball - Italy LBA (Tezenis Verona)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/RJ_Mel%C3%A9ndez"
+      ]
+    },
+    {
+      "name": "Raina Terry",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Volleyball - LOVB Pro (LOVB Madison, OH); formerly MLV Columbus Fury",
+      "sources": [
+        "https://www.lovb.com/athletes/raina-terry",
+        "https://www.lovb.com/news/lovb-madison-unveils-2026-27-roster",
+        "https://provolleyball.com/news/2025/08/columbus-fury-re-sign-terry-and-walker-for-2026"
+      ]
+    },
+    {
+      "name": "Steve Stricker",
+      "aliases": [
+        "Stricker"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Golf - PGA Tour Champions",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Steve_Stricker",
+        "https://www.pgatour.com/pgatour-champions/player/06527/Steve-Stricker/career"
+      ]
+    },
+    {
+      "name": "Tanner Arkin",
+      "aliases": [
+        "Arkin"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (Green Bay Packers, TE)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tanner_Arkin",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Ted Karras",
+      "aliases": [
+        "Ted Karras III",
+        "Karras"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (Cincinnati Bengals, C)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ted_Karras_(offensive_lineman)",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Tip Reiman",
+      "aliases": [
+        "Reiman"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Football - NFL (Arizona Cardinals, TE, reserve/PUP)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tip_Reiman",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Adam Miller",
+      "aliases": [
+        "Adam Miller Jr."
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Basketball - BNXT League (BC Oostende, Belgium)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adam_Miller_(basketball)"
+      ]
+    },
+    {
+      "name": "Adrien Dumont de Chassart",
+      "aliases": [
+        "Adrien Dumont",
+        "Dumont de Chassart"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Golf - PGA Tour",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adrien_Dumont_de_Chassart",
+        "https://www.pgatour.com/player/50497/adrien-dumont-de-chassart/news-and-video"
+      ]
+    },
+    {
+      "name": "Andrew Hoffmann",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Baseball - MLB organization (Philadelphia Phillies, RP)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andrew_Hoffmann",
+        "https://www.mlb.com/phillies/player/andrew-hoffmann-694851"
+      ]
+    },
+    {
+      "name": "Bennett Williams",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - CFL (Ottawa Redblacks, DB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bennett_Williams"
+      ]
+    },
+    {
+      "name": "Brian Campbell",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Golf - PGA Tour",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brian_Campbell_(golfer)"
+      ]
+    },
+    {
+      "name": "Brooke Mosher",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Volleyball - LOVB Pro (LOVB Minnesota, setter); formerly MLV Omaha Supernovas",
+      "sources": [
+        "https://www.lovb.com/teams/lovb-minnesota-volleyball/athletes/brooke-mosher",
+        "https://provolleyball.com/teams/omaha-supernovas/roster/2026-omaha-roster/players/brooke-mosher"
+      ]
+    },
+    {
+      "name": "Bryce Baringer",
+      "aliases": [
+        "Baringer"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (Los Angeles Rams, P)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bryce_Baringer"
+      ]
+    },
+    {
+      "name": "Casey Washington",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (Carolina Panthers, WR, practice squad)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casey_Washington",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Chase McLaughlin",
+      "aliases": [
+        "McLaughlin"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (Tampa Bay Buccaneers, K)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chase_McLaughlin",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "D. A. Points",
+      "aliases": [
+        "DA Points",
+        "D.A. Points"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Golf - PGA Tour past champion / Korn Ferry Tour",
+      "sources": [
+        "https://en.wikipedia.org/wiki/D._A._Points",
+        "https://www.pgatour.com/korn-ferry-tour/player/25240/D.A.-Points/results"
+      ]
+    },
+    {
+      "name": "Dawuane Smoot",
+      "aliases": [
+        "Smoot",
+        "D.J. Smoot"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (New York Giants, DE)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dawuane_Smoot",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Denzel Daxon",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - CFL (Toronto Argonauts, DE, practice roster)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Denzel_Daxon"
+      ]
+    },
+    {
+      "name": "Garrett Acton",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Baseball - Japan NPB (Tokyo Yakult Swallows, P)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Garrett_Acton",
+        "https://www.yardbarker.com/mlb/articles/npbs_yakult_swallows_sign_garrett_acton_nick_garcia/s1_13237_44666056"
+      ]
+    },
+    {
+      "name": "Hope Breslin",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Soccer - Czech Women's First League (Sparta Prague)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hope_Breslin"
+      ]
+    },
+    {
+      "name": "Isaac Darkangelo",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - CFL (Toronto Argonauts, LB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Isaac_Darkangelo"
+      ]
+    },
+    {
+      "name": "Jake Hansen",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (Houston Texans, LB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jake_Hansen_(American_football)",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "James Thompson Jr.",
+      "aliases": [
+        "James Thompson"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (San Francisco 49ers, DT)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Thompson_Jr.",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Jaylon Tate",
+      "aliases": [
+        "Tate"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Basketball - Hungary NB I/A (Szedeak) or Israel (Hapoel Be'er Sheva), sources conflict",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jaylon_Tate",
+        "https://scoutbasketball.com/player/jaylon-tate"
+      ]
+    },
+    {
+      "name": "Jihad Ward",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (Minnesota Vikings, OLB, practice squad)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jihad_Ward",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Josh Gesky",
+      "aliases": [
+        "Gesky"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (New York Giants, OL, practice squad)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Josh_Gesky",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Julian Pearl",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - CFL (Ottawa Redblacks, OT)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Julian_Pearl"
+      ]
+    },
+    {
+      "name": "Katie Murray",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Soccer - USL Super League (Lexington SC)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Katie_Murray"
+      ]
+    },
+    {
+      "name": "Kendrick Green",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (New York Giants, C/G)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kendrick_Green",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Luke Guthrie",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Golf - Korn Ferry Tour",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luke_Guthrie",
+        "https://www.pgatour.com/korn-ferry-tour/player/35539/Luke-Guthrie/results"
+      ]
+    },
+    {
+      "name": "Madison Wolfbauer",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Soccer - Portugal Campeonato Nacional Feminino (Rio Ave)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Madison_Wolfbauer"
+      ]
+    },
+    {
+      "name": "Makala Woods",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Soccer - A-League Women (Wellington Phoenix)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Makala_Woods"
+      ]
+    },
+    {
+      "name": "Michael Massey",
+      "aliases": [
+        "Massey"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Baseball - MLB (Kansas City Royals, 2B/LF)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Michael_Massey",
+        "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+      ]
+    },
+    {
+      "name": "Nate Lavender",
+      "aliases": [
+        "Nathan Lavender"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Baseball - MLB (New York Mets, RP)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nate_Lavender",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-08-04/mets-bring-up-nate-lavender-from-triple-a"
+      ]
+    },
+    {
+      "name": "Nick Hardy",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Golf - Korn Ferry Tour / PGA Tour (limited status)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nick_Hardy",
+        "https://www.pgatour.com/korn-ferry-tour/player/47988/Nick-Hardy/results"
+      ]
+    },
+    {
+      "name": "Omar Payne",
+      "aliases": [
+        "Payne"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Basketball - Greek Basketball League (Peristeri)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Omar_Payne"
+      ]
+    },
+    {
+      "name": "Rayvonte Rice",
+      "aliases": [
+        "Rayvonte"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Basketball - Indonesian Basketball League (Kesatria Bengawan Solo)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rayvonte_Rice",
+        "https://www.proballers.com/basketball/player/314700/rayvonte-detra-rice"
+      ]
+    },
+    {
+      "name": "Roderick Perry II",
+      "aliases": [
+        "Roderick Perry"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Football - Arena Football One (Nashville Kats)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roderick_Perry_II"
+      ]
+    },
+    {
+      "name": "Sarah Foley",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Soccer - Norwegian First Division (Bodo/Glimt women)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sarah_Foley"
+      ]
+    },
+    {
+      "name": "Sydney Stephens",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Soccer - Liga MX Femenil (Atlas)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sydney_Stephens"
+      ]
+    },
+    {
+      "name": "TeRah Edwards",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (Carolina Panthers, DT)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/TeRah_Edwards",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Thomas Detry",
+      "aliases": [
+        "Detry"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Golf - LIV Golf (4Aces GC) / DP World Tour",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Detry",
+        "https://www.livgolf.com/news/4aces-gc-signs-johnson-to-multi-year-extension-adds-rising-star-detry-as-2026-roster-is-confirmed"
+      ]
+    },
+    {
+      "name": "Thomas Pieters",
+      "aliases": [
+        "Pieters"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Golf - LIV Golf (2026) / DP World Tour (2027)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Pieters",
+        "https://www.livgolf.com/news/4aces-gc-2026-liv-golf-riyadh-results",
+        "https://fieldlevelmedia.com/liv/report-thomas-pieters-not-on-board-for-liv-golf-2-0/"
+      ]
+    },
+    {
+      "name": "Tony Adams",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (Tennessee Titans, S)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tony_Adams_(safety)",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Vanessa DiBernardo",
+      "aliases": [
+        "DiBernardo"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Soccer - NWSL (Kansas City Current, MF)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vanessa_DiBernardo",
+        "https://www.kctv5.com/2026/12/14/current-re-sign-nwsl-championship-mvp-vanessa-dibernardo/"
+      ]
+    },
+    {
+      "name": "Vederian Lowe",
+      "aliases": [
+        "Lowe"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - NFL (San Francisco 49ers, OT)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vederian_Lowe",
+        "https://www.ourlads.com/ncaa-football-depth-charts/active-nfl-players-by-college/illinois/90705"
+      ]
+    },
+    {
+      "name": "Zach Barlev",
+      "aliases": [
+        "Zachary Barlev"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Football - CFL (Ottawa Redblacks, OL, reserve)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zach_Barlev"
+      ]
+    },
+    {
+      "name": "Zacharie Perrin",
+      "aliases": [
+        "Perrin"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Basketball - Liga ACB / EuroLeague (Baskonia)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zacharie_Perrin"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Te'Jon Lucas",
+        "reason": "Wikipedia says Bristol from 2023 to present, but the latest game data I found is from 2023-24. I found no 2026 evidence."
+      },
+      {
+        "name": "Ahmad Starks",
+        "reason": "Wikipedia says Pelister from 2019 to present, with no recent detail. I found no 2026 news naming him."
+      },
+      {
+        "name": "Mark Smith",
+        "reason": "His own Wikipedia page (edited Jun 2026) says free agent and 'last played for Ratiopharm Ulm'. The Nagasaki Velca entry came from a stale program table with 2024 citations."
+      },
+      {
+        "name": "Michael Finke",
+        "reason": "He appears only in the program's overseas table, which cites 2024 sources. His latest listed stint is 2023-24, and I found no 2026 evidence."
+      },
+      {
+        "name": "Kipper Nichols",
+        "reason": "He appears only in the program's overseas table, which cites 2024 sources, and a search found no 2026 team. I dropped the bare 'Kipper' alias."
+      },
+      {
+        "name": "Myke Henry",
+        "reason": "Wikipedia (edited Nov 15, 2026) lists him as a free agent who last played for NLEX in 2024. The Satria Muda listing came from the stale program table."
+      },
+      {
+        "name": "Luther Head",
+        "reason": "Wikipedia calls him a 'former professional basketball player' whose career ended in 2015. Accept him only if the prompt is reworded to 'played professionally'."
+      },
+      {
+        "name": "Zakhari Franklin",
+        "reason": "Montreal released him in early June 2026, and his Wikipedia infobox lists no current team."
+      },
+      {
+        "name": "Scott Langley",
+        "reason": "Wikipedia lists the Korn Ferry Tour, but CBS shows no 2026 stats and I found no 2026 results."
+      },
+      {
+        "name": "Michelle Bartsch-Hackley",
+        "reason": "StatsCrew shows only a 2024 season. She is not on the Fury's 2026 coverage or 2027 signings. Wikipedia's 'current club' looks stale."
+      },
+      {
+        "name": "Jocelynn Birks",
+        "reason": "Her Wikipedia club table shows only 2016-17, and Dresdner's 2026-27 libero coverage does not mention her. Stale and unverified."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Ty Rodgers",
+        "reason": "Not a pro. SI's 'former Illini' roundup mentions him, but he transferred to Boise State (signed May 8, 2026) and is still a college player. Source: https://broncosports.com/news/2026/5/8/mens-basketball-broncos-sign-ty-rodgers"
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "Jaylon Tate [uncertain] tier=krillion",
+      "Rayvonte Rice [uncertain] tier=krillion",
+      "Roderick Perry II [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

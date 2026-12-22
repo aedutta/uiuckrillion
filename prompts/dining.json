@@ -1,0 +1,510 @@
+{
+  "prompt": "Name a UIUC dining hall or campus dining spot",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "University Housing dining halls, cafes, and markets currently listed on housing.illinois.edu (e.g. ISR, Ikenberry Dining Center / \"IKE\", PAR, LAR, FAR, cafes like Caffeinator). Include student nicknames.",
+  "gem": {
+    "name": "Soytainly",
+    "why": "It is open and has a memorable pun name. Vegetarian and vegan Ike regulars will type it, but most players won't think of it in 25 seconds, so it makes a satisfying One in a Krillion answer."
+  },
+  "too_clever": [
+    "57 North",
+    "The Caffeinator",
+    "Corner Café (FAR)",
+    "Lincoln Avenue Dining Hall"
+  ],
+  "answers": [
+    {
+      "name": "Ikenberry Dining Center",
+      "aliases": [
+        "Ike",
+        "IKE",
+        "Ike Dining Center",
+        "Ikenberry",
+        "Ikenberry Dining Hall",
+        "Ikenberry Dining Center (Ike)"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "All-you-care-to-eat dining hall; SDRP building, Ikenberry Commons, 301 E. Gregory Dr., Champaign",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46",
+        "https://www.housing.illinois.edu/dine/inclusive-solutions"
+      ]
+    },
+    {
+      "name": "Illinois Street Dining Center",
+      "aliases": [
+        "ISR",
+        "ISR Dining Center",
+        "ISR Dining Hall",
+        "Illinois Street",
+        "Illinois Street Dining Center (ISR)"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "All-you-care-to-eat dining hall; Illinois Street Residence Halls, 1010 W. Illinois, Urbana",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://web.housing.illinois.edu/diningmenus",
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Pennsylvania Avenue Dining Hall",
+      "aliases": [
+        "PAR",
+        "PAR Dining Hall",
+        "Pennsylvania Avenue",
+        "Penn Ave Dining Hall"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "All-you-care-to-eat dining hall; bottom floor of Pennsylvania Avenue Residence Halls, 906 W. College Ct., Urbana",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "57 North",
+      "aliases": [
+        "57-North",
+        "Fifty-Seven North",
+        "57N"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Retail/convenience store; SDRP first floor, Ikenberry Commons",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://www.housing.illinois.edu/dine/nutrition/dietary-considerations"
+      ]
+    },
+    {
+      "name": "Corner Café",
+      "aliases": [
+        "Corner Cafe",
+        "FAR Corner Cafe",
+        "FAR"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Retail cafe; Florida Avenue Residence Halls (FAR)",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://housing.illinois.edu/explore/blogs/making-the-most-of-your-meal-plan"
+      ]
+    },
+    {
+      "name": "Lincoln Avenue Dining Hall",
+      "aliases": [
+        "LAR",
+        "LAR Dining Hall",
+        "Lincoln/Allen Dining Hall",
+        "Lincoln Avenue",
+        "LAR/Allen",
+        "Allen"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "All-you-care-to-eat dining hall; downstairs between Allen Hall and LAR, 1005 S. Lincoln, Urbana",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://web.housing.illinois.edu/diningmenus"
+      ]
+    },
+    {
+      "name": "The Caffeinator",
+      "aliases": [
+        "Caffeinator"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Retail cafe; SDRP second floor, Ikenberry Commons",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://web.housing.illinois.edu/diningmenus"
+      ]
+    },
+    {
+      "name": "Don's Chophouse",
+      "aliases": [
+        "Dons Chophouse",
+        "Don's Chop House"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Micro-restaurant in Ikenberry Dining Center (Ike)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Field of Greens",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Vegetarian/vegan dining spot in Lincoln Avenue Residence Halls (LAR), open for weekday lunch",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46",
+        "https://www.housing.illinois.edu/dine/nutrition/dietary-considerations",
+        "https://housing.illinois.edu/explore/blogs/EatingVegetarianOrVegan"
+      ]
+    },
+    {
+      "name": "InfiniTEA",
+      "aliases": [
+        "InfiniTea",
+        "Infinitea",
+        "Infinity Tea"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Retail tea/bubble tea cafe; Illinois Street Residence Halls first floor",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://housing.illinois.edu/explore/blogs/making-the-most-of-your-meal-plan"
+      ]
+    },
+    {
+      "name": "Kosher Kitchen",
+      "aliases": [
+        "LAR Kosher Kitchen"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Kosher dining in Lincoln Avenue Dining Hall (LAR)",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46",
+        "https://www.housing.illinois.edu/dine/nutrition/dietary-considerations"
+      ]
+    },
+    {
+      "name": "Penne Lane",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Micro-restaurant in Ikenberry Dining Center (Ike)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Soytainly",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Vegetarian/vegan micro-restaurant in Ikenberry Dining Center (Ike)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46",
+        "https://www.housing.illinois.edu/dine/nutrition/dietary-considerations",
+        "https://housing.illinois.edu/explore/blogs/EatingVegetarianOrVegan"
+      ]
+    },
+    {
+      "name": "TerraByte",
+      "aliases": [
+        "Terrabyte",
+        "Terra Byte"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Retail/convenience store; Illinois Street Residence Halls first floor",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://www.housing.illinois.edu/dine/nutrition/dietary-considerations"
+      ]
+    },
+    {
+      "name": "Baked Expectations",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Micro-restaurant in Ikenberry Dining Center (Ike)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Dinin' Illini Food Truck",
+      "aliases": [
+        "Dinin Illini Food Truck",
+        "Dinin' Illini",
+        "Good2Go Food Truck",
+        "Good2Go truck"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "University Housing food truck; location changes across campus",
+      "sources": [
+        "https://web.housing.illinois.edu/diningmenus",
+        "https://housing.illinois.edu/explore/blogs/dining-pro-tips"
+      ]
+    },
+    {
+      "name": "Euclid Street Deli",
+      "aliases": [
+        "Euclid Deli",
+        "Euclid Street"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Micro-restaurant in Ikenberry Dining Center (Ike)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Fusion 48",
+      "aliases": [
+        "Fusion"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Gregory Drive Diner",
+      "aliases": [
+        "Gregory Diner"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Micro-restaurant in Ikenberry Dining Center (Ike)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Grillworks",
+      "aliases": [
+        "Grill Works"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Inclusive Solutions Kitchen",
+      "aliases": [
+        "Inclusive Solutions",
+        "IS Kitchen",
+        "Inclusive Solutions Kitchen at Ikenberry",
+        "Inclusive Solutions Kitchen at ISR"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Allergen-friendly micro-restaurant with two locations, in Ikenberry (Ike) and Illinois Street (ISR) dining centers",
+      "sources": [
+        "https://www.housing.illinois.edu/dine/inclusive-solutions",
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "La Avenida",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Micro-restaurant in Pennsylvania Avenue Dining Hall (PAR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Prairie Fire",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Micro-restaurant in Ikenberry Dining Center (Ike)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Urbana South Market",
+      "aliases": [
+        "USM",
+        "PARket",
+        "CHOMPS",
+        "CHOMPS at PAR",
+        "Chomps"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Retail/convenience store; Pennsylvania Avenue Residence Halls first floor",
+      "sources": [
+        "https://housing.illinois.edu/dine/locations",
+        "https://housing.illinois.edu/explore/blogs/making-the-most-of-your-meal-plan"
+      ]
+    },
+    {
+      "name": "Abbondante Grill",
+      "aliases": [
+        "Abbondante"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Micro-restaurant in Pennsylvania Avenue Dining Hall (PAR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Cafe a la Crumb",
+      "aliases": [
+        "Café à la Crumb",
+        "Cafe a la Crumb",
+        "A la Crumb"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Everybody Eats",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "University Housing food-assistance meal-box sites at SDRP (Ike) and inside TerraByte (ISR)",
+      "sources": [
+        "https://www.housing.illinois.edu/dine/nutrition/everybody-eats",
+        "https://web.housing.illinois.edu/diningmenus",
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Grains & Greens",
+      "aliases": [
+        "Grains and Greens"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Latitude",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Provolone Soup, Salad, Deli & Dessert Station",
+      "aliases": [
+        "Provolone",
+        "Provolone Station"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Micro-restaurant/station in Pennsylvania Avenue Dining Hall (PAR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Rise & Dine",
+      "aliases": [
+        "Rise and Dine"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Saporito Pasta",
+      "aliases": [
+        "Saporito"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Sky Garden",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Micro-restaurant in Pennsylvania Avenue Dining Hall (PAR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Saporito Pizza",
+      "aliases": [
+        "Saporito"
+      ],
+      "tier": "deep_cut",
+      "tier_source": "manual fix (was merged into Saporito Pasta)",
+      "status": "open",
+      "area": "Micro-restaurant in Illinois Street Dining Center (ISR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    },
+    {
+      "name": "Abbondante Pizza & Pasta",
+      "aliases": [
+        "Abbondante Pizza and Pasta",
+        "Abbondante"
+      ],
+      "tier": "deep_cut",
+      "tier_source": "manual fix (was merged into Abbondante Grill)",
+      "status": "open",
+      "area": "Micro-restaurant in Pennsylvania Avenue Dining Hall (PAR)",
+      "sources": [
+        "https://eatsmart.housing.illinois.edu/NetNutrition/46"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": []
+  },
+  "review": {
+    "alias_collisions": [
+      "'ike dining center' (Ikenberry Dining Center) vs 'isr dining center' (Illinois Street Dining Center)",
+      "'isr dining hall' (Illinois Street Dining Center) vs 'lar dining hall' (Lincoln Avenue Dining Hall)",
+      "'isr dining hall' (Illinois Street Dining Center) vs 'par dining hall' (Pennsylvania Avenue Dining Hall)",
+      "'lar' (Lincoln Avenue Dining Hall) vs 'par' (Pennsylvania Avenue Dining Hall)",
+      "'lar' (Lincoln Avenue Dining Hall) vs 'far' (Corner Café)",
+      "'lar dining hall' (Lincoln Avenue Dining Hall) vs 'par dining hall' (Pennsylvania Avenue Dining Hall)",
+      "'par' (Pennsylvania Avenue Dining Hall) vs 'far' (Corner Café)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  },
+  "official_sources": [
+    "https://housing.illinois.edu/dine/locations",
+    "https://eatsmart.housing.illinois.edu/NetNutrition/46",
+    "https://web.housing.illinois.edu/diningmenus",
+    "https://www.housing.illinois.edu/dine/nutrition/dietary-considerations",
+    "https://www.housing.illinois.edu/dine/inclusive-solutions"
+  ],
+  "official_complete": true,
+  "coverage_note": "The core official list comes from housing.illinois.edu/dine/locations, fetched as raw HTML on 2026-12-22. It has 4 all-you-care-to-eat dining halls (Ikenberry/Ike, ISR, LAR, PAR) and 6 retail locations (57 North, The Caffeinator, Corner Cafe, InfiniTEA, TerraByte, Urbana South Market). The page has no pagination. For rarer answers I added the named micro-restaurants/stations inside each dining hall. Those come from University Housing's official EatSmart NetNutrition unit list (eatsmart.housing.illinois.edu/NetNutrition/46), which lists menu dates for Dec 2026 and Jan 2027, so it is current. The generic units 'Build Your Own' and 'LAR Daily Menu' were left out. Dinin' Illini Food Truck and Everybody Eats come from the official Dining Menus selector (web.housing.illinois.edu/diningmenus). Everybody Eats is really a free meal-box food-assistance program, not a restaurant, so the game may want to drop it. A University Housing blog mentions a 'Good2Go food truck'. I listed it as an alias of Dinin' Illini Food Truck because the official menu system lists only one truck, but no source says they are the same truck. Not included: Bevier Cafe (run by an academic department, not University Housing), Illini Union food court vendors (not Housing), and the closed FAR dining hall. If FAR is typed, the matcher should probably credit Corner Cafe, the only Housing dining spot in FAR. The menu API returned no data, so station names could not be checked against live menus."
+}

@@ -1,0 +1,1906 @@
+{
+  "prompt": "Name a famous University of Illinois alum",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Public figures with a Wikipedia article who attended the University of Illinois Urbana-Champaign specifically (NOT UIC, UIS, or the Chicago medical campus). Degree not required if attendance is well documented. Tag field (business, tech, entertainment, sports, science, politics, etc.). Public figures only; never private individuals.",
+  "gem": {
+    "name": "Ned Luke",
+    "why": "He voices and plays Michael De Santa in GTA V, so the answer clicks right away. Gamers who know he went to UIUC will type it with pride, so a few players will actually say it. He is current, active and real, and he rewards niche knowledge without being an answer nobody would ever type."
+  },
+  "too_clever": [
+    "Larry Ellison",
+    "Jawed Karim",
+    "Steve Chen",
+    "Marc Andreessen",
+    "Hugh Hefner",
+    "Roger Ebert",
+    "Thomas Siebel",
+    "Dick Butkus",
+    "Red Grange"
+  ],
+  "answers": [
+    {
+      "name": "John Summit",
+      "aliases": [
+        "John Schuster",
+        "Summit"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "music (DJ/producer)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Summit",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Larry Ellison",
+      "aliases": [
+        "Ellison"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "tech/business (Oracle founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Nick Offerman",
+      "aliases": [
+        "Offerman"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "entertainment (actor, Parks and Recreation)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://dailyillini.com/uncategorized/2014/05/28/from-student-to-celebrity-know-these-alumni-who-made-it-to-the-limelight"
+      ]
+    },
+    {
+      "name": "Sean Evans",
+      "aliases": [],
+      "tier": "plankton",
+      "status": "open",
+      "area": "entertainment/media (Hot Ones host)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sean_Evans_(interviewer)",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Ayo Dosunmu",
+      "aliases": [
+        "Ayo",
+        "Dosunmu"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayo_Dosunmu",
+        "https://www.si.com/college/illinois/basketball/illinois-basketball-best-of-century-no-2-ayo-dosunmu"
+      ]
+    },
+    {
+      "name": "Deron Williams",
+      "aliases": [
+        "D-Will"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deron_Williams",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Dick Butkus",
+      "aliases": [
+        "Butkus"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "sports (football, Pro Football Hall of Fame)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Dick_Butkus"
+      ]
+    },
+    {
+      "name": "Hugh Hefner",
+      "aliases": [
+        "Hefner",
+        "Hef"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "media/business (Playboy founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Hugh_Hefner",
+        "https://publish.illinois.edu/undergradlibrary/tag/alumni/"
+      ]
+    },
+    {
+      "name": "Jawed Karim",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "tech (YouTube co-founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://grainger.illinois.edu/news/media-mentions/24827"
+      ]
+    },
+    {
+      "name": "Kofi Cockburn",
+      "aliases": [
+        "Kofi"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "sports (basketball)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kofi_Cockburn"
+      ]
+    },
+    {
+      "name": "Marc Andreessen",
+      "aliases": [
+        "Andreessen"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "tech (Mosaic/Netscape; a16z)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://grainger.illinois.edu/news/media-mentions/24827"
+      ]
+    },
+    {
+      "name": "Red Grange",
+      "aliases": [
+        "Harold Grange",
+        "Galloping Ghost",
+        "The Galloping Ghost"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "sports (football, Hall of Fame)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Red_Grange",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Roger Ebert",
+      "aliases": [
+        "Ebert"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "media (film critic)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://dailyillini.com/uncategorized/2014/05/28/from-student-to-celebrity-know-these-alumni-who-made-it-to-the-limelight"
+      ]
+    },
+    {
+      "name": "Steve Chen",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "tech (YouTube co-founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://grainger.illinois.edu/news/media-mentions/24827"
+      ]
+    },
+    {
+      "name": "Terrence Shannon Jr.",
+      "aliases": [
+        "Terrence Shannon",
+        "TSJ"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Terrence_Shannon_Jr.",
+        "https://www.si.com/college/illinois/basketball/former-illinois-stars-shine-ayo-dosunmu-terrence-shannon-nba-opener"
+      ]
+    },
+    {
+      "name": "Ang Lee",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "entertainment (Oscar-winning director)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://dailyillini.com/uncategorized/2014/05/28/from-student-to-celebrity-know-these-alumni-who-made-it-to-the-limelight"
+      ]
+    },
+    {
+      "name": "Arden Cho",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "entertainment (actress)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arden_Cho",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Arnold Beckman",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "science/business (pH meter; Beckman Institute namesake)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Brendan Eich",
+      "aliases": [
+        "Eich"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "tech (creator of JavaScript)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://grainger.illinois.edu/news/media-mentions/24827"
+      ]
+    },
+    {
+      "name": "Chase Brown",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "sports (NFL running back, Bengals)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chase_Brown"
+      ]
+    },
+    {
+      "name": "Dee Brown",
+      "aliases": [
+        "One-Man Fast Break"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "sports (Illini basketball) and literature (historian/author)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Dee_Brown_(basketball,_born_1984)",
+        "https://en.wikipedia.org/wiki/Dee_Brown_(writer)",
+        "https://fightingillini.com/honors/hall-of-fame/dee-brown/12"
+      ]
+    },
+    {
+      "name": "Devon Witherspoon",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "sports (NFL cornerback, Seahawks)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Devon_Witherspoon"
+      ]
+    },
+    {
+      "name": "Gene Hackman",
+      "aliases": [
+        "Hackman"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "entertainment (actor)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gene_Hackman",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "George Halas",
+      "aliases": [
+        "Papa Bear",
+        "Halas"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "sports (Chicago Bears founder/coach)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Halas",
+        "https://fightingillini.com/news/2020/2/2/general-the-story-of-papa-bear-george-halas"
+      ]
+    },
+    {
+      "name": "Jack Welch",
+      "aliases": [
+        "Welch"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "business (GE CEO)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "James Holzhauer",
+      "aliases": [
+        "Holzhauer",
+        "Jeopardy James"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "media/game shows (Jeopardy! champion)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Holzhauer",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Kasparas Jakučionis",
+      "aliases": [
+        "Kasparas Jakucionis",
+        "Jakucionis"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kasparas_Jaku%C4%8Dionis"
+      ]
+    },
+    {
+      "name": "Lorado Taft",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "art (sculptor of the Alma Mater statue)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Max Levchin",
+      "aliases": [
+        "Levchin"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "tech (PayPal co-founder; Affirm)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://grainger.illinois.edu/news/media-mentions/24827"
+      ]
+    },
+    {
+      "name": "Meyers Leonard",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Nick Holonyak",
+      "aliases": [
+        "Nick Holonyak Jr.",
+        "Holonyak"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "science/engineering (inventor of the visible LED)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://publish.illinois.edu/undergradlibrary/?p=3155"
+      ]
+    },
+    {
+      "name": "Shahid Khan",
+      "aliases": [
+        "Shad Khan"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "business/sports (Flex-N-Gate; Jaguars and Fulham owner)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Shahid_Khan"
+      ]
+    },
+    {
+      "name": "Temple Grandin",
+      "aliases": [
+        "Grandin"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "science (animal scientist, autism advocate)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Thomas Siebel",
+      "aliases": [
+        "Tom Siebel",
+        "Siebel"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "tech/business (Siebel Systems, C3.ai)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Thomas_Siebel",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Will Riley",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Will_Riley",
+        "https://fightingillini.com/news/2024/6/23/mens-basketball-riley-signs-with-illinois.aspx"
+      ]
+    },
+    {
+      "name": "Alan Ruck",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "entertainment (actor)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://publish.illinois.edu/undergradlibrary/tag/alumni/"
+      ]
+    },
+    {
+      "name": "Andrew Yao",
+      "aliases": [
+        "Andrew Chi-Chih Yao"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "science/computer science (Turing Award)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Andy Richter",
+      "aliases": [
+        "Richter"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "entertainment (comedian, Conan sidekick)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andy_Richter",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Arvind Krishna",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech/business (IBM CEO)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Belal Muhammad",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (UFC, former welterweight champion)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Belal_Muhammad",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Betsy Brandt",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "entertainment (actress, Breaking Bad)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://publish.illinois.edu/undergradlibrary/tag/alumni/"
+      ]
+    },
+    {
+      "name": "Bob Miner",
+      "aliases": [
+        "Robert Miner"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech (Oracle co-founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Burt Baskin",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "business (Baskin-Robbins co-founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burt_Baskin",
+        "https://en.wikipedia.org/wiki/Category:University_of_Illinois_Urbana-Champaign_alumni"
+      ]
+    },
+    {
+      "name": "Carol Moseley Braun",
+      "aliases": [
+        "Carol Moseley-Braun"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "politics (U.S. senator)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carol_Moseley_Braun",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Chris Lattner",
+      "aliases": [
+        "Lattner"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech (LLVM, Swift)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "César Pelli",
+      "aliases": [
+        "Cesar Pelli",
+        "Pelli"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "architecture (Petronas Towers)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Dan Savage",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "media (advice columnist, Savage Love)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Dave Eggers",
+      "aliases": [
+        "Eggers"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "literature (author)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://dailyillini.com/uncategorized/2014/05/28/from-student-to-celebrity-know-these-alumni-who-made-it-to-the-limelight"
+      ]
+    },
+    {
+      "name": "David Blackwell",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "science/math (statistician)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "David Otunga",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports/entertainment (WWE wrestler)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Derek Harper",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Ed Boon",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech/gaming (Mortal Kombat co-creator)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://publish.illinois.edu/undergradlibrary/tag/alumni/"
+      ]
+    },
+    {
+      "name": "Eddie Johnson",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Eric Bina",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech (Mosaic co-creator)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Fazlur Rahman Khan",
+      "aliases": [
+        "Fazlur Khan"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "engineering/architecture (Sears Tower)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Fidel V. Ramos",
+      "aliases": [
+        "Fidel Ramos",
+        "FVR"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "politics (President of the Philippines)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fidel_V._Ramos",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Green Velvet",
+      "aliases": [
+        "Curtis Jones",
+        "Cajmere"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "music (house producer/DJ)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Green_Velvet",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Iris Chang",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "literature/journalism (author)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Irving Azoff",
+      "aliases": [
+        "Azoff"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "business/music industry (Ticketmaster, Live Nation)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Irving_Azoff",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jack Kilby",
+      "aliases": [
+        "Kilby"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "science/tech (Nobel physics; integrated circuit)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jan Schakowsky",
+      "aliases": [
+        "Schakowsky"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "politics (U.S. representative)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jeanne Gang",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "architecture (Studio Gang, Aqua Tower)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jeff George",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NFL quarterback)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jeremy Stoppelman",
+      "aliases": [
+        "Stoppelman"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech (Yelp co-founder/CEO)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Jeremy_Stoppelman"
+      ]
+    },
+    {
+      "name": "Jerry Colangelo",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports/business (Phoenix Suns executive)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jerry Orbach",
+      "aliases": [
+        "Orbach"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "entertainment (actor, Law & Order)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jerry_Orbach",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jesse Jackson",
+      "aliases": [
+        "Rev. Jesse Jackson",
+        "Reverend Jesse Jackson"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "politics/activism (civil rights leader)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jesse_Jackson",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jordyn Poulter",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (Olympic volleyball)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jordyn_Poulter"
+      ]
+    },
+    {
+      "name": "Juice Williams",
+      "aliases": [
+        "Isiah Williams"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (Illini football QB)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Juice_Williams",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Juliana Stratton",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "politics (Illinois Lt. Governor; U.S. Senator-elect)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Juliana_Stratton",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Kelly Loeffler",
+      "aliases": [
+        "Loeffler"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "politics/business (former U.S. senator; SBA administrator)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Kendall Gill",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Kerby Joseph",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NFL safety, Lions)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kerby_Joseph"
+      ]
+    },
+    {
+      "name": "Kevin Anderson",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (tennis)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kevin_Anderson_(tennis)"
+      ]
+    },
+    {
+      "name": "Luther Head",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (basketball, 2005 Final Four)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luther_Head"
+      ]
+    },
+    {
+      "name": "Marcin Kleczynski",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech/business (Malwarebytes founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marcin_Kleczynski"
+      ]
+    },
+    {
+      "name": "Martin Eberhard",
+      "aliases": [
+        "Eberhard"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech/business (Tesla co-founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://grainger.illinois.edu/news/media-mentions/24827"
+      ]
+    },
+    {
+      "name": "MiMi Aung",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "science/engineering (NASA Ingenuity helicopter)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Michael S. Hopkins",
+      "aliases": [
+        "Mike Hopkins"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "space (NASA astronaut)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Mike_Hopkins_(astronaut)"
+      ]
+    },
+    {
+      "name": "Mike Kinsella",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "music (American Football frontman)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Ned Luke",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "entertainment (actor, GTA V's Michael)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Ned_Luke"
+      ]
+    },
+    {
+      "name": "Nick Anderson",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NBA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Nnedi Okorafor",
+      "aliases": [
+        "Okorafor"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "literature (sci-fi/fantasy author)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Omar Yaghi",
+      "aliases": [
+        "Yaghi"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "science (Nobel Prize in Chemistry 2025)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Omar_M._Yaghi"
+      ]
+    },
+    {
+      "name": "Parisa Tabriz",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech/security (Google Chrome)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Parisa_Tabriz"
+      ]
+    },
+    {
+      "name": "Pierre Thomas",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NFL running back)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Rafael Correa",
+      "aliases": [
+        "Correa"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "politics (President of Ecuador)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Rajeev Ram",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (tennis doubles)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Rashard Mendenhall",
+      "aliases": [
+        "Mendenhall"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NFL running back)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Ray Nitschke",
+      "aliases": [
+        "Nitschke"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NFL, Packers Hall of Famer)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Reshma Saujani",
+      "aliases": [
+        "Saujani"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "tech/nonprofit (Girls Who Code founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Richard Hamming",
+      "aliases": [
+        "Hamming"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "science/math (Hamming code; Turing Award)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Richard Powers",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "literature (Pulitzer novelist)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Robert L. Johnson",
+      "aliases": [
+        "Bob Johnson"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "business/media (BET founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Robert_L._Johnson",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Rosalyn Yalow",
+      "aliases": [
+        "Yalow"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "science (Nobel medicine)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Shanola Hampton",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "entertainment (actress, Shameless)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shanola_Hampton",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Shel Silverstein",
+      "aliases": [
+        "Silverstein"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "literature (children's poet)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shel_Silverstein",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Simeon Rice",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NFL defensive end)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Sri Mulyani Indrawati",
+      "aliases": [
+        "Sri Mulyani"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "politics/economics (Indonesian finance minister)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Steve Stricker",
+      "aliases": [
+        "Stricker"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (golf, PGA)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Suze Orman",
+      "aliases": [
+        "Orman"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "media/finance (personal finance TV host)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Tatyana McFadden",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (Paralympic wheelchair racer)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://publish.illinois.edu/undergradlibrary/tag/alumni/"
+      ]
+    },
+    {
+      "name": "Taylor Rooks",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "media/sports broadcasting",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Taylor_Rooks",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Thomas Pieters",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (golf)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Pieters"
+      ]
+    },
+    {
+      "name": "Tony Eason",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NFL quarterback)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tony_Eason",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Tony Khan",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "business/sports (AEW president)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Vontae Davis",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NFL cornerback)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Whitney Mercilus",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sports (NFL linebacker)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Will Leitch",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "media (Deadspin founding editor)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Abe Saperstein",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sports/business (Harlem Globetrotters creator)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abe_Saperstein",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Andrew Davis",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "entertainment (film director, The Fugitive)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Annette Lu",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "politics (Vice President of Taiwan)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Arte Johnson",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "entertainment (comedian, Laugh-In)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Avery Brundage",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sports (IOC president)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Barbara Bain",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "entertainment (actress, Mission: Impossible)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Bob Dudley",
+      "aliases": [
+        "Robert Dudley"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "business (former BP CEO)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob_Dudley",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Bob Richards",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sports (Olympic pole vault)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Bobby Mitchell",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sports (NFL, Pro Football Hall of Fame)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bobby_Mitchell"
+      ]
+    },
+    {
+      "name": "Bruce Artwick",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "tech/gaming (Microsoft Flight Simulator)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "C. W. Post",
+      "aliases": [
+        "Charles William Post",
+        "CW Post"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "business (Post cereals)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Chris Landreth",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "entertainment (Oscar-winning animator)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Dan Fogelberg",
+      "aliases": [
+        "Fogelberg"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "music (singer-songwriter)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Donald Johanson",
+      "aliases": [
+        "Johanson"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "science (paleoanthropologist, discovered Lucy)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Donna Mills",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "entertainment (actress, Knots Landing)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Donna_Mills",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Dorothy Day",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "activism/religion (Catholic Worker Movement)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Erika Harold",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "pageant/politics (Miss America 2003)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Gene Shalit",
+      "aliases": [
+        "Shalit"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "media (film critic, Today show)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Henry Bacon",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "architecture (Lincoln Memorial)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Henry_Bacon",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "James Brady",
+      "aliases": [
+        "Jim Brady"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "politics (Reagan press secretary; gun-control advocate)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/James_Brady"
+      ]
+    },
+    {
+      "name": "James Reston",
+      "aliases": [
+        "Scotty Reston"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "journalism (NYT; two Pulitzers)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Reston",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Jay Bennett",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "music (Wilco)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jean Driscoll",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sports (Paralympic wheelchair racer)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jean_Driscoll",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Jerry Sanders",
+      "aliases": [
+        "Jerry Sanders III"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "tech/business (AMD co-founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jim Cantalupo",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "business (McDonald's CEO)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "John Chancellor",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "media/journalism (NBC Nightly News anchor)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Jon Corzine",
+      "aliases": [
+        "Corzine"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "politics/business (NJ governor and senator; Goldman Sachs CEO)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Justin Spring",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sports (Olympic gymnastics)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Justin_Spring"
+      ]
+    },
+    {
+      "name": "Larry Parks",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "entertainment (actor)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Lee Falk",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "comics (creator of The Phantom)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Lou Boudreau",
+      "aliases": [
+        "Boudreau"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sports (MLB Hall of Famer)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Luke Nosek",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "tech/venture capital (PayPal co-founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luke_Nosek",
+        "https://dailyillini.com/uncategorized/2014/05/28/from-student-to-celebrity-know-these-alumni-who-made-it-to-the-limelight"
+      ]
+    },
+    {
+      "name": "Lynne Thigpen",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "entertainment (Tony-winning actress; Carmen Sandiego 'Chief')",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Mary Elizabeth Mastrantonio",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "entertainment (actress)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Michael Hart",
+      "aliases": [
+        "Michael S. Hart"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "tech (Project Gutenberg founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Michael_S._Hart"
+      ]
+    },
+    {
+      "name": "Michelle Bartsch-Hackley",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sports (Olympic volleyball)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Michelle_Bartsch-Hackley"
+      ]
+    },
+    {
+      "name": "Nancy Brinker",
+      "aliases": [
+        "Nancy Goodman Brinker"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "politics/nonprofit (Susan G. Komen founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Nathan Gettings",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "tech (Palantir co-founder)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Nathan_Gettings"
+      ]
+    },
+    {
+      "name": "Neal Doughty",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "music (REO Speedwagon)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Nelson Algren",
+      "aliases": [
+        "Algren"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "literature (novelist)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Noam Pikelny",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "music (banjo)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Phillip Sharp",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "science (Nobel laureate)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Ray Ozzie",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "tech (Lotus Notes; Microsoft)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Robert Novak",
+      "aliases": [
+        "Bob Novak"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "media/journalism (political columnist)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Robert_Novak",
+        "https://las.illinois.edu/about/alumni"
+      ]
+    },
+    {
+      "name": "Robert W. Holley",
+      "aliases": [
+        "Robert Holley"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "science (Nobel medicine 1968)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Ron Popeil",
+      "aliases": [
+        "Popeil"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "business (infomercial inventor)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ron_Popeil",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Russel Simmons",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "tech (Yelp co-founder/CTO)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://en.wikipedia.org/wiki/Russel_Simmons"
+      ]
+    },
+    {
+      "name": "Ryan McPartlin",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "entertainment (actor, Chuck)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ryan_McPartlin",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Samuel Skinner",
+      "aliases": [
+        "Sam Skinner"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "politics (Transportation Secretary; WH chief of staff)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Scott Altman",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "space (NASA astronaut)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+        "https://publish.illinois.edu/undergradlibrary/tag/alumni/"
+      ]
+    },
+    {
+      "name": "Steven Nagel",
+      "aliases": [
+        "Steven R. Nagel"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "space (NASA astronaut)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Walter Burley Griffin",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "architecture (designed Canberra)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Larry Gies",
+        "reason": "He is a real alum (the Gies podcast page calls him 'Gies alumnus and namesake'), but he has no standalone Wikipedia article, which the stated scope requires. The editor should decide; students would probably accept him. If he is accepted, do not count a bare 'Gies', which also names the college."
+      },
+      {
+        "name": "W. W. Grainger",
+        "reason": "The UIUC article calls the Grainger Foundation 'founded by alumnus W. W. Grainger', but that sentence is tagged citation needed and he has no personal article, so he fails the Wikipedia-article scope rule. If the editor accepts him anyway, do not count a bare 'Grainger', which means the company, college or library."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Lucas Neff",
+        "reason": "Wrong campus. His article says he earned a BFA in Theater from the University of Illinois at Chicago in 2008 and is in the UIC alumni category. The UIUC people list includes him by mistake, and the prompt excludes UIC."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [],
+    "untiered": []
+  }
+}

@@ -1,0 +1,672 @@
+{
+  "prompt": "Name an intramural sport at UIUC",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Intramural sports and leagues offered by UIUC Campus Recreation (current or within the last few years; tag current vs past). Sport clubs are different; include them only if the sport is also an intramural, and say so.",
+  "gem": {
+    "name": "Texas Hold 'Em",
+    "why": "It's currently offered as a Fall 2026 one-day tournament, and the competitive sports coordinator named it as part of the intramural umbrella. Poker as an intramural is a fun surprise, and a few players will actually type 'poker' or 'Texas Hold Em'. That makes it a satisfying deep cut that's real, not just an obscure line from the schedule."
+  },
+  "too_clever": [
+    "Dodgeball",
+    "Ultimate Frisbee",
+    "Pickleball",
+    "Spikeball",
+    "Cornhole",
+    "Esports",
+    "Broomball"
+  ],
+  "answers": [
+    {
+      "name": "Basketball",
+      "aliases": [
+        "hoops",
+        "bball",
+        "5v5 basketball",
+        "IM basketball",
+        "intramural basketball"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 3, season 10/25-12/3)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/activities/intramurals",
+        "https://campusrec.illinois.edu/about/employment/part-time/intramurals",
+        "https://dailyillini.com/special-sections/new-student-edition/2023/06/16/kicking-off-the-school-year-with-intramural-sports-on-campus/",
+        "https://dailyillini.com/sports-stories/2007/07/22/a-guide-to-illini-intramurals/"
+      ]
+    },
+    {
+      "name": "Flag Football",
+      "aliases": [
+        "football",
+        "flag",
+        "IM football",
+        "4v4 flag football",
+        "4 on 4 flag football",
+        "intramural flag football"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 2; also a spring option)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/about/employment/part-time/intramurals",
+        "https://campusrec.illinois.edu/activities/intramurals/handbook",
+        "https://dailyillini.com/special-sections/campus-navigator/2026/05/07/athletics-intramurals-community/",
+        "https://dailyillini.com/special-sections/new-student-edition/2023/06/16/kicking-off-the-school-year-with-intramural-sports-on-campus/"
+      ]
+    },
+    {
+      "name": "Indoor Volleyball",
+      "aliases": [
+        "volleyball",
+        "vball",
+        "volley",
+        "intramural volleyball"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 2, 10/4-11/5)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/about/employment/part-time/intramurals",
+        "https://campusrec.illinois.edu/activities/intramurals/handbook",
+        "https://dailyillini.com/special-sections/new-student-edition/2022/07/07/intramurals-offer-friendly-athletics-environment/"
+      ]
+    },
+    {
+      "name": "Outdoor Soccer",
+      "aliases": [
+        "soccer",
+        "IM soccer",
+        "intramural soccer"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 1, 9/13-10/15; also a spring option)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/activities/intramurals/handbook",
+        "https://campusrec.illinois.edu/about/employment/part-time/intramurals",
+        "https://dailyillini.com/special-sections/campus-navigator/2026/05/07/athletics-intramurals-community/",
+        "https://dailyillini.com/special-sections/new-student-edition/2022/07/07/intramurals-offer-friendly-athletics-environment/"
+      ]
+    },
+    {
+      "name": "Beach Volleyball",
+      "aliases": [
+        "sand volleyball",
+        "beach volley",
+        "sand volley"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 1, 9/13-10/15; also a spring option)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/activities/intramurals/handbook",
+        "https://dailyillini.com/special-sections/campus-navigator/2026/05/07/athletics-intramurals-community/",
+        "https://dailyillini.com/uncategorized/2011/09/15/intramural-sign-up-schedule/"
+      ]
+    },
+    {
+      "name": "Dodgeball",
+      "aliases": [
+        "dodge ball"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 3, 10/25-12/3)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://dailyillini.com/special-sections/new-student-edition/2022/07/07/intramurals-offer-friendly-athletics-environment/",
+        "https://dailyillini.com/special-sections/new-student-edition/2023/06/16/kicking-off-the-school-year-with-intramural-sports-on-campus/",
+        "https://dailyillini.com/uncategorized/2011/09/15/intramural-sign-up-schedule/"
+      ]
+    },
+    {
+      "name": "Indoor Soccer",
+      "aliases": [
+        "futsal",
+        "indoor football"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 3, 10/25-12/3)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/activities/intramurals/handbook"
+      ]
+    },
+    {
+      "name": "Pickleball",
+      "aliases": [
+        "pickle ball"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campus Rec Friday league, current (Fall 2026, Fridays 3-5, 9/4-10/9, Orange/Blue)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule"
+      ]
+    },
+    {
+      "name": "Softball",
+      "aliases": [
+        "two-pitch softball",
+        "12 inch softball",
+        "intramural softball"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 2, 10/4-11/5)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/about/employment/part-time/intramurals",
+        "https://campusrec.illinois.edu/activities/intramurals/handbook",
+        "https://dailyillini.com/uncategorized/2011/09/15/intramural-sign-up-schedule/",
+        "https://dailyillini.com/special-sections/new-student-edition/2022/07/07/intramurals-offer-friendly-athletics-environment/"
+      ]
+    },
+    {
+      "name": "Tennis",
+      "aliases": [
+        "IM tennis"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campus Rec two-week league, current (Fall 2026, play 10/12-10/22)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/activities/intramurals/handbook",
+        "https://dailyillini.com/special-sections/new-student-edition/2022/07/07/intramurals-offer-friendly-athletics-environment/"
+      ]
+    },
+    {
+      "name": "Ultimate Frisbee",
+      "aliases": [
+        "ultimate",
+        "frisbee",
+        "intramural ultimate"
+      ],
+      "tier": "schooler",
+      "status": "uncertain",
+      "area": "Campus Rec intramural per the current handbook; not on the Fall 2026 schedule",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/handbook"
+      ]
+    },
+    {
+      "name": "3v3 Basketball",
+      "aliases": [
+        "3 on 3 basketball",
+        "3-on-3 basketball",
+        "3v3 basketball",
+        "3x3 basketball",
+        "three on three basketball",
+        "3v3"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus Rec two-week league, current (Fall 2026, play 9/21-10/1, Orange/Blue)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://dailyillini.com/uncategorized/2011/09/15/intramural-sign-up-schedule/"
+      ]
+    },
+    {
+      "name": "Badminton",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus Rec two-week league, current (Fall 2026, play 11/9-11/19)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/activities/intramurals/handbook",
+        "https://dailyillini.com/special-sections/new-student-edition/2023/06/16/kicking-off-the-school-year-with-intramural-sports-on-campus/"
+      ]
+    },
+    {
+      "name": "Bowling",
+      "aliases": [
+        "IM bowling"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 1, 9/13-10/15)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule"
+      ]
+    },
+    {
+      "name": "Broomball",
+      "aliases": [
+        "broom ball",
+        "intramural broomball"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campus Rec intramural, probably winter or spring at the Ice Arena; not on the Fall 2026 schedule",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/handbook",
+        "https://campusrec.illinois.edu/about/employment/part-time/intramurals",
+        "https://campusrec.illinois.edu/activities",
+        "https://dailyillini.com/sports-stories/2007/07/22/a-guide-to-illini-intramurals/",
+        "https://dailyillini.com/uncategorized/2010/05/12/top-10-campus-rec-must-dos/"
+      ]
+    },
+    {
+      "name": "Cornhole",
+      "aliases": [
+        "bags",
+        "bean bag toss"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campus Rec intramural special event, recent; not on the Fall 2026 events list",
+      "sources": [
+        "https://dailyillini.com/special-sections/new-student-edition/2022/07/07/intramurals-offer-friendly-athletics-environment/",
+        "https://campusrec.illinois.edu/activities"
+      ]
+    },
+    {
+      "name": "Esports",
+      "aliases": [
+        "e-sports",
+        "esports",
+        "video games",
+        "gaming",
+        "intramural esports"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus Rec 'Esports & Virtual Programs' under Intramurals, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Floor Hockey",
+      "aliases": [
+        "IM floor hockey"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 1, 9/13-10/15; also a spring option)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://dailyillini.com/special-sections/campus-navigator/2026/05/07/athletics-intramurals-community/"
+      ]
+    },
+    {
+      "name": "Ice Hockey",
+      "aliases": [
+        "hockey",
+        "intramural hockey",
+        "IM hockey",
+        "intramural ice hockey"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus Rec intramural Ice Hockey League, current (separate $25 Hockey Membership)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/membership",
+        "https://dailyillini.com/uncategorized/2010/05/12/top-10-campus-rec-must-dos/"
+      ]
+    },
+    {
+      "name": "Spikeball",
+      "aliases": [
+        "roundnet",
+        "spike ball"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campus Rec special event or individual activity (Blue membership); not on the Fall 2026 schedule",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/handbook",
+        "https://dailyillini.com/special-sections/new-student-edition/2022/07/07/intramurals-offer-friendly-athletics-environment/"
+      ]
+    },
+    {
+      "name": "Table Tennis",
+      "aliases": [
+        "ping pong",
+        "ping-pong"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campus Rec 1-day tournament, current (Fall 2026, 12/1/26)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/activities/intramurals/events",
+        "https://campusrec.illinois.edu/activities/intramurals/handbook"
+      ]
+    },
+    {
+      "name": "Billiards",
+      "aliases": [
+        "pool",
+        "8-ball",
+        "8 ball",
+        "eight ball"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec intramural league, current (Fall 2026 Session 3, 10/25-12/3)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule"
+      ]
+    },
+    {
+      "name": "Chess",
+      "aliases": [
+        "online chess"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec virtual esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "FIFA",
+      "aliases": [
+        "EA FC",
+        "EA Sports FC"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec virtual esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Fortnite",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec virtual esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "League of Legends",
+      "aliases": [
+        "LoL",
+        "League"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec virtual esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Mario Kart World",
+      "aliases": [
+        "mario kart",
+        "mariokart"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec in-person esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "NBA 2K",
+      "aliases": [
+        "2K",
+        "NBA2K"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec virtual esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Super Smash Bros",
+      "aliases": [
+        "smash",
+        "smash bros",
+        "super smash brothers",
+        "SSB",
+        "smash ultimate"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec in-person esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Texas Hold 'Em",
+      "aliases": [
+        "poker",
+        "texas holdem",
+        "texas hold em",
+        "hold em",
+        "holdem"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec 1-day tournament, current (Fall 2026, 11/14/26)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/activities/intramurals/events",
+        "https://dailyillini.com/special-sections/campus-navigator/2026/05/07/athletics-intramurals-community/"
+      ]
+    },
+    {
+      "name": "Trivia",
+      "aliases": [
+        "trivia night"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec in-person esports/virtual tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual",
+        "https://campusrec.illinois.edu/about/employment/part-time/intramurals"
+      ]
+    },
+    {
+      "name": "Valorant",
+      "aliases": [
+        "val"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campus Rec virtual esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Brawl Stars",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Campus Rec virtual esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Clash Royale",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Campus Rec virtual esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Cooking Competition",
+      "aliases": [
+        "cooking",
+        "cooking competitions",
+        "cook-off"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Campus Rec intramural non-athletic offering, recent",
+      "sources": [
+        "https://dailyillini.com/special-sections/campus-navigator/2026/05/07/athletics-intramurals-community/",
+        "https://campusrec.illinois.edu/about/employment/part-time/intramurals"
+      ]
+    },
+    {
+      "name": "Golden Tee",
+      "aliases": [
+        "golden tee golf"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Campus Rec in-person esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Honor of Kings",
+      "aliases": [
+        "HoK"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Campus Rec virtual esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "In-Line Hockey",
+      "aliases": [
+        "inline hockey",
+        "roller hockey"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Campus Rec intramural, past (2007 guide); still named on the officials hiring page",
+      "sources": [
+        "https://campusrec.illinois.edu/about/employment/part-time/intramurals",
+        "https://dailyillini.com/sports-stories/2007/07/22/a-guide-to-illini-intramurals/"
+      ]
+    },
+    {
+      "name": "Lawn Die",
+      "aliases": [
+        "lawn dice",
+        "yard dice"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Campus Rec 1-day tournament, current (Fall 2026, 9/16/26)",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/schedule",
+        "https://campusrec.illinois.edu/activities/intramurals/events"
+      ]
+    },
+    {
+      "name": "Mortal Kombat",
+      "aliases": [
+        "mortal combat"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Campus Rec in-person esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "NBA Jam",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Campus Rec in-person esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    },
+    {
+      "name": "Virtual Escape Room",
+      "aliases": [
+        "escape room"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Campus Rec in-person esports tournament, current",
+      "sources": [
+        "https://campusrec.illinois.edu/activities/intramurals/esports-virtual"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Kickball",
+        "reason": "Only source is the Fall 2011 'Kick Ball Tournament'. It is absent from all current Campus Rec pages, and 2011 is outside 'the last few years'."
+      },
+      {
+        "name": "Golf",
+        "reason": "Only source is the Fall 2011 'Two-Person Golf Tournament'. Not current. Golden Tee is the current golf-themed event."
+      },
+      {
+        "name": "Almost Golf",
+        "reason": "Only source is the Fall 2011 'Almost Golf Tournament'. Historical and obscure."
+      },
+      {
+        "name": "Wii Sports",
+        "reason": "The 2008 article covers Wii intramurals at the ARC, and there was a 2011 'Wii Sports Tournament'. The current esports program lists only Nintendo Switch for drop-in play, so this is historical."
+      },
+      {
+        "name": "Indoor Triathlon",
+        "reason": "Only source is the 2007 Daily Illini guide. Not on any current page."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Inner Tube Water Polo",
+        "reason": "The harvester flagged this as unverified, and fresh searches found no UIUC Campus Rec or Daily Illini source. The only hits were other universities. Do not add it."
+      },
+      {
+        "name": "Senior Rec Hockey League / Rat Hockey",
+        "reason": "These are Ice Arena programs (SRHL is for grad students, faculty/staff and community members 21+; rat hockey is adult drop-in). The Ice Hockey page does not label them intramural. They are covered under Ice Hockey only through the separate intramural Ice Hockey League."
+      },
+      {
+        "name": "ARC casual gaming titles (Mario Kart 8 Deluxe, Super Mario Party, Nintendo Switch Sports, Just Dance, NBA 2K26)",
+        "reason": "Listed only as drop-in gaming reservations, not intramural tournaments. Do not add them as separate answers."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'bball' (Basketball) vs 'vball' (Indoor Volleyball)",
+      "'5v5 basketball' (Basketball) vs '3v3 basketball' (3v3 Basketball)",
+      "'football' (Flag Football) vs 'softball' (Softball)"
+    ],
+    "closed_or_uncertain": [
+      "Ultimate Frisbee [uncertain] tier=schooler",
+      "Broomball [uncertain] tier=rare",
+      "Cornhole [uncertain] tier=rare",
+      "Spikeball [uncertain] tier=rare",
+      "Cooking Competition [uncertain] tier=krillion",
+      "In-Line Hockey [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

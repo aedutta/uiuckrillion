@@ -1,0 +1,261 @@
+{
+  "prompt": "Name an Illinois varsity sport",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Current NCAA varsity sports at the University of Illinois (fightingillini.com), split by men's/women's where they are separate teams. Aliases should include the bare sport name (e.g. \"basketball\").",
+  "gem": {
+    "name": "Cross Country",
+    "why": "Manual fix: the pipeline merged men's/women's teams, so 'gymnastics' alone scored the gem. Cross country is a real Illinois varsity sport few people think of.",
+    "replaced": "Men's Gymnastics"
+  },
+  "too_clever": [
+    "Wrestling",
+    "Volleyball",
+    "Softball",
+    "Baseball"
+  ],
+  "answers": [
+    {
+      "name": "Football",
+      "aliases": [
+        "football",
+        "Illini football",
+        "FB"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Men's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/football"
+      ]
+    },
+    {
+      "name": "Basketball",
+      "aliases": [
+        "basketball",
+        "men's basketball",
+        "mens basketball",
+        "MBB",
+        "hoops",
+        "women's basketball",
+        "womens basketball",
+        "WBB"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Men's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/mens-basketball",
+        "https://fightingillini.com/sports/womens-basketball"
+      ]
+    },
+    {
+      "name": "Baseball",
+      "aliases": [
+        "baseball"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Men's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/baseball"
+      ]
+    },
+    {
+      "name": "Soccer",
+      "aliases": [
+        "soccer",
+        "women's soccer",
+        "womens soccer"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Women's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/womens-soccer"
+      ]
+    },
+    {
+      "name": "Volleyball",
+      "aliases": [
+        "volleyball",
+        "women's volleyball",
+        "womens volleyball",
+        "VB"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Women's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/womens-volleyball"
+      ]
+    },
+    {
+      "name": "Wrestling",
+      "aliases": [
+        "wrestling"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Men's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/wrestling"
+      ]
+    },
+    {
+      "name": "Track & Field",
+      "aliases": [
+        "track",
+        "track and field",
+        "track & field",
+        "T&F",
+        "men's track",
+        "men's track and field",
+        "indoor track",
+        "outdoor track",
+        "women's track",
+        "women's track and field"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Men's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/mens-track-and-field",
+        "https://fightingillini.com/sports/womens-track-and-field"
+      ]
+    },
+    {
+      "name": "Softball",
+      "aliases": [
+        "softball"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Women's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/softball"
+      ]
+    },
+    {
+      "name": "Swimming & Diving",
+      "aliases": [
+        "swimming",
+        "diving",
+        "swim",
+        "swim and dive",
+        "swimming and diving",
+        "swimming & diving",
+        "women's swimming",
+        "women's swimming and diving"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Women's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/womens-swimming-and-diving"
+      ]
+    },
+    {
+      "name": "Golf",
+      "aliases": [
+        "golf",
+        "men's golf",
+        "mens golf",
+        "women's golf",
+        "womens golf"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Men's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/mens-golf",
+        "https://fightingillini.com/sports/womens-golf"
+      ]
+    },
+    {
+      "name": "Gymnastics",
+      "aliases": [
+        "gymnastics",
+        "men's gymnastics",
+        "mens gymnastics",
+        "MGym",
+        "women's gymnastics",
+        "womens gymnastics",
+        "WGym"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Men's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/mens-gymnastics",
+        "https://fightingillini.com/sports/womens-gymnastics"
+      ]
+    },
+    {
+      "name": "Tennis",
+      "aliases": [
+        "tennis",
+        "men's tennis",
+        "mens tennis",
+        "women's tennis",
+        "womens tennis"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Men's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/mens-tennis",
+        "https://fightingillini.com/sports/womens-tennis"
+      ]
+    },
+    {
+      "name": "Cross Country",
+      "aliases": [
+        "cross country",
+        "men's cross country",
+        "XC",
+        "men's XC",
+        "women's cross country",
+        "women's XC"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Men's",
+      "sources": [
+        "https://fightingillini.com/",
+        "https://fightingillini.com/sports/mens-cross-country",
+        "https://fightingillini.com/sports/womens-cross-country"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": []
+  },
+  "review": {
+    "alias_collisions": [
+      "'football' (Football) vs 'softball' (Softball)",
+      "'fb' (Football) vs 'vb' (Volleyball)",
+      "'basketball' (Men's Basketball) vs 'baseball' (Baseball)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  },
+  "official_sources": [
+    "https://fightingillini.com/"
+  ],
+  "official_complete": true,
+  "coverage_note": "I took the list from the Sports navigation menu on fightingillini.com, which I downloaded and parsed on 2026-12-22. The menu has 20 sport entries. Cheerleading is one of them, but it is not an NCAA varsity sport, so I left it out. That leaves 19 team pages: 9 men's (baseball, football, basketball, cross country, golf, gymnastics, tennis, track & field, wrestling) and 10 women's (basketball, cross country, golf, gymnastics, soccer, softball, swimming & diving, tennis, track & field, volleyball). Illinois often says it has 21 varsity sports because it counts indoor and outdoor track separately for each gender. The site gives each gender's track program a single team page, so I kept one entry per gender. A search found no new Illinois varsity sport announced for 2026. Illinois does not sponsor men's soccer, men's volleyball, beach volleyball, lacrosse, hockey, rowing or men's swimming, so a guess like those should be marked invalid. Three bare-sport aliases are shared by both genders: basketball, golf and tennis. Cross country, gymnastics, track and track & field are shared too. Your matcher should accept a shared alias without awarding both entries, or collapse it to one sport. Ambiguous aliases are listed on both entries."
+}

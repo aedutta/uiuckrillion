@@ -1,0 +1,667 @@
+{
+  "prompt": "Name a pizza place in Champaign-Urbana",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Restaurants in Champaign-Urbana where pizza is a main menu item, including chains (count once) and campus spots. Tag area.",
+  "gem": {
+    "name": "Esquire Lounge",
+    "why": "It's open, and it's a well-loved downtown dive bar whose pizza ranks #6 on the Stacker list and is on the Chambana Moms favorites list. Grad students, locals and seniors who go downtown will type it, so it's real and gets typed but isn't obvious. Saying a bar has some of the best pizza in town is a satisfying insider pick."
+  },
+  "too_clever": [
+    "Manolo's Pizza & Empanadas",
+    "Jupiter's Pizzeria & Billiards",
+    "Mia Za's",
+    "D.P. Dough",
+    "Pizzeria Antica",
+    "Antonio's Pizza"
+  ],
+  "answers": [
+    {
+      "name": "Domino's",
+      "aliases": [
+        "Domino's Pizza",
+        "Dominos"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Chain - Campustown, 55 E Green St, plus other C-U stores; count once",
+      "sources": [
+        "https://jobs.dominos.com/us/jobs/cfc961e6-7fd5-4b00-95af-da10288e2cb5/assistant-manager-02921-55-e-green-st/",
+        "https://www.hercampus.com/?p=594160"
+      ]
+    },
+    {
+      "name": "Papa Del's Pizza",
+      "aliases": [
+        "Papa Del's",
+        "Papa Dels",
+        "Papa Del's Pizza Factory",
+        "Papa Del's Pizza"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Champaign - S Neil St near campus (1201 S Neil St, former Coca-Cola bottling plant); formerly 206 E Green St",
+      "sources": [
+        "https://www.papadels.com/",
+        "https://reviews.birdeye.com/d/pizza/champaign-il",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://dailyillini.com/best-of-cu/2022/11/04/best-pizza-papa-dels-pizza-factory-2",
+        "https://experiencecu.org/brilliant-stories?rec_id=420",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Papa John's",
+      "aliases": [
+        "Papa Johns",
+        "Papa John's Pizza"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Chain - Champaign, 106 E Green St (Campustown) and 2104A W Springfield Ave; count once",
+      "sources": [
+        "https://locations.papajohns.com/united-states/il/champaign",
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://dailyillini.com/?p=267789"
+      ]
+    },
+    {
+      "name": "D.P. Dough",
+      "aliases": [
+        "DP Dough"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign - Campustown, 33 E Green St",
+      "sources": [
+        "https://reviews.birdeye.com/d/pizza/champaign-il",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://www.hercampus.com/?p=594160",
+        "https://spoonuniversity.com/reviews/the-10-best-delivery-joints-near-uiuc/"
+      ]
+    },
+    {
+      "name": "Jupiter's Pizzeria & Billiards",
+      "aliases": [
+        "Jupiter's",
+        "Jupiters",
+        "Jupiter's Pizza",
+        "Jupiter's at the Crossing",
+        "Jupiter's Downtown"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign - Downtown (39 E Main St) and The Crossing (2511 Village Green Pl); count once",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Food%E2%80%93Drink-Downtown_2025.pdf",
+        "https://reviews.birdeye.com/d/pizza/champaign-il",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Little Caesars",
+      "aliases": [
+        "Little Caesar's",
+        "Little Caesars Pizza"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Chain - Champaign, 703 S Neil St (per Birdeye); count once",
+      "sources": [
+        "https://reviews.birdeye.com/d/pizza/champaign-il"
+      ]
+    },
+    {
+      "name": "Manolo's Pizza & Empanadas",
+      "aliases": [
+        "Manolo's",
+        "Manolos",
+        "Manolo's Pizza",
+        "Manolo's Pizza and Empanadas"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Urbana - campus, 1115 W Oregon St",
+      "sources": [
+        "https://www.manolospizza.com/",
+        "https://dailyillini.com/?p=267789",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://dailyillini.com/buzz-stories/buzz-magazine-archive/2017/11/22/any-way-you-slice-it-buzzs-pizza-picks-for-cu",
+        "https://www.hercampus.com/?p=594160",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Mia Za's",
+      "aliases": [
+        "Mia Zas",
+        "Mia Za's Cafe",
+        "Mia Za's Italian Cafe"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Champaign - Campustown, 629 E Green St",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://dailyillini.com/?p=322626",
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://gargoyle.uni.illinois.edu/993/features/campus-pizza"
+      ]
+    },
+    {
+      "name": "Pizza Hut",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Chain - Champaign, 409 N Mattis Ave; Campustown dine-in at 411 E Green St closed March 31, 2020",
+      "sources": [
+        "https://locations.pizzahut.com/il/champaign",
+        "https://www.chambanamoms.com/tag/champaign-pizza/",
+        "https://www.chambanamoms.com/2020/03/03/openings-closings-champaign-urbana-restaurants/",
+        "https://gargoyle.uni.illinois.edu/993/features/campus-pizza"
+      ]
+    },
+    {
+      "name": "Antonio's Pizza",
+      "aliases": [
+        "Antonio's",
+        "Antonios",
+        "Antonio's Pizza by the Slice"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "Champaign - Campustown, 619 E Green St",
+      "sources": [
+        "https://spoonuniversity.com/place/an-open-letter-to-the-greatly-missed-antonio-pizza",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Blaze Pizza",
+      "aliases": [
+        "Blaze",
+        "Blaze Fast-Fire'd Pizza"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campus - Illini Union; off-campus store (2506 N Prospect Ave, opened ~2017) closed August 2022",
+      "sources": [
+        "https://www.chambanamoms.com/2022/08/31/openings-closings-in-champaign-urbana-restaurants/",
+        "https://www.chambanamoms.com/2017/11/28/blaze-pizza-prospect-champaign/"
+      ]
+    },
+    {
+      "name": "Garcia's Pizza in a Pan",
+      "aliases": [
+        "Garcia's",
+        "Garcias",
+        "Garcia's Pizza"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - 313 N Mattis Ave; Green St flagship closed 2008 after 32 years",
+      "sources": [
+        "https://reviews.birdeye.com/d/pizza/champaign-il",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://martin-wombacher.squarespace.com/blog/2014/3/15/the-search-for-the-flying-tomato-by-chip-joyce"
+      ]
+    },
+    {
+      "name": "Giordano's",
+      "aliases": [
+        "Giordanos",
+        "Giordano's Pizza"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "Champaign - Market Place Shopping Center",
+      "sources": [
+        "https://chambanamoms.com/2019/07/30/giordanos-in-champaign-closes-doors",
+        "https://www.chambanamoms.com/2019/08/12/restaurant-openings-closings-champaign-urbana/",
+        "https://dailyillini.com/buzz-stories/buzz-magazine-archive/2017/11/22/any-way-you-slice-it-buzzs-pizza-picks-for-cu"
+      ]
+    },
+    {
+      "name": "Jet's Pizza",
+      "aliases": [
+        "Jet's",
+        "Jets",
+        "Jets Pizza"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Chain - Champaign, 1907 W Springfield Ave (earlier 401 W Kirby Ave per Her Campus)",
+      "sources": [
+        "https://phoenix.aws.mapquest.com/us/illinois/jets-pizza-358649826",
+        "https://www.hercampus.com/?p=594160",
+        "https://spoonuniversity.com/reviews/the-10-best-delivery-joints-near-uiuc/"
+      ]
+    },
+    {
+      "name": "Monical's Pizza",
+      "aliases": [
+        "Monical's",
+        "Monicals"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Regional chain - Champaign (205 N Mattis Ave) and Urbana (2720 S Philo Rd); former 103 W Kirby Ave store closed 2015; count once",
+      "sources": [
+        "https://www.monicals.com/locations",
+        "https://reviews.birdeye.com/d/pizza/champaign-il",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://www.chambanamoms.com/2015/11/01/restaurantschampaignurbanaclosings/",
+        "https://www.chambanamoms.com/2019/08/12/restaurant-openings-closings-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Pizzeria Antica",
+      "aliases": [
+        "Antica",
+        "Antica Pizzeria"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - Downtown, 10 E Chester St",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Food%E2%80%93Drink-Downtown_2025.pdf",
+        "https://reviews.birdeye.com/d/pizza/champaign-il",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://www.chambanamoms.com/2015/11/01/restaurantschampaignurbanaclosings/",
+        "https://dailyillini.com/buzz-stories/buzz-magazine-archive/2017/11/22/any-way-you-slice-it-buzzs-pizza-picks-for-cu"
+      ]
+    },
+    {
+      "name": "Rosati's Pizza",
+      "aliases": [
+        "Rosati's",
+        "Rosatis",
+        "Rosati's Urbana"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana - campus, 701 S Gregory St Unit H",
+      "sources": [
+        "https://www.chambanamoms.com/2021/05/25/rosatis-reopen-urbana/",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/",
+        "https://spoonuniversity.com/reviews/the-10-best-delivery-joints-near-uiuc/"
+      ]
+    },
+    {
+      "name": "Vinny's By The Slice & More",
+      "aliases": [
+        "Vinny's",
+        "Vinnys",
+        "Vinny's Pizza",
+        "Vinny's by the Slice",
+        "Vinny's East Coast Pizzeria"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign - Campustown, 50 E Green St; former 401 W Kirby Ave shop (next to Jarling's) became Niro's Gyros in 2019",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://dailyillini.com/buzz-stories/buzz-magazine-archive/2017/11/22/any-way-you-slice-it-buzzs-pizza-picks-for-cu",
+        "https://www.chambanamoms.com/2020/03/03/openings-closings-champaign-urbana-restaurants/"
+      ]
+    },
+    {
+      "name": "Azzip Pizza",
+      "aliases": [
+        "Azzip"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign - Campustown, 505 E Green St",
+      "sources": [
+        "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/",
+        "https://gargoyle.uni.illinois.edu/993/features/campus-pizza",
+        "https://dailyillini.com/buzz-stories/buzz-magazine-archive/2017/11/22/any-way-you-slice-it-buzzs-pizza-picks-for-cu"
+      ]
+    },
+    {
+      "name": "Biaggi's",
+      "aliases": [
+        "Biaggi's Ristorante Italiano",
+        "Biaggis"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (Italian chain)",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/"
+      ]
+    },
+    {
+      "name": "Brixx Wood Fired Pizza",
+      "aliases": [
+        "Brixx"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign - Carriage Center, 2043 S Neil St",
+      "sources": [
+        "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/",
+        "https://www.chambanamoms.com/2015/11/01/restaurantschampaignurbanaclosings/"
+      ]
+    },
+    {
+      "name": "Dragon Fire Pizza",
+      "aliases": [
+        "Dragonfire Pizza",
+        "Dragon Fire",
+        "DragonFire"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Food truck - formerly Champaign-Urbana (2014-2020), now Naperville",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2014/11/17/university-alumni-open-dragon-fire-pizza-c-u-newest-food-truck",
+        "https://www.chambanamoms.com/2020/09/23/cracked-dragonfire-leave-champaign-urbana/",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners"
+      ]
+    },
+    {
+      "name": "Esquire Lounge",
+      "aliases": [
+        "Esquire",
+        "The Esquire"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - Downtown, 106 N Walnut St",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Food%E2%80%93Drink-Downtown_2025.pdf",
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/"
+      ]
+    },
+    {
+      "name": "Geovanti's",
+      "aliases": [
+        "Geovantis"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign - Campustown bar, 401 E Green St",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Manzella's Italian Patio",
+      "aliases": [
+        "Manzella's",
+        "Manzellas"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign - near campus, 115 S First St",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Old Chicago Pasta & Pizza",
+      "aliases": [
+        "Old Chicago"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Chain - Champaign, 1910 N Neil St",
+      "sources": [
+        "https://reviews.birdeye.com/d/pizza/champaign-il"
+      ]
+    },
+    {
+      "name": "Old Orchard Lanes",
+      "aliases": [
+        "Old Orchard",
+        "Old Orchard Lanes & Links",
+        "Old Orchard Lanes and Links"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Savoy - bowling and mini golf (adjacent to Champaign)",
+      "sources": [
+        "https://experiencecu.org/brilliant-stories?rec_id=420",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/"
+      ]
+    },
+    {
+      "name": "One World Pizza",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign - Campustown, 508 E Green St",
+      "sources": [
+        "https://reviews.birdeye.com/d/pizza/champaign-il"
+      ]
+    },
+    {
+      "name": "Papa Murphy's",
+      "aliases": [
+        "Papa Murphy's Take N Bake",
+        "Papa Murphys"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Chain - Champaign, 1753 W Kirby Ave",
+      "sources": [
+        "https://reviews.birdeye.com/d/pizza/champaign-il"
+      ]
+    },
+    {
+      "name": "Pizza M",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Urbana - Downtown, 208 W Main St",
+      "sources": [
+        "https://www.uhsecho.com/?p=6763",
+        "https://www.hercampus.com/?p=594160"
+      ]
+    },
+    {
+      "name": "Po' Boys Restaurant",
+      "aliases": [
+        "Po' Boys",
+        "Po Boys",
+        "Po'Boys"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana - 202 E University Ave",
+      "sources": [
+        "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/"
+      ]
+    },
+    {
+      "name": "Sbarro",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campus - Illini Union, 1401 W Green St, Urbana",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "The Slice",
+      "aliases": [
+        "Slice"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign - Campustown, 404 E Green St",
+      "sources": [
+        "https://www.allmenus.com/il/champaign/368464-the-slice/menu/"
+      ]
+    },
+    {
+      "name": "Legacy Pizzeria",
+      "aliases": [
+        "Legacy Pizza"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Champaign - The Village at the Crossing, 2501 Village Green Pl",
+      "sources": [
+        "https://www.chambanamoms.com/2020/11/29/dad-review-legacy-pizzeria-in-champaign/"
+      ]
+    },
+    {
+      "name": "Marco's Pizza",
+      "aliases": [
+        "Marco's",
+        "Marcos"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Urbana - Philo Rd, Family Video building",
+      "sources": [
+        "https://www.chambanamoms.com/2019/08/12/restaurant-openings-closings-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Napoli's",
+      "aliases": [
+        "Napolis"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Champaign",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/"
+      ]
+    },
+    {
+      "name": "Patricio's Pizza & More",
+      "aliases": [
+        "Patricio's",
+        "Patricios",
+        "Patricio's Pizza"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Urbana - Lincoln Square Mall (moved from Mahomet, April 2025)",
+      "sources": [
+        "https://www.chambanamoms.com/2025/06/26/restaurants-champaign-urbana-openings-closings/",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/"
+      ]
+    },
+    {
+      "name": "Pie's the Limit",
+      "aliases": [
+        "Pies the Limit"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Champaign - The Crossing, 2510 Village Green Pl",
+      "sources": [
+        "https://www.chambanamoms.com/2020/11/29/dad-review-legacy-pizzeria-in-champaign/",
+        "https://www.allmenus.com/il/champaign/540065-pies-the-limit/menu/"
+      ]
+    },
+    {
+      "name": "Rafters Draft and Dough",
+      "aliases": [
+        "Rafters"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Champaign - 1906 W Bradley Ave",
+      "sources": [
+        "https://www.chambanamoms.com/2019/08/12/restaurant-openings-closings-champaign-urbana/"
+      ]
+    },
+    {
+      "name": "Station 6 Pizza",
+      "aliases": [
+        "Station 6"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Champaign - southwest",
+      "sources": [
+        "https://www.chambanamoms.com/2015/11/01/restaurantschampaignurbanaclosings/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Illini Inn",
+        "reason": "A campus bar that appears on the Yelp pizza list only through its menu. Most students would not call it a pizza place. I dropped the unsourced 'I-Inn' alias."
+      },
+      {
+        "name": "The Bread Company",
+        "reason": "A bistro that serves pizza only on its dinner menu. A borderline answer that I lean against."
+      },
+      {
+        "name": "Baldarotta's",
+        "reason": "Mainly a porketta/sausage shop that also sells Sicilian flatbreads, so pizza is not its main item."
+      },
+      {
+        "name": "Blind Pig Brewpub",
+        "reason": "A brewpub that soft-opened July 2025. Pizza is one item among burgers, pretzels and wings, not a focus."
+      },
+      {
+        "name": "The Axe Bar",
+        "reason": "An axe-throwing bar that also serves sandwiches, pizza and wings. Not a pizza place."
+      },
+      {
+        "name": "Briks Pizzeria",
+        "reason": "A real brick-oven pizzeria, but it is in Mahomet, outside C-U."
+      },
+      {
+        "name": "Filippo's Pizza",
+        "reason": "Outside C-U proper (2012 Tin Cup Rd, Mahomet)."
+      },
+      {
+        "name": "Padanos Pizza",
+        "reason": "Outside C-U proper."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Flour & Fire",
+        "reason": "I could not open any page confirming it. The nxtbook and foodtrucksin pages returned 403, and the ExperienceCU page the harvester cited does not mention it. Re-add it only if a source is confirmed."
+      },
+      {
+        "name": "The Clark Bar",
+        "reason": "The cited 2019 ISMS guide's pizza entries do not include it, and it is a bar where pizza is incidental. Unverified and outside the scope."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "Antonio's Pizza [closed] tier=rare",
+      "Blaze Pizza [uncertain] tier=rare",
+      "Giordano's [closed] tier=rare",
+      "Azzip Pizza [closed] tier=deep_cut",
+      "Biaggi's [uncertain] tier=deep_cut",
+      "Brixx Wood Fired Pizza [closed] tier=deep_cut",
+      "Dragon Fire Pizza [closed] tier=deep_cut",
+      "Geovanti's [uncertain] tier=deep_cut",
+      "Old Chicago Pasta & Pizza [uncertain] tier=deep_cut",
+      "One World Pizza [uncertain] tier=deep_cut",
+      "Pizza M [uncertain] tier=deep_cut",
+      "Sbarro [uncertain] tier=deep_cut",
+      "The Slice [uncertain] tier=deep_cut",
+      "Legacy Pizzeria [uncertain] tier=krillion",
+      "Marco's Pizza [closed] tier=krillion",
+      "Napoli's [uncertain] tier=krillion",
+      "Pie's the Limit [closed] tier=krillion",
+      "Rafters Draft and Dough [closed] tier=krillion",
+      "Station 6 Pizza [closed] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

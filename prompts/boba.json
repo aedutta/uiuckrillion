@@ -1,0 +1,427 @@
+{
+  "prompt": "Name a boba / bubble tea spot in Champaign-Urbana",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Shops in Champaign-Urbana that sell bubble tea / boba as a main item. Chains count once. Tag area.",
+  "gem": {
+    "name": "Hey Bobo Cafe",
+    "why": "Open, an actual milk tea cafe in Campustown with a memorable boba-specific name. Some students who know the newer spots will type it, but most people stop at Kung Fu Tea, Latea or Teamoji, so it's a satisfying deeper pick that is still legit."
+  },
+  "too_clever": [
+    "Latea Bubble Tea Lounge",
+    "Teamoji",
+    "Moge Tee",
+    "Caffe Bene",
+    "Tiger Sugar"
+  ],
+  "answers": [
+    {
+      "name": "Kung Fu Tea",
+      "aliases": [
+        "KFT",
+        "Kung Fu",
+        "Kungfu Tea"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown, Champaign (707 S 6th St Ste 107) + Urbana (700 S Gregory St #D); chain, counts once",
+      "sources": [
+        "https://www.kungfutea.com/?p=13175",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2025/03/06/2025-best-boba/",
+        "https://dailyillini.com/buzz-stories/best-of-cu/2024/03/28/best-of-cu-best-boba-kung-fu-tea/",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.chambanamoms.com/eat-drink/boba-tea/",
+        "https://spoonuniversity.com/school/uiuc/spoon-uiuc-bubble-tea-crawl/"
+      ]
+    },
+    {
+      "name": "Latea Bubble Tea Lounge",
+      "aliases": [
+        "Latea",
+        "Latea Bubble Lounge",
+        "Latea Lounge",
+        "Latea Bubble Tea"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown, Champaign (601 S 6th St)",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2024/03/28/best-of-cu-best-boba-kung-fu-tea/",
+        "https://dailyillini.com/features/2019/10/22/the-bubble-tea-craze-grows-on-campus",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.chambanamoms.com/eat-drink/boba-tea/",
+        "https://spoonuniversity.com/school/uiuc/spoon-uiuc-bubble-tea-crawl/",
+        "https://www.bobaplaces.com/illinois/champaign"
+      ]
+    },
+    {
+      "name": "Teamoji",
+      "aliases": [
+        "Tea Moji"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown, Champaign (625 E Green St; older sources give 617 E Green)",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2024/03/28/best-of-cu-best-boba-kung-fu-tea/",
+        "https://dailyillini.com/features/business-and-tech/2017/10/31/teamoji-brings-unique-drinks-green-street",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.chambanamoms.com/eat-drink/boba-tea/",
+        "https://gargoyle.uni.illinois.edu/4942/opinion/cocomero-wins-in-green-street-beverage-review/"
+      ]
+    },
+    {
+      "name": "Caffe Bene",
+      "aliases": [
+        "Cafe Bene",
+        "Caffé Bene",
+        "Caffebene"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown, Champaign (524 E Green St) + Urbana (700 S Gregory St); chain, counts once",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.chambanamoms.com/eat-drink/boba-tea/",
+        "https://spoonuniversity.com/school/uiuc/spoon-uiuc-bubble-tea-crawl/"
+      ]
+    },
+    {
+      "name": "Moge Tee",
+      "aliases": [
+        "Moge Tea",
+        "Möge Tee",
+        "Moge Tee UIUC",
+        "Moge"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown, Champaign (505 E Green St)",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/boba-tea/",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://bubbleteas.moe/directory/il/"
+      ]
+    },
+    {
+      "name": "Happy Lemon",
+      "aliases": [
+        "Happy Lemon Champaign"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campustown, Champaign (612 E Daniel St)",
+      "sources": [
+        "https://whatnow.com/chicago/restaurants/happy-lemon-in-evanston-closing-temporarily-for-possible-new-concept/",
+        "https://www.smilepolitely.com/splog/happy-lemon-has-bubble-waffles-boba-drinks-and-lemon-slushies/"
+      ]
+    },
+    {
+      "name": "Hey Bobo Cafe",
+      "aliases": [
+        "Hey Bobo",
+        "Hey Bobo Café",
+        "Bobo"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown, Champaign (608 E University Ave #106)",
+      "sources": [
+        "https://experiencecu.org/experiences/food-and-drink?id=657817",
+        "https://www.bobaplaces.com/illinois/champaign",
+        "https://www.smilepolitely.com/food-drink/hey-bobo-cafe-is-a-cheery-spot-for-boba-and-toast/"
+      ]
+    },
+    {
+      "name": "Matcha En",
+      "aliases": [
+        "Matcha-En"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown, Champaign (706 S 6th St)",
+      "sources": [
+        "https://www.bobaplaces.com/illinois/champaign",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Paris Super Crepes",
+      "aliases": [
+        "Paris Super Crepe",
+        "Paris Crepes",
+        "Super Crepes"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown, Champaign (601 S 6th St #106)",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/boba-tea/",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Tiger Sugar",
+      "aliases": [
+        "Tiger Sugar Boba"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "Campustown, Champaign (509 E Green St Ste C) - closed",
+      "sources": [
+        "https://www.bobaplaces.com/illinois/champaign",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Bearology",
+      "aliases": [
+        "Bearology Bubble Tea"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Campustown, Champaign (608 E University Ave) - closed",
+      "sources": [
+        "https://www.smilepolitely.com/splog/bearology-bubble-tea-on-university-avenue-has-closed/"
+      ]
+    },
+    {
+      "name": "Chatime",
+      "aliases": [
+        "Cha Time"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Campustown, Champaign (Green St) - closed",
+      "sources": [
+        "https://dailyillini.com/features/2017/03/27/chatimes-sudden-closing-causes-stress-among-students/",
+        "https://spoonuniversity.com/school/uiuc/guide-ordering-champaigns-new-chatime-tea-shop/"
+      ]
+    },
+    {
+      "name": "Cocomero",
+      "aliases": [
+        "Cocomero Frozen Yogurt",
+        "Cocomero Froyo"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campustown, Champaign (709 S Wright St)",
+      "sources": [
+        "https://gargoyle.uni.illinois.edu/4942/opinion/cocomero-wins-in-green-street-beverage-review/",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Evo Cafe",
+      "aliases": [
+        "Evo Café",
+        "EVO"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campustown, Champaign (711 S 6th St)",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://localwiki.org/cu/tags/bubbletea"
+      ]
+    },
+    {
+      "name": "Hammerhead Taiyaki & Tea Bar",
+      "aliases": [
+        "Hammerhead",
+        "Hammerhead Taiyaki"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (308 E Green St per MapQuest, unverified) - likely closed",
+      "sources": [
+        "https://spoonuniversity.com/school/uiuc/spoon-uiuc-bubble-tea-crawl/",
+        "https://www.mapquest.com/us/illinois/hammerhead-taiyaki-tea-bar-422105210"
+      ]
+    },
+    {
+      "name": "Meet Fresh",
+      "aliases": [
+        "MeetFresh"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campustown, Champaign (209 E University Ave per Boba Places)",
+      "sources": [
+        "https://www.bobaplaces.com/illinois/champaign",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Milk Tea House",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Campustown, Champaign (410 E Green St) - closed",
+      "sources": [
+        "https://www.mapquest.com/us/illinois/milk-tea-house-416904641",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Taipei Cafe",
+      "aliases": [
+        "Taipei Café"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campustown, Champaign (Green St area)",
+      "sources": [
+        "https://dailyillini.com/features/2019/10/22/the-bubble-tea-craze-grows-on-campus"
+      ]
+    },
+    {
+      "name": "Tenko Tea",
+      "aliases": [
+        "Tenko"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Urbana (700 S Gregory St) - likely closed",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2021/03/10/tenko-tea-offers-new-campus-boba-options/",
+        "https://www.kungfutea.com/?p=13175",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Ting Tea",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campustown, Champaign (714 S 6th St)",
+      "sources": [
+        "https://www.smilepolitely.com/splog/ting-tea-is-open-on-sixth/",
+        "https://www.smilepolitely.com/food-drink/six-drinks-at-ting-tea/"
+      ]
+    },
+    {
+      "name": "Tsaocaa",
+      "aliases": [
+        "Tsaocaa Tea"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Campustown, Champaign (608 S 6th St) - closed",
+      "sources": [
+        "https://www.yelp.com/biz/tsaocaa-champaign",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Yatai",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campustown, Champaign (507 E University Ave Ste 1)",
+      "sources": [
+        "https://www.bobaplaces.com/illinois/champaign",
+        "https://www.smilepolitely.com/splog/thirsty-thursday-taro-typhoon-at-yatai/"
+      ]
+    },
+    {
+      "name": "Doodles",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Champaign-Urbana (location unverified)",
+      "sources": [
+        "https://localwiki.org/cu/tags/bubbletea"
+      ]
+    },
+    {
+      "name": "Poppers Tea",
+      "aliases": [
+        "Popper's Tea",
+        "Poppers"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "North Champaign (2000 N Neil St)",
+      "sources": [
+        "https://bubbleteas.moe/directory/il/"
+      ]
+    },
+    {
+      "name": "Snow Meets Coffee",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Champaign-Urbana (location unverified)",
+      "sources": [
+        "https://localwiki.org/cu/tags/bubbletea"
+      ]
+    },
+    {
+      "name": "Xinh Xinh Cafe",
+      "aliases": [
+        "Xinh Xinh",
+        "Xinh Xinh Café"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Downtown Urbana (114 N Vine St)",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://localwiki.org/cu/tags/bubbletea"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Kyo Matcha",
+        "reason": "Open, but a matcha shop. One customer review is the only evidence of boba, so it does not meet 'boba as a main item'."
+      },
+      {
+        "name": "Yummy Future",
+        "reason": "A seed example, but no source shows boba, so it is out of scope."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Tsaocaa aliases 'Mitsu' / 'Mitsu and Tsaocaa'",
+        "reason": "Aliases dropped. Nothing I fetched names a Mitsu business; Yelp lists the shop only as Tsaocaa."
+      },
+      {
+        "name": "Latea aliases 'La Tea' / 'Latea Boba'",
+        "reason": "Aliases dropped. Neither spelling is sourced; 'La Tea' is only a spacing variant, which fuzzy matching should handle."
+      },
+      {
+        "name": "Bobo Tea / Sharetea / Tea Ninja (seed examples)",
+        "reason": "No C-U location found. 'Bobo' is kept only as an alias of Hey Bobo Cafe, and 'Bobo Tea' is not added. Sharetea and Tea Ninja are not in any C-U directory I fetched (Boba Places, bubbleteas.moe, Chambana Moms, the 2026 map)."
+      },
+      {
+        "name": "VALIDATOR NOTE: search budget exhausted",
+        "reason": "WebSearch was out of quota for this whole run, so the check for well-known missing answers relied only on pages I could fetch: Boba Places' Champaign list, the bubbleteas.moe IL directory, the Chambana Moms boba list and the July 2026 ExperienceCU map. Those turned up no other boba shops. Smile Politely, Yelp (except Tsaocaa), LocalWiki and Uber Eats returned 403, and MapQuest pages came back empty. Entries that rest only on those sources are marked uncertain."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "Happy Lemon [uncertain] tier=rare",
+      "Tiger Sugar [closed] tier=rare",
+      "Bearology [closed] tier=deep_cut",
+      "Chatime [closed] tier=deep_cut",
+      "Hammerhead Taiyaki & Tea Bar [uncertain] tier=deep_cut",
+      "Meet Fresh [uncertain] tier=deep_cut",
+      "Milk Tea House [closed] tier=deep_cut",
+      "Taipei Cafe [uncertain] tier=deep_cut",
+      "Tenko Tea [closed] tier=deep_cut",
+      "Ting Tea [uncertain] tier=deep_cut",
+      "Tsaocaa [closed] tier=deep_cut",
+      "Yatai [uncertain] tier=deep_cut",
+      "Doodles [uncertain] tier=krillion",
+      "Poppers Tea [uncertain] tier=krillion",
+      "Snow Meets Coffee [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

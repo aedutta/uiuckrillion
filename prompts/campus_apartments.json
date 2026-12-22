@@ -1,0 +1,764 @@
+{
+  "prompt": "Name an apartment building in Campustown",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Named apartment buildings and complexes in Campustown and the immediate campus area (Champaign and Urbana) that students rent. Use the building/brand name students say. Exclude university residence halls. Tag the address.",
+  "gem": {
+    "name": "Round Balconies",
+    "why": "It is open and has a vivid, memorable name. Longtime students and locals will type it, but almost no freshmen will, which makes it a satisfying one-in-a-krillion answer that is still real and current."
+  },
+  "too_clever": [
+    "Latitude",
+    "Octave",
+    "Legacy202",
+    "Seven07",
+    "Campus Circle",
+    "The Tower at Third",
+    "Skyline Tower",
+    "Hub on Campus Champaign"
+  ],
+  "answers": [
+    {
+      "name": "309 Green",
+      "aliases": [
+        "309 E Green",
+        "309 East Green"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "309 E Green St, Champaign (Campustown)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown,_Champaign,_Illinois",
+        "https://www.americancampus.com/student-apartments/il/champaign",
+        "https://housing.dailyillini.com/housing/",
+        "https://findmyplace.co/student-housing/university-of-illinois-urbana-champaign/best-of/best-overall/"
+      ]
+    },
+    {
+      "name": "Burnham 310",
+      "aliases": [
+        "Burnham",
+        "Burnham 310 Apartments",
+        "310 E Springfield"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "310 E Springfield Ave, Champaign (Campustown)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burnham_310",
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc/apartments",
+        "https://dailyillini.com/?p=182911",
+        "https://findmyplace.co/student-housing/university-of-illinois-urbana-champaign/best-of/best-overall/"
+      ]
+    },
+    {
+      "name": "HERE Champaign",
+      "aliases": [
+        "HERE",
+        "Here Champaign",
+        "308 E Green"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "308 E Green St, Champaign (Campustown)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown,_Champaign,_Illinois",
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc/apartments",
+        "https://dailyillini.com/uncategorized/2015/02/24/west-quad-and-here-champaign-townhomes-to-take-root-in-campustown",
+        "https://findmyplace.co/student-housing/university-of-illinois-urbana-champaign/best-of/best-overall/"
+      ]
+    },
+    {
+      "name": "Campus Circle",
+      "aliases": [
+        "Campus Circle Apartments",
+        "1010 W University"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "1010 W University Ave, Urbana",
+      "sources": [
+        "https://housing.dailyillini.com/housing/",
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc"
+      ]
+    },
+    {
+      "name": "Hub on Campus Champaign",
+      "aliases": [
+        "Hub Champaign Daniel",
+        "Hub on Campus",
+        "Hub",
+        "The Hub",
+        "812 S Sixth"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "812 S Sixth St, Champaign (Sixth & Daniel)",
+      "sources": [
+        "https://amberstudent.com/places/hub-on-campus-champaign-2308074745210",
+        "https://dailyillini.com/special-sections/housing-guide/2025/09/25/influx-of-campus-apartments-combats-ui-housing-crisis",
+        "https://rejournals.com/core-spaces-to-develop-three-new-student-housing-developments-near-university-of-illinois-urbana-champaign/",
+        "https://blogs.illinois.edu/view/8805",
+        "https://housing.dailyillini.com/housing/"
+      ]
+    },
+    {
+      "name": "Latitude",
+      "aliases": [
+        "Latitude Student Housing",
+        "Latitude Champaign"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "608 E University Ave, Champaign",
+      "sources": [
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc/apartments",
+        "https://en.uhomes.com/us/urbana-champaign"
+      ]
+    },
+    {
+      "name": "Octave",
+      "aliases": [
+        "Octave Apartments",
+        "Octave at South 4th Street",
+        "Octave at South 4th"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "210 S Fourth St, Champaign (north Campustown)",
+      "sources": [
+        "https://www.gilbaneco.com/projects/octave/",
+        "https://housing.dailyillini.com/housing/",
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc/apartments"
+      ]
+    },
+    {
+      "name": "Skyline Tower",
+      "aliases": [
+        "Skyline",
+        "519 E Green",
+        "519 Green"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "519 E Green St, Champaign (Green & Sixth)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown,_Champaign,_Illinois",
+        "https://dailyillini.com/?p=34275",
+        "https://housing.dailyillini.com/housing/"
+      ]
+    },
+    {
+      "name": "The Dean Campustown",
+      "aliases": [
+        "The Dean",
+        "Dean",
+        "Dean Campustown",
+        "Hub Champaign",
+        "708 S Sixth"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "708 S Sixth St, Champaign (Campustown, Sixth & Green)",
+      "sources": [
+        "https://www.thedean.com/campustown/",
+        "https://rejournals.com/core-spaces-to-develop-three-new-student-housing-developments-near-university-of-illinois-urbana-champaign/",
+        "https://irei.com/news/gmh-jv-buys-672-bed-mixed-used-student-housing-project/",
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc/apartments"
+      ]
+    },
+    {
+      "name": "The Tower at Third",
+      "aliases": [
+        "Tower at Third",
+        "Tower at 3rd"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "302 E John St, Champaign (Campustown)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown,_Champaign,_Illinois",
+        "https://www.americancampus.com/student-apartments/il/champaign",
+        "https://housing.dailyillini.com/housing/",
+        "https://findmyplace.co/student-housing/university-of-illinois-urbana-champaign/best-of/best-overall/"
+      ]
+    },
+    {
+      "name": "Green Street Towers",
+      "aliases": [
+        "616 E Green"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "616 E Green St, Champaign (Campustown)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown,_Champaign,_Illinois",
+        "https://jsmliving.com/buildings",
+        "https://dailyillini.com/?p=165270"
+      ]
+    },
+    {
+      "name": "Lancaster Apartments",
+      "aliases": [
+        "Lancaster",
+        "112 E Chalmers"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "112 E Chalmers St, Champaign",
+      "sources": [
+        "https://findmyplace.co/student-housing/champaign-il/lancaster-apartments/",
+        "https://findmyplace.co/student-housing/university-of-illinois-urbana-champaign/best-of/best-overall/",
+        "https://housing.dailyillini.com/housing/"
+      ]
+    },
+    {
+      "name": "Legacy202",
+      "aliases": [
+        "Legacy 202",
+        "Legacy202 Apartments",
+        "Legacy"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "202 E Daniel St, Champaign",
+      "sources": [
+        "https://www.legacy202.com/",
+        "https://en.uhomes.com/us/urbana-champaign"
+      ]
+    },
+    {
+      "name": "Pacifica on Green",
+      "aliases": [
+        "Pacifica",
+        "28 E Green"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "28 E Green St, Champaign (west Campustown)",
+      "sources": [
+        "https://housing.dailyillini.com/housing/",
+        "https://amberstudent.com/places/pacifica-on-green-champaign-2410032109496",
+        "https://findmyplace.co/student-housing/university-of-illinois-urbana-champaign/best-of/best-overall/"
+      ]
+    },
+    {
+      "name": "Park Place Tower",
+      "aliases": [
+        "Park Place",
+        "202 E Green"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "202 E Green St, Champaign (Campustown)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campustown,_Champaign,_Illinois",
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc",
+        "https://www.greenstrealty.com/about-us/news/article/2026/12/our-newest-campus-property"
+      ]
+    },
+    {
+      "name": "Seven07",
+      "aliases": [
+        "Seven 07",
+        "707 S Fourth"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "707 S Fourth St, Champaign (Campustown)",
+      "sources": [
+        "https://amberstudent.com/places/seven07-champaign-2308070093519",
+        "https://housing.dailyillini.com/housing/",
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc/apartments"
+      ]
+    },
+    {
+      "name": "The Rive Champaign",
+      "aliases": [
+        "The Rive",
+        "Rive",
+        "212 East",
+        "212 E Green"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "212 E Green St, Champaign (Green & Third)",
+      "sources": [
+        "https://www.therivechampaign.com/",
+        "https://housing.dailyillini.com/housing/",
+        "https://dailyillini.com/?p=165270",
+        "https://findmyplace.co/student-housing/university-of-illinois-urbana-champaign/best-of/best-overall/"
+      ]
+    },
+    {
+      "name": "The Suites at Third",
+      "aliases": [
+        "Suites at Third",
+        "The Suites at 3rd",
+        "Suites at 3rd"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "707 S Third St, Champaign (Campustown, at Third & John)",
+      "sources": [
+        "https://housing.dailyillini.com/housing/",
+        "https://www.americancampus.com/student-apartments/il/champaign",
+        "https://dailyillini.com/?p=165270",
+        "https://www.nilesbolton.com/suites-at-third",
+        "https://findmyplace.co/student-housing/university-of-illinois-urbana-champaign/best-of/best-overall/"
+      ]
+    },
+    {
+      "name": "Yugo Champaign South 3rd Lofts",
+      "aliases": [
+        "South 3rd Lofts",
+        "Champaign South 3rd Lofts",
+        "Yugo South 3rd",
+        "Yugo South 3rd Lofts",
+        "Midtown Lofts",
+        "Midtown"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "512 S Third St, Champaign (Campustown)",
+      "sources": [
+        "https://amberstudent.com/places/yugo-champaign-south-3rd-lofts-champaign-2308072025007",
+        "https://housing.dailyillini.com/housing/",
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc"
+      ]
+    },
+    {
+      "name": "1008 S Fourth",
+      "aliases": [
+        "1008 S Fourth St"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "1008 S Fourth St, Champaign (near the Ice Arena)",
+      "sources": [
+        "https://en.uhomes.com/us/urbana-champaign/university-of-illinois-at-urbana-champaign-uiuc/apartments",
+        "https://dailyillini.com/?p=182911"
+      ]
+    },
+    {
+      "name": "112 Green",
+      "aliases": [
+        "112 E Green",
+        "112 East Green"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "112 E Green St, Champaign (west Campustown)",
+      "sources": [
+        "https://dailyillini.com/?p=34275"
+      ]
+    },
+    {
+      "name": "405 Stoughton",
+      "aliases": [
+        "405 E Stoughton"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "405 E Stoughton St, Champaign",
+      "sources": [
+        "https://www.smilestudentliving.com/405-stoughton",
+        "https://dailyillini.com/special-sections/housing-guide/2025/09/25/influx-of-campus-apartments-combats-ui-housing-crisis"
+      ]
+    },
+    {
+      "name": "511 White",
+      "aliases": [
+        "511 E White"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "511 E White St, Champaign",
+      "sources": [
+        "https://www.smilestudentliving.com/511-white"
+      ]
+    },
+    {
+      "name": "608 Chalmers",
+      "aliases": [
+        "608 E Chalmers"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "608 E Chalmers St, Champaign",
+      "sources": [
+        "https://www.smilestudentliving.com/608-chalmers",
+        "https://dailyillini.com/special-sections/housing-guide/2025/09/25/influx-of-campus-apartments-combats-ui-housing-crisis",
+        "https://dailyillini.com/special-sections/housing-guide/2024/10/03/cu-construction-projects-accommodate-housing-crisis"
+      ]
+    },
+    {
+      "name": "Campus Center",
+      "aliases": [
+        "JSM Campus Center",
+        "601 S Sixth"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "601 S Sixth St, Champaign (Campustown)",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://dailyillini.com/?p=182911"
+      ]
+    },
+    {
+      "name": "Campus Edge",
+      "aliases": [
+        "510 S Neil"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "510 S Neil St, Champaign (west of Campustown, toward downtown)",
+      "sources": [
+        "https://campus-edge.com/",
+        "https://www.greenstrealty.com/"
+      ]
+    },
+    {
+      "name": "Gregory Place",
+      "aliases": [
+        "Gregory Place East",
+        "Gregory Place West",
+        "700 S Gregory",
+        "701 S Gregory"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "700 & 701 S Gregory St, Urbana (city inferred from street; JSM gives none)",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://dailyillini.com/?p=165270"
+      ]
+    },
+    {
+      "name": "ICON",
+      "aliases": [
+        "Icon",
+        "Icon Champaign"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "309 E Springfield Ave, Champaign",
+      "sources": [
+        "http://www.iconchampaign.com",
+        "https://www.greenstrealty.com/"
+      ]
+    },
+    {
+      "name": "Illini Manor",
+      "aliases": [
+        "Illini Manor Apartments"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campus area, Champaign (address not found)",
+      "sources": [
+        "https://dailyillini.com/?p=165270"
+      ]
+    },
+    {
+      "name": "Johnstown",
+      "aliases": [
+        "Johnstown Apartments",
+        "508 E John"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "508 E John St, Champaign",
+      "sources": [
+        "https://dailyillini.com/?p=182911",
+        "https://jsmliving.com/buildings"
+      ]
+    },
+    {
+      "name": "Maywood Apartments",
+      "aliases": [
+        "Maywood",
+        "51 E John"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "51 E John St, Champaign (west Campustown)",
+      "sources": [
+        "https://housing.dailyillini.com/housing/"
+      ]
+    },
+    {
+      "name": "Round Balconies",
+      "aliases": [
+        "1107 S Second"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "1107 S Second St, Champaign",
+      "sources": [
+        "https://www.greenstrealty.com/about-us/news/article/2026/12/our-newest-campus-property-1"
+      ]
+    },
+    {
+      "name": "The Academy Campustown",
+      "aliases": [
+        "The Academy",
+        "Academy Campustown"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campustown, Champaign (building(s) unconfirmed)",
+      "sources": [
+        "https://www.theacademycampustown.com/",
+        "https://amberstudent.com/places/the-academy-campustown-champaign-2308072025007"
+      ]
+    },
+    {
+      "name": "The Alcove",
+      "aliases": [
+        "Alcove"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campustown, Champaign (the article's link points to a 202 E John Bankier site; address not confirmed)",
+      "sources": [
+        "https://dailyillini.com/special-sections/housing-guide/2025/09/25/influx-of-campus-apartments-combats-ui-housing-crisis"
+      ]
+    },
+    {
+      "name": "The Peer",
+      "aliases": [
+        "Peer",
+        "The Peer UIUC"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "605 S Fourth St, Champaign (Campustown)",
+      "sources": [
+        "https://en.uhomes.com/us/urbana-champaign/detail-apartments-1732587",
+        "https://findmyplace.co/student-housing/university-of-illinois-urbana-champaign/best-of/best-overall/"
+      ]
+    },
+    {
+      "name": "The Station",
+      "aliases": [
+        "Station",
+        "505 S Fifth"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "505 S Fifth St, Champaign (Campustown)",
+      "sources": [
+        "https://jsmliving.com/buildings"
+      ]
+    },
+    {
+      "name": "The Summit",
+      "aliases": [
+        "Summit",
+        "507 E Green"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "507 E Green St, Champaign (Campustown)",
+      "sources": [
+        "https://jsmliving.com/buildings"
+      ]
+    },
+    {
+      "name": "West Quad",
+      "aliases": [
+        "West Quad Champaign",
+        "30 E John"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "30 E John St, Champaign",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2015/02/24/west-quad-and-here-champaign-townhomes-to-take-root-in-campustown"
+      ]
+    },
+    {
+      "name": "Yugo Urbana Illinois",
+      "aliases": [
+        "Yugo Urbana"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "410 N Lincoln Ave, Urbana",
+      "sources": [
+        "https://amberstudent.com/places/yugo-urbana-illinois-urbana-2312236119671"
+      ]
+    },
+    {
+      "name": "404 Clark",
+      "aliases": [
+        "404 E Clark"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "404 E Clark St, Champaign",
+      "sources": [
+        "https://www.smilestudentliving.com/404-clark"
+      ]
+    },
+    {
+      "name": "75 Armory",
+      "aliases": [
+        "75 E Armory",
+        "75 Armory Champaign"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "75 E Armory Ave, Champaign",
+      "sources": [
+        "https://en.uhomes.com/us/urbana-champaign/detail-apartments-1409811",
+        "https://housing.dailyillini.com/housing/"
+      ]
+    },
+    {
+      "name": "901 Western",
+      "aliases": [
+        "901 W Western",
+        "901 Western Avenue"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "901 W Western Ave, Urbana (near the Engineering campus)",
+      "sources": [
+        "https://housing.dailyillini.com/housing/"
+      ]
+    },
+    {
+      "name": "Lando Place",
+      "aliases": [
+        "Lando",
+        "707 S Sixth"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "707 S Sixth St, Champaign (Campustown)",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://dailyillini.com/?p=165270"
+      ]
+    },
+    {
+      "name": "The Boardwalk Apartments",
+      "aliases": [
+        "The Boardwalk",
+        "Boardwalk",
+        "501 E Healey",
+        "505 E Healey"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "501 & 505 E Healey St, Champaign",
+      "sources": [
+        "https://jsmliving.com/buildings",
+        "https://housing.dailyillini.com/housing/"
+      ]
+    },
+    {
+      "name": "The Village",
+      "aliases": [
+        "Village",
+        "601 E White"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "601-607 E White St, Champaign",
+      "sources": [
+        "https://jsmliving.com/buildings"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Hub Champaign Green Street",
+        "reason": "Real project, but still under construction: 1,577 beds, started fall 2025, due summer 2028. Nobody can rent it as of Dec 2026, so it should not count. Dropped the unsourced 'Hub on Green'."
+      },
+      {
+        "name": "The Cottages at Illinois",
+        "reason": "Real and well known. Amber's page uses both 'The Retreat at Illinois' and 'Retreat UIUC'. It is a 10-minute drive and 1.2+ mi out, so it is not in Campustown or the immediate campus area. This one is borderline."
+      },
+      {
+        "name": "The Atrium",
+        "reason": "Amber lists it on N Lincoln Ave in Urbana and uhomes names it 'The Atrium Urbana'. Its north Urbana location puts it outside the immediate campus area."
+      },
+      {
+        "name": "The Foundry",
+        "reason": "Real, but about 1.5 mi north of campus. Amber advertises a 'free bus to UIUC', so it is not campus-area housing."
+      },
+      {
+        "name": "The Forge on Lincoln",
+        "reason": "Real, but in north Urbana, far from Campustown. The ONYX former-name claim is unverified and was dropped."
+      },
+      {
+        "name": "Mosaic",
+        "reason": "Under construction by Fairlawn, with Smile to manage it. It is leasing for August 2027 and nobody lives there as of Dec 2026. Dropped the unsourced 'Smile Mosaic'."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Skylight Court",
+        "reason": "Not verifiable. The name comes only from an apartments.com URL slug, and that page returns 403 so I never saw it. No other source uses the name."
+      },
+      {
+        "name": "Smile Fairlawn Student Living",
+        "reason": "Wrong kind of thing. Smile Student Living is Fairlawn's management brand, not a building. The 2024 Daily Illini article uses the name for the St. Andrew's site project, which is now 608 Chalmers (already listed). The 51 E Green address could not be verified (apartments.com 403)."
+      },
+      {
+        "name": "Hub on Campus Champaign / Gregory Place West (duplicates)",
+        "reason": "Merged, not rejected. 'Hub Champaign Daniel' is the same building as Hub on Campus Champaign at 812 S 6th. Gregory Place West is merged into the 'Gregory Place' entry."
+      },
+      {
+        "name": "Illini Tower (considered as a missing answer)",
+        "reason": "Not added. It is a privately owned residence hall at 409 E Chalmers (Wikipedia tallest-buildings table; uhomes 4.9 from 7 reviews), not an apartment building, so most players would see it as dorm-style housing for this prompt."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'308 e green' (HERE Champaign) vs '309 e green' (309 Green)",
+      "'308 e green' (HERE Champaign) vs '28 e green' (Pacifica on Green)",
+      "'308 e green' (HERE Champaign) vs '202 e green' (Park Place Tower)",
+      "'308 e green' (HERE Champaign) vs '507 e green' (The Summit)",
+      "'309 green' (309 Green) vs '519 green' (Skyline Tower)",
+      "'309 e green' (309 Green) vs '519 e green' (Skyline Tower)",
+      "'309 e green' (309 Green) vs '202 e green' (Park Place Tower)",
+      "'309 e green' (309 Green) vs '507 e green' (The Summit)",
+      "'708 s sixth' (The Dean Campustown) vs '601 s sixth' (Campus Center)",
+      "'708 s sixth' (The Dean Campustown) vs '707 s sixth' (Lando Place)",
+      "'212 e green' (The Rive Champaign) vs '28 e green' (Pacifica on Green)",
+      "'212 e green' (The Rive Champaign) vs '519 e green' (Skyline Tower)",
+      "'212 e green' (The Rive Champaign) vs '202 e green' (Park Place Tower)",
+      "'212 e green' (The Rive Champaign) vs '616 e green' (Green Street Towers)",
+      "'212 e green' (The Rive Champaign) vs '112 e green' (112 Green)",
+      "'28 e green' (Pacifica on Green) vs '202 e green' (Park Place Tower)",
+      "'519 e green' (Skyline Tower) vs '616 e green' (Green Street Towers)",
+      "'519 e green' (Skyline Tower) vs '112 e green' (112 Green)",
+      "'519 e green' (Skyline Tower) vs '507 e green' (The Summit)",
+      "'519 green' (Skyline Tower) vs '112 green' (112 Green)",
+      "'202 e green' (Park Place Tower) vs '112 e green' (112 Green)",
+      "'202 e green' (Park Place Tower) vs '507 e green' (The Summit)",
+      "'616 e green' (Green Street Towers) vs '112 e green' (112 Green)",
+      "'51 e john' (Maywood Apartments) vs '508 e john' (Johnstown)",
+      "'51 e john' (Maywood Apartments) vs '30 e john' (West Quad)",
+      "'601 s sixth' (Campus Center) vs '707 s sixth' (Lando Place)",
+      "'601 e white' (The Village) vs '511 e white' (511 White)",
+      "'508 e john' (Johnstown) vs '30 e john' (West Quad)"
+    ],
+    "closed_or_uncertain": [
+      "112 Green [uncertain] tier=deep_cut",
+      "511 White [uncertain] tier=deep_cut",
+      "Illini Manor [uncertain] tier=deep_cut",
+      "Johnstown [uncertain] tier=deep_cut",
+      "The Academy Campustown [uncertain] tier=deep_cut",
+      "West Quad [uncertain] tier=deep_cut"
+    ],
+    "untiered": []
+  }
+}

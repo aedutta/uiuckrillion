@@ -1,0 +1,502 @@
+{
+  "prompt": "Name a Nobel Prize winner connected to UIUC",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Nobel laureates who are UIUC alumni or faculty, per the university's official list (illinois.edu) cross-checked with Wikipedia. Tag alum vs faculty and prize/year. Public figures only.",
+  "gem": {
+    "name": "Rosalyn Sussman Yalow",
+    "why": "Real Illinois alum with a physics PhD and the second woman to win the medicine Nobel. Some players will type her, but most will be surprised she studied here. That makes a satisfying gem, and she is a cleaner pick than a famous name with only a brief postdoc tie."
+  },
+  "too_clever": [
+    "John Bardeen",
+    "Jack S. Kilby",
+    "Omar M. Yaghi",
+    "Paul C. Lauterbur",
+    "Anthony J. Leggett"
+  ],
+  "answers": [
+    {
+      "name": "Jack S. Kilby",
+      "aliases": [
+        "Jack Kilby",
+        "Kilby"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Alum (BS 1947); Physics 2000 (integrated circuit)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "John Bardeen",
+      "aliases": [
+        "Bardeen"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Faculty (1951-1991); Physics 1956 and 1972 (only two-time physics laureate)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Omar M. Yaghi",
+      "aliases": [
+        "Omar Yaghi",
+        "Yaghi"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Alum (PhD Chemistry 1990); Chemistry 2025 (metal-organic frameworks)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners",
+        "https://news.illinois.edu/illinois-alumnus-omar-yaghi-wins-nobel-prize-in-chemistry/"
+      ]
+    },
+    {
+      "name": "Anthony J. Leggett",
+      "aliases": [
+        "Anthony Leggett",
+        "Tony Leggett",
+        "Sir Anthony Leggett",
+        "Leggett"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Faculty (joined 1983; also postdoc 1964-65); Physics 2003",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "John Robert Schrieffer",
+      "aliases": [
+        "J. Robert Schrieffer",
+        "Robert Schrieffer",
+        "John Schrieffer",
+        "Schrieffer"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Alum (MS 1954, PhD 1957) and Faculty (1959-1962); Physics 1972 (BCS theory)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Leon N. Cooper",
+      "aliases": [
+        "Leon Cooper",
+        "Cooper"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Faculty list (research associate/postdoc 1955-1957); Physics 1972 (BCS theory)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Paul C. Lauterbur",
+      "aliases": [
+        "Paul Lauterbur",
+        "Lauterbur"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Faculty (joined 1985); Physiology or Medicine 2003 (MRI)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Alvin Roth",
+      "aliases": [
+        "Alvin E. Roth",
+        "Al Roth",
+        "Roth"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Faculty (business faculty 1975-1982); Economics 2012 (market design)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Chen Ning Yang",
+      "aliases": [
+        "C. N. Yang",
+        "C.N. Yang",
+        "Chen-Ning Yang",
+        "Frank Yang",
+        "Yang Chen-Ning"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Postdoc (1952-53) and visiting professor (1964), per Physics dept page; Physics 1957 (parity violation)",
+      "sources": [
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Elias Corey",
+      "aliases": [
+        "Elias James Corey",
+        "E.J. Corey",
+        "E. J. Corey",
+        "EJ Corey",
+        "Corey"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Faculty (Chemistry 1951-1959); Chemistry 1990",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Franco Modigliani",
+      "aliases": [
+        "Modigliani"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Faculty (Economics 1948-1952); Economics 1985",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Murray Gell-Mann",
+      "aliases": [
+        "Gell-Mann",
+        "Gell Mann",
+        "Murray Gellmann"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Faculty list (postdoc 1951; visiting research professor 1952-53); Physics 1969",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Philip Anderson",
+      "aliases": [
+        "Philip W. Anderson",
+        "P. W. Anderson"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "University Laboratory High School alum (1940), on official list; Physics 1977",
+      "sources": [
+        "https://illinois.edu/about/awards.html"
+      ]
+    },
+    {
+      "name": "Phillip A. Sharp",
+      "aliases": [
+        "Phillip Sharp",
+        "Phil Sharp",
+        "Sharp"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Alum (PhD Chemistry 1969); Physiology or Medicine 1993 (split genes)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Rosalyn Sussman Yalow",
+      "aliases": [
+        "Rosalyn Yalow",
+        "Yalow"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Alum (MS 1942, PhD Physics 1945); Physiology or Medicine 1977",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Rudolph Marcus",
+      "aliases": [
+        "Rudolph A. Marcus",
+        "Rudy Marcus",
+        "Marcus"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Faculty (Chemistry 1964-1978); Chemistry 1992 (Marcus theory)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Salvador Luria",
+      "aliases": [
+        "Salvador E. Luria",
+        "Luria"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Faculty (professor of bacteriology 1950-1959); Physiology or Medicine 1969",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Sir Peter Mansfield",
+      "aliases": [
+        "Peter Mansfield",
+        "Mansfield"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Faculty list (research associate/postdoc in physics 1962-1964); Physiology or Medicine 2003 (MRI)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Brian Josephson",
+      "aliases": [
+        "Brian D. Josephson",
+        "Josephson"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Postdoc (physics 1965-66), per Physics dept page; Physics 1973",
+      "sources": [
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Edward Doisy",
+      "aliases": [
+        "Edward A. Doisy",
+        "Doisy"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Alum (BA 1914, MS 1916); Physiology or Medicine 1943 (vitamin K)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Edwin Krebs",
+      "aliases": [
+        "Edwin G. Krebs",
+        "Krebs"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Alum (BA 1940); Physiology or Medicine 1992",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Hamilton Smith",
+      "aliases": [
+        "Hamilton O. Smith",
+        "Ham Smith"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Alum (attended 1948-1950) and Uni High alum (1948); Physiology or Medicine 1978 (restriction enzymes)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Leonid Hurwicz",
+      "aliases": [
+        "Hurwicz"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Faculty (Economics 1949-1951); Economics 2007 (mechanism design)",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+      ]
+    },
+    {
+      "name": "Martin Karplus",
+      "aliases": [
+        "Karplus"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Faculty/staff (researcher and lecturer 1955-1960), per Chemistry dept page; Chemistry 2013",
+      "sources": [
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Norman Ramsey",
+      "aliases": [
+        "Norman F. Ramsey",
+        "Ramsey"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Faculty (assistant professor of physics, 1940), per Physics dept page; Physics 1989",
+      "sources": [
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Robert Holley",
+      "aliases": [
+        "Robert W. Holley",
+        "Holley"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Alum (BA/AB Chemistry 1942); Physiology or Medicine 1968",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Tsung-Dao Lee",
+      "aliases": [
+        "T. D. Lee",
+        "T.D. Lee",
+        "TD Lee"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Postdoc (physics 1952-53), per Physics dept page; Physics 1957 (parity violation)",
+      "sources": [
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "Vincent du Vigneaud",
+      "aliases": [
+        "Vincent Du Vigneaud",
+        "du Vigneaud",
+        "Du Vigneaud"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Alum (BS 1923, MS 1924) and Faculty (1929-1932); Chemistry 1955",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Wendell Stanley",
+      "aliases": [
+        "Wendell M. Stanley",
+        "Stanley"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Alum (MS 1927, PhD 1929); Chemistry 1946",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Emilio Segre",
+      "aliases": [
+        "Emilio Segrè",
+        "Segre",
+        "Segrè"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Visiting faculty (visiting professor 1951-52), per Physics dept page; Physics 1959 (antiproton)",
+      "sources": [
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    },
+    {
+      "name": "James Tobin",
+      "aliases": [
+        "Tobin"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "University Laboratory High School alum (1935), on official list; Economics 1981",
+      "sources": [
+        "https://illinois.edu/about/awards.html"
+      ]
+    },
+    {
+      "name": "Martin Rodbell",
+      "aliases": [
+        "Rodbell"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Postdoc (chemistry 1954), per Chemistry dept page; Physiology or Medicine 1994 (G-proteins)",
+      "sources": [
+        "https://chemistry.illinois.edu/about/nobel-prize-winners"
+      ]
+    },
+    {
+      "name": "Polykarp Kusch",
+      "aliases": [
+        "Kusch"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Alum (MS 1933, PhD 1936); Physics 1955",
+      "sources": [
+        "https://illinois.edu/about/awards.html",
+        "https://physics.illinois.edu/people/nobel-laureates"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": []
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [],
+    "untiered": []
+  },
+  "official_sources": [
+    "https://illinois.edu/about/awards.html",
+    "https://physics.illinois.edu/people/nobel-laureates",
+    "https://chemistry.illinois.edu/about/nobel-prize-winners",
+    "https://publish.illinois.edu/office-of-the-provost/awards/national-and-international-awards/awards/nobel-prize/",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+  ],
+  "official_complete": true,
+  "coverage_note": "The primary official source is illinois.edu/about/awards.html (\"Nobel Laureates and Pulitzer Prize Winners\"), which I fetched in full. It has three Nobel sections: Alumni (12), Faculty (14, including research associates and postdocs), and University Laboratory High School alumni (3). Doisy, du Vigneaud, Schrieffer and Hamilton Smith appear in more than one section. Removing those duplicates leaves 26 distinct people. I cross-checked the list against Wikipedia's \"List of University of Illinois Urbana-Champaign people\", whose alumni and faculty Nobel sections match the official list (Wikipedia leaves out Cooper, Gell-Mann, Mansfield and the Uni High alumni). Two official department pages on illinois.edu name 7 more laureates who were at Illinois as postdocs, visiting faculty or junior faculty. Physics lists 13: Norman Ramsey (assistant professor, 1940), Brian Josephson (postdoc), Emilio Segre (visiting professor), Tsung-Dao Lee (postdoc) and Chen Ning Yang (postdoc, then visiting professor). Chemistry lists 12: Martin Rodbell (postdoc) and Martin Karplus (researcher and lecturer). I included these 7 because they are on official illinois.edu pages, and each one's tag says where it comes from. A strict version of the game could limit itself to the 26 on the main page. That gives 33 people in total. Left out on purpose: the 2007 Nobel Peace Prize went to the IPCC as an organization. The official page names 8 to 9 Illinois IPCC contributors (Wuebbles, Schlesinger, Hayhoe and others), but they are not individual laureates. Also left out is the 2026 physics laureate Francis Halzen, who is at UW-Madison; I found no Illinois connection and no Illinois release about a 2026 laureate. Data problems on the official pages: the main page leaves out Doisy's year (it is 1943 on the Chemistry page) and gives Wendell Stanley's dates as 1944-1971, while the Chemistry page has 1904-1971. The main page also gives a death year of 2026 for Leggett, and the Chemistry page gives 2026 for Marcus. The Provost-office Nobel page is a shorter list of 12 with errors, such as Lauterbur under Physics in 1955, so it is a weak source. Wikipedia also has errors: it lists Bardeen's first prize as 1953 and Sharp's prize as Chemistry. The official years and fields are used here. Aliases are limited to name forms that appear on the official pages or Wikipedia, or that are standard initials-plus-surname forms."
+}

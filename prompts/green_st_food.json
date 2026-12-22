@@ -1,0 +1,1229 @@
+{
+  "prompt": "Name a restaurant on Green Street",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Restaurants, fast food, and counter-service food places with an address on Green Street in Champaign or Urbana (mostly Campustown, roughly First St to Lincoln Ave). Chains count once. Exclude bars that do not serve food as a main business. Tag the address.",
+  "gem": {
+    "name": "Kajiken",
+    "why": "It is open and right in the 600 block of Green. Its abura soba has a cult following, so a few players in every lobby will type it, but most will not think of it in 25 seconds. That makes it a satisfying 'oh, nice' pick, not an obscure or closed one."
+  },
+  "too_clever": [
+    "Sakanaya",
+    "Signature Grill",
+    "Shawarma Joint",
+    "Cracked: The Egg Came First",
+    "Papa Del's Pizza",
+    "Murphy's Pub",
+    "Burrito King",
+    "Mia Za's"
+  ],
+  "answers": [
+    {
+      "name": "Chipotle Mexican Grill",
+      "aliases": [
+        "Chipotle"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "528 E. Green St., Champaign",
+      "sources": [
+        "https://locations.chipotle.com/il/champaign/528-e-green-st",
+        "https://dailyillini.com/?p=323921",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Potbelly",
+      "aliases": [
+        "Potbelly Sandwich Shop",
+        "Potbelly Sandwich Works",
+        "Potbelly's"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "501 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/news-stories/2005/02/01/starbucks-potbelly-coming-to-town",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Raising Cane's",
+      "aliases": [
+        "Raising Canes",
+        "Cane's",
+        "Canes",
+        "Raising Cane's Chicken Fingers"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "411 E. Green St., Champaign",
+      "sources": [
+        "https://locations.raisingcanes.com/il/champaign/411-e-green-st",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Sakanaya",
+      "aliases": [],
+      "tier": "plankton",
+      "status": "open",
+      "area": "403 E. Green St., Champaign",
+      "sources": [
+        "https://www.sakanayarestaurant.com/",
+        "https://wanderlog.com/list/geoCategory/477488",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Burrito King",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "408 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Cracked: The Egg Came First",
+      "aliases": [
+        "Cracked",
+        "Cracked on Green"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "619 E. Green St., Champaign",
+      "sources": [
+        "https://www.crackedongreen.com/champaign",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=186021"
+      ]
+    },
+    {
+      "name": "Jimmy John's",
+      "aliases": [
+        "Jimmy Johns",
+        "JJ's"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "601 E. Green St. and 43 E. Green St., Champaign",
+      "sources": [
+        "https://locations.jimmyjohns.com/il/champaign",
+        "https://locations.jimmyjohns.com/il/champaign/sandwiches-9025.html",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Legends Bar & Grill",
+      "aliases": [
+        "Legends"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "522 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "McDonald's",
+      "aliases": [
+        "McDonalds",
+        "McD's",
+        "Mickey D's"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "616 E. Green St., Champaign",
+      "sources": [
+        "https://experiencecu.org/experiences/food-and-drink?id=524789"
+      ]
+    },
+    {
+      "name": "Mia Za's",
+      "aliases": [
+        "Mia Zas",
+        "Mia Za's Italian Cafe",
+        "Mia Za's Express"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "629 E. Green St., Champaign; also Illini Union, 1401 W. Green St., Urbana",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.c-uphd.org/new-restaurants.html?page=3",
+        "https://union.illinois.edu/food",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Murphy's Pub",
+      "aliases": [
+        "Murphy's",
+        "Murphys"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "604 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/",
+        "https://dailyillini.com/?p=323921",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Noodles & Company",
+      "aliases": [
+        "Noodles and Company",
+        "Noodles & Co",
+        "Noodles and Co",
+        "Noodles"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "528 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Papa Del's Pizza",
+      "aliases": [
+        "Papa Del's",
+        "Papa Dels",
+        "Papa D's"
+      ],
+      "tier": "schooler",
+      "status": "closed",
+      "area": "206 E. Green St., Champaign (former; now 1201 S. Neil St.)",
+      "sources": [
+        "https://dailyillini.com/?p=29111",
+        "https://www.papadels.com/",
+        "https://dailyillini.com/?p=186021"
+      ]
+    },
+    {
+      "name": "Shawarma Joint",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "627 E. Green St., Champaign",
+      "sources": [
+        "https://www.shawarmajointil.com/",
+        "https://wanderlog.com/list/geoCategory/477488",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Signature Grill",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "505 E. Green St., Ste 3, Champaign",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/477488",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=186021"
+      ]
+    },
+    {
+      "name": "Starbucks",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Illini Union, 1401 W. Green St., Urbana (current); formerly 501 E. Green St., Champaign (Fifth & Green)",
+      "sources": [
+        "https://union.illinois.edu/food",
+        "https://dailyillini.com/news-stories/2005/02/01/starbucks-potbelly-coming-to-town",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Taco Bell",
+      "aliases": [
+        "Green Street Taco Bell"
+      ],
+      "tier": "schooler",
+      "status": "uncertain",
+      "area": "512 E. Green St., Champaign",
+      "sources": [
+        "https://locations.tacobell.com/il/champaign.html",
+        "https://locations.tacobell.com/il/champaign/512-e--green-street.html"
+      ]
+    },
+    {
+      "name": "Bangkok Thai & Pho 911",
+      "aliases": [
+        "Bangkok Thai",
+        "Pho 911",
+        "Bangkok Thai Restaurant"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "410 E. Green St., Champaign",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/477488",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "CM Chicken",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "49B E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.c-uphd.org/new-restaurants.html?page=7"
+      ]
+    },
+    {
+      "name": "Caffe Bene",
+      "aliases": [
+        "Caffé Bene",
+        "Cafe Bene"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "524 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Chopstix",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "202 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "D.P. Dough",
+      "aliases": [
+        "DP Dough"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "33 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.c-uphd.org/new-restaurants.html?page=2",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Dunkin'",
+      "aliases": [
+        "Dunkin",
+        "Dunkin Donuts",
+        "Dunkin' Donuts"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "607 E. Green St., Champaign",
+      "sources": [
+        "https://dailyillini.com/?p=323921",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Forage Kitchen",
+      "aliases": [
+        "Forage"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "503 E. Green St., Champaign",
+      "sources": [
+        "https://www.eatforage.com/locations/champaign-il",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/"
+      ]
+    },
+    {
+      "name": "Kajiken",
+      "aliases": [
+        "Kajiken Champaign"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "617 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Lai Lai Wok",
+      "aliases": [],
+      "tier": "rare",
+      "status": "closed",
+      "area": "402 E. Green St., Ste A, Champaign (former)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/477488",
+        "https://dailyillini.com/?p=323921",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Maize Mexican Grill",
+      "aliases": [
+        "Maize"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "60 E. Green St., Champaign (former, closed 2024); now Illini Union, 1401 W. Green St., Urbana",
+      "sources": [
+        "https://www.chambanamoms.com/2025/10/01/maize-to-open-second-location-in-champaign/",
+        "https://union.illinois.edu/food",
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Mid Summer Lounge",
+      "aliases": [
+        "Midsummer Lounge",
+        "Mid-Summer Lounge"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "623 E. Green St., Champaign",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/477488",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/features/2017/04/18/mid-summer-lounge-helps-bring-authentic-chinese-food-champaign"
+      ]
+    },
+    {
+      "name": "Panera Bread",
+      "aliases": [
+        "Panera"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "616 E. Green St., Champaign",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://dailyillini.com/news-stories/2009/05/29/panera-set-to-open-june-8-4/"
+      ]
+    },
+    {
+      "name": "Papa John's",
+      "aliases": [
+        "Papa Johns",
+        "Papa John's Pizza"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "106 E. Green St., Champaign",
+      "sources": [
+        "https://locations.papajohns.com/united-states/il/champaign",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Spoon House Korean Kitchen",
+      "aliases": [
+        "Spoon House"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "616 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Subway",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "616 E. Green St., Suite A, Champaign",
+      "sources": [
+        "https://restaurants.subway.com/united-states/il/champaign",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Teamoji",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "625 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/features/business-and-tech/2017/10/31/teamoji-brings-unique-drinks-green-street",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Vinny's Pizza by the Slice",
+      "aliases": [
+        "Vinny's",
+        "Vinny's Pizza",
+        "Vinnys"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "50 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Zorba's",
+      "aliases": [
+        "Zorbas"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "627 E. Green St., Champaign (former)",
+      "sources": [
+        "https://dailyillini.com/news/2018/09/07/zorbas-closed-due-to-noncompliance-with-tax-laws/",
+        "https://www.shawarmajointil.com/"
+      ]
+    },
+    {
+      "name": "Antonio's Pizza",
+      "aliases": [
+        "Antonio's"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "619 E. Green St., Champaign (former)",
+      "sources": [
+        "https://dailyillini.com/?p=186021",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Atomic Wings",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "622 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Auntie Anne's",
+      "aliases": [
+        "Auntie Annes"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Illini Union, 1401 W. Green St., Urbana (former)",
+      "sources": [
+        "https://cu-citizenaccess.org/2024/01/illini-union-recovering-from-losing-most-of-its-restaurants/"
+      ]
+    },
+    {
+      "name": "Azzip Pizza",
+      "aliases": [
+        "Azzip"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Green St., Champaign (former; exact address not given)",
+      "sources": [
+        "https://dailyillini.com/?p=186021"
+      ]
+    },
+    {
+      "name": "Blaze Pizza",
+      "aliases": [
+        "Blaze"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Illini Union, 1401 W. Green St., Urbana (former)",
+      "sources": [
+        "https://cu-citizenaccess.org/2024/01/illini-union-recovering-from-losing-most-of-its-restaurants/"
+      ]
+    },
+    {
+      "name": "Bo Bo China",
+      "aliases": [
+        "Bobo China"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "404 E. Green St., Champaign (former)",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Bombay Indian Grill",
+      "aliases": [
+        "Bombay"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "401 E. Green St., Champaign (former)",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Brothers Bar & Grill",
+      "aliases": [
+        "Brothers",
+        "Brother's Bar and Grill",
+        "Brother's"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "613 E. Green St., Champaign (former); now 601 S. 1st St.",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "C-U La La Noodle",
+      "aliases": [
+        "La La Noodle",
+        "CU La La Noodle",
+        "C-U La La",
+        "CU La La"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "410 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Casablanca Kebab House",
+      "aliases": [
+        "Casablanca"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "623 E. Green St., Champaign (former)",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Dim Sum House",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "402 E. Green St., Champaign",
+      "sources": [
+        "https://www.dimsumhouseuiuc.com/",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Einstein Bros. Bagels",
+      "aliases": [
+        "Einstein Bros",
+        "Einstein Bagels",
+        "Einstein's"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Illini Union, 1401 W. Green St., Urbana (former)",
+      "sources": [
+        "https://cu-citizenaccess.org/2024/01/illini-union-recovering-from-losing-most-of-its-restaurants/",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Empire Chinese Restaurant",
+      "aliases": [
+        "Empire"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "410 E. Green St., Champaign (former)",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Four Breakfast & More",
+      "aliases": [
+        "Four American Grill",
+        "Four Breakfast"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "401 E. Green St., Champaign (former)",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Garcia's Pizza in a Pan",
+      "aliases": [
+        "Garcia's",
+        "Garcias"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "108 E. Green St., Champaign",
+      "sources": [
+        "https://www.allmenus.com/il/champaign/17072-garcias/menu/"
+      ]
+    },
+    {
+      "name": "Geovanti's",
+      "aliases": [
+        "Geovantis"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "401 E. Green St., Champaign (former)",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Howdy Burger",
+      "aliases": [
+        "Howdy"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "625 E. Green St., Champaign (former)",
+      "sources": [
+        "https://es.restaurantguru.com/Howdy-Champaign"
+      ]
+    },
+    {
+      "name": "Jersey Mike's Subs",
+      "aliases": [
+        "Jersey Mike's",
+        "Jersey Mikes"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "505 E. Green St., Suite 3, Champaign (former)",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/04/02/jersey-mikes-subs-opens-green-street-location",
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://wanderlog.com/list/geoCategory/477488"
+      ]
+    },
+    {
+      "name": "Just BEE Acai",
+      "aliases": [
+        "Just Bee",
+        "Just Bee Acai"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Illini Union, 1401 W. Green St., Urbana",
+      "sources": [
+        "https://union.illinois.edu/food",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "K-Bowl",
+      "aliases": [
+        "K Bowl"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "39 E. Green St., Champaign (former)",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "KoFusion",
+      "aliases": [
+        "Ko Fusion"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Illini Union, 1401 W. Green St., Urbana (former)",
+      "sources": [
+        "https://news.illinois.edu/kofusion-to-celebrate-illini-union-food-court-opening/",
+        "https://union.illinois.edu/food",
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/"
+      ]
+    },
+    {
+      "name": "Los Amigos",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "404 E. Green St., Champaign (former)",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "MOVOC China Malatang",
+      "aliases": [
+        "MOVOC",
+        "Movoc Malatang"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "401 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Mandarin Wok",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "403 E. Green St., Champaign (former)",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Moment Bakery",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "202 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "NYC Halal Bros.",
+      "aliases": [
+        "NYC Halal Bros",
+        "NYC Halal",
+        "Halal Bros"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "301 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Naya Indian Cuisine",
+      "aliases": [
+        "Naya",
+        "NAYA"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "212 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Pizza Hut",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Green St. & Fifth St., Champaign (former)",
+      "sources": [
+        "https://www.chambanamoms.com/2020/02/21/campustown-champaign-pizza-hut-closing/"
+      ]
+    },
+    {
+      "name": "Qdoba",
+      "aliases": [
+        "Qdoba Mexican Eats",
+        "Qdoba Mexican Grill"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Green St., Champaign (closed 2013); Illini Union, 1401 W. Green St., Urbana (former)",
+      "sources": [
+        "https://dailyillini.com/news/2014/09/15/qdoba-to-return-to-campus-in-illini-union-food-court/",
+        "https://cu-citizenaccess.org/2024/01/illini-union-recovering-from-losing-most-of-its-restaurants/"
+      ]
+    },
+    {
+      "name": "Royal BBQ",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "508 E. Green St., Champaign (health dept lists 503 E. Green)",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.c-uphd.org/new-restaurants.html?page=8"
+      ]
+    },
+    {
+      "name": "Sbarro",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Illini Union, 1401 W. Green St., Urbana (former)",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://union.illinois.edu/food"
+      ]
+    },
+    {
+      "name": "Shiquan Wonton",
+      "aliases": [
+        "Shiquan"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "210 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Slice Factory",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Green St., Champaign (exact address not given)",
+      "sources": [
+        "https://dailyillini.com/?p=186021"
+      ]
+    },
+    {
+      "name": "Sticky Rice",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "403 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf"
+      ]
+    },
+    {
+      "name": "Sushi Kame",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "39 E. Green St., Champaign (former)",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Sushi Man",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "308 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Sushi Rock",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "621 E. Green St., Champaign (former)",
+      "sources": [
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Susuru Ramen Bar",
+      "aliases": [
+        "Susuru",
+        "Susuru Ramen"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "621 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Thai Fusion",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "611B E. Green St., Champaign (also Illini Union, 1401 W. Green St.)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/477488",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://union.illinois.edu/food"
+      ]
+    },
+    {
+      "name": "Tropical Smoothie Cafe",
+      "aliases": [
+        "Tropical Smoothie"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Illini Union, 1401 W. Green St., Urbana",
+      "sources": [
+        "https://union.illinois.edu/food",
+        "https://cu-citizenaccess.org/2024/01/illini-union-recovering-from-losing-most-of-its-restaurants/"
+      ]
+    },
+    {
+      "name": "Wendy's",
+      "aliases": [
+        "Wendys"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Illini Union, 1401 W. Green St., Urbana (former)",
+      "sources": [
+        "https://cu-citizenaccess.org/2024/01/illini-union-recovering-from-losing-most-of-its-restaurants/",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "YFG Malatang",
+      "aliases": [
+        "YFG"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "611 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Yogi Korean",
+      "aliases": [
+        "Yogi"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "608 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Brien's Bistro",
+      "aliases": [
+        "Briens Bistro"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Illini Union, 1401 W. Green St., Urbana",
+      "sources": [
+        "https://union.illinois.edu/food"
+      ]
+    },
+    {
+      "name": "Dee Dee's Beef",
+      "aliases": [
+        "Dee Dee's"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "619 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf"
+      ]
+    },
+    {
+      "name": "Jurassic Grill",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "404 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "NanJing Bistro",
+      "aliases": [
+        "Nanjing Bistro"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "508 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf"
+      ]
+    },
+    {
+      "name": "Northern Cuisine",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "404 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf"
+      ]
+    },
+    {
+      "name": "Sudama Xiaochi",
+      "aliases": [
+        "Sudama"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "39 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "The Empanadas House",
+      "aliases": [
+        "Empanadas House"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "404 E. Green St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Panda Express",
+        "reason": "Real, but the address is on Wright St. The scope requires a Green St address. It could be accepted under a lenient corner-location rule, since the Daily Illini counts it as Green Street. I could not reach the Uber Eats page, and found no current status confirmation."
+      },
+      {
+        "name": "Cravings",
+        "reason": "Open per the 2026 map, but the address is on Wright St. Wanderlog only says it is 'nestled at the beginning of Green Street'. Accept only under a lenient corner rule."
+      },
+      {
+        "name": "Elite",
+        "reason": "Appears only on the 2026 map under Campustown Food & Drink. I could not determine what kind of business it is (it could be a lounge or bar), and 'Elite' is too generic for players to recall as a restaurant."
+      },
+      {
+        "name": "Moo of I",
+        "reason": "A custom ice cream counter listed as 'opening for the spring semester' with no hours yet. Not open yet and not really a restaurant."
+      },
+      {
+        "name": "Dutch Bros Coffee",
+        "reason": "Opened Dec 15, 2025. Drinks only (coffee, shakes, smoothies), with walk-up and drive-through service and no seating, so it is not a restaurant."
+      },
+      {
+        "name": "Möge Tee",
+        "reason": "A bubble tea shop that sells drinks only, so it is not a restaurant."
+      },
+      {
+        "name": "Cotti Coffee",
+        "reason": "A coffee chain that is mostly drinks. New on the 2026 map."
+      },
+      {
+        "name": "Yummy Future",
+        "reason": "A robotic coffee and drink shop that is mainly drinks."
+      },
+      {
+        "name": "Green Street Cafe",
+        "reason": "On the 2026 map. The 2019 guide calls it a 'Hookah Bar. Cheap strong drinks', so food is not its main business. Its name is also a giveaway for this prompt. I could not open the TripAdvisor page."
+      },
+      {
+        "name": "Smoothie King",
+        "reason": "Only source is the 2019 guide. A smoothie shop that is mostly drinks. No current confirmation found."
+      },
+      {
+        "name": "Cold Stone Creamery",
+        "reason": "An ice cream shop that opened in 2006, so not a restaurant. 505 E. Green now houses Signature Grill and Möge Tee. Not verified closed."
+      },
+      {
+        "name": "Jamba Juice",
+        "reason": "Missing from the current official Union food list. A smoothie chain that is mostly drinks."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Illini Union Food Court",
+        "reason": "A food court inside a building, not a restaurant. Its vendors (Maize, Thai Fusion, Mia Za's, Brien's Bistro, Just BEE, Tropical Smoothie) are listed separately. The proposed alias 'the Union' is too broad. Keep only if the game accepts venue names."
+      },
+      {
+        "name": "Rice Bowl",
+        "reason": "Could not verify. Both cited sources failed to load (a dead dev subdomain and a 403 from Medium), and I found no other evidence. No address it could fit at is confirmed either: the 2026 map lists Teamoji at 625 E. Green. Re-check before adding."
+      },
+      {
+        "name": "Burrito King alias 'Tortica's Grill'",
+        "reason": "The rename was seen only in an unverified search snippet, and the 2026 map still calls it Burrito King. I dropped the alias, not the entry."
+      },
+      {
+        "name": "Red Lion (211 E. Green St.) / KAMS (102 E. Green St.)",
+        "reason": "Both appear on the 2026 map's Campustown Food & Drink list but are bars whose main business is not food, so they are excluded by the scope. Not in the candidate list; noted only so later passes do not add them."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "Papa Del's Pizza [closed] tier=schooler",
+      "Taco Bell [uncertain] tier=schooler",
+      "Dunkin' [uncertain] tier=rare",
+      "Lai Lai Wok [closed] tier=rare",
+      "Panera Bread [uncertain] tier=rare",
+      "Zorba's [closed] tier=rare",
+      "Antonio's Pizza [closed] tier=deep_cut",
+      "Auntie Anne's [closed] tier=deep_cut",
+      "Azzip Pizza [closed] tier=deep_cut",
+      "Blaze Pizza [closed] tier=deep_cut",
+      "Bo Bo China [closed] tier=deep_cut",
+      "Bombay Indian Grill [closed] tier=deep_cut",
+      "Brothers Bar & Grill [closed] tier=deep_cut",
+      "Casablanca Kebab House [closed] tier=deep_cut",
+      "Einstein Bros. Bagels [closed] tier=deep_cut",
+      "Empire Chinese Restaurant [closed] tier=deep_cut",
+      "Four Breakfast & More [closed] tier=deep_cut",
+      "Garcia's Pizza in a Pan [uncertain] tier=deep_cut",
+      "Geovanti's [closed] tier=deep_cut",
+      "Howdy Burger [closed] tier=deep_cut",
+      "Jersey Mike's Subs [closed] tier=deep_cut",
+      "K-Bowl [closed] tier=deep_cut",
+      "KoFusion [closed] tier=deep_cut",
+      "Los Amigos [closed] tier=deep_cut",
+      "Mandarin Wok [closed] tier=deep_cut",
+      "Pizza Hut [closed] tier=deep_cut",
+      "Qdoba [closed] tier=deep_cut",
+      "Sbarro [closed] tier=deep_cut",
+      "Slice Factory [uncertain] tier=deep_cut",
+      "Sushi Kame [closed] tier=deep_cut",
+      "Sushi Rock [closed] tier=deep_cut",
+      "Wendy's [closed] tier=deep_cut",
+      "Dee Dee's Beef [uncertain] tier=krillion",
+      "NanJing Bistro [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

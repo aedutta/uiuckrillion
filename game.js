@@ -1,0 +1,656 @@
+// Playtest game loop: loads prompts/manifest.json, plays up to 7 prompts, scores by tier.
+// After each answer a cornstalk grows: rarer answers grow taller, past real campus landmarks.
+// Uses KrillionMatcher (matcher.js), GameSound (sound.js) and GAME_CONFIG (config.js).
+(function () {
+  'use strict'
+
+  const CFG = window.GAME_CONFIG || {}
+  const Sound = window.GameSound || { isOn: () => false, toggle() {}, unlock() {}, go() {}, tick() {}, nope() {}, maybe() {}, plant() {}, grow() {}, reveal() {}, done() {} }
+
+  const SECONDS = 25
+  const READY_MS = 1800
+  const GROW_MS = 2600
+  const ROUNDS = 7
+
+  // Tier keys stay the same as the data files; names and heights are ours.
+  // `land` is the height range (feet) a stalk of that tier grows to.
+  const TIERS = {
+    plankton: { label: 'Popcorn', pts: 10, emoji: '🍿', land: [1, 1.8], note: 'Popular pick. Half of campus said this.' },
+    schooler: { label: 'Knee-High', pts: 30, emoji: '🌿', land: [2.6, 4.5], note: 'Solid. Plenty of people got here.' },
+    rare: { label: 'Sky-High', pts: 60, emoji: '🌾', land: [16, 28], note: 'Taller than the Alma. Not many people think of this one.' },
+    deep_cut: { label: 'Bell Tower', pts: 85, emoji: '🔔', land: [70, 128], note: 'Real insider knowledge.' },
+    krillion: { label: 'Illini', pts: 100, emoji: '🌽', land: [300, 300], note: 'The best answer on the board.' },
+  }
+  const MISS_EMOJI = '🟫'
+  const RATINGS = [[600, 'Alma Mater'], [450, 'Super senior'], [300, 'Upperclassman'], [150, 'Sophomore'], [0, 'Freshman orientation']]
+
+  // Sky bands (feet). Boundaries contain each tier's `land` range.
+  const ZONES = [
+    { from: 0, to: 2, tier: 'plankton', color: '#fff1d2' },
+    { from: 2, to: 6, tier: 'schooler', color: '#ffe0ae' },
+    { from: 6, to: 35, tier: 'rare', color: '#cfe6ef' },
+    { from: 35, to: 140, tier: 'deep_cut', color: '#7fb3dc' },
+    { from: 140, to: 340, tier: 'krillion', color: '#2b3f7c' },
+  ]
+  const TOP_COLOR = '#141f45'
+  // Things the stalk grows past. Sources: UIUC Facilities (Alma, 13 ft),
+  // Wikipedia "Altgeld Chimes" (tower, 132 ft), The Scientist 2017 (45 ft corn plant).
+  const MARKERS = [
+    [1.8, 'knee-high by the Fourth of July'],
+    [9, 'about 9 ft · a full-grown Illinois cornfield'],
+    [13, '13 ft · the Alma Mater'],
+    [45, '45 ft · tallest corn plant on record (2017)'],
+    [132, '132 ft · Altgeld bell tower'],
+  ]
+
+  // Feet → pixels above the ground. Log scale so 1 ft and 300 ft both fit.
+  const SCALE = 140, K = 1.5
+  const s = ft => SCALE * Math.log2(1 + ft / K)
+  const ftAt = h => K * (Math.pow(2, h / SCALE) - 1)
+  const SOIL = 300 // px of soil under the ground line, so the ground sits mid-view
+  const TOP = s(ZONES[ZONES.length - 1].to)
+  const fmtFt = ft => ft < 10 ? `${ft.toFixed(1)} ft` : `${Math.round(ft)} ft`
+
+  const GEM_ONLY_KRILLION = true // only the prompt's gem scores Illini
+  function scoreTier(p, answer) {
+    if (GEM_ONLY_KRILLION && p.gem && p.gem.name === answer.name) return 'krillion'
+    const t = answer.tier || 'rare'
+    return GEM_ONLY_KRILLION && t === 'krillion' ? 'deep_cut' : t
+  }
+
+  const $ = id => document.getElementById(id)
+  const el = {
+    round: $('round'), steps: $('steps'), clock: $('clock'), sound: $('sound'),
+    start: $('start'), count: $('count'), begin: $('begin'),
+    entry: $('entry'), q: $('q'), answer: $('answer'), hint: $('hint'), choices: $('choices'),
+    submit: $('submit'), bar: $('timebar'), ready: $('ready'), reportNow: $('report-now'),
+    grow: $('grow'), world: $('world'), height: $('height'), score: $('score'),
+    reveal: $('reveal'), rvTier: $('rv-tier'), rvAnswer: $('rv-answer'), rvPts: $('rv-pts'), rvNote: $('rv-note'),
+    rvReport: $('rv-report'), next: $('next'),
+    summary: $('summary'), total: $('total'), rating: $('rating'), dug: $('dug'), field: $('field'), log: $('log'),
+    share: $('share'), reportAll: $('report-all'), again: $('again'),
+    rate: $('rate'), rateMore: $('rate-more'), rateNote: $('rate-note'),
+    suggest: $('suggest'), suggestForm: $('suggest-form'), suggestMsg: $('suggest-msg'),
+  }
+  let plant, tip, tag
+
+  // Prompts whose lists overlap. When a guess misses here but is on a sibling's list,
+  // the player is told why (e.g. a Nobel-winning professor who isn't an alum).
+  const GROUPS = [
+    ['late_night_food', 'green_st_food', 'pizza', 'boba', 'brunch', 'dessert', 'coffee', 'dining', 'bars'],
+    ['alums', 'nobel', 'illini_legends', 'pro_athletes'],
+    ['buildings', 'building_nicknames', 'landmarks', 'main_quad', 'libraries', 'outdoor_spots', 'res_halls', 'campus_apartments', 'campus_streets'],
+  ]
+
+  let all = [], bank = [], rounds = [], results = [], misses = []
+  let i = 0, deadline = 0, timer = null, readyTimer = null, totalFt = 0, totalPts = 0, live = false, lastLeft = 0
+
+  const show = (...shown) => {
+    for (const x of [el.start, el.entry, el.grow, el.summary]) x.hidden = !shown.includes(x)
+  }
+  const rand = (a, b) => a + Math.random() * (b - a)
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+
+  // ---------- beta: anonymous player id, daily set, answer logging ----------
+  const store = {
+    get(k) { try { return localStorage.getItem(k) } catch (_) { return null } },
+    set(k, v) { try { localStorage.setItem(k, v) } catch (_) {} },
+  }
+  // A random id kept in this browser, so we can count players and return visits. No names or emails.
+  const PLAYER = (() => {
+    let id = store.get('player')
+    if (!id) {
+      id = crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36)
+      store.set('player', id)
+    }
+    return id
+  })()
+  // The game day turns over at midnight Central time.
+  const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
+  const DAY = Math.round(Date.UTC(+TODAY.slice(0, 4), +TODAY.slice(5, 7) - 1, +TODAY.slice(8, 10)) / 864e5)
+  let mode = 'daily', roundStart = 0, attempts = [], vote = ''
+
+  function seeded(seed) {
+    let a = seed >>> 0
+    return () => {
+      a = (a + 0x6D2B79F5) >>> 0
+      let t = a
+      t = Math.imul(t ^ (t >>> 15), t | 1)
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+    }
+  }
+  function shuffle(list, rnd) {
+    const a = list.slice()
+    for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(rnd() * (k + 1)); [a[k], a[j]] = [a[j], a[k]] }
+    return a
+  }
+  // Everyone gets the same prompts each day. They're dealt from a shuffled deck, so no prompt
+  // repeats until the deck runs out (30 prompts = a new deck every 4 days).
+  // Adding prompts to the manifest reshuffles future days.
+  function dailySet(list) {
+    const sorted = list.slice().sort((a, b) => (a.key < b.key ? -1 : 1))
+    const days = Math.max(1, Math.floor(sorted.length / ROUNDS))
+    const deck = shuffle(sorted, seeded(Math.floor(DAY / days) * 7919 + 13))
+    const start = (DAY % days) * ROUNDS
+    return deck.slice(start, start + ROUNDS)
+  }
+  function dailyDone() {
+    try { const d = JSON.parse(store.get('daily') || 'null'); return d && d.day === TODAY ? d : null } catch (_) { return null }
+  }
+
+  // Anonymous play log: every round's guesses and final answer, so tiers can come from real answers.
+  function track(type, data) {
+    if (!CFG.feedbackUrl) return
+    const item = { type, player: PLAYER, mode, day: TODAY, build: CFG.build || 'dev', at: new Date().toISOString(), ...data }
+    for (const k of Object.keys(item)) if (typeof item[k] === 'string') item[k] = item[k].slice(0, 400)
+    fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) }).catch(() => {})
+  }
+
+  // ---------- the field you see during a round ----------
+  function buildWorld() {
+    const H = SOIL + TOP + 260
+    el.world.style.height = `${H}px`
+    const b = y => SOIL + y
+    const parts = [`<div class="space" style="bottom:${b(TOP)}px"></div>`]
+    ZONES.forEach((Z, k) => {
+      const lo = s(Z.from), hi = s(Z.to)
+      const next = ZONES[k + 1] ? ZONES[k + 1].color : TOP_COLOR
+      parts.push(`<div class="band${Z.tier === 'krillion' ? ' stars' : ''}" style="bottom:${b(lo)}px;height:${hi - lo}px;background-color:${Z.color};background-image:linear-gradient(to top,${Z.color},${next})"></div>`)
+      const t = TIERS[Z.tier]
+      parts.push(`<div class="line${Z.from === 0 ? ' first' : ''}" style="bottom:${b(lo)}px"><span>${t.label} · ${t.pts}</span></div>`)
+    })
+    parts.push(`<div class="tower" style="bottom:${b(0)}px;height:${s(132)}px"></div>`)
+    parts.push(`<div class="alma" style="bottom:${b(0)}px;height:${s(13)}px"></div>`)
+    for (const [y, w, x] of [[165, 70, 12], [205, 52, 62], [250, 84, 28]]) {
+      parts.push(`<div class="cloud" style="bottom:${b(s(y))}px;width:${w}px;left:${x}%"></div>`)
+    }
+    for (const [ft, text] of MARKERS) parts.push(`<div class="marker" style="bottom:${b(s(ft))}px">${esc(text)}</div>`)
+    parts.push(`<div class="soil" style="height:${SOIL}px"></div><div class="rows" style="bottom:${SOIL - 4}px"></div>`)
+    const leaves = []
+    for (let y = 26, k = 0; y < TOP; y += y < 200 ? 30 : 46, k++) leaves.push(`<i class="leaf ${k % 2 ? 'r' : 'l'}" style="bottom:${y}px"></i>`)
+    parts.push(`<div class="plant" id="plant" style="bottom:${SOIL}px"><b class="stalk"></b>${leaves.join('')}</div>`)
+    parts.push(`<div class="tip" id="tip" style="bottom:${SOIL}px"><i class="ear"></i><span id="tag"></span></div>`)
+    el.world.innerHTML = parts.join('')
+    plant = $('plant'); tip = $('tip'); tag = $('tag')
+  }
+
+  // Put the stalk at height h (px) and move the camera to keep its tip in view.
+  function setHeight(h) {
+    const H = el.grow.clientHeight || 430
+    plant.style.height = `${h}px`
+    tip.style.bottom = `${SOIL + h}px`
+    el.world.style.transform = `translateY(${SOIL + h - H * 0.6}px)`
+  }
+
+  async function load() {
+    const manifest = await (await fetch('prompts/manifest.json')).json()
+    const files = await Promise.all(manifest.prompts.map(k =>
+      fetch(`prompts/${k}.json`).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))
+    all = bank = files.filter(d => d && d.answers && d.answers.length)
+    const only = new URLSearchParams(location.search).get('prompt')
+    if (only) { bank = all.filter(d => d.key === only); mode = 'single' }
+    paintStart()
+    buildWorld()
+  }
+
+  function paintStart() {
+    const done = mode !== 'single' && dailyDone()
+    if (done) mode = 'practice'
+    const n = Math.min(ROUNDS, bank.length)
+    el.count.textContent = done ? `You played today’s field: ${done.pts} pts. New one at midnight!`
+      : mode === 'single' ? `1 prompt · ${SECONDS} seconds`
+      : `Today’s field · ${n} prompts · ${SECONDS} seconds each`
+    el.begin.firstChild.textContent = done ? 'Practice with random prompts ' : 'Begin '
+    el.begin.disabled = !bank.length
+  }
+
+  function begin() {
+    Sound.unlock()
+    rounds = mode === 'daily' ? dailySet(bank) : shuffle(bank, Math.random).slice(0, ROUNDS)
+    results = []; misses = []; i = 0; totalFt = 0; totalPts = 0
+    el.score.textContent = '0 pts'
+    document.body.classList.add('playing')
+    el.steps.innerHTML = rounds.map(() => '<i></i>').join('')
+    startRound()
+  }
+
+  function startRound() {
+    const p = rounds[i]
+    if (!p.matcher) p.matcher = KrillionMatcher.createMatcher(p.answers)
+    el.round.textContent = `ROUND ${i + 1} / ${rounds.length}`
+    ;[...el.steps.children].forEach((x, k) => { x.className = k < i ? 'done' : k === i ? 'now' : '' })
+    el.q.textContent = p.prompt
+    attempts = []
+    el.answer.value = ''
+    el.hint.textContent = ''
+    el.reportNow.hidden = true
+    el.choices.innerHTML = ''
+    el.clock.lastChild.textContent = `${SECONDS}s`
+    el.clock.classList.remove('low')
+    el.bar.style.transition = 'none'
+    el.bar.style.transform = 'scaleX(1)'
+    // Read the prompt first; the clock starts after a short countdown.
+    el.answer.disabled = true; el.submit.disabled = true
+    el.ready.hidden = false
+    show(el.entry)
+    live = false
+    clearTimeout(readyTimer)
+    readyTimer = setTimeout(goLive, READY_MS)
+  }
+
+  function goLive() {
+    el.ready.hidden = true
+    el.answer.disabled = false; el.submit.disabled = false
+    el.answer.focus()
+    live = true
+    lastLeft = SECONDS
+    roundStart = performance.now()
+    Sound.go()
+    deadline = performance.now() + SECONDS * 1000
+    requestAnimationFrame(() => {
+      el.bar.style.transition = `transform ${SECONDS}s linear`
+      el.bar.style.transform = 'scaleX(0)'
+    })
+    tick()
+    clearInterval(timer)
+    timer = setInterval(tick, 100)
+  }
+
+  function tick() {
+    const left = Math.max(0, Math.ceil((deadline - performance.now()) / 1000))
+    el.clock.lastChild.textContent = `${left}s`
+    el.clock.classList.toggle('low', left <= 5)
+    if (left !== lastLeft && left <= 5 && left > 0 && live) Sound.tick(left === 1)
+    lastLeft = left
+    if (left === 0 && live) finishRound(null, '')
+  }
+
+  // Where else do we know this guess from? Only confident matches (exact name/alias or one typo).
+  function knownElsewhere(p, typed) {
+    const sure = r => r.status === 'match' && (r.method === 'exact' || r.distance <= 1)
+    const ex = p.excluded || {}
+    const held = [...(ex.out_of_scope || []), ...(ex.rejected || [])].map(x => ({ name: x.name, aliases: [] }))
+    if (held.length) {
+      p.heldMatcher = p.heldMatcher || KrillionMatcher.createMatcher(held)
+      const r = p.heldMatcher.match(typed)
+      if (sure(r)) return { text: `We’ve looked at ${r.answer.name} for this one and left it off for now.`, where: 'held' }
+    }
+    const group = GROUPS.find(g => g.includes(p.key)) || []
+    for (const key of group) {
+      if (key === p.key) continue
+      const o = all.find(d => d.key === key)
+      if (!o) continue
+      o.matcher = o.matcher || KrillionMatcher.createMatcher(o.answers)
+      const r = o.matcher.match(typed)
+      if (sure(r)) {
+        const list = o.prompt.replace(/^Name (a|an) /i, '')
+        return { text: `${r.answer.name} is on our “${list}” list, not this one.`, where: key }
+      }
+    }
+    return null
+  }
+
+  function submit(e) {
+    e.preventDefault()
+    if (!live) return
+    const typed = el.answer.value.trim()
+    if (!typed) return
+    attempts.push(typed)
+    const r = rounds[i].matcher.match(typed)
+    if (r.status === 'match') return finishRound(r.answer, typed)
+    const elsewhere = r.status === 'none' ? knownElsewhere(rounds[i], typed) : null
+    let miss = misses.find(m => m.round === i && m.text.toLowerCase() === typed.toLowerCase())
+    if (!miss) {
+      miss = { round: i, key: rounds[i].key, prompt: rounds[i].prompt, text: typed, known_in: elsewhere ? elsewhere.where : '', reported: false }
+      misses.push(miss)
+    }
+    el.choices.innerHTML = ''
+    el.reportNow.hidden = true
+    if (r.status === 'ambiguous') {
+      Sound.maybe()
+      el.hint.textContent = 'Did you mean…'
+      for (const opt of r.options) {
+        const b = document.createElement('button')
+        b.type = 'button'
+        b.textContent = opt.name
+        b.addEventListener('click', () => {
+          misses = misses.filter(m => !(m.round === i && m.text === typed))
+          finishRound(opt, typed)
+        })
+        el.choices.appendChild(b)
+      }
+    } else {
+      Sound.nope()
+      el.hint.textContent = elsewhere ? elsewhere.text : `“${typed}” didn’t take root. Try another!`
+      offerReport(miss)
+      el.entry.classList.remove('shake'); void el.entry.offsetWidth; el.entry.classList.add('shake')
+    }
+    el.answer.select()
+  }
+
+  // Report a rejected guess right away; the clock keeps running so they can keep guessing.
+  function offerReport(miss) {
+    el.reportNow.hidden = false
+    el.reportNow.disabled = miss.reported
+    el.reportNow.dataset.text = miss.text
+    el.reportNow.textContent = miss.reported ? `Reported “${miss.text}”. Keep guessing!` : `Should “${miss.text}” count? Report it`
+    el.reportNow.onclick = async () => {
+      if (miss.reported) return
+      miss.reported = true
+      el.reportNow.disabled = true
+      el.reportNow.textContent = 'Reporting…'
+      await sendFeedback(missPayload(miss))
+      if (el.reportNow.dataset.text === miss.text) el.reportNow.textContent = `Reported “${miss.text}”. Keep guessing!`
+      if (live) el.answer.focus()
+    }
+  }
+
+  function missPayload(m) {
+    const r = results.find(x => x.key === m.key)
+    return { type: 'missing_answer', prompt_key: m.key, prompt: m.prompt, typed: m.text, final_answer: r && r.answer ? r.answer.name : '', note: m.known_in ? `known in: ${m.known_in}` : '' }
+  }
+
+  function finishRound(answer, typed) {
+    if (!live) return
+    live = false
+    clearInterval(timer)
+    const p = rounds[i]
+    const tierKey = answer ? scoreTier(p, answer) : null
+    const t = tierKey ? TIERS[tierKey] : null
+    const ft = t ? rand(t.land[0], t.land[1]) : 0
+    results.push({ key: p.key, prompt: p.prompt, answer, typed, tier: tierKey, pts: t ? t.pts : 0, ft })
+    track('round', {
+      prompt_key: p.key, prompt: p.prompt, round: i + 1, typed: typed || '', final_answer: answer ? answer.name : '',
+      tier: tierKey || 'miss', pts: t ? t.pts : 0, guesses: attempts.join(' | '), ms: Math.round(performance.now() - roundStart),
+    })
+    grow(p, answer, typed, tierKey, ft)
+  }
+
+  // The stalk grows, the camera follows its tip, then the reveal card pops up.
+  function grow(p, answer, typed, tierKey, ft) {
+    const t = tierKey ? TIERS[tierKey] : null
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
+    el.reveal.hidden = true
+    el.reveal.className = 'reveal'
+    tag.textContent = answer ? answer.name : (typed ? typed : 'no answer')
+    tip.className = `tip${tierKey === 'krillion' ? ' gold' : ''}${t ? '' : ' seed'}`
+    plant.className = `plant${tierKey === 'krillion' ? ' gold' : ''}`
+    show(el.grow)
+    setHeight(0)
+    el.grow.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' })
+    totalFt += ft
+    totalPts += t ? t.pts : 0
+    el.score.textContent = `${totalPts - (t ? t.pts : 0)} pts`
+    el.height.textContent = '0 ft'
+    const target = t ? s(ft) : 0
+    const duration = !t || reduce ? 0 : GROW_MS * (0.45 + 0.55 * Math.min(1, target / TOP))
+    const ease = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2
+    if (t) {
+      Sound.plant()
+      Sound.grow(duration, Array.from({ length: 48 }, (_, n) => ease(n / 47) * target / TOP))
+    }
+    const t0 = performance.now()
+    const frame = now => {
+      const k = duration ? Math.min(1, (now - t0) / duration) : 1
+      const h = target * ease(k)
+      setHeight(h)
+      el.height.textContent = fmtFt(k === 1 ? ft : ftAt(h))
+      if (k < 1) requestAnimationFrame(frame)
+      else setTimeout(() => revealCard(p, answer, typed, tierKey, ft), t ? 200 : 350)
+    }
+    requestAnimationFrame(frame)
+  }
+
+  function revealCard(p, answer, typed, tierKey, ft) {
+    const t = tierKey ? TIERS[tierKey] : null
+    Sound.reveal(tierKey)
+    if (t && navigator.vibrate && (tierKey === 'krillion' || tierKey === 'deep_cut')) navigator.vibrate(tierKey === 'krillion' ? [40, 60, 40, 60, 120] : 40)
+    el.score.textContent = `${totalPts} pts`
+    el.rvTier.textContent = t ? t.label : (misses.some(m => m.round === i) ? 'Not on our list' : 'Time’s up')
+    el.rvTier.dataset.tier = tierKey || 'none'
+    el.rvAnswer.textContent = answer ? answer.name : 'Nothing sprouted this round.'
+    el.rvPts.textContent = t ? `+${t.pts} pts · grew ${fmtFt(ft)}` : '+0 pts'
+    const bits = []
+    if (t) bits.push(t.note)
+    if (answer && answer.status === 'closed') bits.push('Closed now, but it counts.')
+    el.rvNote.textContent = bits.join(' ')
+    fillReportRow(p, answer, typed)
+    el.next.textContent = i + 1 < rounds.length ? 'Next ▲' : 'See your cornfield ▲'
+    el.reveal.hidden = false
+    el.reveal.className = `reveal in${tierKey === 'krillion' ? ' gold' : ''}`
+    // Lift the camera so the ear and its label stay visible above the card.
+    const H = el.grow.clientHeight || 430
+    const lift = Math.max(0, Math.min(H - 80, el.reveal.offsetHeight + 30) - H * 0.6)
+    el.world.style.transition = 'transform .35s ease-out'
+    el.world.style.transform = `translateY(${SOIL + (t ? s(ft) : 0) - H * 0.6 - lift}px)`
+    setTimeout(() => { el.world.style.transition = '' }, 400)
+    el.next.focus()
+  }
+
+  // ---------- reports ----------
+  // A player can flag (a) something they typed that we didn't recognize, and
+  // (b) a match that isn't what they meant. Both go to the team for review.
+  function looseMatch(typed, answer) {
+    const n = KrillionMatcher.normalize
+    const want = n(typed)
+    return [answer.name, ...(answer.aliases || [])].some(a => n(a) === want)
+  }
+
+  function fillReportRow(p, answer, typed) {
+    el.rvReport.innerHTML = ''
+    const add = (label, payload, onSent) => {
+      const b = document.createElement('button')
+      b.type = 'button'
+      b.className = 'link'
+      b.textContent = label
+      b.addEventListener('click', async () => {
+        b.disabled = true
+        const how = await sendFeedback(payload)
+        b.textContent = how === 'sent' ? 'Reported. Thanks!' : 'Saved. Thanks!'
+        if (onSent) onSent()
+      })
+      el.rvReport.appendChild(b)
+    }
+    if (answer && typed && !looseMatch(typed, answer)) {
+      add(`I didn’t mean ${answer.name}`, { type: 'wrong_match', prompt_key: p.key, prompt: p.prompt, typed, matched: answer.name })
+    }
+  }
+
+  function readQueue() {
+    try { return JSON.parse(localStorage.getItem('feedback') || '[]') } catch (_) { return [] }
+  }
+  function saveQueue(q) {
+    try { localStorage.setItem('feedback', JSON.stringify(q.slice(-300))) } catch (_) {}
+  }
+
+  // Sends to CFG.feedbackUrl (Apps Script web app). Without one, keeps it on this device.
+  async function sendFeedback(payload) {
+    const item = { ...payload, player: PLAYER, mode, day: TODAY, build: CFG.build || 'dev', at: new Date().toISOString() }
+    for (const k of Object.keys(item)) if (typeof item[k] === 'string') item[k] = item[k].slice(0, 400)
+    if (CFG.feedbackUrl) {
+      try {
+        // text/plain + no-cors: a "simple" request Apps Script accepts without a CORS preflight.
+        await fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) })
+        return 'sent'
+      } catch (_) { /* offline: fall through and keep it */ }
+    }
+    const q = readQueue(); q.push(item); saveQueue(q)
+    return 'saved'
+  }
+
+  function updateReportAll() {
+    const unreported = misses.filter(m => !m.reported).length
+    const queued = CFG.feedbackUrl ? 0 : readQueue().length
+    el.reportAll.disabled = false
+    if (unreported) {
+      el.reportAll.textContent = `Report ${unreported} unrecognized answer${unreported === 1 ? '' : 's'}`
+      el.reportAll.dataset.mode = 'report'
+    } else if (queued) {
+      el.reportAll.textContent = `Copy ${queued} saved report${queued === 1 ? '' : 's'}`
+      el.reportAll.dataset.mode = 'copy'
+    }
+    el.reportAll.hidden = !unreported && !queued
+  }
+
+  // ---------- results ----------
+  function next() {
+    i++
+    if (i < rounds.length) startRound()
+    else showSummary()
+  }
+
+  function showSummary() {
+    ;[...el.steps.children].forEach(x => { x.className = 'done' })
+    el.round.textContent = 'HARVEST'
+    el.clock.lastChild.textContent = '—'
+    el.clock.classList.remove('low')
+    el.total.textContent = `${totalPts} pts`
+    el.rating.textContent = RATINGS.find(([min]) => totalPts >= min)[1]
+    el.dug.textContent = `Your cornfield grew ${fmtFt(totalFt)} in all.`
+    // The cornfield: one stalk per round, same log scale as the game, shrunk to fit.
+    el.field.innerHTML = ''
+    results.forEach((r, k) => {
+      const col = document.createElement('div')
+      col.className = `stalk${r.tier ? '' : ' miss'}${r.tier === 'krillion' ? ' gold' : ''}`
+      col.style.setProperty('--h', r.tier ? (14 + 86 * s(r.ft) / TOP).toFixed(1) : '0')
+      col.style.setProperty('--d', `${k * 140}ms`)
+      col.dataset.tier = r.tier || 'none'
+      col.title = `${r.prompt}: ${r.answer ? r.answer.name : 'no answer'}`
+      col.innerHTML = '<div class="mini"><i></i><i></i><b></b></div><span></span>'
+      col.lastChild.textContent = r.tier ? TIERS[r.tier].emoji : MISS_EMOJI
+      el.field.appendChild(col)
+    })
+    el.log.innerHTML = ''
+    for (const r of results) {
+      const li = document.createElement('li')
+      const t = r.tier ? TIERS[r.tier] : null
+      li.innerHTML = '<span></span><b></b>'
+      li.firstChild.textContent = `${t ? t.emoji : MISS_EMOJI} ${r.prompt.replace(/^Name (a|an) /i, '')}: ${r.answer ? r.answer.name : '—'}`
+      li.lastChild.textContent = t ? `${t.label} · ${t.pts}` : '0'
+      li.dataset.tier = r.tier || 'none'
+      el.log.appendChild(li)
+    }
+    updateReportAll()
+    const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
+    if (mode === 'daily') store.set('daily', JSON.stringify({ day: TODAY, pts: totalPts, grid }))
+    track('game', { pts: totalPts, note: grid })
+    el.again.textContent = mode === 'single' ? 'Play again' : mode === 'daily' ? 'Practice with random prompts' : 'Another practice round'
+    vote = ''
+    el.rate.hidden = false
+    el.rate.querySelectorAll('button').forEach(b => b.classList.remove('picked'))
+    el.rateMore.hidden = true
+    el.rateMore.reset()
+    show(el.summary)
+    Sound.done()
+    el.share.focus()
+  }
+
+  async function copy(text, button) {
+    try { await navigator.clipboard.writeText(text) } catch (_) { return false }
+    const old = button.textContent
+    button.textContent = 'Copied!'
+    setTimeout(() => { button.textContent = old }, 1500)
+    return true
+  }
+
+  async function reportAll() {
+    if (el.reportAll.dataset.mode === 'copy') {
+      return copy(readQueue().map(x => JSON.stringify(x)).join('\n'), el.reportAll)
+    }
+    el.reportAll.disabled = true
+    for (const m of misses.filter(m => !m.reported)) {
+      m.reported = true
+      await sendFeedback(missPayload(m))
+    }
+    updateReportAll()
+    if (el.reportAll.hidden) {
+      el.reportAll.hidden = false
+      el.reportAll.disabled = true
+      el.reportAll.textContent = 'Reported. Thanks!'
+    }
+  }
+
+  // ---------- suggest a prompt ----------
+  function openSuggest() {
+    el.suggestForm.reset()
+    el.suggestMsg.textContent = ''
+    el.suggest.showModal()
+  }
+
+  async function sendSuggestion(e) {
+    e.preventDefault()
+    const f = new FormData(el.suggestForm)
+    const prompt = String(f.get('prompt') || '').trim()
+    if (prompt.length < 6) { el.suggestMsg.textContent = 'Write the question first.'; return }
+    const examples = ['ex1', 'ex2', 'ex3'].map(k => String(f.get(k) || '').trim()).filter(Boolean)
+    const how = await sendFeedback({ type: 'prompt_idea', prompt, typed: examples.join(' | '), note: String(f.get('note') || '').trim() })
+    el.suggestMsg.textContent = how === 'sent' ? 'Sent! Thanks for the idea.' : 'Saved on this device. Thanks!'
+    if (!el.summary.hidden) updateReportAll()
+    setTimeout(() => el.suggest.close(), 1100)
+  }
+
+  // ---------- sound toggle ----------
+  function paintSound() {
+    const on = Sound.isOn()
+    el.sound.setAttribute('aria-pressed', String(on))
+    el.sound.setAttribute('aria-label', 'Sound')
+    el.sound.title = on ? 'Sound on: click to mute' : 'Sound off: click to unmute'
+    el.sound.classList.toggle('off', !on)
+  }
+
+  el.begin.addEventListener('click', begin)
+  el.entry.addEventListener('submit', submit)
+  el.next.addEventListener('click', next)
+  el.again.addEventListener('click', () => { if (mode === 'daily') mode = 'practice'; begin() })
+  el.share.addEventListener('click', () => {
+    const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
+    const label = mode === 'daily' ? TODAY : 'practice'
+    copy(`UIUC Krillion (beta) ${label}\n${totalPts} pts · ${fmtFt(totalFt)} of corn\n${grid}`, el.share)
+  })
+  // One-tap "was this fun?" with an optional comment.
+  el.rate.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    vote = b.dataset.vote
+    el.rate.querySelectorAll('button').forEach(x => x.classList.toggle('picked', x === b))
+    track('rating', { vote, pts: totalPts })
+    el.rateMore.hidden = false
+    el.rateNote.focus()
+  }))
+  el.rateMore.addEventListener('submit', e => {
+    e.preventDefault()
+    const note = el.rateNote.value.trim()
+    if (note) track('rating', { vote, pts: totalPts, note })
+    el.rateMore.hidden = true
+    el.rate.hidden = true
+    el.dug.textContent += ' Thanks for the feedback!'
+  })
+  el.reportAll.addEventListener('click', reportAll)
+  el.suggestForm.addEventListener('submit', sendSuggestion)
+  document.querySelectorAll('[data-suggest]').forEach(b => b.addEventListener('click', openSuggest))
+  el.sound.addEventListener('click', () => { Sound.toggle(); paintSound(); if (Sound.isOn()) Sound.go() })
+  paintSound()
+
+  // ---------- light / dark ----------
+  // Light by default. The inline script in index.html applies a saved choice before paint;
+  // this keeps the button in sync and saves the player's choice.
+  const themeBtn = $('theme')
+  function setTheme(dark) {
+    document.documentElement.classList.toggle('dark', dark)
+    themeBtn.setAttribute('aria-pressed', String(dark))
+    themeBtn.title = dark ? 'Switch to light mode' : 'Switch to dark mode'
+  }
+  setTheme(document.documentElement.classList.contains('dark'))
+  themeBtn.addEventListener('click', () => {
+    const dark = !document.documentElement.classList.contains('dark')
+    store.set('theme', dark ? 'dark' : 'light')
+    setTheme(dark)
+  })
+  document.querySelectorAll('[data-dialog]').forEach(b =>
+    b.addEventListener('click', () => document.getElementById(b.dataset.dialog).showModal()))
+
+  load().catch(err => {
+    el.count.textContent = 'Couldn’t load prompts. Run a local server (see README).'
+    el.begin.disabled = true
+    console.error(err)
+  })
+})()

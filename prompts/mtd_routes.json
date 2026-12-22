@@ -1,0 +1,520 @@
+{
+  "prompt": "Name an MTD bus route",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Current Champaign-Urbana Mass Transit District (MTD) routes per mtd.org. Aliases should include route number alone, color name alone, and number+color (e.g. \"22\", \"Illini\", \"22 Illini\"). Note day/evening/weekend variants as one route.",
+  "gem": {
+    "name": "180 Lime",
+    "why": "It is a real, active route that a few players living off-campus in southwest Champaign will actually type. Its odd three-digit number and fruit-color name make it a satisfying find, and unlike the on-demand Connect services it is clearly a bus route."
+  },
+  "too_clever": [
+    "21 Raven",
+    "24 Link",
+    "22 Illini Limited",
+    "SafeRides",
+    "5 Green"
+  ],
+  "answers": [
+    {
+      "name": "1 Yellow",
+      "aliases": [
+        "1",
+        "Yellow",
+        "1 Yellow",
+        "100",
+        "100 Yellow",
+        "Yellow Late Night",
+        "100 Yellow Late Night"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "MTD fixed route (Champaign Walmart & Meijer - Illinois Terminal - Ikenberry - Lot E-14 - Savoy)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/riding/"
+      ]
+    },
+    {
+      "name": "12 Teal",
+      "aliases": [
+        "12",
+        "Teal",
+        "12 Teal",
+        "120",
+        "120 Teal",
+        "Teal Late Night"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "MTD fixed route (Orchard Downs - PAR & FAR - McKinley - Krannert Center - Illini Union - Engineering Quad - Illinois Terminal)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/riding/"
+      ]
+    },
+    {
+      "name": "13 Silver",
+      "aliases": [
+        "13",
+        "Silver",
+        "13 Silver",
+        "130",
+        "130 Silver"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "MTD fixed route (Lincoln Square - Ceramics - Illini Union - Transit Plaza - UI Main Library - McKinley - PAR)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/riding/"
+      ]
+    },
+    {
+      "name": "22 Illini",
+      "aliases": [
+        "22",
+        "Illini",
+        "22 Illini",
+        "220",
+        "220 Illini"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "MTD fixed route (Eastern Illinois Foodbank - north Champaign apartments - campus)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/riding/"
+      ]
+    },
+    {
+      "name": "10 Gold",
+      "aliases": [
+        "10",
+        "Gold",
+        "10 Gold"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "MTD fixed route (Town & Country - Crystal Lake Park - Lincoln Square - Ceramics - UI Main Library)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "2 Red",
+      "aliases": [
+        "2",
+        "Red",
+        "2 Red",
+        "20",
+        "20 Red"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "MTD fixed route (Champaign Walmart - Illinois Terminal - Illini Union - Krannert Center - Carle - Urbana)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "21 Raven",
+      "aliases": [
+        "21",
+        "Raven",
+        "21 Raven"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "MTD fixed route (Vet-Med - PAR & FAR - South Quad - UI Main Library - Transit Plaza - Illini Union - Krannert Center - McKinley)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "24 Link",
+      "aliases": [
+        "24",
+        "Link",
+        "24 Link"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "MTD fixed route (Research Park - E-14 - ARC - UI Main Library - Transit Plaza - DCL - ECE - Beckman - Siebel)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "5 Green",
+      "aliases": [
+        "5",
+        "Green",
+        "5 Green",
+        "50",
+        "50 Green",
+        "Green Late Night",
+        "50 Green Late Night"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "MTD fixed route (Scottswood - Brookens - Urbana - Lincoln Square - campus - Champaign)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/riding/"
+      ]
+    },
+    {
+      "name": "14 Navy",
+      "aliases": [
+        "14",
+        "Navy",
+        "14 Navy"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "MTD fixed route (Illinois Terminal - Midtown - Ikenberry - ARC - Law Building - Lot E-14 - Ashton Woods)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "22 Illini Limited",
+      "aliases": [
+        "Illini Limited",
+        "22 Illini Limited",
+        "220 Illini Limited"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "MTD fixed route (Eastern Illinois Foodbank - north Champaign apartments - campus)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "3 Lavender",
+      "aliases": [
+        "3",
+        "Lavender",
+        "3 Lavender",
+        "30",
+        "30 Lavender"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "MTD fixed route (Champaign Meijer & Walmart - AMC - Interstate Research Park - Garden Hills)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "4 Blue",
+      "aliases": [
+        "4",
+        "Blue",
+        "4 Blue"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "MTD fixed route (Illinois Terminal - Transit Plaza - Education Building - Law Building - ARC - south Champaign)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "6 Orange",
+      "aliases": [
+        "6",
+        "Orange",
+        "6 Orange"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "MTD fixed route (Edgewood - MTD Campus - Lincoln Square - Carle/OSF - Illinois Terminal - Round Barn)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "8 Bronze",
+      "aliases": [
+        "8",
+        "Bronze",
+        "8 Bronze"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "MTD fixed route (Lincoln Square - Urbana High - Orchard Downs - South Quad - Law Building)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "SafeRides",
+      "aliases": [
+        "SafeRides",
+        "Safe Rides",
+        "SafeRides Connect"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "MTD on-demand service (daily, night)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "11 Ruby",
+      "aliases": [
+        "Ruby",
+        "110",
+        "110 Ruby",
+        "11",
+        "11 Ruby"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "MTD fixed route (Farm & Fleet - North Willow - Lincoln Square - MTD Campus)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/",
+        "https://www.transit.wiki/Champaign-Urbana_MTD_routes"
+      ]
+    },
+    {
+      "name": "13 Silver Limited",
+      "aliases": [
+        "Silver Limited",
+        "130 Silver Limited",
+        "13 Silver Limited"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "MTD fixed route (Lincoln Square - Ceramics - Illini Union - Transit Plaza - UI Main Library)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "16 Pink",
+      "aliases": [
+        "16",
+        "Pink",
+        "16 Pink"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "MTD fixed route (Parkland College - Round Barn - Old Farm - Christie on Windsor - YMCA)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "280 tranSPORT",
+      "aliases": [
+        "280",
+        "tranSPORT",
+        "Transport",
+        "280 tranSPORT",
+        "280 Transport"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "MTD gameday route (Hill St. Parking Deck / Engineering Quad / Illini Union - Memorial Stadium)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "7 Grey",
+      "aliases": [
+        "7",
+        "Grey",
+        "Gray",
+        "7 Grey",
+        "7 Gray",
+        "70",
+        "70 Grey",
+        "70 Gray"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "MTD fixed route (Post Office - Urbana Walmart - Lincoln Square - Carle - OSF - Illinois Terminal)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "9 Brown",
+      "aliases": [
+        "9",
+        "Brown",
+        "9 Brown"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "MTD fixed route (Parkland College - DSC - North Prospect - Illinois Terminal - Transit Plaza - Lot E-14)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "17 Cherry",
+      "aliases": [
+        "17",
+        "Cherry",
+        "17 Cherry"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "MTD fixed route",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "180 Lime",
+      "aliases": [
+        "Lime",
+        "180",
+        "180 Lime"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "MTD fixed route (Round Barn - Old Farm - Lincolnshire - Robeson Park - YMCA - County Market)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "Northeast Connect",
+      "aliases": [
+        "Northeast Connect",
+        "NE Connect"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "MTD on-demand service (weekday day)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    },
+    {
+      "name": "West Connect",
+      "aliases": [
+        "West Connect"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "MTD on-demand service (weekday day)",
+      "sources": [
+        "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+        "https://mtd.org/maps-and-schedules/routes/"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": []
+  },
+  "review": {
+    "alias_collisions": [
+      "'100' (1 Yellow) vs '10' (10 Gold)",
+      "'100' (1 Yellow) vs '110' (11 Ruby)",
+      "'100' (1 Yellow) vs '120' (12 Teal)",
+      "'100' (1 Yellow) vs '130' (13 Silver)",
+      "'100' (1 Yellow) vs '180' (180 Lime)",
+      "'20' (2 Red) vs '30' (3 Lavender)",
+      "'20' (2 Red) vs '50' (5 Green)",
+      "'20' (2 Red) vs '70' (7 Grey)",
+      "'20' (2 Red) vs '10' (10 Gold)",
+      "'20' (2 Red) vs '120' (12 Teal)",
+      "'20' (2 Red) vs '21' (21 Raven)",
+      "'20' (2 Red) vs '22' (22 Illini)",
+      "'20' (2 Red) vs '220' (22 Illini)",
+      "'20' (2 Red) vs '24' (24 Link)",
+      "'20' (2 Red) vs '280' (280 tranSPORT)",
+      "'30' (3 Lavender) vs '50' (5 Green)",
+      "'30' (3 Lavender) vs '70' (7 Grey)",
+      "'30' (3 Lavender) vs '10' (10 Gold)",
+      "'30' (3 Lavender) vs '130' (13 Silver)",
+      "'50' (5 Green) vs '70' (7 Grey)",
+      "'50' (5 Green) vs '10' (10 Gold)",
+      "'70' (7 Grey) vs '10' (10 Gold)",
+      "'10' (10 Gold) vs '110' (11 Ruby)",
+      "'10' (10 Gold) vs '11' (11 Ruby)",
+      "'10' (10 Gold) vs '12' (12 Teal)",
+      "'10' (10 Gold) vs '120' (12 Teal)",
+      "'10' (10 Gold) vs '13' (13 Silver)",
+      "'10' (10 Gold) vs '130' (13 Silver)",
+      "'10' (10 Gold) vs '14' (14 Navy)",
+      "'10' (10 Gold) vs '16' (16 Pink)",
+      "'10' (10 Gold) vs '17' (17 Cherry)",
+      "'10' (10 Gold) vs '180' (180 Lime)",
+      "'110' (11 Ruby) vs '120' (12 Teal)",
+      "'110' (11 Ruby) vs '130' (13 Silver)",
+      "'110' (11 Ruby) vs '180' (180 Lime)",
+      "'11' (11 Ruby) vs '12' (12 Teal)",
+      "'11' (11 Ruby) vs '13' (13 Silver)",
+      "'11' (11 Ruby) vs '14' (14 Navy)",
+      "'11' (11 Ruby) vs '16' (16 Pink)",
+      "'11' (11 Ruby) vs '17' (17 Cherry)",
+      "'11' (11 Ruby) vs '21' (21 Raven)",
+      "'12' (12 Teal) vs '13' (13 Silver)",
+      "'12' (12 Teal) vs '14' (14 Navy)",
+      "'12' (12 Teal) vs '16' (16 Pink)",
+      "'12' (12 Teal) vs '17' (17 Cherry)",
+      "'12' (12 Teal) vs '22' (22 Illini)",
+      "'120' (12 Teal) vs '130' (13 Silver)",
+      "'120' (12 Teal) vs '180' (180 Lime)",
+      "'120' (12 Teal) vs '220' (22 Illini)",
+      "'13' (13 Silver) vs '14' (14 Navy)",
+      "'13' (13 Silver) vs '16' (16 Pink)",
+      "'13' (13 Silver) vs '17' (17 Cherry)",
+      "'130' (13 Silver) vs '180' (180 Lime)",
+      "'14' (14 Navy) vs '16' (16 Pink)",
+      "'14' (14 Navy) vs '17' (17 Cherry)",
+      "'14' (14 Navy) vs '24' (24 Link)",
+      "'16' (16 Pink) vs '17' (17 Cherry)",
+      "'pink' (16 Pink) vs 'link' (24 Link)",
+      "'180' (180 Lime) vs '280' (280 tranSPORT)",
+      "'21' (21 Raven) vs '22' (22 Illini)",
+      "'21' (21 Raven) vs '24' (24 Link)",
+      "'22' (22 Illini) vs '24' (24 Link)",
+      "'220' (22 Illini) vs '280' (280 tranSPORT)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  },
+  "official_sources": [
+    "https://mtd.org/maps-and-schedules/routes/",
+    "https://web.archive.org/web/20261023013713/https://mtd.org/maps-and-schedules/routes/",
+    "https://mtd.org/riding/"
+  ],
+  "official_complete": true,
+  "coverage_note": "mtd.org timed out on every direct request from this machine, through both WebFetch and curl. The list comes from the newest Wayback Machine snapshot of the official MTD Routes page, dated 2026-10-23, which is about two months old. I parsed the route data embedded in that page (window.mtd.routes and window.mtd.onDemandRoutes), so the list is the complete set MTD published as of that date. It has 23 fixed-route groups plus 3 on-demand services. Before launch, recheck mtd.org/maps-and-schedules/routes/ in a browser in case the January 2027 service change adds or drops routes.\n\nEach route's weekday-day, night, late-night, Saturday, Sunday and Non-UI-Day variants are merged into one entry. The day number and the 0-suffixed night/weekend number are both listed as aliases (for example 5 and 50 are both Green).\n\nSome judgment calls:\n(a) MTD lists '13 Silver Limited' and '22 Illini Limited' as separate route groups, so they are separate entries here. Bare numbers (13/130, 22/220) and colors stay on the main Silver and Illini entries so that typing '22' is never ambiguous. Merge them into the parent if you prefer.\n(b) Ruby (11) and Lime (18) currently have only night/weekend variants (110, 180). '11' is kept as an alias for Ruby because transit.wiki lists '11 Ruby'. I added no '18' alias for Lime because I found no source for it.\n(c) '280 tranSPORT' is a football gameday-only route. It is included but flagged.\n(d) SafeRides, West Connect and Northeast Connect are listed by MTD under 'On-Demand Routes', not fixed routes. They are included but flagged so you can decide whether they count as 'bus routes'.\n(e) 'Gray' is added as a spelling variant of the official 'Grey'."
+}

@@ -1,0 +1,537 @@
+{
+  "prompt": "Name a go-to late-night food spot on campus",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Places UIUC students get food late at night (after ~10pm), especially after going out. Core = Campustown; include Champaign/Urbana spots students actually go to late, tagged by area. Chains count once. Must actually be open late (or have been, if closed).",
+  "gem": {
+    "name": "Manolo's Pizza & Empanadas",
+    "why": "It's open, beloved and unique to C-U: late-night empanadas on the Urbana side. Students who know it will type it, but it isn't the default Green St chain answer. That makes it satisfying without being obscure for the sake of it."
+  },
+  "too_clever": [
+    "Fat Sandwich Company",
+    "Insomnia Cookies",
+    "Burrito King",
+    "Chopstix",
+    "Cracked: The Egg Came First"
+  ],
+  "answers": [
+    {
+      "name": "Fat Sandwich Company",
+      "aliases": [
+        "Fat Sandwich",
+        "Fat Sandwich Co",
+        "Fat Sandwiches"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown (502 E John St, Champaign)",
+      "sources": [
+        "https://dailyillini.com/features/2016/02/28/best-drunk-food-unofficial-edition",
+        "https://dailyillini.com/uncategorized/2013/12/17/6-places-to-eat-at-midnight",
+        "https://explorecu.org/?p=1767",
+        "https://dailyillini.com/buzz-stories/food-and-restaurants/2025/04/19/drunk-food-stories-that-keep-the-party-going",
+        "https://www.foodlatenight.com/illinois/champaign",
+        "https://www.theodysseyonline.com/best-place-eat-chambana"
+      ]
+    },
+    {
+      "name": "Insomnia Cookies",
+      "aliases": [
+        "Insomnia",
+        "Insomnia Cookie"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown (502 E John St, Johnstowne Centre, Champaign); chain",
+      "sources": [
+        "https://insomniacookies.com/locations/store/52",
+        "https://www.chambanamoms.com/2025/08/17/campustown-university-of-illinois-places-to-eat/",
+        "https://dailyillini.com/uncategorized/2013/12/17/6-places-to-eat-at-midnight",
+        "https://dailyillini.com/features/2018/10/25/restaurant-employees-share-crazy-late-night-experiences/",
+        "https://spoonuniversity.com/?p=37145",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Raising Cane's",
+      "aliases": [
+        "Canes",
+        "Cane's",
+        "Raising Canes"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown (411 E Green St, Champaign); chain",
+      "sources": [
+        "https://locations.raisingcanes.com/il/champaign/411-e-green-st",
+        "https://dailyillini.com/buzz-stories/food-and-restaurants/2025/04/19/drunk-food-stories-that-keep-the-party-going",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Taco Bell",
+      "aliases": [
+        "Taco Bell on Green",
+        "Taco Bell Green Street",
+        "Tacobell"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Campustown (512 E Green St, Champaign). Chain, counts once; other C-U Taco Bells (S Neil, W Springfield) count as the same answer.",
+      "sources": [
+        "https://locations.tacobell.com/il/champaign/512-e--green-street.html",
+        "https://dailyillini.com/buzz-stories/food-and-restaurants/2025/04/19/drunk-food-stories-that-keep-the-party-going"
+      ]
+    },
+    {
+      "name": "Burrito King",
+      "aliases": [
+        "Burrito King Mexican Grill",
+        "Burrito King Green Street",
+        "Tortica's",
+        "Torticas",
+        "Tortica's Grill"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown (408 E Green St, Champaign)",
+      "sources": [
+        "https://explorecu.org/?p=1767",
+        "https://dailyillini.com/?p=323921",
+        "https://dailyillini.com/buzz-stories/food-and-restaurants/2025/04/19/drunk-food-stories-that-keep-the-party-going",
+        "https://www.foodlatenight.com/illinois/champaign",
+        "https://localwiki.org/cu/Burrito_King",
+        "https://www.hercampus.com/?p=575632"
+      ]
+    },
+    {
+      "name": "Chopstix",
+      "aliases": [
+        "Chopsticks",
+        "Chop Stix"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown (202 E Green St, Champaign)",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/12/17/6-places-to-eat-at-midnight",
+        "https://explorecu.org/?p=1767",
+        "https://dailyillini.com/?p=323921",
+        "https://www.foodlatenight.com/illinois/champaign",
+        "https://spoonuniversity.com/lifestyle/u-students-eat-meat-late-night-food-schools"
+      ]
+    },
+    {
+      "name": "Jimmy John's",
+      "aliases": [
+        "Jimmy Johns",
+        "JJ's",
+        "JJ",
+        "Jimmy John"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown (Green St, Champaign); chain",
+      "sources": [
+        "https://dailyillini.com/?p=323921",
+        "https://dailyillini.com/uncategorized/2010/08/12/campus-presents-numerous-ways-to-satisfy-students-late-night-appetites-2/",
+        "https://www.theodysseyonline.com/best-place-eat-chambana"
+      ]
+    },
+    {
+      "name": "McDonald's",
+      "aliases": [
+        "McDonalds",
+        "Mickey D's",
+        "McD's",
+        "McDonald's on Green"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Campustown (616 E Green St, Champaign); chain, counts once",
+      "sources": [
+        "https://dailyillini.com/features/2016/02/28/best-drunk-food-unofficial-edition",
+        "https://startpage.mapquest.com/us/illinois/mcdonalds-351957035"
+      ]
+    },
+    {
+      "name": "Cracked: The Egg Came First",
+      "aliases": [
+        "Cracked",
+        "Cracked Truck",
+        "Cracked on Green"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campustown (619 E Green St storefront, in the former Antonio's space; yellow food truck)",
+      "sources": [
+        "https://www.hercampus.com/?p=575632",
+        "https://dailyillini.com/features/2016/02/28/best-drunk-food-unofficial-edition",
+        "https://spoonuniversity.com/place/cracked-is-now-open-on-green-street-and-we-checked-it-out-for-you",
+        "https://spoonuniversity.com/reviews/follow-yellow-cracked-truck",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Domino's",
+      "aliases": [
+        "Dominos",
+        "Domino's Pizza"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown (102 E Green St, Champaign); chain, counts once",
+      "sources": [
+        "https://www.hercampus.com/?p=594160"
+      ]
+    },
+    {
+      "name": "Late Night (University Housing dining)",
+      "aliases": [
+        "Late Night",
+        "dorm late night"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campus dining halls (University Housing)",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2010/08/12/campus-presents-numerous-ways-to-satisfy-students-late-night-appetites-2/",
+        "https://web.housing.illinois.edu/diningmenus"
+      ]
+    },
+    {
+      "name": "Manolo's Pizza & Empanadas",
+      "aliases": [
+        "Manolo's",
+        "Manolos"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana side of campus (1115 W Oregon St)",
+      "sources": [
+        "https://spoonuniversity.com/reviews/the-10-best-delivery-joints-near-uiuc/",
+        "https://www.hercampus.com/?p=594160",
+        "https://www.hercampus.com/?p=575632",
+        "https://www.theodysseyonline.com/best-place-eat-chambana"
+      ]
+    },
+    {
+      "name": "Merry Ann's Diner",
+      "aliases": [
+        "Merry Ann's",
+        "Merry-Ann's",
+        "Merry Anns"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Champaign (1510 S Neil St). Former campus (1103 W Oregon / 701 S Gregory, Urbana) and downtown (1 E Main) locations no longer appear on the official site.",
+      "sources": [
+        "https://www.merryannsdiner.com/",
+        "https://www.merryannsdiner.com/locations/",
+        "https://www.foodlatenight.com/illinois/champaign",
+        "https://dailyillini.com/uncategorized/2013/12/17/6-places-to-eat-at-midnight",
+        "https://www.theodysseyonline.com/best-place-eat-chambana",
+        "https://isms.illinois.edu/2019/dining_guide.php"
+      ]
+    },
+    {
+      "name": "Papa John's",
+      "aliases": [
+        "Papa Johns"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown (Green St near KAMS, Champaign); chain",
+      "sources": [
+        "https://dailyillini.com/?p=323921",
+        "https://www.hercampus.com/?p=575632"
+      ]
+    },
+    {
+      "name": "Subway",
+      "aliases": [
+        "Subway on Green"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown (616 E Green St, Champaign); chain, counts once",
+      "sources": [
+        "https://restaurants.subway.com/united-states/il/champaign/616-east-green-street"
+      ]
+    },
+    {
+      "name": "Vinny's Pizza By the Slice",
+      "aliases": [
+        "Vinny's",
+        "Vinnys",
+        "Vinny's Pizza"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campustown (Green St, Champaign)",
+      "sources": [
+        "https://dailyillini.com/?p=323921",
+        "https://www.theodysseyonline.com/best-place-eat-chambana"
+      ]
+    },
+    {
+      "name": "Wingin' Out",
+      "aliases": [
+        "Wingin Out",
+        "Winging Out"
+      ],
+      "tier": "rare",
+      "status": "uncertain",
+      "area": "Campustown (301 E Green St, Champaign)",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/12/17/6-places-to-eat-at-midnight",
+        "https://dailyillini.com/features/2016/02/28/best-drunk-food-unofficial-edition",
+        "https://dailyillini.com/features/2018/10/25/restaurant-employees-share-crazy-late-night-experiences/",
+        "https://spoonuniversity.com/?p=37145",
+        "https://menupages.com/wingin-out/301-e-green-st-champaign"
+      ]
+    },
+    {
+      "name": "Antonio's Pizza",
+      "aliases": [
+        "Antonio's",
+        "Antonios"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Campustown (619 E Green St, Champaign); historical",
+      "sources": [
+        "https://spoonuniversity.com/place/antonios-pizza-new-favorite-pizza-parlor",
+        "https://spoonuniversity.com/place/an-open-letter-to-the-greatly-missed-antonio-pizza",
+        "https://dailyillini.com/features/2016/02/28/best-drunk-food-unofficial-edition",
+        "https://spoonuniversity.com/place/cracked-is-now-open-on-green-street-and-we-checked-it-out-for-you"
+      ]
+    },
+    {
+      "name": "Brothers Bar & Grill",
+      "aliases": [
+        "Brothers"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campustown west (601 S 1st St, Champaign)",
+      "sources": [
+        "https://www.foodlatenight.com/illinois/champaign"
+      ]
+    },
+    {
+      "name": "D.P. Dough",
+      "aliases": [
+        "DP Dough",
+        "D P Dough",
+        "DPDough"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campustown (33 E Green St, Champaign)",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/12/17/6-places-to-eat-at-midnight",
+        "https://www.hercampus.com/?p=594160",
+        "https://spoonuniversity.com/lifestyle/u-students-eat-meat-late-night-food-schools"
+      ]
+    },
+    {
+      "name": "Denny's",
+      "aliases": [
+        "Dennys"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "North Champaign (702 W Town Center Blvd); chain, drive from campus",
+      "sources": [
+        "https://locations.dennys.com/IL/CHAMPAIGN"
+      ]
+    },
+    {
+      "name": "Jet's Pizza",
+      "aliases": [
+        "Jet's",
+        "Jets"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign, off campus (401 W Kirby Ave)",
+      "sources": [
+        "https://www.hercampus.com/?p=594160"
+      ]
+    },
+    {
+      "name": "Jurassic Grill",
+      "aliases": [
+        "Jurassic"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campustown (404 E Green St, Champaign)",
+      "sources": [
+        "https://dailyillini.com/features/2014/12/02/jurassic-grill-brings-new-era-of-burgers-to-campus",
+        "https://www.foodlatenight.com/illinois/champaign"
+      ]
+    },
+    {
+      "name": "Murphy's Pub",
+      "aliases": [
+        "Murphy's",
+        "Murphys"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campustown (604 E Green St, Champaign)",
+      "sources": [
+        "https://www.foodlatenight.com/illinois/champaign",
+        "https://dailyillini.com/?p=323921"
+      ]
+    },
+    {
+      "name": "Seven Saints",
+      "aliases": [
+        "7 Saints"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign (32 E Chester St)",
+      "sources": [
+        "https://explorecu.org/?p=1767",
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://spoonuniversity.com/lifestyle/ultimate-student-guide-eating-drinking-university-illinois"
+      ]
+    },
+    {
+      "name": "La Bamba Mexican Restaurant",
+      "aliases": [
+        "La Bamba"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "North Champaign (1905 Glenn Park Dr)",
+      "sources": [
+        "https://www.foodlatenight.com/illinois/champaign"
+      ]
+    },
+    {
+      "name": "Mo's Burritos",
+      "aliases": [
+        "Mo's",
+        "Mos Burritos"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "Champaign (listing at 40 E Green St; food truck on N Prospect; restaurant on N Neil)",
+      "sources": [
+        "https://www.foodlatenight.com/illinois/champaign",
+        "https://www.smilepolitely.com/food-drink/quick-and-affordable-mexican-food-at-mos-burritos-food-truck/",
+        "https://order.online/store/food-truck-mo%27s-burritos-champaign-844934"
+      ]
+    },
+    {
+      "name": "Sharks Fish & Chicken",
+      "aliases": [
+        "Sharks"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "North Champaign (1217 N Prospect Ave)",
+      "sources": [
+        "https://www.foodlatenight.com/illinois/champaign"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Chipotle",
+        "reason": "Closes at 11 p.m. daily (DI 2023), and no source frames it as a late-night spot. Borderline, so I would not count it as valid by default."
+      },
+      {
+        "name": "Lai Lai Wok",
+        "reason": "Closes at 10:30 p.m. (DI 2023). Not a late-night spot."
+      },
+      {
+        "name": "Jarling's Custard Cup",
+        "reason": "ExploreCU lists it, but it closes at 10 p.m. (Sun–Thu) or 11 p.m. (Fri–Sat), is seasonal, and is a frozen custard stand off campus, so it is not an after-going-out spot."
+      },
+      {
+        "name": "Atomic Wings",
+        "reason": "Real, and opened Aug 29, 2024 at 622 E Green St, but no source I could open shows hours past 10 p.m. Its late-night status is unverified."
+      },
+      {
+        "name": "Papa Del's",
+        "reason": "Added as the probable referent of Her Campus's 'Papa D's'. Her Campus lists hours of 10:30 a.m.–11 p.m., so it is borderline at best for late night."
+      },
+      {
+        "name": "Joe's Brewery",
+        "reason": "A bar first, and no source gives late kitchen hours. Students cite it as where they come from (Fat Sandwich is 'around the corner from Joe's'), not where they eat."
+      },
+      {
+        "name": "Black Dog Smoke & Ale House",
+        "reason": "The late-night menu claim came from a Smile Politely snippet on a dev-subdomain page that does not resolve, so it is unverified. Not a student late-night spot."
+      },
+      {
+        "name": "Bunny's Tavern",
+        "reason": "The source returned 403 and the hours came only from a search snippet. It is a townie bar with closing times of midnight to 1 a.m., not a student late-night food spot."
+      },
+      {
+        "name": "Fernando's",
+        "reason": "Chambana Moms (2023) says only 'open late', with no hours. Far from campus and with no student mentions."
+      },
+      {
+        "name": "Encanto",
+        "reason": "Chambana Moms (2023) says only 'open late', with no hours. A downtown Urbana restaurant and bar with no student late-night mentions."
+      },
+      {
+        "name": "The Courier Cafe",
+        "reason": "Wanderlog marks it 'Permanently Closed'. I found no source showing it was open after 10 p.m. or that students used it late at night."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Moe's Southwest Grill",
+        "reason": "The only Champaign location is 2041 S Neil St, off campus, and no source shows it open past about 10 p.m. Players who type 'Moe's' most likely mean Mo's Burritos, whose 'Mo's' alias covers it."
+      },
+      {
+        "name": "Tortica's Grill",
+        "reason": "Merged into Burrito King as an alias. LocalWiki ties it to the same 408 E Green St location."
+      },
+      {
+        "name": "Mid Summer Lounge",
+        "reason": "Not shown to be late night. The fetched Chambana Moms 2025 article mentions only dumplings, noodles and soup, with no late hours, and the 'late-night' claim came only from a search summary."
+      },
+      {
+        "name": "Papa D's",
+        "reason": "Unidentifiable. Her Campus gives no location, hours or type. Probably Papa Del's, which was added separately with fits_scope false because it closes at 11 p.m."
+      },
+      {
+        "name": "Which Wich",
+        "reason": "Mis-attributed: Spoon only says to 'shake up your midnight snack' with a sandwich on a delivery list, gives no hours, and I found no evidence of a late-night campus location."
+      },
+      {
+        "name": "Pandamonium Doughnuts",
+        "reason": "Wrong kind of thing: Spoon says the doughnuts are baked overnight but sold from the morning opening until they sell out. It is not a place students eat late at night."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [
+      "'vinnys' (Vinny's Pizza By the Slice) vs 'dennys' (Denny's)"
+    ],
+    "closed_or_uncertain": [
+      "Cracked: The Egg Came First [uncertain] tier=rare",
+      "Late Night (University Housing dining) [uncertain] tier=rare",
+      "Vinny's Pizza By the Slice [uncertain] tier=rare",
+      "Wingin' Out [uncertain] tier=rare",
+      "Antonio's Pizza [closed] tier=deep_cut",
+      "Brothers Bar & Grill [uncertain] tier=deep_cut",
+      "D.P. Dough [uncertain] tier=deep_cut",
+      "Jurassic Grill [uncertain] tier=deep_cut",
+      "La Bamba Mexican Restaurant [uncertain] tier=krillion",
+      "Mo's Burritos [uncertain] tier=krillion",
+      "Sharks Fish & Chicken [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}

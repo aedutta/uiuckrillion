@@ -1,0 +1,2216 @@
+{
+  "prompt": "Name a major at UIUC",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
+  "scope": "Undergraduate majors currently offered at UIUC per the official Academic Catalog (catalog.illinois.edu). Concentrations do not count as separate majors; note them in aliases only if students commonly call them by that name.",
+  "gem": {
+    "name": "Computer Science + Crop Sciences",
+    "why": "It is the most UIUC answer possible: the CS powerhouse meets the corn fields. It is a real, current CS+X degree that students joke about, so a few players will actually type it, and getting it feels great. It is satisfying without being unfair."
+  },
+  "too_clever": [
+    "Actuarial Science",
+    "Statistics and Computer Science",
+    "Computer Science + Economics",
+    "Mathematics and Computer Science",
+    "Agricultural and Consumer Economics",
+    "Atmospheric Sciences",
+    "Nuclear, Plasma, and Radiological Engineering",
+    "Animal Sciences",
+    "Integrative Biology",
+    "Information Sciences + Data Science"
+  ],
+  "answers": [
+    {
+      "name": "Computer Science",
+      "aliases": [
+        "CS",
+        "Comp Sci"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Finance",
+      "aliases": [
+        "Fin"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Mechanical Engineering",
+      "aliases": [
+        "MechE",
+        "ME",
+        "Mech E"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Psychology",
+      "aliases": [
+        "Psych"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Accountancy",
+      "aliases": [
+        "Accounting",
+        "Acct",
+        "ACCY"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Aerospace Engineering",
+      "aliases": [
+        "Aero",
+        "Aero Engineering",
+        "AE"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Bioengineering",
+      "aliases": [
+        "BioE",
+        "Biomedical Engineering"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Biology",
+      "aliases": [
+        "Bio"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Chemical Engineering",
+      "aliases": [
+        "ChemE",
+        "Chemical and Biomolecular Engineering",
+        "Chemical & Biomolecular Engineering"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Grainger / LAS (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Chemistry",
+      "aliases": [
+        "Chem"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BS and BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors",
+        "https://catalog.illinois.edu/undergraduate/las/chemistry-bslas/"
+      ]
+    },
+    {
+      "name": "Civil Engineering",
+      "aliases": [
+        "CivE",
+        "Civil"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Communication",
+      "aliases": [
+        "Comm",
+        "Communications"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Computer Engineering",
+      "aliases": [
+        "CompE",
+        "CE"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Economics",
+      "aliases": [
+        "Econ"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Electrical Engineering",
+      "aliases": [
+        "EE"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors",
+        "https://catalog.illinois.edu/undergraduate/engineering/electrical-engineering-bs/"
+      ]
+    },
+    {
+      "name": "English",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "History",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Industrial Engineering",
+      "aliases": [
+        "IE"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors",
+        "https://catalog.illinois.edu/undergraduate/engineering/industrial-engineering-bs/"
+      ]
+    },
+    {
+      "name": "Journalism",
+      "aliases": [
+        "Journ"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "College of Media (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://media.illinois.edu/academics/undergraduate/"
+      ]
+    },
+    {
+      "name": "Kinesiology",
+      "aliases": [
+        "Kin",
+        "Physical Education",
+        "Teacher Education: Kinesiology - Physical Education"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Applied Health Sciences (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Management",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Marketing",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "aliases": [
+        "Math"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Molecular and Cellular Biology",
+      "aliases": [
+        "MCB",
+        "Molecular & Cellular Biology"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Music",
+      "aliases": [
+        "Music Technology"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Fine & Applied Arts (BA)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Physics",
+      "aliases": [
+        "Engineering Physics"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Political Science",
+      "aliases": [
+        "Poli Sci",
+        "PoliSci",
+        "PS"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Sociology",
+      "aliases": [
+        "Soc"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Statistics",
+      "aliases": [
+        "Stats",
+        "Stat"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Statistics and Computer Science",
+      "aliases": [
+        "Stats and CS",
+        "Stat CS",
+        "Stats CS",
+        "STAT + CS",
+        "Statistics & Computer Science"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Actuarial Science",
+      "aliases": [
+        "ActSci",
+        "Actuarial"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Advertising",
+      "aliases": [
+        "Ad",
+        "ADV"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "College of Media (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://media.illinois.edu/academics/undergraduate/"
+      ]
+    },
+    {
+      "name": "African American Studies",
+      "aliases": [
+        "AFRO",
+        "Black Studies"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Agricultural and Biological Engineering",
+      "aliases": [
+        "Agricultural & Biological Engineering",
+        "ABE",
+        "Ag Engineering"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Grainger Engineering / ACES joint (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Agricultural and Consumer Economics",
+      "aliases": [
+        "ACE",
+        "Ag Econ",
+        "Agricultural & Consumer Economics",
+        "Agricultural and Applied Economics",
+        "Agri-Accounting",
+        "Agricultural Accounting",
+        "Consumer Economics and Finance",
+        "Environmental and Resource Economics and Policy",
+        "Financial Planning",
+        "Food and Agribusiness Management",
+        "Public Policy and Law"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "ACES (BS); aliases include its concentrations",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees",
+        "https://catalog.illinois.edu/undergraduate/aces/agricultural-consumer-economics-bs/"
+      ]
+    },
+    {
+      "name": "Animal Sciences",
+      "aliases": [
+        "Animal Science",
+        "ANSC"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Anthropology",
+      "aliases": [
+        "Anthro"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Architectural Studies",
+      "aliases": [
+        "Architecture",
+        "Arch"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Fine & Applied Arts (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/schools/faa/"
+      ]
+    },
+    {
+      "name": "Art History",
+      "aliases": [
+        "Art Hist"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Fine & Applied Arts",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Astronomy",
+      "aliases": [
+        "Astro"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Astrophysics",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Atmospheric Sciences",
+      "aliases": [
+        "Atmos Sci",
+        "ATMS",
+        "Meteorology"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Biochemistry",
+      "aliases": [
+        "Biochem"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Computer Science + Economics",
+      "aliases": [
+        "CS + Economics",
+        "CS + Econ",
+        "Computer Science and Economics"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "CS+X (LAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Creative Writing",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Dance",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Fine & Applied Arts (BA and BFA)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/schools/faa/"
+      ]
+    },
+    {
+      "name": "Elementary Education",
+      "aliases": [
+        "Elementary Ed",
+        "Elem Ed"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "College of Education (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Environmental Engineering",
+      "aliases": [
+        "EnvE"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Food Science",
+      "aliases": [
+        "Food Sci"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "French",
+      "aliases": [
+        "French Studies",
+        "French Commercial Studies",
+        "Teaching of French"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Gender and Women's Studies",
+      "aliases": [
+        "GWS",
+        "Women's Studies",
+        "Gender Studies"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Geology",
+      "aliases": [
+        "Geology and Geophysics",
+        "Geo"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BS and BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Global Studies",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Graphic Design",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Fine & Applied Arts (BFA)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/schools/faa/"
+      ]
+    },
+    {
+      "name": "Hospitality Management",
+      "aliases": [
+        "Hospitality"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Human Development and Family Studies",
+      "aliases": [
+        "HDFS"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Industrial Design",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Fine & Applied Arts (BFA)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/schools/faa/"
+      ]
+    },
+    {
+      "name": "Information Sciences + Data Science",
+      "aliases": [
+        "Info Sci + Data Science",
+        "IS + DS"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "School of Information Sciences (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Information Systems",
+      "aliases": [
+        "IS"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Integrative Biology",
+      "aliases": [
+        "IB"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Linguistics",
+      "aliases": [
+        "Ling"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Materials Science and Engineering",
+      "aliases": [
+        "MatSE",
+        "Materials Engineering",
+        "Materials Science"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Mathematics and Computer Science",
+      "aliases": [
+        "Math and CS",
+        "Math CS",
+        "Math + CS",
+        "Math & Computer Science"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Music Education",
+      "aliases": [
+        "Music Ed",
+        "Choral Music",
+        "Instrumental Music Education"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Fine & Applied Arts (BME, K-12)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Neuroscience",
+      "aliases": [
+        "Neuro"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Nuclear, Plasma, and Radiological Engineering",
+      "aliases": [
+        "NPRE",
+        "Nuclear Engineering",
+        "Nuclear, Plasma, & Radiological Engineering"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors",
+        "https://catalog.illinois.edu/undergraduate/engineering/nuclear-plasma-radiological-engineering-bs/"
+      ]
+    },
+    {
+      "name": "Philosophy",
+      "aliases": [
+        "Phil"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Public Health",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Applied Health Sciences (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Recreation, Sport and Tourism",
+      "aliases": [
+        "RST",
+        "Recreation Sport and Tourism"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Applied Health Sciences (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Social Work",
+      "aliases": [
+        "BSW"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "School of Social Work (BSW)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Spanish",
+      "aliases": [
+        "Teaching of Spanish"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Speech and Hearing Science",
+      "aliases": [
+        "SHS",
+        "Speech & Hearing Science"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Applied Health Sciences (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Sports Media",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "College of Media (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://media.illinois.edu/academics/undergraduate/"
+      ]
+    },
+    {
+      "name": "Studio Art",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Fine & Applied Arts (BA and BFA)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Supply Chain Management",
+      "aliases": [
+        "SCM",
+        "Supply Chain"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Theatre",
+      "aliases": [
+        "Theater",
+        "Acting",
+        "Theatre Studies",
+        "Stage Management",
+        "Scenic Design",
+        "Scenic Technology",
+        "Costume Design and Technology",
+        "Lighting Design and Technology",
+        "Sound Design and Technology",
+        "Arts and Entertainment Technology"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Fine & Applied Arts (BFA); aliases are its nine concentrations",
+      "sources": [
+        "https://catalog.illinois.edu/undergraduate/faa/theatre-bfa/",
+        "https://catalog.illinois.edu/undergraduate/faa/theatre-bfa/acting/",
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Urban Studies and Planning",
+      "aliases": [
+        "Urban Planning",
+        "Urban Studies"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Fine & Applied Arts",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Accountancy + Data Science",
+      "aliases": [
+        "Accountancy and Data Science",
+        "Accounting + Data Science",
+        "Accy + DS"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Agricultural Leadership, Education, and Communications",
+      "aliases": [
+        "ALEC",
+        "Agricultural Communications",
+        "Ag Comm",
+        "Agricultural Education",
+        "Ag Ed",
+        "Organizational and Community Leadership"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "ACES (BS); aliases include its concentrations",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Agronomy",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees",
+        "https://catalog.illinois.edu/schools/aces/"
+      ]
+    },
+    {
+      "name": "Art Education",
+      "aliases": [
+        "Art Ed"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fine & Applied Arts (BFA, K-12)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Art and Art History",
+      "aliases": [
+        "Art & Art History"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fine & Applied Arts (BFA)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/undergraduate/faa/art-art-history-bfa/"
+      ]
+    },
+    {
+      "name": "Asian American Studies",
+      "aliases": [
+        "AAS"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Brain and Cognitive Science",
+      "aliases": [
+        "BCS",
+        "Cognitive Science",
+        "Brain & Cognitive Science"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Business + Data Science",
+      "aliases": [
+        "Business and Data Science"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Classics",
+      "aliases": [
+        "Classical Civilizations",
+        "Classical Languages"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Comparative and World Literature",
+      "aliases": [
+        "CWL",
+        "Comparative Literature",
+        "Comp Lit"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Computer Science + Advertising",
+      "aliases": [
+        "CS + Advertising",
+        "CS+ADV",
+        "Computer Science and Advertising"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (College of Media, BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://media.illinois.edu/academics/undergraduate/"
+      ]
+    },
+    {
+      "name": "Computer Science + Animal Sciences",
+      "aliases": [
+        "CS + Animal Sciences",
+        "Computer Science and Animal Sciences"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (ACES, BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Computer Science + Anthropology",
+      "aliases": [
+        "CS + Anthropology",
+        "CS + Anthro",
+        "Computer Science and Anthropology"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (LAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Computer Science + Astronomy",
+      "aliases": [
+        "CS + Astronomy",
+        "CS + Astro",
+        "Computer Science and Astronomy"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (LAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Computer Science + Bioengineering",
+      "aliases": [
+        "CS + Bioengineering",
+        "CS + BioE",
+        "Computer Science and Bioengineering"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (Grainger, BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Computer Science + Chemistry",
+      "aliases": [
+        "CS + Chemistry",
+        "CS + Chem",
+        "Computer Science and Chemistry"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (LAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Computer Science + Education",
+      "aliases": [
+        "CS + Education",
+        "CS + Ed",
+        "Computer Science and Education, Learning Sciences",
+        "Computer Science and Education, Secondary Education"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (College of Education, BS); Learning Sciences and Secondary Education are concentrations",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Computer Science + Linguistics",
+      "aliases": [
+        "CS + Linguistics",
+        "CS + Ling",
+        "Computer Science and Linguistics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (LAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Computer Science + Music",
+      "aliases": [
+        "CS + Music",
+        "Computer Science and Music"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (Fine & Applied Arts, BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/schools/faa/"
+      ]
+    },
+    {
+      "name": "Computer Science + Philosophy",
+      "aliases": [
+        "CS + Philosophy",
+        "CS + Phil",
+        "Computer Science and Philosophy"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (LAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Computer Science + Physics",
+      "aliases": [
+        "CS + Physics",
+        "Computer Science and Physics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "CS+X (Grainger, BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Crop Sciences",
+      "aliases": [
+        "Crop Science",
+        "CPSC"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Dietetics and Nutrition",
+      "aliases": [
+        "Dietetics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Early Childhood Education",
+      "aliases": [
+        "Early Childhood Ed"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "College of Education (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "East Asian Languages and Cultures",
+      "aliases": [
+        "EALC"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Econometrics and Quantitative Economics",
+      "aliases": [
+        "EQE",
+        "Econometrics",
+        "Quantitative Economics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors",
+        "https://catalog.illinois.edu/undergraduate/las/econometrics-quantitative-economics-bslas/"
+      ]
+    },
+    {
+      "name": "Engineering Mechanics",
+      "aliases": [
+        "EM"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Environmental Sustainability",
+      "aliases": [
+        "Earth, Society, and Environmental Sustainability",
+        "ESES"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Finance + Data Science",
+      "aliases": [
+        "Finance and Data Science"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Geography and Geographic Information Science",
+      "aliases": [
+        "Geography",
+        "GGIS",
+        "GIS"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS and BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors",
+        "https://catalog.illinois.edu/undergraduate/las/geography-geographic-information-science-bslas/"
+      ]
+    },
+    {
+      "name": "Germanic Studies",
+      "aliases": [
+        "German",
+        "German Studies",
+        "Scandinavian Studies",
+        "Teaching of German"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Health Sciences, Interdisciplinary",
+      "aliases": [
+        "Interdisciplinary Health Sciences",
+        "Health Sciences",
+        "IHS"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Applied Health Sciences (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Interdisciplinary Studies",
+      "aliases": [
+        "Individual Plans of Study",
+        "ISP",
+        "Jewish Studies",
+        "Medieval Studies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Italian",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Landscape Architecture",
+      "aliases": [
+        "LA",
+        "Landscape Arch"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fine & Applied Arts",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://faa.illinois.edu/units/academic-programs/"
+      ]
+    },
+    {
+      "name": "Latin American Studies",
+      "aliases": [
+        "LAST"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Latina/Latino Studies",
+      "aliases": [
+        "Latino Studies",
+        "Latina Latino Studies",
+        "LLS"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Learning and Education Studies",
+      "aliases": [
+        "LES",
+        "Learning & Education Studies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "College of Education (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Media and Cinema Studies",
+      "aliases": [
+        "MACS",
+        "Media & Cinema Studies",
+        "Film Studies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "College of Media (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://media.illinois.edu/academics/undergraduate/"
+      ]
+    },
+    {
+      "name": "Middle Grades Education",
+      "aliases": [
+        "Middle Grades Ed"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "College of Education (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Molecular and Cellular Biology + Data Science",
+      "aliases": [
+        "MCB + Data Science",
+        "MCB + DS"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Music Composition",
+      "aliases": [
+        "Composition"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fine & Applied Arts (BMus)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Music Instrumental Performance",
+      "aliases": [
+        "Instrumental Music",
+        "Instrumental Performance"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fine & Applied Arts (BMus)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/schools/faa/"
+      ]
+    },
+    {
+      "name": "Music Jazz Performance",
+      "aliases": [
+        "Jazz Performance",
+        "Jazz"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fine & Applied Arts (BMus)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Music Voice Performance",
+      "aliases": [
+        "Voice",
+        "Vocal Performance",
+        "Voice Performance"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fine & Applied Arts (BMus)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Musicology",
+      "aliases": [
+        "Ethnomusicology"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fine & Applied Arts (BMus)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/undergraduate/faa/musicology-bmus/musicology-bmus.pdf"
+      ]
+    },
+    {
+      "name": "Natural Resources and Environmental Sciences",
+      "aliases": [
+        "NRES"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Neural Engineering",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Nutrition and Health",
+      "aliases": [
+        "Nutrition"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Operations Management",
+      "aliases": [
+        "Ops Management"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Portuguese",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Religion",
+      "aliases": [
+        "Religious Studies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Secondary Education",
+      "aliases": [
+        "Secondary Ed",
+        "Secondary Education: Mathematics",
+        "Secondary Education: Social Studies",
+        "Secondary Education: Chemistry",
+        "Secondary Education: Physics",
+        "Secondary Education: Earth Science",
+        "Secondary Education: English"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "College of Education (BS); subject tracks are concentrations",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Special Education",
+      "aliases": [
+        "Special Ed",
+        "SPED"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "College of Education (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Strategy, Innovation and Entrepreneurship",
+      "aliases": [
+        "SIE",
+        "Strategy Innovation & Entrepreneurship"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Gies College of Business (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://giesbusiness.illinois.edu/undergraduate/academics/majors"
+      ]
+    },
+    {
+      "name": "Sustainable Design",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fine & Applied Arts (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://faa.illinois.edu/units/academic-programs/"
+      ]
+    },
+    {
+      "name": "Systems Engineering and Design",
+      "aliases": [
+        "SED",
+        "Systems Engineering"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Astronomy + Data Science",
+      "aliases": [
+        "Astronomy and Data Science",
+        "Astro + DS"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "LAS (BSLAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Chemical Engineering + Data Science",
+      "aliases": [
+        "ChemE + Data Science",
+        "ChemE + DS"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Grainger / LAS (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Computer Science + Crop Sciences",
+      "aliases": [
+        "CS + Crop Sciences",
+        "CS+CPSC",
+        "Computer Science and Crop Sciences"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "CS+X (ACES, BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Computer Science + Geography & Geographic Information Science",
+      "aliases": [
+        "CS + Geography",
+        "CS + GIS",
+        "CS + GGIS",
+        "Computer Science and Geography"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "CS+X (LAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Engineering Technology and Management for Agricultural Systems",
+      "aliases": [
+        "Engineering, Technology & Management for Agricultural Systems"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Fine and Applied Arts (Online)",
+      "aliases": [
+        "Fine and Applied Arts",
+        "FAA Online"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Fine & Applied Arts (BA, online)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/undergraduate/faa/fine-applied-arts-ba/"
+      ]
+    },
+    {
+      "name": "Hip Hop Culture and the Arts",
+      "aliases": [
+        "Hip Hop",
+        "Hip Hop Culture & the Arts"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Fine & Applied Arts",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://faa.illinois.edu/units/academic-programs/"
+      ]
+    },
+    {
+      "name": "Immersive & Interactive Theatre",
+      "aliases": [
+        "Immersive and Interactive Theatre"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Fine & Applied Arts",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Innovation, Leadership and Engineering Entrepreneurship",
+      "aliases": [
+        "ILEE",
+        "Innovation, Leadership & Engineering Entrepreneurship"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://catalog.illinois.edu/schools/engineering/"
+      ]
+    },
+    {
+      "name": "Liberal Studies (Online)",
+      "aliases": [
+        "Liberal Studies"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Online",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Linguistics and Teaching English as a Second Language",
+      "aliases": [
+        "Linguistics and TESL",
+        "TESL",
+        "Linguistics & TESL"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Lyric Theatre",
+      "aliases": [
+        "Musical Theatre",
+        "Lyric Theater"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Fine & Applied Arts",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    },
+    {
+      "name": "Materials Science and Engineering + Data Science",
+      "aliases": [
+        "MatSE + Data Science",
+        "MatSE + DS"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Media (Online)",
+      "aliases": [
+        "Media"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "College of Media (online)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://media.illinois.edu/academics/undergraduate/"
+      ]
+    },
+    {
+      "name": "Music Open Studies",
+      "aliases": [
+        "Music-Open Studies",
+        "Open Studies"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Fine & Applied Arts (BMus)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://catalog.illinois.edu/undergraduate/faa/music-open-studies-bmus/"
+      ]
+    },
+    {
+      "name": "Nuclear, Plasma, and Radiological Engineering + Data Science",
+      "aliases": [
+        "NPRE + Data Science",
+        "NPRE + DS"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Grainger College of Engineering (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ]
+    },
+    {
+      "name": "Plant Biotechnology",
+      "aliases": [
+        "Plant Biotech"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Russian, East European, and Eurasian Studies",
+      "aliases": [
+        "REEES"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Slavic Studies",
+      "aliases": [
+        "Russian",
+        "Polish Studies",
+        "Czech Studies",
+        "Ukrainian Studies"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "LAS (BALAS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://las.illinois.edu/academics/programs/majors"
+      ]
+    },
+    {
+      "name": "Sustainability in Food and Environmental Systems",
+      "aliases": [
+        "Sustainability in Food & Environmental Systems",
+        "SFES"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "ACES (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs",
+        "https://aces.illinois.edu/academics/undergraduate-degrees"
+      ]
+    },
+    {
+      "name": "Information Sciences",
+      "aliases": [
+        "Info Sci",
+        "InfoSci",
+        "IS"
+      ],
+      "tier": "rare",
+      "tier_source": "manual fix (was merged into Information Systems)",
+      "status": "open",
+      "area": "School of Information Sciences (BS)",
+      "sources": [
+        "https://myillini.illinois.edu/Programs"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [],
+    "rejected": []
+  },
+  "review": {
+    "alias_collisions": [
+      "'fin' (Finance) vs 'kin' (Kinesiology)",
+      "'is' (Information Systems) vs 'cs' (Computer Science)",
+      "'is' (Information Systems) vs 'ie' (Industrial Engineering)",
+      "'is' (Information Systems) vs 'gis' (Geography and Geographic Information Science)",
+      "'is' (Information Systems) vs 'ib' (Integrative Biology)",
+      "'is' (Information Systems) vs 'isp' (Interdisciplinary Studies)",
+      "'is' (Information Systems) vs 'ps' (Political Science)",
+      "'is' (Information Systems) vs 'ihs' (Health Sciences, Interdisciplinary)",
+      "'sie' (Strategy, Innovation and Entrepreneurship) vs 'ie' (Industrial Engineering)",
+      "'aero' (Aerospace Engineering) vs 'afro' (African American Studies)",
+      "'ae' (Aerospace Engineering) vs 'abe' (Agricultural and Biological Engineering)",
+      "'ae' (Aerospace Engineering) vs 'ce' (Computer Engineering)",
+      "'ae' (Aerospace Engineering) vs 'ee' (Electrical Engineering)",
+      "'ae' (Aerospace Engineering) vs 'ie' (Industrial Engineering)",
+      "'ae' (Aerospace Engineering) vs 'me' (Mechanical Engineering)",
+      "'ae' (Aerospace Engineering) vs 'ace' (Agricultural and Consumer Economics)",
+      "'ae' (Aerospace Engineering) vs 'ad' (Advertising)",
+      "'abe' (Agricultural and Biological Engineering) vs 'ace' (Agricultural and Consumer Economics)",
+      "'bioe' (Bioengineering) vs 'bio' (Biology)",
+      "'cheme' (Chemical Engineering) vs 'chem' (Chemistry)",
+      "'ce' (Computer Engineering) vs 'cs' (Computer Science)",
+      "'ce' (Computer Engineering) vs 'ee' (Electrical Engineering)",
+      "'ce' (Computer Engineering) vs 'ie' (Industrial Engineering)",
+      "'ce' (Computer Engineering) vs 'me' (Mechanical Engineering)",
+      "'ce' (Computer Engineering) vs 'ace' (Agricultural and Consumer Economics)",
+      "'cs' (Computer Science) vs 'bcs' (Brain and Cognitive Science)",
+      "'cs' (Computer Science) vs 'ps' (Political Science)",
+      "'ee' (Electrical Engineering) vs 'em' (Engineering Mechanics)",
+      "'ee' (Electrical Engineering) vs 'ie' (Industrial Engineering)",
+      "'ee' (Electrical Engineering) vs 'me' (Mechanical Engineering)",
+      "'ee' (Electrical Engineering) vs 'eqe' (Econometrics and Quantitative Economics)",
+      "'ie' (Industrial Engineering) vs 'me' (Mechanical Engineering)",
+      "'ie' (Industrial Engineering) vs 'ib' (Integrative Biology)",
+      "'sed' (Systems Engineering and Design) vs 'sped' (Special Education)",
+      "'cs anthro' (Computer Science + Anthropology) vs 'cs astro' (Computer Science + Astronomy)",
+      "'cs econ' (Computer Science + Economics) vs 'ag econ' (Agricultural and Consumer Economics)",
+      "'astronomy' (Astronomy) vs 'agronomy' (Agronomy)",
+      "'biology' (Biology) vs 'geology' (Geology)",
+      "'gws' (Gender and Women's Studies) vs 'gis' (Geography and Geographic Information Science)",
+      "'lls' (Latina/Latino Studies) vs 'les' (Learning and Education Studies)",
+      "'ihs' (Health Sciences, Interdisciplinary) vs 'shs' (Speech and Hearing Science)"
+    ],
+    "closed_or_uncertain": [],
+    "untiered": []
+  },
+  "official_sources": [
+    "https://myillini.illinois.edu/Programs",
+    "https://catalog.illinois.edu/undergraduate/",
+    "https://catalog.illinois.edu/degree-programs/undergraduate_index/",
+    "https://catalog.illinois.edu/schools/engineering/",
+    "https://catalog.illinois.edu/schools/faa/",
+    "https://catalog.illinois.edu/schools/aces/",
+    "https://catalog.illinois.edu/undergraduate/faa/theatre-bfa/",
+    "https://aces.illinois.edu/academics/undergraduate-degrees",
+    "https://las.illinois.edu/academics/programs/majors",
+    "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors",
+    "https://giesbusiness.illinois.edu/undergraduate/academics/majors",
+    "https://media.illinois.edu/academics/undergraduate/"
+  ],
+  "official_complete": false,
+  "coverage_note": "I could not read catalog.illinois.edu directly: WebFetch got HTTP 403 (bot block), and the archive and alternate-header routes were blocked by permissions. The backbone list is UIUC's official admissions majors list (myillini.illinois.edu/Programs), which I fetched in full. I checked it against the college pages from Gies, Grainger, LAS, ACES and the College of Media, and against catalog.illinois.edu content seen through search. Entries that myillini lists but the catalog treats as concentrations are folded into their parent major and kept as aliases. These are the nine Theatre BFA concentrations (Acting, Arts & Entertainment Technology, Costume, Lighting, Scenic Design, Scenic Technology, Sound, Stage Management, Theatre Studies). The Agricultural & Consumer Economics concentrations (Agricultural & Applied Economics, Agri-Accounting, Consumer Economics & Finance, Environmental & Resource Economics & Policy, Financial Planning, Food & Agribusiness Management, Public Policy & Law) are also folded in. So are the ALEC concentrations (Agricultural Communications, Agricultural Education, Organizational & Community Leadership), the Secondary Education subject tracks and Teacher Education language tracks, and the CS + Education tracks. Undeclared options and the Dance/Kinesiology dual degree are left out. Uncertain items: Immersive & Interactive Theatre, Hip Hop Culture and the Arts, and Lyric Theatre are kept as majors because myillini lists them separately and they are not among the nine Theatre BFA concentrations, but I could not confirm their catalog status. Innovation, Leadership & Engineering Entrepreneurship (ILEE) comes only from a search summary of the catalog's Grainger page and does not appear on myillini. Crop Sciences and Agronomy both appear as current BS majors. Financial Planning is reported as not accepting applications in 2026-27. Degree variants (BA/BFA, BS/BSLAS) of the same subject are merged into one answer. Total: about 150 majors. Re-check against catalog.illinois.edu/degree-programs/undergraduate_index/ in a browser before launch."
+}

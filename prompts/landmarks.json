@@ -1,0 +1,1056 @@
+{
+  "prompt": "Name a UIUC campus landmark, statue, or sculpture",
+  "status": "draft - needs team review",
+  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
+  "scope": "Statues, sculptures, monuments, and recognizable campus landmarks at UIUC (e.g. Alma Mater, Morrow Plots, the Illini Union clock, Foellinger dome). Buildings count only if they are famous as landmarks. Tag current vs removed/relocated.",
+  "gem": {
+    "name": "John Milton Gregory's grave",
+    "why": "It is real and on the Main Quad right now. 'Our first regent is buried beside Altgeld' is a fun fact that spreads by word of mouth, so a few players will type it, and the rest will be pleasantly surprised it counts."
+  },
+  "too_clever": [
+    "Morrow Plots",
+    "Eternal Flame",
+    "Lincoln bust (Lincoln Hall)",
+    "Computing a Future (Grainger Bob)",
+    "Altgeld Chimes",
+    "Boneyard Creek"
+  ],
+  "answers": [
+    {
+      "name": "Alma Mater",
+      "aliases": [
+        "Alma Mater statue",
+        "Alma",
+        "Alma Mater sculpture",
+        "the Alma Mater",
+        "Alma statue"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "statue - SE corner of Wright & Green, in front of Altgeld Hall (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alma_Mater_(Illinois_sculpture)",
+        "https://www.admissions.illinois.edu/?p=178",
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family",
+        "https://dailyillini.com/uncategorized/2011/10/13/statues-art-that-hide-in-plain-sight-help-enrich-our-campus-community-life"
+      ]
+    },
+    {
+      "name": "Foellinger Auditorium",
+      "aliases": [
+        "Foellinger",
+        "Foellinger dome",
+        "Foellinger Aud"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "landmark building - south end of Main Quad (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Foellinger_Auditorium",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Illini Union",
+      "aliases": [
+        "the Union",
+        "Illini Union Building",
+        "Union"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "landmark building - north end of Main Quad (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illini_Union",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Main Quad",
+      "aliases": [
+        "the Quad",
+        "Main Quadrangle",
+        "Quad"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "landmark - central campus green (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Altgeld Chimes",
+      "aliases": [
+        "Altgeld Chimes",
+        "Altgeld bells",
+        "Altgeld Chime",
+        "Senior Memorial Chime",
+        "the chimes"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark - 15 bells in the Altgeld Hall tower (since 1920)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altgeld_Chimes",
+        "https://las.illinois.edu/news/2025-01-06/temporary-farewell-altgeld-bells",
+        "https://las.illinois.edu/news/2026-08-27/rhyming-and-chiming-bells"
+      ]
+    },
+    {
+      "name": "Altgeld Hall",
+      "aliases": [
+        "Altgeld",
+        "Altgeld tower",
+        "Altgeld castle"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark building - NW corner of Main Quad (current; interior renovation phase began July 2026)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altgeld_Hall",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Bardeen Quad",
+      "aliases": [
+        "Bardeen Quad",
+        "John Bardeen Quadrangle",
+        "Engineering Quad",
+        "Eng Quad"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark - center of the Engineering Campus (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Engineering_Campus_(University_of_Illinois_Urbana-Champaign)",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Boneyard Creek",
+      "aliases": [
+        "Boneyard Creek",
+        "the Boneyard",
+        "Boneyard"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark - runs through the Bardeen (Engineering) Quad (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boneyard_Creek",
+        "https://en.wikipedia.org/wiki/Engineering_Campus_(University_of_Illinois_Urbana-Champaign)"
+      ]
+    },
+    {
+      "name": "Computing a Future (Grainger Bob)",
+      "aliases": [
+        "Grainger Bob",
+        "Computing a Future"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "statue - outside Grainger Engineering Library, Bardeen Quad (current)",
+      "sources": [
+        "https://www.library.illinois.edu/enx/?p=16168",
+        "https://blogs.illinois.edu/view/6231/1998343595"
+      ]
+    },
+    {
+      "name": "Eternal Flame",
+      "aliases": [
+        "the Eternal Flame",
+        "Class of 1912 Eternal Flame",
+        "Class of 1912 flame",
+        "the Flame"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "monument - Class of 1912 memorial bench and light between Lincoln Hall and the English Building (current)",
+      "sources": [
+        "https://www.admissions.illinois.edu/?p=178",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family"
+      ]
+    },
+    {
+      "name": "Gies Memorial Stadium (Memorial Stadium)",
+      "aliases": [
+        "Memorial Stadium",
+        "Gies Memorial Stadium",
+        "Zuppke Field",
+        "the Stadium"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark building - athletics (current; renamed Sept 9, 2025)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gies_Memorial_Stadium"
+      ]
+    },
+    {
+      "name": "Japan House",
+      "aliases": [
+        "Japan House",
+        "Japan House gardens",
+        "Bier Gardens"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark - University of Illinois Arboretum, Urbana (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Japan_House",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Arboretum"
+      ]
+    },
+    {
+      "name": "Krannert Center for the Performing Arts",
+      "aliases": [
+        "Krannert Center",
+        "KCPA",
+        "Krannert"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark building - Goodwin Ave (current, opened 1969)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Lincoln Hall",
+      "aliases": [
+        "Lincoln Hall"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark building - Main Quad (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_Hall_(University_of_Illinois_Urbana-Champaign)",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Lincoln bust (Lincoln Hall)",
+      "aliases": [
+        "Lincoln bust",
+        "Abe Lincoln bust",
+        "Abraham Lincoln bust",
+        "Lincoln's nose",
+        "Lincoln Hall bust",
+        "Lincoln's bust"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "sculpture - inside Lincoln Hall's Main Quad (east) entrance (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_Hall_(University_of_Illinois_Urbana-Champaign)",
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family",
+        "https://blogs.illinois.edu/view/6231/1998343595",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Main Library",
+      "aliases": [
+        "Main Library",
+        "the Library"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark building - Gregory Drive (current, NRHP)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Main_Library_(University_of_Illinois_Urbana-Champaign)",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Morrow Plots",
+      "aliases": [
+        "Morrow Plot",
+        "the Morrow Plots"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark - experimental cornfield beside the Main Library / Undergraduate Library (current, National Historic Landmark)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Morrow_Plots",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "State Farm Center",
+      "aliases": [
+        "State Farm Center",
+        "Assembly Hall",
+        "State Farm",
+        "Flying Saucer"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "landmark dome arena (current; Assembly Hall until 2013)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/State_Farm_Center"
+      ]
+    },
+    {
+      "name": "Astronomical Observatory",
+      "aliases": [
+        "Observatory",
+        "the Observatory",
+        "UI Observatory",
+        "Astronomical Observatory"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "landmark building - 901 S. Mathews Ave (current, National Historic Landmark)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Astronomical_Observatory_(University_of_Illinois_Urbana-Champaign)",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Foellinger echo spot",
+      "aliases": [
+        "echo spot",
+        "the echo spot"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "landmark - semicircular forecourt in front of Foellinger Auditorium (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Foellinger_Auditorium"
+      ]
+    },
+    {
+      "name": "Foellinger pineapple",
+      "aliases": [
+        "the pineapple",
+        "Foellinger pineapple",
+        "pineapples"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "finial on top of Foellinger's copper dome (current); the Daily Illini says eight pineapples are hidden around campus",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Foellinger_Auditorium",
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family"
+      ]
+    },
+    {
+      "name": "Hallene Gateway",
+      "aliases": [
+        "Hallene Gate",
+        "Hallene Gateway Plaza"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "gateway - east entrance of campus, Lincoln Ave & Illinois St (current, 1998)",
+      "sources": [
+        "https://www.admissions.illinois.edu/?p=178",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "John Milton Gregory's grave",
+      "aliases": [
+        "Gregory's grave",
+        "John Milton Gregory grave",
+        "Gregory grave"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "grave and monument - near the Main Quad, beside Altgeld Hall (current)",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2014/11/10/john-milton-gregory-the-universitys-father/"
+      ]
+    },
+    {
+      "name": "McFarland Memorial Bell Tower",
+      "aliases": [
+        "McFarland Bell Tower",
+        "McFarland Carillon",
+        "McFarland",
+        "bell tower"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "landmark tower - South Quad (current, inaugurated Oct 22, 2010)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/McFarland_Memorial_Bell_Tower",
+        "https://en.wikipedia.org/wiki/Altgeld_Chimes"
+      ]
+    },
+    {
+      "name": "Natural History Building",
+      "aliases": [
+        "Natural History Building",
+        "NHB"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "landmark building - NRHP, north end of the Main Quad (current; reopened Aug 2017)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natural_History_Building",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Noyes Laboratory",
+      "aliases": [
+        "Noyes Lab",
+        "Noyes Laboratory of Chemistry",
+        "Noyes"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "landmark building - National Historic Chemical Landmark (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Red Grange statue",
+      "aliases": [
+        "Red Grange statue",
+        "Red Grange",
+        "Grange statue",
+        "Galloping Ghost statue"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "statue - west side of Gies Memorial Stadium (current, 2009)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gies_Memorial_Stadium",
+        "https://blogs.illinois.edu/view/6231/1998343595",
+        "https://las.illinois.edu/news/2013-09-01/have-seat-history"
+      ]
+    },
+    {
+      "name": "South Quad",
+      "aliases": [
+        "South Quad",
+        "South Quadrangle"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "quad - south of the Main Quad (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign",
+        "https://en.wikipedia.org/wiki/McFarland_Memorial_Bell_Tower"
+      ]
+    },
+    {
+      "name": "The Quintessential Engineer (Quinn)",
+      "aliases": [
+        "Quinn",
+        "Quintessential Engineer",
+        "The Quintessential Engineer",
+        "Quinn statue"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "statue - outside Micro + Nanotechnology Lab, North Engineering Quad (current, c. 2017)",
+      "sources": [
+        "https://www.library.illinois.edu/enx/?p=16168",
+        "https://blogs.illinois.edu/view/6231/1998343595"
+      ]
+    },
+    {
+      "name": "Undergraduate Library (UGL)",
+      "aliases": [
+        "UGL",
+        "the UGL",
+        "Undergrad Library",
+        "Undergraduate Library",
+        "underground library"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "underground building west of the Morrow Plots (closed to students since May 13, 2022; being converted to Archives & Special Collections)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign",
+        "https://en.wikipedia.org/wiki/Morrow_Plots"
+      ]
+    },
+    {
+      "name": "University of Illinois Arboretum",
+      "aliases": [
+        "Arboretum",
+        "the Arboretum"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "landmark - Florida & Lincoln Ave, Urbana (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Arboretum"
+      ]
+    },
+    {
+      "name": "University of Illinois round barns",
+      "aliases": [
+        "round barns",
+        "the round barns",
+        "Experimental Dairy Farm"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "landmark - South Farms (current, NRHP district 1994)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_of_Illinois_round_barns"
+      ]
+    },
+    {
+      "name": "Woolly mammoth sculpture",
+      "aliases": [
+        "woolly mammoth",
+        "Mammoth",
+        "woolly mammoth statue",
+        "NHB mammoth"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "sculpture - outside Natural History Building, north end of the Main Quad (current, 2023)",
+      "sources": [
+        "https://news.illinois.edu/lois-rocks-the-quad/",
+        "https://fs.illinois.edu/art-in-architecture/",
+        "https://www.admissions.illinois.edu/?p=178"
+      ]
+    },
+    {
+      "name": "Altgeld Hall gargoyle",
+      "aliases": [
+        "Altgeld gargoyle",
+        "the gargoyle"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "architectural sculpture - Altgeld Hall exterior (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altgeld_Hall"
+      ]
+    },
+    {
+      "name": "Anniversary Plaza",
+      "aliases": [
+        "Anniversary Plaza"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "plaza - Main Quad (current; a restoration that adds an amphitheater and water-feature arc is planned)",
+      "sources": [
+        "https://dailyillini.com/life_and_culture-stories/2024/09/09/iconic-ui-traditions-to-share-with-the-illinois-family",
+        "https://fs.web.illinois.edu/Insider/2025/05/02/clmp-main-quad-district/"
+      ]
+    },
+    {
+      "name": "Gates of Paradise cast (Architecture Building)",
+      "aliases": [
+        "Gates of Paradise",
+        "Gates to Paradise"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sculpture cast (interior) - Architecture Building (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Krannert Center amphitheatre",
+      "aliases": [
+        "Krannert amphitheatre",
+        "Krannert amphitheater"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "outdoor amphitheatre - Krannert Center (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+      ]
+    },
+    {
+      "name": "Lincoln Hall owls",
+      "aliases": [
+        "Lincoln Hall owls",
+        "owls on Lincoln Hall"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "architectural sculpture - Lincoln Hall (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_Hall_(University_of_Illinois_Urbana-Champaign)"
+      ]
+    },
+    {
+      "name": "Lincoln Hall terra cotta panels",
+      "aliases": [
+        "Lincoln Hall panels",
+        "Lincoln Hall terra cotta"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "architectural sculpture - Lincoln Hall east (Quad) facade (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_Hall_(University_of_Illinois_Urbana-Champaign)",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Lloyd Morey bust",
+      "aliases": [
+        "Morey bust"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "sculpture - Main Library east lobby (stolen 1982; empty alcove remains)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Main_Library_(University_of_Illinois_Urbana-Champaign)"
+      ]
+    },
+    {
+      "name": "Mananaan",
+      "aliases": [
+        "Mananaan sculpture"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sculpture - Bardeen Quad, south of Grainger Engineering Library (current, installed fall 1994)",
+      "sources": [
+        "https://www.library.illinois.edu/enx/?p=16168",
+        "https://grainger.illinois.edu/news/stories/28920"
+      ]
+    },
+    {
+      "name": "Memorial Stadium memorial columns",
+      "aliases": [
+        "memorial columns",
+        "stadium columns",
+        "WWI memorial columns"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "memorial - east and west colonnades of Gies Memorial Stadium (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gies_Memorial_Stadium"
+      ]
+    },
+    {
+      "name": "Mumford House",
+      "aliases": [
+        "Mumford House"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "landmark building - oldest structure on campus, north of Temple Buell Hall (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mumford_House",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Seated Lincoln statue (Alice Campbell Alumni Center)",
+      "aliases": [
+        "Lincoln statue",
+        "Abraham Lincoln statue",
+        "Lincoln on a bench",
+        "Lincoln bench statue"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "statue - in front of Alice Campbell Alumni Center, 601 S. Lincoln Ave, Urbana (current, 2013)",
+      "sources": [
+        "https://las.illinois.edu/news/2013-09-01/have-seat-history"
+      ]
+    },
+    {
+      "name": "Sen Cherry Tree Allee",
+      "aliases": [
+        "Japan House cherry trees",
+        "Sen Cherry Tree Allee"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "landmark - Japan House grounds (current, 2008)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Arboretum"
+      ]
+    },
+    {
+      "name": "Sons and Daughters of Deucalion and Pyrrha",
+      "aliases": [
+        "Deucalion and Pyrrha",
+        "Sons and Daughters of Deucalion and Pyrrha",
+        "Fountain of Creation"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "sculptures - two at the Main Library east entrance, two south of Foellinger Auditorium (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Main_Library_(University_of_Illinois_Urbana-Champaign)",
+        "https://dailyillini.com/uncategorized/2011/10/13/statues-art-that-hide-in-plain-sight-help-enrich-our-campus-community-life",
+        "https://en.wikipedia.org/wiki/Foellinger_Auditorium"
+      ]
+    },
+    {
+      "name": "University Hall",
+      "aliases": [
+        "University Hall",
+        "Old University Hall"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "historic building on the Illini Union site, 1871-1938 (demolished)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign",
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Beckman Quad solar calendar",
+      "aliases": [
+        "solar calendar",
+        "Beckman Quad obelisk",
+        "Beckman obelisk"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "monument - Beckman Quadrangle, Engineering campus (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Eye of Uxmal (Research Park)",
+      "aliases": [
+        "Eye of Uxmal"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sculpture by James K. Johnson - University of Illinois Research Park (current)",
+      "sources": [
+        "https://researchpark.illinois.edu/about/amenities/fine-arts"
+      ]
+    },
+    {
+      "name": "Gallaudet and Alice Cogswell plaster model (Main Library)",
+      "aliases": [
+        "Gallaudet statue",
+        "Thomas Hopkins Gallaudet and Alice Cogswell"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sculpture model (interior) - Main Library north lobby (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Main_Library_(University_of_Illinois_Urbana-Champaign)"
+      ]
+    },
+    {
+      "name": "Grange Rock",
+      "aliases": [
+        "The Grange Rock",
+        "Red Grange Rock"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "monument - north end of Zuppke Field (current, 1994)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gies_Memorial_Stadium"
+      ]
+    },
+    {
+      "name": "Grasp",
+      "aliases": [
+        "Grasp sculpture"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sculpture - front of Sidney Lu Mechanical Engineering Building (current; artist chosen 2021)",
+      "sources": [
+        "https://fs.illinois.edu/art-in-architecture/"
+      ]
+    },
+    {
+      "name": "HKN Monument (Eta Kappa Nu bridge)",
+      "aliases": [
+        "HKN monument",
+        "HKN bridge",
+        "Eta Kappa Nu monument"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "monument - University of Illinois campus (exact location unconfirmed)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eta_Kappa_Nu"
+      ]
+    },
+    {
+      "name": "Illini Union clock, bell and cupola (from University Hall)",
+      "aliases": [
+        "Illini Union clock",
+        "Union clock",
+        "Union cupola",
+        "Illini Union cupola",
+        "Union bell",
+        "University Hall clock",
+        "University Hall bell"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "landmark relics - Illini Union, north end of Main Quad (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Campus_of_the_University_of_Illinois_Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Lincoln Hall WWI Memorial Courtyard",
+      "aliases": [
+        "Lincoln Hall WWI memorial",
+        "Lincoln Hall courtyard",
+        "WWI memorial courtyard",
+        "World War I Memorial and Fountain"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "memorial - Lincoln Hall south light court (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_Hall_(University_of_Illinois_Urbana-Champaign)",
+        "https://archives.library.illinois.edu/tag/campus-scenes/"
+      ]
+    },
+    {
+      "name": "New Day (Research Park)",
+      "aliases": [
+        "New Day"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sculpture by Jeffrey Breslow - University of Illinois Research Park (current; exact location not given)",
+      "sources": [
+        "https://researchpark.illinois.edu/about/amenities/fine-arts"
+      ]
+    },
+    {
+      "name": "Separated Together (Research Park)",
+      "aliases": [
+        "Separated Together"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sculpture by Ben Pierce (2010) - University of Illinois Research Park (current)",
+      "sources": [
+        "https://researchpark.illinois.edu/about/amenities/fine-arts"
+      ]
+    },
+    {
+      "name": "Structural Mechanics",
+      "aliases": [
+        "Structural Mechanics sculpture"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sculpture - outside Medical Sciences Building (current)",
+      "sources": [
+        "https://fs.illinois.edu/art-in-architecture/"
+      ]
+    },
+    {
+      "name": "The Long Way Home",
+      "aliases": [
+        "Long Way Home"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "artwork - outside Wassaja Hall (current)",
+      "sources": [
+        "https://fs.illinois.edu/art-in-architecture/"
+      ]
+    },
+    {
+      "name": "The Pioneers plaster model (Main Library)",
+      "aliases": [
+        "The Pioneers",
+        "Taft Pioneers"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "sculpture model (interior) - Main Library south lobby (current)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Main_Library_(University_of_Illinois_Urbana-Champaign)"
+      ]
+    },
+    {
+      "name": "Tom Otterness sculpture (Krannert Art Museum)",
+      "aliases": [
+        "Otterness sculpture"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "sculpture - Krannert Art Museum (indoor or outdoor not stated)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krannert_Art_Museum"
+      ]
+    },
+    {
+      "name": "Tree of Life Fantasy",
+      "aliases": [
+        "Tree of Life Fantasy"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "sculpture by Alice Aycock - outside the Education Building (per 2011 source)",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2011/10/13/statues-art-that-hide-in-plain-sight-help-enrich-our-campus-community-life"
+      ]
+    },
+    {
+      "name": "USS Illinois bell",
+      "aliases": [
+        "USS Illinois bell",
+        "Battleship Illinois bell",
+        "battleship bell"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "landmark - Gies Memorial Stadium (current, on loan)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gies_Memorial_Stadium"
+      ]
+    },
+    {
+      "name": "Upwells",
+      "aliases": [
+        "Upwells sculpture"
+      ],
+      "tier": "krillion",
+      "status": "uncertain",
+      "area": "sculpture by Stephen Luecking - south of Beckman Institute, Engineering campus (per 2011 source)",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2011/10/13/statues-art-that-hide-in-plain-sight-help-enrich-our-campus-community-life"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "Glacial erratic boulders (Natural History Building)",
+        "reason": "Real (gneiss and schist boulders near the mammoth), but they are landscaping rocks rather than a recognized landmark. Dropped 'NHB boulders' (unsourced)."
+      },
+      {
+        "name": "Cosmic Vision",
+        "reason": "Real, but it is an interior wall artwork, not a statue, sculpture or landmark most students would recognize."
+      },
+      {
+        "name": "Gettysburg Address plaque (Lincoln Hall)",
+        "reason": "Real, but an interior text plaque is unlikely to be accepted as a landmark or sculpture. Dropped 'Lincoln Hall plaque' (too generic)."
+      },
+      {
+        "name": "Main Library stained glass windows",
+        "reason": "Real (27 windows of Renaissance printer's marks), but windows are not a statue, sculpture or landmark. Dropped 'printer's marks windows'."
+      },
+      {
+        "name": "Barry Faulkner murals (Main Library)",
+        "reason": "Real, but murals are outside the statue, sculpture and landmark scope."
+      },
+      {
+        "name": "Bronze Tablet",
+        "reason": "Real: an honors roll plaque in the Main Library. It is an academic-honors plaque, not a landmark."
+      },
+      {
+        "name": "Louis Sullivan ornaments (Architecture Building)",
+        "reason": "Real, but interior ornamental metalwork is unlikely to be accepted for this prompt."
+      },
+      {
+        "name": "Harker Hall",
+        "reason": "Real and on the NRHP, but it is not famous as a landmark. Dropped 'Chemical Laboratory' (historic name; players wouldn't type it)."
+      },
+      {
+        "name": "Smith Memorial Hall",
+        "reason": "Real, but it is mostly a building answer rather than a famous landmark. Dropped 'Smith Hall' (unsourced)."
+      },
+      {
+        "name": "Frank Gallo silhouette (Scott Park)",
+        "reason": "Real but removed in 2009, and it stood in a city park rather than on campus. Dropped 'Scott Park sculpture' (too generic)."
+      },
+      {
+        "name": "Sun Singer",
+        "reason": "Verified: 16-ft copy of Carl Milles's Apollo, restored 2007. The park is university-owned but off campus, so it is out of scope unless the game counts Allerton."
+      },
+      {
+        "name": "Fu Dog Garden",
+        "reason": "Verified: 22 blue porcelain Fu Dogs, commissioned 1932. Off campus. Dropped 'blue dogs' (unsourced)."
+      },
+      {
+        "name": "Death of the Last Centaur",
+        "reason": "Verified: bronze by Bourdelle, bought 1929. Off campus. Dropped 'the Centaur'."
+      },
+      {
+        "name": "Avenue of the Chinese Musicians",
+        "reason": "Verified: about a dozen musician statues, moved here in 1977. Off campus. Dropped 'Chinese Musicians'."
+      },
+      {
+        "name": "House of the Golden Buddhas",
+        "reason": "Verified. Off campus."
+      },
+      {
+        "name": "Robert Allerton Park",
+        "reason": "Real and university-owned, but about 25 miles from campus. Accept only if the game widens scope to off-campus university property."
+      },
+      {
+        "name": "Alma Mater replicas (2012-2014)",
+        "reason": "Wikipedia only says the university 'announced plans' for replicas by the School of Art and Design. They were temporary and are not a distinct landmark. Dropped 'fake Almas' (unsourced)."
+      },
+      {
+        "name": "Stock Pavilion",
+        "reason": "Real and still standing (vacant), but it is not famous as a landmark."
+      },
+      {
+        "name": "Plant Biology Conservatory",
+        "reason": "Real, but a little-known greenhouse. Dropped 'greenhouse' and 'secret garden' (generic, not names players would type)."
+      },
+      {
+        "name": "Engineering Hall",
+        "reason": "Real, but mainly a building answer. Dropped 'EH' (unsourced)."
+      },
+      {
+        "name": "Talbot Lab 3-million-pound testing machine",
+        "reason": "Real (3 million pounds of tension or compression), but it is lab equipment, not a landmark or sculpture."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "Lincoln the Lawyer",
+        "reason": "A real Lorado Taft statue (1927), but it stands in Carle Park on Race Street in Urbana, across from Urbana High School. Wikipedia does not connect it to the university, so it is not a UIUC campus landmark."
+      },
+      {
+        "name": "Pinto Bean (taxidermied squirrel)",
+        "reason": "Real (died Oct 8, 2022; displayed at the Forbes Natural History Building as of March 2023), but it is a taxidermy exhibit, not a statue, sculpture, monument or landmark. Its display status after 2023 is also unconfirmed."
+      },
+      {
+        "name": "Lincoln Hall WWI memorial (duplicate)",
+        "reason": "Merged into 'Lincoln Hall WWI Memorial Courtyard'."
+      },
+      {
+        "name": "Note on missing answers",
+        "reason": "The shared web-search budget ran out partway through validation, so I could not run a full check for well-known answers missing from the list. I added none rather than guess. The current status of Upwells and Tree of Life Fantasy, and the HKN monument's location, are also unconfirmed for that reason."
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "Undergraduate Library (UGL) [closed] tier=rare",
+      "Lloyd Morey bust [closed] tier=deep_cut",
+      "University Hall [closed] tier=deep_cut",
+      "HKN Monument (Eta Kappa Nu bridge) [uncertain] tier=krillion",
+      "Tom Otterness sculpture (Krannert Art Museum) [uncertain] tier=krillion",
+      "Tree of Life Fantasy [uncertain] tier=krillion",
+      "Upwells [uncertain] tier=krillion"
+    ],
+    "untiered": []
+  }
+}
