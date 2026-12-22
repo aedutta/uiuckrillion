@@ -1,4 +1,4 @@
-# Quad Quest
+# UIUC Krillion
 
 An unofficial UIUC trivia UI prototype. Open `index.html` in a modern browser. All assets are local and there is no package install or build step.
 
