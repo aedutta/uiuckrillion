@@ -102,6 +102,11 @@
     // Extra filler words for one prompt, e.g. "east"/"west" for streets ("East John Street" is John Street).
     const extra = new Set((opts.filler || []).map(w => normalize(w)))
     const coreOf = n => core(n, extra)
+    // Course prompts: subject words students use ("psych 100" -> "psyc 100"), and the real subject codes,
+    // so "ECE 449" keeps its subject instead of typo-jumping to ACE 449. A made-up subject ("mtah 241")
+    // can still be a typo.
+    const rewrite = Object.entries(opts.rewrite || {}).map(([a, b]) => [normalize(a), normalize(b)]).sort((x, y) => y[0].length - x[0].length)
+    const subjects = opts.subjects ? new Set(opts.subjects.map(normalize)) : null
     const fill = w => isFiller(w) || extra.has(w)
     const forms = []          // { id, full, core, fullC, coreC, digits, kinds }
     const fullExact = new Map()   // a name or alias as written (normalized, or without spaces) -> Set(answer index)
@@ -136,8 +141,12 @@
     const one = set => (set && set.size === 1 ? [...set][0] : null)
 
     function match(input) {
-      const full = normalize(input)
+      let full = normalize(input)
       if (!full) return result('none', { reason: 'empty' })
+      for (const [a, b] of rewrite) {
+        if (full.startsWith(a + ' ') && /^\d/.test(full.slice(a.length + 1))) { full = b + full.slice(a.length); break }
+      }
+      const code = subjects && /^([a-z]+) (\d{3})$/.exec(full)
       const c = coreOf(full)
       const digits = digitsOf(full)
       const kinds = kindsOf(full)
@@ -161,6 +170,9 @@
         if (kinds.length) ids = new Set([...ids].filter(id => idKindOk(id, key)))
         if (ids.size) return exactResult(ids)
       }
+
+      // A real course code that is not on this list is not a typo of another one.
+      if (code && subjects.has(code[1])) return result('none', { reason: 'no such course here' })
 
       const q = compact(c)
       const qFull = compact(full)
@@ -241,12 +253,14 @@
       return [...new Set([n, compact(n), c, compact(c)])].filter(Boolean)
     }
     const sharing = p => p.share_aliases !== false
+    // "CHEM 232" (classes) and "CHEM 232: Elementary Organic Chemistry I" (weed-outs) are the same course.
+    const twinKey = name => { const m = /^([A-Za-z]{2,5}) ?(\d{3})\b/.exec(name); return m ? normalize(m[1] + ' ' + m[2]) : normalize(name) }
     const twins = new Map()
     for (const p of prompts) {
       if (!sharing(p)) continue
       for (const a of p.answers || []) {
         if (a.share === false) continue
-        const key = normalize(a.name)
+        const key = twinKey(a.name)
         if (!twins.has(key)) twins.set(key, [])
         twins.get(key).push({ p, forms: [a.name, ...(a.aliases || [])] })
       }
@@ -261,7 +275,7 @@
         if (a.share === false) continue
         const mine = new Set([a.name, ...(a.aliases || [])].map(normalize))
         const extra = []
-        for (const t of twins.get(normalize(a.name)) || []) {
+        for (const t of twins.get(twinKey(a.name)) || []) {
           if (t.p === p) continue
           for (const f of t.forms) {
             const n = normalize(f)

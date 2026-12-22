@@ -464,6 +464,25 @@
         "https://www.yelp.com/biz/dd-fish-champaign",
         "https://www.didifishil.com/"
       ]
+    },
+    {
+      "name": "C-U La La Noodle",
+      "aliases": [
+        "La La Noodle",
+        "CU La La Noodle",
+        "C-U La La",
+        "CU La La",
+        "CU Lala",
+        "CU Lala Noodle"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "410 E Green St, Champaign (Campustown); open until about 1:30 AM most nights per Spinach Guide (other listings say earlier). Players named it 3 times.",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://dailyillini.com/?p=323921",
+        "https://spinach.guide/venues/c-u-la-la-noodle-7112/"
+      ]
     }
   ],
   "excluded": {
