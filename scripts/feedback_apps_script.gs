@@ -61,8 +61,11 @@ function doPost(e) {
 }
 
 // ---------- reads for the game ----------
-const SKIP_BUILDS = { dev: true }
+// Only public-beta rows count toward stats and the leaderboard; earlier playtest rows stay in the sheet.
+const COUNT_BUILD_PREFIX = 'beta'
 const SKIP_PLAYERS = { 'test-setup': true }
+// Nicknames containing any of these are shown as "Squirrel xxxx" instead.
+const BLOCKED_NAME = /fuck|shit|bitch|cunt|nigg|fag|retard|whore|slut|dick|cock|pussy|porn|nazi|hitler|rape|penis|vagina|cum|sex|kkk/i
 const PLACEMENT_GAMES = 3
 const RANK_WINDOW = 10
 
@@ -86,7 +89,7 @@ function rows(tab) {
     const o = {}
     head.forEach((h, k) => { o[h] = r[k] })
     return o
-  }).filter(o => !SKIP_BUILDS[o.build] && !SKIP_PLAYERS[o.player] && o.mode !== 'single')
+  }).filter(o => String(o.build).indexOf(COUNT_BUILD_PREFIX) === 0 && !SKIP_PLAYERS[o.player] && o.mode !== 'single' && o.mode !== 'tester')
 }
 
 function stats() {
@@ -115,7 +118,7 @@ function leaders() {
     if (!r.player) continue
     const p = by[r.player] || (by[r.player] = { pts: [], name: '' })
     p.pts.push(Number(r.pts) || 0)
-    if (r.name) p.name = String(r.name)
+    if (r.name) p.name = BLOCKED_NAME.test(String(r.name).replace(/[^a-z]/gi, '')) ? '' : String(r.name)
   }
   const list = []
   for (const id in by) {

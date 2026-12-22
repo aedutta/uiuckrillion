@@ -921,7 +921,12 @@
   document.querySelectorAll('[data-dialog="leaders"]').forEach(b => b.addEventListener('click', openLeaders))
   lb.form.addEventListener('submit', e => {
     e.preventDefault()
-    const name = lb.name.value.replace(/[^A-Za-z0-9 _.\-]/g, '').trim().slice(0, 20)
+    let name = lb.name.value.replace(/[^A-Za-z0-9 _.\-]/g, '').trim().slice(0, 20)
+    if (/fuck|shit|bitch|cunt|nigg|fag|retard|whore|slut|dick|cock|pussy|porn|nazi|hitler|rape|penis|vagina|cum|sex|kkk/i.test(name.replace(/[^a-z]/gi, ''))) {
+      lb.form.querySelector('button').textContent = 'Pick a different name'
+      setTimeout(() => { lb.form.querySelector('button').textContent = 'Save' }, 2500)
+      return
+    }
     lb.name.value = name
     store.set('name', name)
     lb.form.querySelector('button').textContent = name ? 'Saved! Shows after your next game' : 'Saved'
