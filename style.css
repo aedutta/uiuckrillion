@@ -202,6 +202,24 @@ button.icon { padding: 9px 10px; }
 #sound .mute { display: none; }
 #theme .sun, html.dark #theme .moon { display: none; }
 
+/* Christmas edition: html.xmas (Dec 1 – Jan 6, see index.html). Art from scripts/make_snow_art.py */
+html.xmas body::before { background-image: url("assets/quad-snow.png"); }
+html.xmas.dark body::before { background-image: url("assets/quad-night-snow.png"); }
+html.xmas header, html.xmas main { position: relative; z-index: 1; }
+.snowfall { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+html.xmas section { position: relative; }
+.lights { position: absolute; left: 16px; right: 16px; top: -13px; height: 30px; display: flex; justify-content: space-between; pointer-events: none; z-index: 2; }
+.lights svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.lights svg path { fill: none; stroke: #2f6b3f; stroke-width: 2.5; }
+.lights i { position: relative; top: var(--y); width: 12px; height: 17px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: radial-gradient(circle at 35% 30%, #fff9 0 2px, transparent 3px), var(--c); box-shadow: 0 0 12px 3px var(--c); animation: twinkle 1.4s ease-in-out var(--d) infinite alternate; }
+.lights i::before { content: ""; position: absolute; left: 3px; top: -4px; width: 6px; height: 5px; border-radius: 1px; background: #2c3a30; }
+@keyframes twinkle { from { opacity: 1; } to { opacity: .45; box-shadow: 0 0 3px 0 var(--c); } }
+html.xmas #world .soil { box-shadow: inset 0 7px #f4f8ff, inset 0 11px #d6e2f5; }
+html.xmas #world .rows { filter: saturate(.6) brightness(1.15); }
+html.xmas .field { background: linear-gradient(transparent calc(100% - 30px), #f4f8ff calc(100% - 30px), #d6e2f5 calc(100% - 24px), #6b4426 calc(100% - 22px)), linear-gradient(#7fb3dc, #e8f0fb 85%); }
+html.xmas.dark .field { background: linear-gradient(transparent calc(100% - 30px), #9fb0d8 calc(100% - 30px), #7d8fbd calc(100% - 24px), #4f331c calc(100% - 22px)), linear-gradient(#141f45, #5c76ad 85%); }
+@media (prefers-reduced-motion: reduce) { .lights i { animation: none; } }
+
 /* how to play */
 #rules { text-align: left; line-height: 1.4; }
 #rules h2 { text-align: center; }

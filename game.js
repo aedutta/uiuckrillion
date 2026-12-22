@@ -605,7 +605,7 @@
   el.again.addEventListener('click', () => { if (mode === 'daily') mode = 'practice'; begin() })
   el.share.addEventListener('click', () => {
     const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
-    const label = mode === 'daily' ? TODAY : 'practice'
+    const label = (mode === 'daily' ? TODAY : 'practice') + (XMAS ? ' 🎄' : '')
     copy(`UIUC Krillion (beta) ${label}\n${totalPts} pts · ${fmtFt(totalFt)} of corn\n${grid}`, el.share)
   })
   // One-tap "was this fun?" with an optional comment.
@@ -640,6 +640,66 @@
     themeBtn.title = dark ? 'Switch to light mode' : 'Switch to dark mode'
   }
   setTheme(document.documentElement.classList.contains('dark'))
+
+  // ---------- Christmas edition ----------
+  const XMAS = document.documentElement.classList.contains('xmas')
+  function stringLights() {
+    const box = document.querySelector('main section')
+    const n = 13, colors = ['#ff4b3e', '#ffd34d', '#3ecf6a', '#5ab4ff', '#ff8a2a']
+    const wrap = document.createElement('div')
+    wrap.className = 'lights'
+    wrap.setAttribute('aria-hidden', 'true')
+    // The wire droops between bulbs; bulbs hang at alternating heights.
+    let d = 'M0 4'
+    for (let k = 0; k < n - 1; k++) {
+      const x0 = (k / (n - 1)) * 100, x1 = ((k + 1) / (n - 1)) * 100
+      d += ` Q${(x0 + x1) / 2} 14 ${x1} 4`
+    }
+    wrap.innerHTML = `<svg viewBox="0 0 100 26" preserveAspectRatio="none"><path d="${d}" vector-effect="non-scaling-stroke"/></svg>` +
+      Array.from({ length: n }, (_, k) => `<i style="--c:${colors[k % colors.length]};--y:${k % 2 ? 7 : 2}px;--d:${(k % 4) * 0.35}s"></i>`).join('')
+    box.prepend(wrap)
+  }
+  function snowfall() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const c = document.createElement('canvas')
+    c.className = 'snowfall'
+    c.setAttribute('aria-hidden', 'true')
+    document.body.prepend(c)
+    const g = c.getContext('2d')
+    let w = 0, h = 0
+    const size = () => { w = c.width = innerWidth; h = c.height = innerHeight }
+    size()
+    addEventListener('resize', size)
+    const flakes = Array.from({ length: Math.round(Math.min(110, innerWidth / 12)) }, () => ({
+      x: Math.random() * w, y: Math.random() * h, s: 2 + Math.floor(Math.random() * 3), v: 0.35 + Math.random() * 0.75, p: Math.random() * 6,
+    }))
+    let last = performance.now()
+    const step = now => {
+      const dt = Math.min(50, now - last) / 16
+      last = now
+      g.clearRect(0, 0, w, h)
+      g.fillStyle = 'rgba(255,255,255,.85)'
+      for (const f of flakes) {
+        f.y += f.v * dt
+        f.p += 0.02 * dt
+        f.x += Math.sin(f.p) * 0.35 * dt
+        if (f.y > h) { f.y = -4; f.x = Math.random() * w }
+        if (f.x > w) f.x = 0
+        if (f.x < 0) f.x = w
+        g.fillRect(Math.round(f.x), Math.round(f.y), f.s, f.s)
+      }
+      requestAnimationFrame(step)
+    }
+    requestAnimationFrame(step)
+  }
+  if (XMAS) {
+    document.querySelector('.tagline').textContent = 'Happy holidays, Illini! Pick what others miss.'
+    const sq = document.querySelector('main > img')
+    sq.src = 'assets/squirrel-xmas.png'
+    sq.alt = 'Pixel squirrel in a Santa hat and an Illini scarf'
+    stringLights()
+    snowfall()
+  }
   themeBtn.addEventListener('click', () => {
     const dark = !document.documentElement.classList.contains('dark')
     store.set('theme', dark ? 'dark' : 'light')

@@ -12,6 +12,12 @@
       var t = null
       try { t = localStorage.getItem('theme') } catch (e) {}
       document.documentElement.classList.toggle('dark', t === 'dark')
+      // Christmas edition: Dec 1 – Jan 6 (Central time). ?season=christmas or ?season=off overrides.
+      var q = new URLSearchParams(location.search).get('season')
+      var md = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', month: '2-digit', day: '2-digit' })
+        .format(new Date()).replace('/', '')
+      var xmas = q ? q === 'christmas' : (md >= '1201' || md <= '0106')
+      document.documentElement.classList.toggle('xmas', xmas)
     })()
   </script>
   <script defer src="config.js"></script>
