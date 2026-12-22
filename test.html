@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UIUC Krillion • Prompt tester</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+  <script>try { document.documentElement.classList.toggle('dark', localStorage.getItem('theme') === 'dark') } catch (e) {}</script>
+  <script defer src="config.js"></script>
+  <script defer src="matcher.js"></script>
+  <style>
+    main.tester { display: block; max-width: 760px; margin: 0 auto; padding: 16px; position: relative; z-index: 1; }
+    .tester section { background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px; text-align: left; }
+    .tester h1 { font-size: 34px; margin: 0 0 4px; }
+    .tester select, .tester input { width: 100%; font-size: 16px; padding: 8px 10px; box-sizing: border-box; }
+    .tester .meta { color: var(--muted); font-size: 13px; margin: 6px 0 10px; }
+    .tester .res { min-height: 52px; margin: 10px 0; padding: 10px 12px; border-radius: 8px; border: 2px dashed var(--rule); }
+    .tester .res.match { border-style: solid; border-color: var(--good, #2f8f46); }
+    .tester .res.none { border-style: solid; border-color: var(--danger, #c0392b); }
+    .tester .res b { float: none; }
+    .tester .row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+    .tester table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .tester td, .tester th { padding: 4px 6px; border-bottom: 1px dashed var(--rule); text-align: left; vertical-align: top; }
+    .tester tr.closed td { opacity: .6; }
+    .tester .tried li { padding: 3px 0; font-size: 14px; }
+    .tester .tried li span { color: var(--muted); }
+    .tester .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tester .chips button { font-size: 12px; padding: 4px 8px; min-height: 0; }
+    .tester .chips button.on { background: var(--orange); color: #142447; }
+  </style>
+</head>
+<body>
+  <main class="tester">
+    <section>
+      <h1>Prompt tester</h1>
+      <p class="meta">Type answers with no timer and see right away what the game would do. Misses can be reported straight to the team sheet. <a href="index.html">Back to the game</a></p>
+      <div class="chips" id="chips" aria-label="Prompts"></div>
+    </section>
+    <section id="panel" hidden>
+      <h2 id="p-title" style="margin:0"></h2>
+      <p class="meta" id="p-meta"></p>
+      <label for="guess" class="meta">Your answer</label>
+      <input id="guess" autocomplete="off" placeholder="Type an answer and press Enter to log it">
+      <div class="res" id="res" aria-live="polite">Start typing…</div>
+      <div class="row">
+        <a id="play" class="button primary" href="#">Play this prompt (timed) ▶</a>
+        <button type="button" id="report" hidden>Report as missing</button>
+        <button type="button" id="spoil">Show answer list (spoilers)</button>
+      </div>
+      <h3>Tried this session</h3>
+      <ol class="tried" id="tried"></ol>
+      <div id="list" hidden></div>
+    </section>
+  </main>
+  <script>
+  document.addEventListener('DOMContentLoaded', async () => {
+    const CFG = window.GAME_CONFIG || {}
+    const TIER = { plankton: '🍿 Popcorn · 10', schooler: '🌿 Knee-High · 30', rare: '🌾 Sky-High · 60', deep_cut: '🔔 Bell Tower · 85', krillion: '🌽 Illini · 100' }
+    const $ = id => document.getElementById(id)
+    const tierOf = (p, a) => (p.gem && p.gem.name === a.name) ? 'krillion' : (a.tier === 'krillion' ? 'deep_cut' : (a.tier || 'rare'))
+    const manifest = await (await fetch('prompts/manifest.json', { cache: 'no-cache' })).json()
+    const prompts = (await Promise.all(manifest.prompts.map(k =>
+      fetch(`prompts/${k}.json`, { cache: 'no-cache' }).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))).filter(Boolean)
+    let p = null, m = null, last = null
+    const tried = {}
+
+    prompts.forEach(q => {
+      const b = document.createElement('button')
+      b.type = 'button'
+      b.textContent = `${q.label || q.key} (${q.answers.length})`
+      b.addEventListener('click', () => pick(q, b))
+      $('chips').append(b)
+    })
+    const want = new URLSearchParams(location.search).get('prompt')
+    const first = prompts.find(q => q.key === want) || prompts[0]
+    pick(first, [...$('chips').children][prompts.indexOf(first)])
+
+    function pick(q, btn) {
+      p = q
+      m = KrillionMatcher.createMatcher(q.answers)
+      ;[...$('chips').children].forEach(x => x.classList.toggle('on', x === btn))
+      history.replaceState(null, '', `?prompt=${q.key}`)
+      $('panel').hidden = false
+      $('p-title').textContent = q.prompt
+      const counts = {}
+      q.answers.forEach(a => { const t = tierOf(q, a); counts[t] = (counts[t] || 0) + 1 })
+      $('p-meta').textContent = `${q.answers.length} answers · ` + Object.keys(TIER).filter(t => counts[t]).map(t => `${TIER[t].split(' ')[0]} ${counts[t]}`).join(' · ') + (q.status ? ` · ${q.status}` : '')
+      $('play').href = `index.html?prompt=${q.key}`
+      $('guess').value = ''
+      $('list').hidden = true
+      $('spoil').textContent = 'Show answer list (spoilers)'
+      paintTried()
+      check()
+      $('guess').focus()
+    }
+
+    function check() {
+      const text = $('guess').value.trim()
+      const res = $('res')
+      $('report').hidden = true
+      last = null
+      if (!text) { res.className = 'res'; res.textContent = 'Start typing…'; return }
+      const r = m.match(text)
+      last = { text, r }
+      res.className = `res ${r.status}`
+      if (r.status === 'match') {
+        const a = r.answer
+        res.innerHTML = ''
+        const b = document.createElement('b'); b.textContent = a.name
+        res.append('✅ ', b, ` — ${TIER[tierOf(p, a)]}`, a.status === 'closed' ? ' · closed (still counts)' : '', ` · matched by ${r.method}${r.distance ? `, ${r.distance} typo${r.distance > 1 ? 's' : ''}` : ''}`)
+      } else if (r.status === 'ambiguous') {
+        res.textContent = `🤔 Could be: ${r.options.map(o => o.name).join(' / ')} (the game asks the player to pick)`
+      } else {
+        res.textContent = '❌ Not on the list. If it should count, report it.'
+        $('report').hidden = !CFG.feedbackUrl
+      }
+    }
+    $('guess').addEventListener('input', check)
+    $('guess').addEventListener('keydown', e => {
+      if (e.key !== 'Enter' || !last) return
+      ;(tried[p.key] = tried[p.key] || []).unshift({ text: last.text, out: last.r.status === 'match' ? `${last.r.answer.name} · ${TIER[tierOf(p, last.r.answer)]}` : last.r.status === 'ambiguous' ? 'ambiguous' : 'not on list' })
+      paintTried()
+      $('guess').select()
+    })
+    function paintTried() {
+      $('tried').innerHTML = ''
+      ;(tried[p.key] || []).forEach(t => {
+        const li = document.createElement('li')
+        const s = document.createElement('span'); s.textContent = ` → ${t.out}`
+        li.append(t.text, s)
+        $('tried').append(li)
+      })
+    }
+    $('report').addEventListener('click', () => {
+      if (!last) return
+      let player = ''
+      try { player = localStorage.getItem('player') || '' } catch (e) {}
+      fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ type: 'missing_answer', prompt_key: p.key, prompt: p.prompt, typed: last.text, note: 'from prompt tester', mode: 'tester', build: CFG.build || 'dev', player, at: new Date().toISOString() }) })
+        .catch(() => {})
+      $('report').hidden = true
+      $('res').textContent = `📨 Reported “${last.text}”. Thanks!`
+    })
+    $('spoil').addEventListener('click', () => {
+      const list = $('list')
+      list.hidden = !list.hidden
+      $('spoil').textContent = list.hidden ? 'Show answer list (spoilers)' : 'Hide answer list'
+      if (list.hidden) return
+      const order = ['krillion', 'deep_cut', 'rare', 'schooler', 'plankton']
+      const rows = p.answers.slice().sort((a, b) => order.indexOf(tierOf(p, a)) - order.indexOf(tierOf(p, b)) || a.name.localeCompare(b.name))
+      const t = document.createElement('table')
+      t.innerHTML = '<thead><tr><th>Answer</th><th>Tier</th><th>Also accepts</th></tr></thead>'
+      const body = document.createElement('tbody')
+      rows.forEach(a => {
+        const tr = document.createElement('tr')
+        if (a.status === 'closed') tr.className = 'closed'
+        ;[a.name + (a.status === 'closed' ? ' (closed)' : ''), TIER[tierOf(p, a)], (a.aliases || []).slice(0, 8).join(', ')].forEach(v => {
+          const td = document.createElement('td'); td.textContent = v; tr.append(td)
+        })
+        body.append(tr)
+      })
+      t.append(body)
+      list.innerHTML = ''
+      list.append(t)
+    })
+  })
+  </script>
+</body>
+</html>

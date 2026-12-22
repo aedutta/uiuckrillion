@@ -23,6 +23,7 @@
   <script defer src="config.js"></script>
   <script defer src="matcher.js"></script>
   <script defer src="sound.js"></script>
+  <script defer src="crowd.js"></script>
   <script defer src="game.js"></script>
 </head>
 <body>
@@ -47,6 +48,7 @@
       </div>
       <div id="start">
         <h2 id="count">Loading prompts…</h2>
+        <div id="me-rank" class="rank" hidden></div>
         <button class="primary" id="begin" disabled>Begin <span aria-hidden="true">→</span></button>
         <button class="link" type="button" data-calendar>Missed a day? Play past fields</button>
         <button class="link" type="button" data-suggest>Got a question idea? Suggest one</button>
@@ -76,6 +78,7 @@
       <div id="summary" hidden>
         <h2 id="total"></h2>
         <strong id="rating"></strong>
+        <div id="rank" class="rank" hidden></div>
         <div id="field" class="field" role="list" aria-label="Your cornfield: one stalk per round"></div>
         <div id="votes" class="field-votes" role="group" aria-label="Rate each prompt"></div>
         <p class="log-hint">Fun prompt or boring? Tap 👍 or 👎 under each stalk.</p>
@@ -136,13 +139,15 @@
     <form method="dialog"><button class="primary">Close</button></form>
   </dialog>
   <dialog id="leaders" aria-labelledby="ranking">
-    <h2 id="ranking">Leaderboard</h2>
-    <small>Sample data · Fictional players</small>
-    <ol>
-      <li>QuadSquirrel <b>580 pts</b></li>
-      <li>GreenStreetGuy <b>545 pts</b></li>
-      <li>MorrowPlots <b>510 pts</b></li>
-    </ol>
+    <h2 id="ranking">Beta leaderboard</h2>
+    <div id="lb-me" class="rank"></div>
+    <ol id="lb-list" class="lb"><li>Loading…</li></ol>
+    <small>Ranked by your average over your last 10 games. Play 3 games to place.</small>
+    <form id="lb-name-form" class="lb-name">
+      <label for="lb-name">Show me as</label>
+      <input id="lb-name" maxlength="20" placeholder="Nickname (optional)" autocomplete="nickname">
+      <button type="submit">Save</button>
+    </form>
     <form method="dialog"><button class="primary">Close</button></form>
   </dialog>
   <dialog id="suggest" aria-labelledby="suggest-title">

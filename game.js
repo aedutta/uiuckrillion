@@ -52,7 +52,13 @@
   const fmtFt = ft => ft < 10 ? `${ft.toFixed(1)} ft` : `${Math.round(ft)} ft`
 
   const GEM_ONLY_KRILLION = true // only the prompt's gem scores Illini
+  // Crowd rarity (crowd.js): once enough beta players have played a prompt, what they actually typed
+  // decides each answer's tier. Loaded from the sheet's web app; until then the file tiers stand.
+  let crowd = null, lastCrowd = null
   function scoreTier(p, answer) {
+    const isGem = !!(p.gem && p.gem.name === answer.name)
+    lastCrowd = crowd && window.KrillionCrowd ? KrillionCrowd.crowdTier(answer.name, answer.tier || 'rare', isGem, crowd[p.key]) : null
+    if (lastCrowd) return lastCrowd.tier
     if (GEM_ONLY_KRILLION && p.gem && p.gem.name === answer.name) return 'krillion'
     const t = answer.tier || 'rare'
     return GEM_ONLY_KRILLION && t === 'krillion' ? 'deep_cut' : t
@@ -67,7 +73,7 @@
     grow: $('grow'), world: $('world'), height: $('height'), score: $('score'),
     reveal: $('reveal'), rvTier: $('rv-tier'), rvAnswer: $('rv-answer'), rvPts: $('rv-pts'), rvNote: $('rv-note'),
     rvReport: $('rv-report'), next: $('next'),
-    summary: $('summary'), total: $('total'), rating: $('rating'), dug: $('dug'), field: $('field'), votes: $('votes'), log: $('log'),
+    summary: $('summary'), total: $('total'), rating: $('rating'), rankBox: $('rank'), dug: $('dug'), field: $('field'), votes: $('votes'), log: $('log'),
     share: $('share'), sharePreview: $('share-preview'), reportAll: $('report-all'), again: $('again'),
     rate: $('rate'), rateMore: $('rate-more'), rateNote: $('rate-note'),
     suggest: $('suggest'), suggestForm: $('suggest-form'), suggestMsg: $('suggest-msg'),
@@ -105,6 +111,56 @@
     }
     return id
   })()
+  // ---------- beta rank: placement games, then a rank from your recent average (like a ranked beta) ----------
+  const LADDER = [[600, 'Alma Mater'], [450, 'Super senior'], [300, 'Upperclassman'], [150, 'Sophomore'], [0, 'Freshman']]
+  const PLACEMENT = 3, WINDOW = 10
+  function myScores() { try { return JSON.parse(store.get('scores') || '[]') } catch (_) { return [] } }
+  function rankOf(avg) {
+    const [floor, name] = LADDER.find(([min]) => avg >= min)
+    if (floor >= 600) return { name, label: name, floor, next: null }
+    const div = Math.min(2, Math.floor((avg - floor) / 50))
+    return { name, label: `${name} ${['I', 'II', 'III'][div]}`, floor: floor + div * 50, next: floor + (div + 1) * 50 }
+  }
+  function myRank(list = myScores()) {
+    if (list.length < PLACEMENT) return { placing: true, played: list.length }
+    const recent = list.slice(-WINDOW)
+    const avg = recent.reduce((a, b) => a + b, 0) / recent.length
+    return { avg: Math.round(avg), games: list.length, ...rankOf(avg) }
+  }
+  // Fills a .rank box: placement progress, or rank + average + a bar to the next division.
+  function paintRank(box, r, before) {
+    box.textContent = ''
+    const line = document.createElement('p')
+    if (r.placing) {
+      line.innerHTML = '<span aria-hidden="true">🎯</span> '
+      line.append(r.played ? `Placement ${r.played}/${PLACEMENT}: ${PLACEMENT - r.played} more ${PLACEMENT - r.played === 1 ? 'game' : 'games'} to get your beta rank`
+        : `Play ${PLACEMENT} games to get your beta rank`)
+      box.append(line)
+      return
+    }
+    const b = document.createElement('b')
+    b.textContent = r.label
+    let tag = ''
+    if (before && before.placing) tag = ' · Placed!'
+    else if (before && before.label !== r.label) tag = r.avg > before.avg ? ' · ▲ Ranked up!' : ' · ▼ Dropped'
+    else if (before) tag = r.avg > before.avg ? ` · +${r.avg - before.avg}` : r.avg < before.avg ? ` · −${before.avg - r.avg}` : ''
+    line.append('Beta rank: ', b, ` · avg ${r.avg} over last ${Math.min(r.games, WINDOW)}${tag}`)
+    box.append(line)
+    if (r.next) {
+      const bar = document.createElement('div')
+      bar.className = 'rank-bar'
+      bar.style.setProperty('--p', `${Math.max(4, Math.min(100, (r.avg - r.floor) / (r.next - r.floor) * 100)).toFixed(0)}%`)
+      bar.title = `${r.next - r.avg} to go`
+      box.append(bar)
+    }
+  }
+  function fetchJSON(view, ms = 6000) {
+    if (!CFG.feedbackUrl) return Promise.resolve(null)
+    const ctl = new AbortController()
+    const t = setTimeout(() => ctl.abort(), ms)
+    return fetch(`${CFG.feedbackUrl}?view=${view}`, { signal: ctl.signal })
+      .then(r => (r.ok ? r.json() : null)).catch(() => null).finally(() => clearTimeout(t))
+  }
   // The game day turns over at midnight Central time.
   const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
   const DAY = Math.round(Date.UTC(+TODAY.slice(0, 4), +TODAY.slice(5, 7) - 1, +TODAY.slice(8, 10)) / 864e5)
@@ -143,6 +199,26 @@
     const a = list.slice()
     for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(rnd() * (k + 1)); [a[k], a[j]] = [a[j], a[k]] }
     return a
+  }
+  // Beta draw: random, but tilted toward prompts that few players have tried (so every prompt collects
+  // enough answers to re-tier) and away from ones this player saw recently (so games don't repeat).
+  function mySeen() { try { return JSON.parse(store.get('seen') || '{}') } catch (_) { return {} } }
+  function drawPrompts(list, count) {
+    const seen = mySeen()
+    const weight = q => {
+      const s = crowd && crowd[q.key]
+      const played = s ? (s.played || s.n || 0) : 0
+      return 1 / (1 + played / 25) / (1 + 2 * (seen[q.key] || 0))
+    }
+    // Weighted sampling without replacement (each prompt gets key rnd^(1/w); take the largest).
+    const picks = list.map(q => ({ q, k: Math.pow(Math.random(), 1 / Math.max(weight(q), 1e-6)) }))
+      .sort((a, b) => b.k - a.k).slice(0, count).map(x => x.q)
+    // Remember what was dealt; older sightings fade so prompts come back around eventually.
+    for (const key in seen) seen[key] = Math.round(seen[key] * 0.7 * 100) / 100
+    picks.forEach(q => { seen[q.key] = (seen[q.key] || 0) + 1 })
+    for (const key in seen) if (seen[key] < 0.05) delete seen[key]
+    store.set('seen', JSON.stringify(seen))
+    return picks
   }
   // Everyone gets the same prompts each day. They're dealt from a shuffled deck, so no prompt
   // repeats until the deck runs out (30 prompts = a new deck every 4 days).
@@ -210,6 +286,7 @@
     if (only) { bank = all.filter(d => d.key === only); mode = 'single' }
     paintStart()
     buildWorld()
+    fetchJSON('stats').then(d => { if (d && d.prompts) crowd = d.prompts })
   }
 
   function paintStart() {
@@ -222,12 +299,15 @@
       : `${n} random prompts from ${bank.length} · ${SECONDS} seconds each`
     el.begin.firstChild.textContent = done ? 'Practice with random prompts ' : 'Begin '
     el.begin.disabled = !bank.length
+    const meRank = $('me-rank')
+    meRank.hidden = mode === 'single' || !myScores().length
+    if (!meRank.hidden) paintRank(meRank, myRank())
   }
 
   function begin() {
     Sound.unlock()
     if (mode === 'daily') playDay = DAY
-    rounds = mode === 'daily' || mode === 'archive' ? dailySet(bank, playDay) : shuffle(bank, Math.random).slice(0, ROUNDS)
+    rounds = mode === 'daily' || mode === 'archive' ? dailySet(bank, playDay) : drawPrompts(bank, ROUNDS)
     results = []; misses = []; i = 0; totalFt = 0; totalPts = 0
     el.score.textContent = '0 pts'
     document.body.classList.add('playing')
@@ -376,6 +456,7 @@
     live = false
     clearInterval(timer)
     const p = rounds[i]
+    lastCrowd = null
     const tierKey = answer ? scoreTier(p, answer) : null
     const t = tierKey ? TIERS[tierKey] : null
     const ft = t ? rand(t.land[0], t.land[1]) : 0
@@ -383,6 +464,7 @@
     track('round', {
       prompt_key: p.key, prompt: p.prompt, round: i + 1, typed: typed || '', final_answer: answer ? answer.name : '',
       tier: tierKey || 'miss', pts: t ? t.pts : 0, guesses: attempts.join(' | '), ms: Math.round(performance.now() - roundStart),
+      note: lastCrowd ? `crowd tier (${lastCrowd.n} players)` : '',
     })
     grow(p, answer, typed, tierKey, ft)
   }
@@ -432,7 +514,10 @@
     el.rvAnswer.textContent = answer ? answer.name : 'Nothing sprouted this round.'
     el.rvPts.textContent = t ? `+${t.pts} pts · grew ${fmtFt(ft)}` : '+0 pts'
     const bits = []
-    if (t) bits.push(t.note)
+    if (t && lastCrowd) {
+      const pct = lastCrowd.share * 100
+      bits.push(`${pct < 1 ? 'Under 1%' : `${Math.round(pct)}%`} of ${lastCrowd.n} players said this.`)
+    } else if (t) bits.push(t.note)
     if (answer && answer.status === 'closed') bits.push('Closed now, but it counts.')
     el.rvNote.textContent = bits.join(' ')
     fillReportRow(p, answer, typed)
@@ -564,7 +649,15 @@
     updateReportAll()
     const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
     if (mode === 'daily' || mode === 'archive') savePlayed(playDay, totalPts, grid)
-    track('game', { pts: totalPts, note: grid })
+    track('game', { pts: totalPts, note: grid, name: store.get('name') || '' })
+    el.rankBox.hidden = mode === 'single'
+    if (mode !== 'single') {
+      const before = myRank()
+      const list = myScores()
+      list.push(totalPts)
+      store.set('scores', JSON.stringify(list.slice(-100)))
+      paintRank(el.rankBox, myRank(), before)
+    }
     el.sharePreview.textContent = shareText()
     el.again.textContent = mode === 'single' || !DAILY ? 'Play again' : mode === 'practice' ? 'Another practice round' : 'Practice with random prompts'
     vote = ''
@@ -802,6 +895,42 @@
     const dark = !document.documentElement.classList.contains('dark')
     store.set('theme', dark ? 'dark' : 'light')
     setTheme(dark)
+  })
+  // ---------- beta leaderboard (from the sheet's web app) ----------
+  const lb = { list: $('lb-list'), me: $('lb-me'), form: $('lb-name-form'), name: $('lb-name') }
+  async function openLeaders() {
+    lb.name.value = store.get('name') || ''
+    paintRank(lb.me, myRank())
+    lb.list.innerHTML = '<li>Loading…</li>'
+    const d = await fetchJSON('leaders')
+    lb.list.innerHTML = ''
+    const rows = d && d.top ? d.top : []
+    if (!rows.length) {
+      const li = document.createElement('li')
+      li.textContent = d ? `No one has placed yet. Play ${PLACEMENT} games to be first!` : 'Couldn’t load the leaderboard right now.'
+      lb.list.append(li)
+      return
+    }
+    const me = PLAYER.slice(0, 8)
+    rows.slice(0, 25).forEach(p => {
+      const li = document.createElement('li')
+      const who = document.createElement('span')
+      who.textContent = p.name || `Squirrel ${p.id.slice(0, 4)}`
+      const b = document.createElement('b')
+      b.textContent = `${rankOf(p.avg).label} · ${p.avg}`
+      li.append(who, b)
+      if (p.id === me) { li.classList.add('me'); who.textContent += ' (you)' }
+      lb.list.append(li)
+    })
+  }
+  document.querySelectorAll('[data-dialog="leaders"]').forEach(b => b.addEventListener('click', openLeaders))
+  lb.form.addEventListener('submit', e => {
+    e.preventDefault()
+    const name = lb.name.value.replace(/[^A-Za-z0-9 _.\-]/g, '').trim().slice(0, 20)
+    lb.name.value = name
+    store.set('name', name)
+    lb.form.querySelector('button').textContent = name ? 'Saved! Shows after your next game' : 'Saved'
+    setTimeout(() => { lb.form.querySelector('button').textContent = 'Save' }, 2500)
   })
   document.querySelectorAll('[data-dialog]').forEach(b =>
     b.addEventListener('click', () => document.getElementById(b.dataset.dialog).showModal()))
