@@ -1,5 +1,6 @@
 {
   "prompt": "Name an MTD bus route",
+  "label": "Bus route",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "Current Champaign-Urbana Mass Transit District (MTD) routes per mtd.org. Aliases should include route number alone, color name alone, and number+color (e.g. \"22\", \"Illini\", \"22 Illini\"). Note day/evening/weekend variants as one route. Buses are signed with a direction letter (22N Illini, 22S Illini, 5E Green), so number+direction forms count too.",

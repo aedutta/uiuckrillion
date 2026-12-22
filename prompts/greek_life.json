@@ -1,5 +1,6 @@
 {
   "prompt": "Name a UIUC fraternity or sorority",
+  "label": "Greek life",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Fraternities and sororities currently recognized at UIUC per the Office of Fraternity & Sorority Affairs (or the councils' official sites). Include Greek-letter names and common nicknames (e.g. \"Sig Ep\", \"Pike\"). Tag council (IFC, Panhellenic, NPHC, MGC, etc.).",

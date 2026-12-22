@@ -1,5 +1,6 @@
 {
   "prompt": "Name something invented or created at UIUC",
+  "label": "Invented here",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "Inventions, technologies, software, discoveries, or creations made at UIUC or by UIUC people while at UIUC. Tag each with origin: \"made_at_uiuc\" (created on campus) or \"by_alumni_later\" (created by alumni after leaving, e.g. YouTube). Be precise about history; check claims (e.g. the visible LED was invented by Nick Holonyak at GE in 1962, before he joined UIUC).",

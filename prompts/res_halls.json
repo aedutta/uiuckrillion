@@ -1,5 +1,6 @@
 {
   "prompt": "Name a UIUC residence hall",
+  "label": "Res hall",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "University-owned undergraduate and graduate residence halls per housing.illinois.edu (current). Include common nicknames (e.g. \"ISR\", \"FAR\", \"PAR\", \"LAR\", \"the Six Pack\"). Private certified housing (e.g. Bromley, Hendrick House) only if the university lists it; tag as private.",

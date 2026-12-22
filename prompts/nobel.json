@@ -1,5 +1,6 @@
 {
   "prompt": "Name a Nobel Prize winner connected to UIUC",
+  "label": "Nobel winner",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Nobel laureates who are UIUC alumni or faculty, per the university's official list (illinois.edu) cross-checked with Wikipedia. Tag alum vs faculty and prize/year. Public figures only.",

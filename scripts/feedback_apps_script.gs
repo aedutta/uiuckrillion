@@ -14,7 +14,7 @@
  *   suggestions  prompt_idea (new question ideas)
  *   plays        round (one row per round: all guesses, final answer, tier, time taken)
  *   games        game (one row per finished game: score and emoji grid)
- *   ratings      rating (thumbs up/down and optional comment)
+ *   ratings      rating (thumbs up/down and optional comment; rows with a prompt_key rate that one prompt)
  * Players are identified only by a random id their browser makes up (column "player").
  *
  * The endpoint is public, so this keeps only known fields, trims them, and caps how many rows one

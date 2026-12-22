@@ -1,5 +1,6 @@
 {
   "prompt": "Name a building on the UIUC campus",
+  "label": "Building",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "Named buildings on the Urbana-Champaign campus as listed by an official university source (Facilities & Services building list, official campus map, or similar). Exclude off-campus university property outside Champaign-Urbana. Include student-common aliases.",

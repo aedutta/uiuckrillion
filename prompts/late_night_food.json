@@ -1,5 +1,6 @@
 {
   "prompt": "Name a go-to late-night food spot on campus",
+  "label": "Late-night food",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "Places UIUC students get food late at night (after ~10pm), especially after going out. Core = Campustown; include Champaign/Urbana spots students actually go to late, tagged by area. Chains count once. Must actually be open late (or have been, if closed).",
@@ -417,7 +418,9 @@
       "name": "Mo's Burritos",
       "aliases": [
         "Mo's",
-        "Mos Burritos"
+        "Mos Burritos",
+        "Moe's",
+        "Moes"
       ],
       "tier": "krillion",
       "status": "uncertain",

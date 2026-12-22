@@ -307,6 +307,23 @@ html.dark #theme .sun { display: inline; }
 #log { margin: 12px 0; padding: 0; list-style: none; }
 #log li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px dashed var(--rule); font-size: 14px; }
 #log li b { float: none; white-space: nowrap; }
+.log-hint { margin: 2px 0 8px; font-size: 12px; color: var(--muted); }
+.field { height: 290px; }
+.field .stalk { justify-content: flex-end; min-width: 0; }
+.field .cap { position: absolute; top: 6px; left: 1px; right: 1px; display: flex; flex-direction: column; align-items: center; gap: 1px; text-align: center; line-height: 1.1; z-index: 1; }
+.field .cap b { float: none; font: bold 11px/1.1 Arial, sans-serif; color: #142447; text-transform: uppercase; letter-spacing: .02em; }
+.field .cap em { font: 10px/1.15 Arial, sans-serif; color: #2b3a5c; font-style: normal; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; word-break: break-word; }
+html.dark .field .cap b { color: #fff; }
+html.dark .field .cap em { color: #d7e0f5; }
+.field .stalk .mini { height: calc((100% - 30px - 66px) * var(--h) / 100); }
+.field-votes { display: flex; justify-content: space-around; padding: 0 11px; margin: 4px 0 0; }
+.field-votes div { flex: 1; display: flex; justify-content: center; gap: 2px; }
+.field-votes button { padding: 1px 3px; min-height: 0; font-size: 13px; line-height: 1.3; border-width: 1px; box-shadow: none; opacity: .45; filter: grayscale(.7); }
+.field-votes button:hover, .field-votes button.picked { opacity: 1; filter: none; }
+.field-votes button.picked { background: var(--orange); }
+.details { text-align: left; margin: 4px 0 10px; }
+.details summary { cursor: pointer; font: bold 13px Arial, sans-serif; color: var(--muted); }
+@media (max-width: 560px) { .field .cap b { font-size: 9px; } .field .cap em { font-size: 8.5px; } .field-votes { flex-wrap: nowrap; } .field-votes button { font-size: 11px; padding: 0 1px; } }
 .row { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 button:disabled { opacity: .5; cursor: default; }
 label, h2 {

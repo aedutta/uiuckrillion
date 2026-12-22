@@ -1,5 +1,6 @@
 {
   "prompt": "Name a major at UIUC",
+  "label": "Major",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "Undergraduate majors currently offered at UIUC per the official Academic Catalog (catalog.illinois.edu). Concentrations do not count as separate majors; note them in aliases only if students commonly call them by that name.",

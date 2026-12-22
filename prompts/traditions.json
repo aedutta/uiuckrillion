@@ -1,5 +1,6 @@
 {
   "prompt": "Name a UIUC campus tradition or annual event",
+  "label": "Tradition",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "Recurring campus traditions, rituals, and annual events at UIUC (e.g. Quad Day, Homecoming, Moms Weekend, Dance Marathon). Include student-run and unofficial ones that are widely known. Tag current vs discontinued.",

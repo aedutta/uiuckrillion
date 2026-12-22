@@ -1,5 +1,6 @@
 {
   "prompt": "Name a UIUC dining hall or campus dining spot",
+  "label": "Dining hall",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "University Housing dining halls, cafes, and markets currently listed on housing.illinois.edu (e.g. ISR, Ikenberry Dining Center / \"IKE\", PAR, LAR, FAR, cafes like Caffeinator). Include student nicknames.",

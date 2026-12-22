@@ -1,5 +1,6 @@
 {
   "prompt": "Name a breakfast or brunch spot in Champaign-Urbana",
+  "label": "Brunch",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "Sit-down or counter breakfast/brunch restaurants in Champaign-Urbana students go to. Exclude pure coffee shops unless known for breakfast. Chains count once. Tag area.",

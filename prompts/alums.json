@@ -1,8 +1,9 @@
 {
   "prompt": "Name a famous University of Illinois alum",
+  "label": "Famous alum",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
-  "scope": "Public figures with a Wikipedia article who attended the University of Illinois Urbana-Champaign specifically (NOT UIC, UIS, or the Chicago medical campus). Degree not required if attendance is well documented. Tag field (business, tech, entertainment, sports, science, politics, etc.). Public figures only; never private individuals.",
+  "scope": "Public figures with a Wikipedia article who attended the University of Illinois Urbana-Champaign specifically (NOT UIC, UIS, or the Chicago medical campus). Degree not required if attendance is well documented. Tag field (business, tech, entertainment, sports, science, politics, etc.). Public figures only; never private individuals. Exception: Larry Gies, namesake of the business college, counts.",
   "gem": {
     "name": "Ned Luke",
     "why": "He voices and plays Michael De Santa in GTA V, so the answer clicks right away. Gamers who know he went to UIUC will type it with pride, so a few players will actually say it. He is current, active and real, and he rewards niche knowledge without being an answer nobody would ever type."
@@ -1878,14 +1879,23 @@
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
       ]
+    },
+    {
+      "name": "Larry Gies",
+      "aliases": [
+        "Lawrence Gies"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "business (namesake of Gies College of Business)",
+      "sources": [
+        "https://giesbusiness.illinois.edu/"
+      ],
+      "review": "Accepted though he has no Wikipedia article: players expect him (Illinois Chicks' version counts him). A bare 'Gies' is not an alias because it also names the college."
     }
   ],
   "excluded": {
     "out_of_scope": [
-      {
-        "name": "Larry Gies",
-        "reason": "He is a real alum (the Gies podcast page calls him 'Gies alumnus and namesake'), but he has no standalone Wikipedia article, which the stated scope requires. The editor should decide; students would probably accept him. If he is accepted, do not count a bare 'Gies', which also names the college."
-      },
       {
         "name": "W. W. Grainger",
         "reason": "The UIUC article calls the Grainger Foundation 'founded by alumnus W. W. Grainger', but that sentence is tagged citation needed and he has no personal article, so he fails the Wikipedia-article scope rule. If the editor accepts him anyway, do not count a bare 'Grainger', which means the company, college or library."

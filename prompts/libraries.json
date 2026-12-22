@@ -1,5 +1,6 @@
 {
   "prompt": "Name a library at UIUC",
+  "label": "Library",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Libraries and library units of the University of Illinois Urbana-Champaign Library system (library.illinois.edu), current. Include student nicknames (e.g. \"UGL\", \"Grainger\", \"Funk\", \"Main Stacks\").",

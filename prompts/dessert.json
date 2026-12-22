@@ -1,5 +1,6 @@
 {
   "prompt": "Name a dessert spot in Champaign-Urbana",
+  "label": "Dessert",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Places in Champaign-Urbana where dessert is the main thing: ice cream, frozen yogurt, cookies, donuts, cupcakes, crepes, bakeries known for sweets. Chains count once. Tag area.",

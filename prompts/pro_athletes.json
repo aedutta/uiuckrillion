@@ -1,5 +1,6 @@
 {
   "prompt": "Name a former Illinois athlete who plays professionally",
+  "label": "Illini pro",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "Former Fighting Illini varsity athletes (any sport) who are on a professional roster as of December 22, 2026 (NBA, WNBA, NFL, MLB, NHL, MLS, NWSL, G League, major overseas leagues, pro volleyball, pro golf tours, etc.). Tag sport and league. Must cite a current roster or recent news. Public figures only.",

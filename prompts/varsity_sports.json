@@ -1,5 +1,6 @@
 {
   "prompt": "Name an Illinois varsity sport",
+  "label": "Varsity sport",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Current NCAA varsity sports at the University of Illinois (fightingillini.com), split by men's/women's where they are separate teams. Aliases should include the bare sport name (e.g. \"basketball\").",

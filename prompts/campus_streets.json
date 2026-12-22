@@ -1,5 +1,6 @@
 {
   "prompt": "Name a street in Campustown",
+  "label": "Street",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Streets and avenues that run through or border Campustown and the main UIUC campus in Champaign and Urbana (roughly University Ave to Kirby/Florida, Neil St to Lincoln Ave). Include numbered streets (e.g. \"Sixth Street\"); aliases should include \"6th\", \"sixth st\". Tag Champaign/Urbana.",

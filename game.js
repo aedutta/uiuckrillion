@@ -67,7 +67,7 @@
     grow: $('grow'), world: $('world'), height: $('height'), score: $('score'),
     reveal: $('reveal'), rvTier: $('rv-tier'), rvAnswer: $('rv-answer'), rvPts: $('rv-pts'), rvNote: $('rv-note'),
     rvReport: $('rv-report'), next: $('next'),
-    summary: $('summary'), total: $('total'), rating: $('rating'), dug: $('dug'), field: $('field'), log: $('log'),
+    summary: $('summary'), total: $('total'), rating: $('rating'), dug: $('dug'), field: $('field'), votes: $('votes'), log: $('log'),
     share: $('share'), sharePreview: $('share-preview'), reportAll: $('report-all'), again: $('again'),
     rate: $('rate'), rateMore: $('rate-more'), rateNote: $('rate-note'),
     suggest: $('suggest'), suggestForm: $('suggest-form'), suggestMsg: $('suggest-msg'),
@@ -201,9 +201,10 @@
   }
 
   async function load() {
-    const manifest = await (await fetch('prompts/manifest.json')).json()
+    // no-cache: answer lists change often in the beta, so always check for a newer copy (cheap 304 if unchanged).
+    const manifest = await (await fetch('prompts/manifest.json', { cache: 'no-cache' })).json()
     const files = await Promise.all(manifest.prompts.map(k =>
-      fetch(`prompts/${k}.json`).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))
+      fetch(`prompts/${k}.json`, { cache: 'no-cache' }).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))
     all = bank = files.filter(d => d && d.answers && d.answers.length)
     const only = new URLSearchParams(location.search).get('prompt')
     if (only) { bank = all.filter(d => d.key === only); mode = 'single' }
@@ -378,7 +379,7 @@
     const tierKey = answer ? scoreTier(p, answer) : null
     const t = tierKey ? TIERS[tierKey] : null
     const ft = t ? rand(t.land[0], t.land[1]) : 0
-    results.push({ key: p.key, prompt: p.prompt, answer, typed, tier: tierKey, pts: t ? t.pts : 0, ft })
+    results.push({ key: p.key, prompt: p.prompt, label: p.label || p.prompt.replace(/^Name (a|an) /i, ''), answer, typed, tier: tierKey, pts: t ? t.pts : 0, ft })
     track('round', {
       prompt_key: p.key, prompt: p.prompt, round: i + 1, typed: typed || '', final_answer: answer ? answer.name : '',
       tier: tierKey || 'miss', pts: t ? t.pts : 0, guesses: attempts.join(' | '), ms: Math.round(performance.now() - roundStart),
@@ -529,16 +530,26 @@
     el.dug.textContent = `Your cornfield grew ${fmtFt(totalFt)} in all.`
     // The cornfield: one stalk per round, same log scale as the game, shrunk to fit.
     el.field.innerHTML = ''
+    el.votes.innerHTML = ''
     results.forEach((r, k) => {
       const col = document.createElement('div')
       col.className = `stalk${r.tier ? '' : ' miss'}${r.tier === 'krillion' ? ' gold' : ''}`
       col.style.setProperty('--h', r.tier ? (14 + 86 * s(r.ft) / TOP).toFixed(1) : '0')
       col.style.setProperty('--d', `${k * 140}ms`)
       col.dataset.tier = r.tier || 'none'
+      col.setAttribute('role', 'listitem')
       col.title = `${r.prompt}: ${r.answer ? r.answer.name : 'no answer'}`
-      col.innerHTML = '<div class="mini"><i></i><i></i><b></b></div><span></span>'
+      col.innerHTML = '<div class="cap"><b></b><em></em></div><div class="mini"><i></i><i></i><b></b></div><span></span>'
+      col.querySelector('.cap b').textContent = r.label
+      col.querySelector('.cap em').textContent = r.answer ? r.answer.name : '—'
       col.lastChild.textContent = r.tier ? TIERS[r.tier].emoji : MISS_EMOJI
       el.field.appendChild(col)
+      const v = document.createElement('div')
+      v.dataset.key = r.key
+      v.innerHTML = '<button type="button" data-pv="up">👍</button><button type="button" data-pv="down">👎</button>'
+      v.firstChild.setAttribute('aria-label', `${r.label}: fun prompt`)
+      v.lastChild.setAttribute('aria-label', `${r.label}: boring prompt`)
+      el.votes.appendChild(v)
     })
     el.log.innerHTML = ''
     for (const r of results) {
@@ -622,6 +633,16 @@
   el.begin.addEventListener('click', begin)
   el.entry.addEventListener('submit', submit)
   el.next.addEventListener('click', next)
+  // Per-prompt thumbs on the results list: which prompts are fun, which are boring. Sent to the ratings tab.
+  el.votes.addEventListener('click', e => {
+    const b = e.target.closest('button[data-pv]')
+    if (!b) return
+    const cell = b.parentElement, r = results.find(x => x.key === cell.dataset.key)
+    if (!r || b.classList.contains('picked')) return
+    cell.querySelectorAll('button').forEach(x => x.classList.toggle('picked', x === b))
+    track('rating', {   // a rating row with prompt_key = a vote on that prompt; without = the whole game
+      prompt_key: r.key, prompt: r.prompt, vote: b.dataset.pv, final_answer: r.answer ? r.answer.name : '', tier: r.tier || '' })
+  })
   el.again.addEventListener('click', () => { if (mode !== 'single') mode = 'practice'; begin() })
 
   // ---------- share ----------

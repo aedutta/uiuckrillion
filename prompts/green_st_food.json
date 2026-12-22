@@ -1,5 +1,6 @@
 {
   "prompt": "Name a restaurant on Green Street",
+  "label": "Green St food",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Restaurants, fast food, and counter-service food places with an address on Green Street in Champaign or Urbana (mostly Campustown, roughly First St to Lincoln Ave). Chains count once. Exclude bars that do not serve food as a main business. Tag the address.",

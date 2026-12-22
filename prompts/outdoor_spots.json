@@ -1,5 +1,6 @@
 {
   "prompt": "Name a park or outdoor hangout in Champaign-Urbana",
+  "label": "Outdoor spot",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Parks, gardens, trails, and outdoor places in Champaign-Urbana (plus university outdoor spaces) where students hang out. Include campus outdoor spaces like the Main Quad and South Quad only if students treat them as hangouts. Tag area.",

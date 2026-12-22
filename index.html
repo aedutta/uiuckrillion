@@ -76,9 +76,11 @@
       <div id="summary" hidden>
         <h2 id="total"></h2>
         <strong id="rating"></strong>
-        <div id="field" class="field" aria-label="Your cornfield: one stalk per round"></div>
+        <div id="field" class="field" role="list" aria-label="Your cornfield: one stalk per round"></div>
+        <div id="votes" class="field-votes" role="group" aria-label="Rate each prompt"></div>
+        <p class="log-hint">Fun prompt or boring? Tap 👍 or 👎 under each stalk.</p>
         <p id="dug"></p>
-        <ol id="log"></ol>
+        <details class="details"><summary>Round details</summary><ol id="log"></ol></details>
         <div class="rate" id="rate">
           <span>Was this fun?</span>
           <button type="button" data-vote="up" aria-label="Yes, fun">👍</button>

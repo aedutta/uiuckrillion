@@ -1,5 +1,6 @@
 {
   "prompt": "Name a famous Illinois football or basketball player (any era)",
+  "label": "Illini legend",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Fighting Illini football or men's/women's basketball players from any era who have a Wikipedia article or significant coverage (All-Americans, notable pros, program legends). Tag sport and era. Public figures only.",

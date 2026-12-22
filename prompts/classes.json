@@ -1,5 +1,6 @@
 {
  "prompt": "Name a UIUC class",
+ "label": "Class",
  "status": "draft - needs team review",
  "built": "scripts/build_classes.py from the GPA dataset (2022 to 2026-wi)",
  "source": "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",

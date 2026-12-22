@@ -1,5 +1,6 @@
 {
   "prompt": "Name a pizza place in Champaign-Urbana",
+  "label": "Pizza",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
   "scope": "Restaurants in Champaign-Urbana where pizza is a main menu item, including chains (count once) and campus spots. Tag area.",

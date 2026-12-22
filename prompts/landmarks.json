@@ -1,5 +1,6 @@
 {
   "prompt": "Name a UIUC campus landmark, statue, or sculpture",
+  "label": "Landmark",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
   "scope": "Statues, sculptures, monuments, and recognizable campus landmarks at UIUC (e.g. Alma Mater, Morrow Plots, the Illini Union clock, Foellinger dome). Buildings count only if they are famous as landmarks. Tag current vs removed/relocated.",
