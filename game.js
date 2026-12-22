@@ -296,7 +296,13 @@
     el.count.textContent = done ? `You played #${gameNo(DAY)}: ${done.pts} pts. New field at midnight!`
       : mode === 'single' ? `1 prompt · ${SECONDS} seconds`
       : DAILY ? `Field #${gameNo(DAY)} · ${n} prompts · ${SECONDS} seconds each`
-      : `${n} random prompts from ${bank.length} · ${SECONDS} seconds each`
+      : `${n} questions · ${SECONDS}s each`
+    if (!DAILY && mode !== 'single' && !done) {
+      const sub = document.createElement('small')
+      sub.className = 'count-sub'
+      sub.textContent = 'New mix every game'
+      el.count.append(sub)
+    }
     el.begin.firstChild.textContent = done ? 'Practice with random prompts ' : 'Begin '
     el.begin.disabled = !bank.length
     el.round.textContent = mode === 'single' ? 'ONE PROMPT' : DAILY && mode === 'daily' ? 'TODAY’S FIELD' : 'BETA FIELD'

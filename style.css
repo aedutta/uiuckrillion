@@ -220,6 +220,9 @@ html.xmas .field { background: linear-gradient(transparent calc(100% - 30px), #f
 html.xmas.dark .field { background: linear-gradient(transparent calc(100% - 30px), #9fb0d8 calc(100% - 30px), #7d8fbd calc(100% - 24px), #4f331c calc(100% - 22px)), linear-gradient(#141f45, #5c76ad 85%); }
 @media (prefers-reduced-motion: reduce) { .lights i { animation: none; } }
 
+/* start screen */
+#count .count-sub { display: block; margin-top: 4px; font: bold 14px Arial, sans-serif; color: var(--muted); letter-spacing: 0; }
+
 /* beta rank + leaderboard */
 .rank { margin: 6px auto 4px; max-width: 420px; font-size: 14px; }
 .rank p { margin: 0; }
