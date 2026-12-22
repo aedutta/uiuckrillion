@@ -10,7 +10,9 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## Play
 
-Select **Start game**. Each question gives you 25 seconds to submit one answer with Enter or **Submit answer**. Menus do not pause the clock. Read the result at your own pace, then press **Next question** for a fresh timer.
+Select **Start game**. Each question gives you 25 seconds. Submit with Enter or **Submit answer**. Wrong guesses leave the original countdown running. Keep trying until a correct answer or timeout. Menus do not pause the clock. Press **Next question** for a fresh timer.
+
+Select **Did you mean** to submit a suggested spelling or ignore it and keep typing. Suggestions require a single contiguous block of up to two changed, extra or missing characters, including adjacent swaps. Short initials require exact matches. Ties between different answers are suppressed.
 
 After question seven, choose **See scorecard** for a total out of 700 and the category breakdown. **Copy results** copies spoiler-free text or displays it for manual copying. **Save card** downloads a PNG. Neither shares anything automatically. **Play again** resets the score and starts the same set.
 
@@ -36,7 +38,7 @@ We use the 13 buildings in the [Main Quad listing](https://en.wikipedia.org/wiki
 | Campus insider | 75 | Gregory, Davenport, Natural History, Henry Administration |
 | Hidden gem | 100 | Harker, Chemistry Annex, Literatures, Cultures & Linguistics |
 
-Timeouts and unrecognized guesses score zero. These tiers are editorial estimates. The leaderboard is fictional. Scores are local to the current attempt. No backend, tracking, ads or accounts.
+Timeouts score zero. These tiers are editorial estimates. The leaderboard is fictional. Scores are local to the current attempt. No backend, tracking, ads or accounts.
 
 ## Design notes
 

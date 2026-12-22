@@ -188,6 +188,21 @@ meter::-webkit-meter-optimum-value { background: var(--orange); }
 .actions button { flex: 1; padding: 12px 4px; }
 #manual { width: 100%; height: 10em; }
 #reset { margin-bottom: 6px; }
+#feedback:not(:empty) {
+  color: #96320c;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+#hint {
+  width: 100%;
+  justify-content: space-between;
+  text-align: left;
+  background: #ffe2aa;
+  margin-bottom: 16px;
+  line-height: 1.35;
+}
+#hint span:first-child { font-weight: normal; overflow-wrap: anywhere; }
+#hint span:last-child { flex-shrink: 0; }
 body:has(#card:not([hidden])) .tagline { display: none; }
 body:has(#card:not([hidden])) h1 { font-size: min(14vw, 76px); margin-bottom: 20px; }
 @media (max-height: 740px) {

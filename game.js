@@ -18,6 +18,19 @@ function updateClock(seconds) {
 const results = [];
 const total = () => scorecard(results).total;
 
+const hint = get('hint');
+const feedback = get('feedback');
+
+function updateHint() {
+  feedback.textContent = '';
+  const suggestion = round?.suggest(answer.value);
+  hint.hidden = !suggestion;
+  get('spelling').textContent = suggestion || '';
+}
+
+answer.addEventListener('input', updateHint);
+hint.addEventListener('click', () => finish(get('spelling').textContent));
+
 function start() {
   const index = results.length;
   get('welcome').hidden = result.hidden = get('card').hidden = true;
@@ -26,6 +39,7 @@ function start() {
   get('prompt').textContent = questions[index].prompt;
   get('running').textContent = questions[index].category + ' · ' + total() + ' / 700 pts';
   entry.reset();
+  updateHint();
   answer.focus();
   updateClock(duration);
   round = createRound(performance.now(), index);
@@ -40,7 +54,13 @@ function finish(text) {
   if (!round) return;
   const now = performance.now();
   const score = round.submit(text, now);
-  if (!score) return;
+  if (!score) {
+    updateHint();
+    feedback.textContent = 'Incorrect. Try again!';
+    answer.focus();
+    answer.select();
+    return;
+  }
 
   clearInterval(interval);
   updateClock(round.remaining(now));
