@@ -93,6 +93,7 @@
 
   const show = (...shown) => {
     for (const x of [el.start, el.entry, el.grow, el.summary]) x.hidden = !shown.includes(x)
+    document.body.dataset.panel = shown.map(x => x.id).join(' ')   // lets the CSS lay out each screen
   }
   const rand = (a, b) => a + Math.random() * (b - a)
   const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])

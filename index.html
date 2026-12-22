@@ -56,12 +56,14 @@
       <form id="entry" hidden>
         <label for="answer" id="q"></label>
         <p id="ready">Get ready… the clock starts in a sec</p>
-        <input id="answer" maxlength="64" placeholder="Type your answer…" autocomplete="off" autocapitalize="off" spellcheck="false">
-        <div class="timebar"><span id="timebar"></span></div>
-        <p id="hint" aria-live="polite"></p>
-        <button type="button" class="link" id="report-now" hidden></button>
-        <div id="choices"></div>
-        <button class="primary" id="submit">Plant it <span aria-hidden="true">▲</span></button>
+        <div class="answer-bar">
+          <input id="answer" maxlength="64" placeholder="Type your answer…" autocomplete="off" autocapitalize="off" spellcheck="false">
+          <button class="primary" id="submit">Plant it <span aria-hidden="true">▲</span></button>
+          <div class="timebar"><span id="timebar"></span></div>
+          <p id="hint" aria-live="polite"></p>
+          <button type="button" class="link" id="report-now" hidden></button>
+          <div id="choices"></div>
+        </div>
       </form>
       <div id="grow" hidden>
         <div id="world"></div>

@@ -474,3 +474,40 @@ body:not(.playing) main { flex: 1; }
   body:not(.playing) #start .link { grid-column: 1 / -1; margin: 10px auto 0; }
   body:not(.playing) section > small { display: block; margin-top: 4px; }
 }
+
+/* Answer controls: on phones they stay in the card in the original order (Plant it last). */
+.answer-bar { display: flex; flex-direction: column; }
+.answer-bar #submit { order: 9; }
+
+/* Desktop question screen: no big card. The question floats over the Quad in outlined type, and the
+   answer box, Plant button and timer sit in a slim bar at the bottom, so the art stays in view. */
+@media (min-width: 761px) {
+  body[data-panel="entry"] { display: flex; flex-direction: column; }
+  body[data-panel="entry"] main { flex: 1; display: flex; flex-direction: column; padding-bottom: 3vh; }
+  body[data-panel="entry"] main section {
+    flex: 1; display: flex; flex-direction: column; width: min(100%, 720px);
+    background: none; border: 0; box-shadow: none; padding: 0;
+  }
+  body[data-panel="entry"] section > small, body[data-panel="entry"] .lights { display: none; }
+  body[data-panel="entry"] .status {
+    align-self: center; gap: 18px; padding: 6px 16px; border: 3px solid var(--ink); border-radius: 12px;
+    background: var(--paper); box-shadow: 0 4px var(--ink);
+  }
+  body[data-panel="entry"] #entry { flex: 1; display: flex; flex-direction: column; }
+  body[data-panel="entry"] #q {
+    max-width: 760px; margin: 18px auto 8px; font-size: clamp(40px, 4.6vw, 64px); line-height: .95;
+    color: #fff7df; -webkit-text-stroke: .07em var(--ink); paint-order: stroke fill;
+    text-shadow: 0 .06em var(--ink), .03em .06em var(--ink);
+  }
+  body[data-panel="entry"] #ready { color: #fff7df; text-shadow: 2px 2px var(--ink); }
+  body[data-panel="entry"] .answer-bar {
+    margin-top: auto; display: grid; grid-template-columns: 1fr auto; column-gap: 12px; align-items: center;
+    padding: 16px 18px 8px; border: 4px solid var(--ink); border-radius: 16px;
+    background: var(--paper); box-shadow: 0 7px var(--ink), inset 0 -5px var(--card-edge);
+  }
+  body[data-panel="entry"] .answer-bar > :not(#answer):not(#submit) { grid-column: 1 / -1; }
+  body[data-panel="entry"] .answer-bar #submit { order: 0; width: auto; margin: 0; padding: 12px 26px; font-size: 26px; }
+  body[data-panel="entry"] .answer-bar .timebar { margin-top: 12px; }
+  body[data-panel="entry"] #hint { min-height: 1.3em; margin: 8px 0 4px; }
+  body[data-panel="entry"] #choices { margin-bottom: 8px; }
+}
