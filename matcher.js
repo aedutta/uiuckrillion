@@ -192,7 +192,42 @@
     return { match, size: answers.length, forms: forms.length }
   }
 
-  const api = { createMatcher, normalize, core, editDistance, allowance }
+  // The same place is often an answer to several prompts, and each list grew its own nicknames ("Chem Annex"
+  // was on the Main Quad list but not the buildings list). Give every answer the names and aliases its
+  // same-named twins carry on other lists, unless one would collide with a different answer on this list.
+  // Answers keep their identity; only their alias arrays grow. Run it once, before building matchers.
+  function shareAliases(prompts) {
+    const twins = new Map()
+    for (const p of prompts) for (const a of p.answers || []) {
+      const key = normalize(a.name)
+      if (!twins.has(key)) twins.set(key, [])
+      twins.get(key).push({ p, forms: [a.name, ...(a.aliases || [])] })
+    }
+    let added = 0
+    for (const p of prompts) {
+      const owner = new Map()
+      for (const a of p.answers || []) for (const f of [a.name, ...(a.aliases || [])]) {
+        const n = normalize(f)
+        owner.set(n, owner.has(n) && owner.get(n) !== a ? null : a)
+      }
+      for (const a of p.answers || []) {
+        const extra = []
+        for (const t of twins.get(normalize(a.name)) || []) {
+          if (t.p === p) continue
+          for (const f of t.forms) {
+            const n = normalize(f)
+            if (!n || owner.has(n)) continue
+            owner.set(n, a)
+            extra.push(f)
+          }
+        }
+        if (extra.length) { a.aliases = [...(a.aliases || []), ...extra]; added += extra.length }
+      }
+    }
+    return added
+  }
+
+  const api = { createMatcher, normalize, core, editDistance, allowance, shareAliases }
   if (typeof module === 'object' && module.exports) module.exports = api
   else root.KrillionMatcher = api
 })(typeof self !== 'undefined' ? self : this)

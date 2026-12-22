@@ -9,7 +9,7 @@
 //   none      no match (player gets "not on the list")
 const fs = require('fs')
 const path = require('path')
-const { createMatcher, normalize } = require('../matcher.js')
+const { createMatcher, normalize, shareAliases } = require('../matcher.js')
 
 const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
 const NEIGHBORS = {}
@@ -46,13 +46,23 @@ function typos(s) {
 }
 
 const dir = path.join(__dirname, '..', 'prompts')
-const keys = process.argv.slice(2).length
-  ? process.argv.slice(2)
+const keyArgs = process.argv.slice(2).filter(a => !a.startsWith('--'))
+const keys = keyArgs.length
+  ? keyArgs
   : fs.readdirSync(dir).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, ''))
+
+// Same as the game: every list borrows its twins' aliases from every other list (pass --own to skip).
+const own = process.argv.includes('--own')
+const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8')).prompts
+const loaded = {}
+for (const key of new Set([...manifest, ...keys.filter(k => k !== 'manifest' && !k.startsWith('--'))]))
+  loaded[key] = { key, ...JSON.parse(fs.readFileSync(path.join(dir, `${key}.json`), 'utf8')) }
+if (!own) shareAliases(manifest.map(k => loaded[k]))
 
 const totals = { right: 0, wrong: 0, ambiguous: 0, none: 0 }
 for (const key of keys) {
-  const data = JSON.parse(fs.readFileSync(path.join(dir, `${key}.json`), 'utf8'))
+  const data = loaded[key]
+  if (!data) continue
   const answers = data.answers || []
   if (!answers.length) continue
   const m = createMatcher(answers)

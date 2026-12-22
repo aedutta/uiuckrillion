@@ -89,7 +89,7 @@
   ]
 
   let all = [], bank = [], rounds = [], results = [], misses = []
-  let i = 0, deadline = 0, timer = null, readyTimer = null, totalFt = 0, totalPts = 0, live = false, lastLeft = 0
+  let i = 0, deadline = 0, timer = null, barFrame = 0, readyTimer = null, totalFt = 0, totalPts = 0, live = false, lastLeft = 0
 
   const show = (...shown) => {
     for (const x of [el.start, el.entry, el.grow, el.summary]) x.hidden = !shown.includes(x)
@@ -283,6 +283,7 @@
     const files = await Promise.all(manifest.prompts.map(k =>
       fetch(`prompts/${k}.json`, { cache: 'no-cache' }).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))
     all = bank = files.filter(d => d && d.answers && d.answers.length)
+    KrillionMatcher.shareAliases(all)
     const only = new URLSearchParams(location.search).get('prompt')
     if (only) { bank = all.filter(d => d.key === only); mode = 'single' }
     paintStart()
@@ -338,6 +339,7 @@
     el.choices.innerHTML = ''
     el.clock.lastChild.textContent = `${SECONDS}s`
     el.clock.classList.remove('low')
+    cancelAnimationFrame(barFrame)
     el.bar.style.transition = 'none'
     el.bar.style.transform = 'scaleX(1)'
     // Read the prompt first; the clock starts after a short countdown.
@@ -358,13 +360,19 @@
     roundStart = performance.now()
     Sound.go()
     deadline = performance.now() + SECONDS * 1000
-    requestAnimationFrame(() => {
-      el.bar.style.transition = `transform ${SECONDS}s linear`
-      el.bar.style.transform = 'scaleX(0)'
-    })
+    drawBar()
     tick()
     clearInterval(timer)
     timer = setInterval(tick, 100)
+  }
+
+  // The bar is drawn from the same deadline as the seconds, every frame. (A 25s CSS transition could start
+  // from wherever the last round's bar stopped on iPhone Safari, so it ran ahead of the countdown.)
+  function drawBar() {
+    cancelAnimationFrame(barFrame)
+    const left = Math.max(0, deadline - performance.now()) / (SECONDS * 1000)
+    el.bar.style.transform = `scaleX(${left.toFixed(4)})`
+    if (live && left > 0) barFrame = requestAnimationFrame(drawBar)
   }
 
   function tick() {
