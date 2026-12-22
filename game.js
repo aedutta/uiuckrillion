@@ -167,7 +167,7 @@
   const DAY = Math.round(Date.UTC(+TODAY.slice(0, 4), +TODAY.slice(5, 7) - 1, +TODAY.slice(8, 10)) / 864e5)
   const DAILY = CFG.daily === true
   if (!DAILY) document.documentElement.classList.add('no-daily')
-  let mode = DAILY ? 'daily' : 'practice', roundStart = 0, attempts = [], vote = '', pending = null
+  let mode = DAILY ? 'daily' : 'practice', roundStart = 0, attempts = [], guessLog = [], vote = '', pending = null
   // Day numbers are days since 1970 (UTC dates). Game #1 is launch day; archive games replay a past day.
   const dayOf = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5)
   const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
@@ -330,6 +330,7 @@
     ;[...el.steps.children].forEach((x, k) => { x.className = k < i ? 'done' : k === i ? 'now' : '' })
     el.q.textContent = p.prompt
     attempts = []
+    guessLog = []
     clearPending()
     el.answer.value = ''
     el.hint.textContent = ''
@@ -373,7 +374,16 @@
     if (left !== lastLeft && left <= 5 && left > 0 && live) Sound.tick(left === 1)
     lastLeft = left
     // A spelling fix still waiting for its confirm counts: the player did name it.
-    if (left === 0 && live) pending ? finishRound(pending.answer, pending.typed) : finishRound(null, '')
+    if (left === 0 && live) {
+      if (pending) {
+        pending.entry.outcome = 'accepted (time ran out)'
+        return finishRound(pending.answer, pending.typed)
+      }
+      // Typed but never sent: still worth seeing.
+      const unsent = el.answer.value.trim()
+      if (unsent) guessLog.push({ guess: unsent, result: 'unsent', matched: '', outcome: 'time ran out', ms: Math.round(performance.now() - roundStart) })
+      finishRound(null, '')
+    }
   }
 
   // Where else do we know this guess from? Only confident matches (exact name/alias or one typo).
@@ -407,14 +417,18 @@
     const typed = el.answer.value.trim()
     if (!typed) return
     // Second Enter on the corrected text (still in the box, unedited) plants it.
-    if (pending && typed === pending.answer.name) return finishRound(pending.answer, pending.typed)
+    if (pending && typed === pending.answer.name) {
+      pending.entry.outcome = 'accepted'
+      return finishRound(pending.answer, pending.typed)
+    }
     clearPending()
     attempts.push(typed)
     const r = rounds[i].matcher.match(typed)
+    const entry = logGuess(typed, r)
     // Corrections happen in the box before anything is planted: a typo fix ('fuzzy') or a filled-in
     // name ('prefix', 'word') replaces the text with the answer it found, and Enter again plants it.
     // Exact names and aliases plant right away.
-    if (r.status === 'match' && r.method !== 'exact') return askConfirm(r.answer, typed)
+    if (r.status === 'match' && r.method !== 'exact') return askConfirm(r.answer, typed, entry)
     if (r.status === 'match') return finishRound(r.answer, typed)
     const elsewhere = r.status === 'none' ? knownElsewhere(rounds[i], typed) : null
     let miss = misses.find(m => m.round === i && m.text.toLowerCase() === typed.toLowerCase())
@@ -432,6 +446,7 @@
         b.type = 'button'
         b.textContent = opt.name
         b.addEventListener('click', () => {
+          entry.outcome = `picked ${opt.name}`
           misses = misses.filter(m => !(m.round === i && m.text === typed))
           finishRound(opt, typed)
         })
@@ -441,6 +456,7 @@
       Sound.nope()
       // Same message whether or not we know the answer from another prompt: naming the other list reads like
       // a ruling, and plenty of answers fit two prompts. Which list knew it still goes in the report (known_in).
+      if (elsewhere) entry.outcome = `rejected (on ${elsewhere.where})`
       el.hint.textContent = `“${typed}” didn’t take root. Try another!`
       offerReport(miss)
       el.entry.classList.remove('shake'); void el.entry.offsetWidth; el.entry.classList.add('shake')
@@ -470,8 +486,21 @@
     return { type: 'missing_answer', prompt_key: m.key, prompt: m.prompt, typed: m.text, final_answer: r && r.answer ? r.answer.name : '', note: m.known_in ? `known in: ${m.known_in}` : '' }
   }
 
-  function askConfirm(answer, typed) {
-    pending = { answer, typed }
+  // One entry per guess, sent with the round to the sheet's "guesses" tab: what was typed, what the matcher
+  // made of it, and what the player did next. That shows which typos to forgive and which answers are missing.
+  function logGuess(text, r) {
+    const entry = {
+      guess: text, result: r.status === 'match' ? r.method : r.status,
+      matched: r.status === 'match' ? r.answer.name : r.status === 'ambiguous' ? r.options.map(o => o.name).join(' / ') : '',
+      outcome: r.status === 'match' ? (r.method === 'exact' ? 'planted' : 'suggested') : r.status === 'ambiguous' ? 'offered choices' : 'rejected',
+      ms: Math.round(performance.now() - roundStart),
+    }
+    guessLog.push(entry)
+    return entry
+  }
+
+  function askConfirm(answer, typed, entry) {
+    pending = { answer, typed, entry }
     Sound.maybe()
     el.reportNow.hidden = true
     el.choices.innerHTML = ''
@@ -500,6 +529,7 @@
     track('round', {
       prompt_key: p.key, prompt: p.prompt, round: i + 1, typed: typed || '', final_answer: answer ? answer.name : '',
       tier: tierKey || 'miss', pts: t ? t.pts : 0, guesses: attempts.join(' | '), ms: Math.round(performance.now() - roundStart),
+      guess_list: guessLog.slice(0, 30),
       note: lastCrowd ? `crowd tier (${lastCrowd.n} players)` : '',
     })
     grow(p, answer, typed, tierKey, ft)
@@ -857,7 +887,12 @@
     el.dug.textContent += ' Thanks for the feedback!'
   })
   el.reportAll.addEventListener('click', reportAll)
-  el.answer.addEventListener('input', () => { if (pending) { clearPending(); el.hint.textContent = '' } })
+  el.answer.addEventListener('input', () => {
+    if (!pending) return
+    pending.entry.outcome = 'edited'
+    clearPending()
+    el.hint.textContent = ''
+  })
   el.suggestForm.addEventListener('submit', sendSuggestion)
   document.querySelectorAll('[data-suggest]').forEach(b => b.addEventListener('click', openSuggest))
   el.sound.addEventListener('click', () => { Sound.toggle(); paintSound(); if (Sound.isOn()) Sound.go() })

@@ -13,6 +13,10 @@
  *   reports      missing_answer (typed something we didn't recognize) and wrong_match
  *   suggestions  prompt_idea (new question ideas)
  *   plays        round (one row per round: all guesses, final answer, tier, time taken)
+ *   guesses      one row per guess, from the round's guess_list: what was typed, what the matcher made of it
+ *                (exact / fuzzy / prefix / word / ambiguous / none / unsent), and what the player did next
+ *                (planted, accepted, edited, picked …, rejected, time ran out). Use it to tune typo
+ *                matching and to find answers the lists are missing.
  *   games        game (one row per finished game: score and emoji grid)
  *   ratings      rating (thumbs up/down and optional comment; rows with a prompt_key rate that one prompt)
  * Players are identified only by a random id their browser makes up (column "player"), plus an
@@ -35,6 +39,9 @@ const TYPES = {
   round: 'plays', game: 'games', rating: 'ratings',
 }
 const MAX_PER_MINUTE = 600
+const GUESS_FIELDS = ['at', 'build', 'player', 'mode', 'day', 'prompt_key', 'round', 'guess', 'result', 'matched',
+  'outcome', 'ms', 'final_answer', 'tier']
+const MAX_GUESSES_PER_ROUND = 30
 
 function doPost(e) {
   let item
@@ -53,7 +60,16 @@ function doPost(e) {
   lock.waitLock(5000)
   try {
     const sheet = getTab(tab)
-    sheet.appendRow([new Date()].concat(FIELDS.map(f => clean(item[f]))))
+    const now = new Date()
+    sheet.appendRow([now].concat(FIELDS.map(f => clean(item[f]))))
+    if (item.type === 'round' && Array.isArray(item.guess_list) && item.guess_list.length) {
+      const list = item.guess_list.slice(0, MAX_GUESSES_PER_ROUND).filter(g => g && typeof g === 'object')
+      const out = list.map(g => [now].concat(GUESS_FIELDS.map(f => clean(f in g ? g[f] : item[f]))))
+      if (out.length) {
+        const gs = getTab('guesses', GUESS_FIELDS)
+        gs.getRange(gs.getLastRow() + 1, 1, out.length, out[0].length).setValues(out)
+      }
+    }
   } finally {
     lock.releaseLock()
   }
@@ -136,10 +152,10 @@ function json(text) {
   return ContentService.createTextOutput(text).setMimeType(ContentService.MimeType.JSON)
 }
 
-function getTab(name) {
+function getTab(name, fields) {
   const book = SpreadsheetApp.getActiveSpreadsheet()
   let sheet = book.getSheetByName(name)
-  const header = ['received'].concat(FIELDS)
+  const header = ['received'].concat(fields || FIELDS)
   if (!sheet) {
     sheet = book.insertSheet(name)
     sheet.appendRow(header)
