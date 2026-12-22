@@ -73,7 +73,7 @@
     grow: $('grow'), world: $('world'), height: $('height'), score: $('score'),
     reveal: $('reveal'), rvTier: $('rv-tier'), rvAnswer: $('rv-answer'), rvPts: $('rv-pts'), rvNote: $('rv-note'),
     rvReport: $('rv-report'), next: $('next'),
-    summary: $('summary'), total: $('total'), rating: $('rating'), rankBox: $('rank'), dug: $('dug'), field: $('field'), votes: $('votes'), log: $('log'),
+    summary: $('summary'), total: $('total'), rating: $('rating'), rankBox: $('rank'), dug: $('dug'), field: $('field'), rvVote: $('rv-vote'), log: $('log'),
     share: $('share'), sharePreview: $('share-preview'), reportAll: $('report-all'), again: $('again'),
     rate: $('rate'), rateMore: $('rate-more'), rateNote: $('rate-note'),
     suggest: $('suggest'), suggestForm: $('suggest-form'), suggestMsg: $('suggest-msg'),
@@ -521,6 +521,7 @@
     if (answer && answer.status === 'closed') bits.push('Closed now, but it counts.')
     el.rvNote.textContent = bits.join(' ')
     fillReportRow(p, answer, typed)
+    el.rvVote.querySelectorAll('button').forEach(x => x.classList.remove('picked'))
     el.next.textContent = i + 1 < rounds.length ? 'Next ▲' : 'See your cornfield ▲'
     el.reveal.hidden = false
     el.reveal.className = `reveal in${tierKey === 'krillion' ? ' gold' : ''}`
@@ -615,7 +616,6 @@
     el.dug.textContent = `Your cornfield grew ${fmtFt(totalFt)} in all.`
     // The cornfield: one stalk per round, same log scale as the game, shrunk to fit.
     el.field.innerHTML = ''
-    el.votes.innerHTML = ''
     results.forEach((r, k) => {
       const col = document.createElement('div')
       col.className = `stalk${r.tier ? '' : ' miss'}${r.tier === 'krillion' ? ' gold' : ''}`
@@ -624,17 +624,11 @@
       col.dataset.tier = r.tier || 'none'
       col.setAttribute('role', 'listitem')
       col.title = `${r.prompt}: ${r.answer ? r.answer.name : 'no answer'}`
-      col.innerHTML = '<div class="cap"><b></b><em></em></div><div class="mini"><i></i><i></i><b></b></div><span></span>'
-      col.querySelector('.cap b').textContent = r.label
-      col.querySelector('.cap em').textContent = r.answer ? r.answer.name : '—'
+      // Caption = what the player said; the prompt is in the tooltip and Round details.
+      col.innerHTML = '<div class="cap"><b></b></div><div class="mini"><i></i><i></i><b></b></div><span></span>'
+      col.querySelector('.cap b').textContent = r.answer ? r.answer.name : '—'
       col.lastChild.textContent = r.tier ? TIERS[r.tier].emoji : MISS_EMOJI
       el.field.appendChild(col)
-      const v = document.createElement('div')
-      v.dataset.key = r.key
-      v.innerHTML = '<button type="button" data-pv="up">👍</button><button type="button" data-pv="down">👎</button>'
-      v.firstChild.setAttribute('aria-label', `${r.label}: fun prompt`)
-      v.lastChild.setAttribute('aria-label', `${r.label}: boring prompt`)
-      el.votes.appendChild(v)
     })
     el.log.innerHTML = ''
     for (const r of results) {
@@ -726,13 +720,12 @@
   el.begin.addEventListener('click', begin)
   el.entry.addEventListener('submit', submit)
   el.next.addEventListener('click', next)
-  // Per-prompt thumbs on the results list: which prompts are fun, which are boring. Sent to the ratings tab.
-  el.votes.addEventListener('click', e => {
+  // "Fun prompt?" thumbs on every round's reveal card: which prompts are fun, which are boring. Sent to the ratings tab.
+  el.rvVote.addEventListener('click', e => {
     const b = e.target.closest('button[data-pv]')
-    if (!b) return
-    const cell = b.parentElement, r = results.find(x => x.key === cell.dataset.key)
-    if (!r || b.classList.contains('picked')) return
-    cell.querySelectorAll('button').forEach(x => x.classList.toggle('picked', x === b))
+    const r = results[results.length - 1]
+    if (!b || !r || b.classList.contains('picked')) return
+    el.rvVote.querySelectorAll('button').forEach(x => x.classList.toggle('picked', x === b))
     track('rating', {   // a rating row with prompt_key = a vote on that prompt; without = the whole game
       prompt_key: r.key, prompt: r.prompt, vote: b.dataset.pv, final_answer: r.answer ? r.answer.name : '', tier: r.tier || '' })
   })

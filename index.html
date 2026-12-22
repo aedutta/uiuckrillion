@@ -72,6 +72,11 @@
           <b id="rv-pts"></b>
           <p id="rv-note"></p>
           <div id="rv-report" class="report"></div>
+          <div id="rv-vote" class="pv" role="group" aria-label="Rate this prompt">
+            <span>Fun prompt?</span>
+            <button type="button" data-pv="up" aria-label="Fun prompt">👍</button>
+            <button type="button" data-pv="down" aria-label="Boring prompt">👎</button>
+          </div>
           <button class="primary" id="next">Next ▲</button>
         </div>
       </div>
@@ -80,8 +85,6 @@
         <strong id="rating"></strong>
         <div id="rank" class="rank" hidden></div>
         <div id="field" class="field" role="list" aria-label="Your cornfield: one stalk per round"></div>
-        <div id="votes" class="field-votes" role="group" aria-label="Rate each prompt"></div>
-        <p class="log-hint">Fun prompt or boring? Tap 👍 or 👎 under each stalk.</p>
         <p id="dug"></p>
         <details class="details"><summary>Round details</summary><ol id="log"></ol></details>
         <div class="rate" id="rate">
