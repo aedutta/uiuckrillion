@@ -462,3 +462,15 @@ body:not(.playing) main { flex: 1; }
 #rules .lede { text-align: center; margin: 2px 0 10px; font: 22px/1.15 Jersey, monospace; letter-spacing: .02em; }
 #rules .lede b { color: var(--accent-text); }
 #guide:focus { outline: none; }
+
+/* Desktop start screen: a slim bar (info left, Begin right) so the Union stays fully in view. */
+@media (min-width: 761px) {
+  body:not(.playing) main section { width: min(100%, 640px); padding: 14px 22px 10px; }
+  body:not(.playing) #start { display: grid; grid-template-columns: 1fr auto; column-gap: 20px; align-items: center; text-align: left; }
+  body:not(.playing) #count { grid-column: 1; grid-row: 1; margin: 0; max-width: none; font-size: 28px; }
+  body:not(.playing) #me-rank { grid-column: 1; grid-row: 2; margin: 6px 0 0; max-width: none; }
+  body:not(.playing) #me-rank .rank-bar { margin-left: 0; }
+  body:not(.playing) #begin { grid-column: 2; grid-row: 1 / span 2; width: auto; margin: 0; padding: 16px 40px; }
+  body:not(.playing) #start .link { grid-column: 1 / -1; margin: 10px auto 0; }
+  body:not(.playing) section > small { display: block; margin-top: 4px; }
+}
