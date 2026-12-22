@@ -1,0 +1,1759 @@
+{
+ "prompt": "Name a company founded by a UIUC grad",
+ "label": "Alum-founded company",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Companies and organizations (businesses, plus well-known nonprofits, media and sports franchises) where at least one founder or co-founder studied at the University of Illinois Urbana-Champaign, as a graduate or as an attendee who left without a degree (Larry Ellison, Oracle). Companies an alum bought or ran but did not found, and products, shows or inventions that are not companies, do not count; a flagship product is accepted as an alias of the founded company that made it (Auto-Tune, Lotus Notes, Chia Pet). Spin-outs by UIUC faculty count only if the founder also studied there.",
+ "gem": {
+  "name": "The Weather Channel",
+  "why": "Co-founded in 1982 by John Coleman, a UIUC journalism grad who got his start doing the weather on Champaign's WCIA while still a student. Everyone has seen it and nobody guesses it."
+ },
+ "too_clever": [
+  "Chicago Bears",
+  "Playboy",
+  "Malwarebytes",
+  "Mozilla",
+  "Grainger",
+  "Siebel Systems",
+  "C3.ai",
+  "BET",
+  "Girls Who Code"
+ ],
+ "answers": [
+  {
+   "name": "YouTube",
+   "aliases": [
+    "YT",
+    "Youtube.com"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Co-founded 2005 by Steve Chen (attended UIUC) and Jawed Karim (BS CS 2004)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10350",
+    "https://en.wikipedia.org/wiki/YouTube",
+    "https://grainger.illinois.edu/news/media-mentions/24827"
+   ]
+  },
+  {
+   "name": "PayPal",
+   "aliases": [
+    "Confinity",
+    "Pay Pal"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Co-founded 1998 (as Confinity) by Max Levchin (BS CS 1997), with fellow Illini Luke Nosek and Yu Pan",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10296",
+    "https://en.wikipedia.org/wiki/PayPal",
+    "https://en.wikipedia.org/wiki/Max_Levchin"
+   ]
+  },
+  {
+   "name": "Oracle",
+   "aliases": [
+    "Oracle Corporation",
+    "Software Development Laboratories"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Co-founded 1977 by Larry Ellison (attended UIUC, left after sophomore year) and Bob Miner (BA math 1963)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10291",
+    "https://en.wikipedia.org/wiki/Oracle_Corporation",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "Tesla",
+   "aliases": [
+    "Tesla Motors",
+    "Tesla Inc"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Co-founded 2003 by Martin Eberhard (BS computer engineering, MS EE at UIUC)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10327",
+    "https://en.wikipedia.org/wiki/Martin_Eberhard",
+    "https://grainger.illinois.edu/news/media-mentions/24827"
+   ]
+  },
+  {
+   "name": "Yelp",
+   "aliases": [
+    "Yelp Inc"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Co-founded 2004 by Jeremy Stoppelman (BS computer engineering 1999) and Russel Simmons (UIUC CS)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10349",
+    "https://ece.illinois.edu/news/2453",
+    "https://en.wikipedia.org/wiki/Jeremy_Stoppelman"
+   ]
+  },
+  {
+   "name": "Netscape",
+   "aliases": [
+    "Mosaic Communications",
+    "Mosaic Communications Corporation",
+    "Netscape Communications",
+    "Netscape Navigator"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Founded 1994 as Mosaic Communications by Marc Andreessen (BS CS 1993) and Eric Bina, who wrote NCSA Mosaic at UIUC",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10356",
+    "https://entrepreneurship.illinois.edu/node/10280",
+    "https://en.wikipedia.org/wiki/Netscape"
+   ]
+  },
+  {
+   "name": "AMD",
+   "aliases": [
+    "Advanced Micro Devices"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Co-founded 1969 by Jerry Sanders (BS electrical engineering 1958)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10193",
+    "https://en.wikipedia.org/wiki/Jerry_Sanders_(businessman)"
+   ]
+  },
+  {
+   "name": "Andreessen Horowitz",
+   "aliases": [
+    "a16z",
+    "Andreesen Horowitz"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "VC firm co-founded 2009 by Marc Andreessen (BS CS 1993) and Ben Horowitz",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10195",
+    "https://en.wikipedia.org/wiki/Andreessen_Horowitz"
+   ]
+  },
+  {
+   "name": "Playboy",
+   "aliases": [
+    "Playboy Enterprises",
+    "Playboy magazine"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Founded 1953 by Hugh Hefner (BA psychology 1949)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hugh_Hefner",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "Affirm",
+   "aliases": [
+    "Affirm Holdings"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Buy-now-pay-later company co-founded 2012 by Max Levchin (BS CS 1997)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10189",
+    "https://en.wikipedia.org/wiki/Affirm_Holdings"
+   ]
+  },
+  {
+   "name": "Palantir",
+   "aliases": [
+    "Palantir Technologies"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Co-founded 2003 by Nathan Gettings (BA math 1998), with Peter Thiel, Alex Karp and others",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10294",
+    "https://en.wikipedia.org/wiki/Nathan_Gettings",
+    "https://en.wikipedia.org/wiki/Palantir_Technologies"
+   ]
+  },
+  {
+   "name": "Siebel Systems",
+   "aliases": [
+    "Siebel"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Founded 1993 by Tom Siebel (BA history, MBA, MS CS at UIUC; namesake of the Siebel Center)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10315",
+    "https://en.wikipedia.org/wiki/Thomas_Siebel"
+   ]
+  },
+  {
+   "name": "C3.ai",
+   "aliases": [
+    "C3 AI",
+    "C3",
+    "C3 IoT",
+    "C3 Energy"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Enterprise AI company founded 2009 by Tom Siebel",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10214",
+    "https://en.wikipedia.org/wiki/C3.ai"
+   ]
+  },
+  {
+   "name": "Malwarebytes",
+   "aliases": [
+    "Malware Bytes"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Founded by Marcin Kleczynski, who launched it while a UIUC student (BS 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10274",
+    "https://en.wikipedia.org/wiki/Marcin_Kleczynski"
+   ]
+  },
+  {
+   "name": "BET",
+   "aliases": [
+    "Black Entertainment Television"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Black Entertainment Television, founded 1980 by Robert L. Johnson (BA 1968)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10205",
+    "https://en.wikipedia.org/wiki/Robert_L._Johnson"
+   ]
+  },
+  {
+   "name": "Chicago Bears",
+   "aliases": [
+    "Bears",
+    "Decatur Staleys",
+    "Chicago Staleys",
+    "Da Bears"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Founded 1920 as the Decatur Staleys by George Halas (BS civil engineering 1918)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10355",
+    "https://en.wikipedia.org/wiki/George_Halas",
+    "https://fightingillini.com/news/2020/2/2/general-the-story-of-papa-bear-george-halas"
+   ]
+  },
+  {
+   "name": "All Elite Wrestling",
+   "aliases": [
+    "AEW"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Pro wrestling company founded 2019 by Tony Khan (BS 2007)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tony_Khan",
+    "https://en.wikipedia.org/wiki/All_Elite_Wrestling",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "Girls Who Code",
+   "aliases": [
+    "GWC"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Nonprofit founded 2012 by Reshma Saujani (BA political science and speech communication)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10466",
+    "https://en.wikipedia.org/wiki/Reshma_Saujani"
+   ]
+  },
+  {
+   "name": "Mozilla",
+   "aliases": [
+    "Mozilla Foundation",
+    "Mozilla Corporation",
+    "Mozilla Corp",
+    "Firefox",
+    "Mozilla Firefox"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Brendan Eich (MS CS, UIUC) co-founded the Mozilla project, Foundation and Corporation (makers of Firefox)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10509",
+    "https://en.wikipedia.org/wiki/Brendan_Eich"
+   ]
+  },
+  {
+   "name": "Grainger",
+   "aliases": [
+    "W. W. Grainger",
+    "WW Grainger",
+    "Grainger Inc",
+    "Grainger Industrial Supply"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "W. W. Grainger, Inc., founded 1927 by William W. Grainger (BS electrical engineering 1919), the namesake of the Grainger College of Engineering",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10357",
+    "https://grainger.illinois.edu/alumni/hall-of-fame/william-grainger"
+   ]
+  },
+  {
+   "name": "Delta Air Lines",
+   "aliases": [
+    "Delta",
+    "Delta Airlines",
+    "Huff Daland Dusters"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Co-founded by C. E. Woolman (BS agriculture 1912), who started it as a crop-dusting company",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10502",
+    "https://en.wikipedia.org/wiki/C._E._Woolman"
+   ]
+  },
+  {
+   "name": "Baskin-Robbins",
+   "aliases": [
+    "Baskin Robbins",
+    "31 Flavors"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Co-founded 1945 by Burt Baskin (UIUC 1935) with his brother-in-law Irv Robbins",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10444",
+    "https://en.wikipedia.org/wiki/Burt_Baskin"
+   ]
+  },
+  {
+   "name": "Susan G. Komen",
+   "aliases": [
+    "Komen",
+    "Susan G. Komen for the Cure",
+    "Susan G Komen Foundation"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Breast cancer nonprofit founded 1982 by Nancy Brinker (UIUC 1968), named for her sister",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10787",
+    "https://en.wikipedia.org/wiki/Nancy_Goodman_Brinker"
+   ]
+  },
+  {
+   "name": "Optimizely",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Co-founded 2010 by Pete Koomen (MS CS 2006) and Dan Siroker",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10290",
+    "https://en.wikipedia.org/wiki/Optimizely",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "Motorola",
+   "aliases": [
+    "Galvin Manufacturing",
+    "Galvin Manufacturing Corporation",
+    "Motorola Solutions"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Founded 1928 as Galvin Manufacturing by Paul Galvin, who attended the University of Illinois for two years",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paul_Galvin_(businessman)",
+    "https://www.automotivehalloffame.org/honoree/paul-galvin"
+   ]
+  },
+  {
+   "name": "Brave",
+   "aliases": [
+    "Brave Software",
+    "Brave Browser"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Browser company co-founded 2015 by Brendan Eich (MS CS, UIUC) and Brian Bondy",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brendan_Eich",
+    "https://en.wikipedia.org/wiki/Brave_(web_browser)"
+   ]
+  },
+  {
+   "name": "Loom",
+   "aliases": [
+    "Loom Video",
+    "useloom"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Video messaging startup co-founded 2015 by Vinay Hiremath (attended UIUC 2010-2012); sold to Atlassian for $975M",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10522",
+    "https://www.cs.illinois.edu/about/awards/alumni-awards/alumni-awards-past-recipients/vinay-hiremath"
+   ]
+  },
+  {
+   "name": "QuillBot",
+   "aliases": [
+    "Quill Bot"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "AI paraphrasing tool started 2017 by UIUC students Rohan Gupta, Anil Jason and David Silin at the iVenture Accelerator",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10784",
+    "https://siebelschool.illinois.edu/news/roots-illinois-cs-quillbot-making-translation-class-easier-international-students",
+    "https://dailyillini.com/news/2019/03/01/ui-startup-incorporates-ai-to-improve-writing/"
+   ]
+  },
+  {
+   "name": "Harlem Globetrotters",
+   "aliases": [
+    "Globetrotters",
+    "Globe Trotters",
+    "Harlem Globe Trotters"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Started 1926-27 in Chicago by Abe Saperstein, who attended the University of Illinois for about a year",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10353",
+    "https://en.wikipedia.org/wiki/Abe_Saperstein",
+    "https://sabr.org/bioproj/person/abe-saperstein"
+   ]
+  },
+  {
+   "name": "NFL",
+   "aliases": [
+    "National Football League",
+    "APFA",
+    "American Professional Football Association"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "George Halas (BS 1918) was a founder of the American Professional Football Association in 1920, renamed the NFL in 1922",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10354",
+    "https://en.wikipedia.org/wiki/George_Halas",
+    "https://en.wikipedia.org/wiki/National_Football_League"
+   ]
+  },
+  {
+   "name": "Flex-N-Gate",
+   "aliases": [
+    "Flex N Gate",
+    "Flexngate",
+    "Bumper Works"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Urbana-based auto parts giant; Shahid Khan (BS industrial engineering 1971) founded Bumper Works in 1978 and bought Flex-N-Gate in 1980",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10358",
+    "https://en.wikipedia.org/wiki/Shahid_Khan",
+    "https://en.wikipedia.org/wiki/Flex-N-Gate"
+   ]
+  },
+  {
+   "name": "Papa Del's",
+   "aliases": [
+    "Papa Dels",
+    "Papa Del's Pizza",
+    "Papa Del's Pizza Factory",
+    "Papa Del"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Champaign pizza institution opened in 1970 by Bob Monti during his senior year at UIUC",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10611",
+    "https://dailyillini.com/uncategorized/2011/09/19/the-history-of-papa-delaes-runs-deep-dish",
+    "https://uofi150.news-gazette.com/people/bob-monti"
+   ]
+  },
+  {
+   "name": "Offerman Woodshop",
+   "aliases": [
+    "Offerman Wood Shop",
+    "Nick Offerman's woodshop"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Woodworking shop founded 2001 by Nick Offerman (BFA theatre 1993)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10549",
+    "https://en.wikipedia.org/wiki/Nick_Offerman"
+   ]
+  },
+  {
+   "name": "Jump Trading",
+   "aliases": [
+    "Jump"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Chicago trading firm founded 1999 by Bill DiSomma (BS finance) and Paul Gurinas (BS economics)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10789",
+    "https://en.wikipedia.org/wiki/Jump_Trading"
+   ]
+  },
+  {
+   "name": "Beckman Coulter",
+   "aliases": [
+    "Beckman Instruments",
+    "National Technical Laboratories",
+    "Beckman"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Began 1935 as National Technical Laboratories, founded by Arnold Beckman (BS 1922, MS 1923) to sell his pH meter; later Beckman Instruments",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10204",
+    "https://en.wikipedia.org/wiki/Arnold_Orville_Beckman"
+   ]
+  },
+  {
+   "name": "Match.com",
+   "aliases": [
+    "Match",
+    "Electric Classifieds"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Launched by Electric Classifieds, co-founded by Peng T. Ong (MS CS 1988) and Gary Kremen",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10453",
+    "https://grainger.illinois.edu/alumni/hall-of-fame/9651",
+    "https://en.wikipedia.org/wiki/Match.com"
+   ]
+  },
+  {
+   "name": "Pampered Chef",
+   "aliases": [
+    "The Pampered Chef"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Kitchenware company founded 1980 by Doris Christopher (BS home economics 1967) in her suburban Chicago basement",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10330",
+    "https://en.wikipedia.org/wiki/The_Pampered_Chef"
+   ]
+  },
+  {
+   "name": "Eileen Fisher",
+   "aliases": [
+    "Eileen Fisher Inc"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Clothing brand founded 1984 by Eileen Fisher (interior design, UIUC 1972)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10236",
+    "https://en.wikipedia.org/wiki/Eileen_Fisher"
+   ]
+  },
+  {
+   "name": "Arizona Diamondbacks",
+   "aliases": [
+    "Diamondbacks",
+    "D-backs",
+    "Dbacks",
+    "Arizona D-backs"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MLB expansion team founded 1998 by an ownership group led by Jerry Colangelo (UIUC physical education alum)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10199",
+    "https://en.wikipedia.org/wiki/Jerry_Colangelo"
+   ]
+  },
+  {
+   "name": "Charlotte Bobcats",
+   "aliases": [
+    "Bobcats"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Robert L. Johnson (BA 1968) was the founding owner of the 2004 NBA expansion team (now the Hornets)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Robert_L._Johnson",
+    "https://en.wikipedia.org/wiki/Charlotte_Hornets"
+   ]
+  },
+  {
+   "name": "Rainbow/PUSH Coalition",
+   "aliases": [
+    "Rainbow PUSH",
+    "Rainbow PUSH Coalition",
+    "Operation PUSH",
+    "PUSH Coalition"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Civil rights organization founded by Jesse Jackson, who attended UIUC on a football scholarship (1959-60) before transferring",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10612",
+    "https://en.wikipedia.org/wiki/Jesse_Jackson",
+    "https://en.wikipedia.org/wiki/Rainbow/PUSH"
+   ]
+  },
+  {
+   "name": "It Gets Better Project",
+   "aliases": [
+    "It Gets Better"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "LGBTQ youth nonprofit co-founded 2010 by Dan Savage (BFA acting, UIUC) and Terry Miller",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dan_Savage",
+    "https://en.wikipedia.org/wiki/It_Gets_Better_Project"
+   ]
+  },
+  {
+   "name": "Project Gutenberg",
+   "aliases": [
+    "Gutenberg"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free e-book library started in 1971 by Michael Hart (BA 1973) on a UIUC computer",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Michael_S._Hart",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "Ronco",
+   "aliases": [
+    "Ronco Corporation"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Infomercial company (\"Set it and forget it!\") founded 1964 by Ron Popeil, who attended UIUC",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10730",
+    "https://en.wikipedia.org/wiki/Ron_Popeil"
+   ]
+  },
+  {
+   "name": "CDW",
+   "aliases": [
+    "Computer Discount Warehouse"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Computer Discount Warehouse, founded 1984 by Michael Krasny (BS 1975)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10683",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "Bloom Energy",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Fuel-cell company founded 2001 by K. R. Sridhar (MS 1984, PhD 1989 at UIUC)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10209",
+    "https://en.wikipedia.org/wiki/K._R._Sridhar"
+   ]
+  },
+  {
+   "name": "Digital Equipment Corporation",
+   "aliases": [
+    "DEC"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Minicomputer giant co-founded 1957 by Harlan Anderson (BS, MS at UIUC)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10571",
+    "https://en.wikipedia.org/wiki/Harlan_Anderson"
+   ]
+  },
+  {
+   "name": "Spyglass",
+   "aliases": [
+    "Spyglass Inc"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Champaign spin-off co-founded 1990 by Tim Krauskopf (UIUC CS grad student); its licensed browser became Internet Explorer",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spyglass,_Inc.",
+    "https://www.northwestern.edu/magazine/summer2006/alumninews/wherearetheynow/watn.html"
+   ]
+  },
+  {
+   "name": "subLOGIC",
+   "aliases": [
+    "Sublogic Corporation",
+    "Flight Simulator"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Founded in Champaign in the 1970s by UIUC students Bruce Artwick and Stu Moment; made the original Flight Simulator",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10639",
+    "https://en.wikipedia.org/wiki/SubLOGIC"
+   ]
+  },
+  {
+   "name": "Iris Associates",
+   "aliases": [
+    "Lotus Notes",
+    "Iris"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Founded 1984 by Ray Ozzie (BS CS 1979) to build Lotus Notes, inspired by PLATO Notes at UIUC",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iris_Associates",
+    "https://grainger.illinois.edu/alumni/hall-of-fame/raymond-ozzie"
+   ]
+  },
+  {
+   "name": "Studio Gang",
+   "aliases": [
+    "Studio Gang Architects"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Architecture firm (Aqua Tower) founded 1997 by Jeanne Gang (BS architecture 1986)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10662",
+    "https://en.wikipedia.org/wiki/Jeanne_Gang"
+   ]
+  },
+  {
+   "name": "Madison Industries",
+   "aliases": [
+    "Madison"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Private manufacturing company founded by Larry Gies (accountancy 1988), namesake of the Gies College of Business",
+   "sources": [
+    "https://giesbusiness.illinois.edu/news/2023/07/05/gies-alumnus-and-namesake-larry-gies",
+    "https://www.aacsb.edu/influential-leaders/honorees/2020/larry-gies"
+   ]
+  },
+  {
+   "name": "THX",
+   "aliases": [
+    "THX Ltd"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Cinema sound standard created 1983 at Lucasfilm by Tomlinson Holman (UIUC communications alum); \"THX\" is for \"Tomlinson Holman's eXperiment\"",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10333",
+    "https://en.wikipedia.org/wiki/THX"
+   ]
+  },
+  {
+   "name": "Avant",
+   "aliases": [
+    "Avant LLC"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chicago fintech unicorn co-founded 2012 by Al Goldstein, John Sun (both Gies finance) and Paul Zhang (bioengineering)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10465",
+    "https://en.wikipedia.org/wiki/Avant_(company)"
+   ]
+  },
+  {
+   "name": "Foxtrot",
+   "aliases": [
+    "Foxtrot Market",
+    "Foxtrot Delivery",
+    "Foxtrot Delivery Market"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chicago corner-store and cafe chain co-founded 2013 by Mike LaVitola (Gies alum)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10442"
+   ]
+  },
+  {
+   "name": "SpotHero",
+   "aliases": [
+    "Spot Hero"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chicago parking app co-founded by Jeremy Smith (Gies finance)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10622"
+   ]
+  },
+  {
+   "name": "ShipBob",
+   "aliases": [
+    "Ship Bob"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chicago e-commerce fulfillment unicorn co-founded 2014 by Divey Gulati (BS computer engineering, Gies MBA)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10445"
+   ]
+  },
+  {
+   "name": "Founders Fund",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "VC firm co-founded 2005 by Luke Nosek (BS CS) with Peter Thiel and others",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10242",
+    "https://en.wikipedia.org/wiki/Luke_Nosek"
+   ]
+  },
+  {
+   "name": "Oak View Group",
+   "aliases": [
+    "OVG"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Arena developer co-founded 2015 by Irving Azoff (who attended UIUC and managed Champaign's REO Speedwagon) and Tim Leiweke",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irving_Azoff",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "GoFundMe",
+   "aliases": [
+    "Go Fund Me",
+    "Createafund"
+   ],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "Crowdfunding site; UIUC lists co-founder Andrew Ballester as a computer engineering alum",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10655",
+    "https://en.wikipedia.org/wiki/GoFundMe"
+   ]
+  },
+  {
+   "name": "Crunchyroll",
+   "aliases": [
+    "Crunchy Roll"
+   ],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "Anime streaming service founded 2006 by Berkeley grads; UIUC lists co-founder James Lin as a CS alum",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10472",
+    "https://en.wikipedia.org/wiki/Crunchyroll"
+   ]
+  },
+  {
+   "name": "The Weather Channel",
+   "aliases": [
+    "Weather Channel",
+    "TWC",
+    "weather.com"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Co-founded 1982 by John Coleman (BS journalism 1957), who started forecasting on Champaign's WCIA while still a student",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10595",
+    "https://en.wikipedia.org/wiki/John_Coleman_(meteorologist)",
+    "https://weather.com/news/news/2018-01-21-john-coleman-weather-channel-founder-dies"
+   ]
+  },
+  {
+   "name": "Post Cereals",
+   "aliases": [
+    "Post",
+    "Postum",
+    "Postum Cereal Company",
+    "Post Consumer Brands"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Postum Cereal Company, founded 1895 by C. W. Post, who spent two years at Illinois Industrial University (today's UIUC)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/C._W._Post",
+    "https://en.wikipedia.org/wiki/Post_Consumer_Brands"
+   ]
+  },
+  {
+   "name": "Joseph Enterprises (Chia Pet)",
+   "aliases": [
+    "Chia Pet",
+    "Chia Pets",
+    "The Clapper",
+    "Clapper",
+    "Joseph Enterprises"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Founded by Joe Pedott (BS journalism 1955), who made the Chia Pet famous and sold The Clapper",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10505",
+    "https://uiaa.org/2017/12/08/the-alumni-interview-joe-pedott/"
+   ]
+  },
+  {
+   "name": "Antares Audio Technologies (Auto-Tune)",
+   "aliases": [
+    "Auto-Tune",
+    "Autotune",
+    "Auto Tune",
+    "Antares",
+    "Antares Audio"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Founded 1990 by Andy Hildebrand (MS 1972, PhD 1976 in EE at UIUC), who invented Auto-Tune",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10491",
+    "https://ece.illinois.edu/news/alumni-news/field-report/4430",
+    "https://en.wikipedia.org/wiki/Auto-Tune"
+   ]
+  },
+  {
+   "name": "Inland Container Corporation",
+   "aliases": [
+    "Inland Container",
+    "Inland Box Corporation"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Cardboard box maker founded 1925 by Herman Krannert (BS mechanical engineering 1912), namesake of Krannert Center",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10828",
+    "https://en.wikipedia.org/wiki/Herman_C._Krannert",
+    "https://grainger.illinois.edu/alumni/distinguished/9427"
+   ]
+  },
+  {
+   "name": "Generac",
+   "aliases": [
+    "Generac Power Systems"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Generator maker founded 1959 by Robert D. Kern (mechanical engineering)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10726"
+   ]
+  },
+  {
+   "name": "Catholic Worker Movement",
+   "aliases": [
+    "Catholic Worker",
+    "The Catholic Worker"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Co-founded 1933 by Dorothy Day, who attended UIUC 1914-1916",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dorothy_Day",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "Interfaith America",
+   "aliases": [
+    "Interfaith Youth Core",
+    "IFYC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Nonprofit founded 2002 as Interfaith Youth Core by Eboo Patel (BA sociology)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10746",
+    "https://en.wikipedia.org/wiki/Eboo_Patel"
+   ]
+  },
+  {
+   "name": "National Black Theatre",
+   "aliases": [
+    "National Black Theater"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Harlem theater founded 1968 by Barbara Ann Teer (UIUC dance education alum)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10654",
+    "https://en.wikipedia.org/wiki/Barbara_Ann_Teer"
+   ]
+  },
+  {
+   "name": "Quill",
+   "aliases": [
+    "Quill Corporation",
+    "Quill.com"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Quill Corporation, office supplies, founded 1956 by Jack Miller (journalism)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10632"
+   ]
+  },
+  {
+   "name": "Paylocity",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Payroll software company founded 1997 by Steve Sarowitz (UIUC alum)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+    "https://en.wikipedia.org/wiki/Paylocity"
+   ]
+  },
+  {
+   "name": "BlackLine",
+   "aliases": [
+    "Black Line"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Accounting software company founded 2001 by Therese Tucker (UIUC alum)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people",
+    "https://en.wikipedia.org/wiki/BlackLine"
+   ]
+  },
+  {
+   "name": "Wind River Systems",
+   "aliases": [
+    "Wind River"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Embedded software company co-founded 1981 by Jerry Fiddler (UIUC LAS and CS)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10345",
+    "https://en.wikipedia.org/wiki/Wind_River_Systems"
+   ]
+  },
+  {
+   "name": "Groove Networks",
+   "aliases": [
+    "Groove"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Collaboration software company founded 1997 by Ray Ozzie; bought by Microsoft in 2005",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ray_Ozzie",
+    "https://entrepreneurship.illinois.edu/node/10583"
+   ]
+  },
+  {
+   "name": "Opsware",
+   "aliases": [
+    "Loudcloud"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Founded 1999 as Loudcloud by Marc Andreessen and Ben Horowitz; sold to HP for $1.6B",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10469",
+    "https://en.wikipedia.org/wiki/Opsware"
+   ]
+  },
+  {
+   "name": "Ning",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Social network platform co-founded 2004 by Marc Andreessen and Gina Bianchini",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10476",
+    "https://en.wikipedia.org/wiki/Ning_(website)"
+   ]
+  },
+  {
+   "name": "Slide",
+   "aliases": [
+    "Slide Inc",
+    "Slide.com"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Social apps company founded 2004 by Max Levchin; sold to Google for $182M",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10317",
+    "https://en.wikipedia.org/wiki/Slide.com"
+   ]
+  },
+  {
+   "name": "Modular",
+   "aliases": [
+    "Modular AI",
+    "Mojo"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "AI software company (Mojo language) co-founded 2022 by Chris Lattner (MS, PhD at UIUC, where he built LLVM) and Tim Davis",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chris_Lattner",
+    "https://techcrunch.com/2022/06/30/modular-closes-30m-seed-round-to-simplify-the-process-of-developing-ai-systems/"
+   ]
+  },
+  {
+   "name": "P.A. Semi",
+   "aliases": [
+    "PA Semi",
+    "Palo Alto Semiconductor"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Chip design firm founded 2003 by Dan Dobberpuhl (BS EE); Apple bought it in 2008 to build iPhone chips",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10455",
+    "https://en.wikipedia.org/wiki/P.A._Semi"
+   ]
+  },
+  {
+   "name": "Populous",
+   "aliases": [
+    "HOK Sport"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Stadium architects (Camden Yards), co-founded 1983 as HOK Sport by Ron Labinski (B.Arch, UIUC)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ron_Labinski",
+    "https://blog.iavm.org/in-memoriam-ron-labinski-founder-of-populous/"
+   ]
+  },
+  {
+   "name": "RLJ Companies",
+   "aliases": [
+    "RLJ"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Holding company founded by BET founder Robert L. Johnson",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10332",
+    "https://en.wikipedia.org/wiki/Robert_L._Johnson"
+   ]
+  },
+  {
+   "name": "Military.com",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Founded 1999 by Christopher Michel (BA political science 1990)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10279",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "Answers.com",
+   "aliases": [
+    "Answers"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Co-founded by Mark Tebbe (BS CS 1983)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10624",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "Cuil",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Search engine co-founded 2008 by Anna Patterson (PhD, UIUC); shut down 2010",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10416",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_people"
+   ]
+  },
+  {
+   "name": "hi5",
+   "aliases": [
+    "hi 5"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Social network founded 2003 by Ramu Yalamanchi (UIUC CS)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10251",
+    "https://en.wikipedia.org/wiki/Hi5"
+   ]
+  },
+  {
+   "name": "Xoom",
+   "aliases": [
+    "Xoom Corp"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Money transfer company co-founded 2001 by Alan Braverman (UIUC CS); bought by PayPal for $1.09B",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10348",
+    "https://en.wikipedia.org/wiki/Xoom_Corporation"
+   ]
+  },
+  {
+   "name": "IronPort",
+   "aliases": [
+    "IronPort Systems",
+    "Iron Port"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Email security company co-founded 2000 by Scott Banister (UIUC CS); bought by Cisco for $830M",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10268",
+    "https://en.wikipedia.org/wiki/IronPort"
+   ]
+  },
+  {
+   "name": "Zayo Group",
+   "aliases": [
+    "Zayo"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Fiber network company founded 2007 by Dan Caruso (mechanical engineering)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10556",
+    "https://en.wikipedia.org/wiki/Zayo_Group"
+   ]
+  },
+  {
+   "name": "Matterport",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "3D home-tour company co-founded 2011 by Dave Gausebeck (UIUC CS)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10521",
+    "https://en.wikipedia.org/wiki/Matterport"
+   ]
+  },
+  {
+   "name": "Misfit",
+   "aliases": [
+    "Misfit Wearables"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Wearables company co-founded 2011 by Sonny Vu and Sridhar Iyengar (both UIUC); sold to Fossil",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10643",
+    "https://en.wikipedia.org/wiki/Misfit_(company)"
+   ]
+  },
+  {
+   "name": "Fetch Robotics",
+   "aliases": [
+    "Fetch"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Warehouse robot company co-founded 2014 by Melonee Wise (mechanical engineering)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10382",
+    "https://en.wikipedia.org/wiki/Melonee_Wise"
+   ]
+  },
+  {
+   "name": "Hesai",
+   "aliases": [
+    "Hesai Technology",
+    "Hesai Group"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Lidar maker co-founded 2014 in Shanghai by David Li (UIUC robotics)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10773",
+    "https://en.wikipedia.org/wiki/Hesai_Group"
+   ]
+  },
+  {
+   "name": "WeRide",
+   "aliases": [
+    "We Ride"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Self-driving company co-founded 2017 by Tony Han (PhD ECE, UIUC)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10769",
+    "https://en.wikipedia.org/wiki/WeRide"
+   ]
+  },
+  {
+   "name": "Second Spectrum",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "NBA player-tracking company co-founded 2013 by Rajiv Maheswaran (ECE)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10395",
+    "https://en.wikipedia.org/wiki/Second_Spectrum"
+   ]
+  },
+  {
+   "name": "Synthego",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CRISPR company co-founded 2012 by brothers Michael and Paul Dabrowski (ECE)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10710",
+    "https://en.wikipedia.org/wiki/Synthego"
+   ]
+  },
+  {
+   "name": "Tiny Prints",
+   "aliases": [
+    "TinyPrints"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Stationery company co-founded 2004 by Kelly Berger (EE); sold to Shutterfly for $333M",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10336"
+   ]
+  },
+  {
+   "name": "Fullstack Academy",
+   "aliases": [
+    "Fullstack"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Coding bootcamp co-founded 2012 by Nimit Maru (CS) and David Yang (ECE)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10483",
+    "https://en.wikipedia.org/wiki/Fullstack_Academy"
+   ]
+  },
+  {
+   "name": "Mystery Science",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Elementary science curriculum co-founded 2013 by Keith Schacht (CS and psychology)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10388"
+   ]
+  },
+  {
+   "name": "Hireology",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Chicago hiring software company founded 2010 by Adam Robinson (history)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10563"
+   ]
+  },
+  {
+   "name": "Fooda",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Chicago office-lunch company founded 2011 by Orazio Buzza (Gies)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10795"
+   ]
+  },
+  {
+   "name": "Tovala",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Chicago smart-oven meal company founded by Bryan Wilcox (mechanical engineering)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10458"
+   ]
+  },
+  {
+   "name": "Printavo",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Chicago print-shop software company founded by Bruce Ackerman (Gies)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10729"
+   ]
+  },
+  {
+   "name": "Enova (CashNetUSA)",
+   "aliases": [
+    "CashNetUSA",
+    "CashNet USA",
+    "Enova",
+    "CashNet"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Online lender CashNetUSA founded 2004 by Al Goldstein (Gies), later Enova",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10216",
+    "https://en.wikipedia.org/wiki/Enova_International"
+   ]
+  },
+  {
+   "name": "Human Kinetics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Champaign sports-science publisher founded 1974 by Rainer Martens (UIUC kinesiology)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10627"
+   ]
+  },
+  {
+   "name": "Horizon Hobby",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Champaign radio-control hobby company founded 1985 by Rick Stephens (Gies)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10626"
+   ]
+  },
+  {
+   "name": "Pixo",
+   "aliases": [
+    "Pixo Tech"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Urbana web and software studio founded 1998 by Lori Patterson (UIUC engineering)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10659"
+   ]
+  },
+  {
+   "name": "PSYONIC",
+   "aliases": [
+    "Ability Hand"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Champaign bionic-hand startup founded 2014 at UIUC (Ability Hand)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10433"
+   ]
+  },
+  {
+   "name": "Symbolic Sound",
+   "aliases": [
+    "Symbolic Sound Corporation",
+    "Kyma"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Champaign maker of the Kyma sound-design system, founded 1990 by Carla Scaletti and Kurt Hebel (UIUC)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10527",
+    "https://en.wikipedia.org/wiki/Kyma_(sound_design_language)"
+   ]
+  },
+  {
+   "name": "Pandamonium Doughnuts",
+   "aliases": [
+    "Pandamonium",
+    "Pandamonium Donuts"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Champaign doughnut shop founded 2013 by James Kyung (animal sciences)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10361"
+   ]
+  },
+  {
+   "name": "Gameday Spirit",
+   "aliases": [
+    "Game Day Spirit"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Illini apparel store on Green Street, founded 1998 by Steven Vogelsang (economics)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10634"
+   ]
+  },
+  {
+   "name": "CU Adventures in Time & Space",
+   "aliases": [
+    "CU Adventures",
+    "CU Adventures in Time and Space",
+    "CUATS"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Champaign escape-room company founded 2015 by Chris and Anne Lukeman (UIUC alumni)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10569"
+   ]
+  },
+  {
+   "name": "Cracked",
+   "aliases": [
+    "Cracked The Egg Came First",
+    "Cracked food truck",
+    "Cracked truck"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Breakfast food truck (\"The Egg Came First\") started on campus in 2012 by Daniel Krause and Jeremy Mandell; later a Green St restaurant and Chicago spots",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10360",
+    "https://dailyillini.com/features/2018/11/14/cracked-restaurant/"
+   ]
+  },
+  {
+   "name": "Campus Ink",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Urbana custom-apparel company founded 2015 by Steven Fara (LAS)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10851"
+   ]
+  },
+  {
+   "name": "Hot Ones",
+   "aliases": [
+    "Hot Ones show",
+    "Hot Ones wings"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "A show more than a company: co-created 2015 by host Sean Evans (UIUC 2008) and Chris Schonberger",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hot_Ones",
+    "https://en.wikipedia.org/wiki/Sean_Evans_(interviewer)"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "REO Speedwagon",
+    "reason": "A Champaign band formed by UIUC students, not a company"
+   },
+   {
+    "name": "American Football",
+    "reason": "A band formed by UIUC students, not a company"
+   },
+   {
+    "name": "PLATO",
+    "reason": "A computer system built at UIUC, not a company founded by alumni"
+   },
+   {
+    "name": "NCSA",
+    "reason": "A university research center, not a company"
+   },
+   {
+    "name": "Triangle Fraternity",
+    "reason": "Student organization founded on campus, not a company"
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Google",
+    "reason": "Founded by Larry Page (Michigan, Stanford) and Sergey Brin (Maryland, Stanford); no UIUC founder"
+   },
+   {
+    "name": "Microsoft",
+    "reason": "Founded by Bill Gates and Paul Allen; no UIUC founder"
+   },
+   {
+    "name": "Facebook",
+    "reason": "Founded by Mark Zuckerberg and Harvard classmates; no UIUC founder"
+   },
+   {
+    "name": "Meta",
+    "reason": "Facebook's parent; no UIUC founder"
+   },
+   {
+    "name": "Apple",
+    "reason": "Founded by Steve Jobs, Steve Wozniak and Ronald Wayne; no UIUC founder"
+   },
+   {
+    "name": "Netflix",
+    "reason": "Founded by Reed Hastings and Marc Randolph; no UIUC founder"
+   },
+   {
+    "name": "Nvidia",
+    "reason": "Founded by Jensen Huang, Chris Malachowsky and Curtis Priem; no UIUC founder"
+   },
+   {
+    "name": "SpaceX",
+    "reason": "Elon Musk did not study at UIUC (PayPal counts through Levchin and Nosek)"
+   },
+   {
+    "name": "Mosaic",
+    "reason": "The browser was a product built at UIUC's NCSA, not a company; its makers then founded Mosaic Communications, renamed Netscape (which counts)"
+   },
+   {
+    "name": "NCSA Mosaic",
+    "reason": "A browser built at the university, not a company; Netscape counts"
+   },
+   {
+    "name": "Lotus",
+    "reason": "Lotus Development was founded by Mitch Kapor and Jonathan Sachs; Ray Ozzie's Iris Associates built Lotus Notes (Iris counts)"
+   },
+   {
+    "name": "Lotus Development",
+    "reason": "Founded by Mitch Kapor and Jonathan Sachs, not Ray Ozzie"
+   },
+   {
+    "name": "First We Feast",
+    "reason": "Founded 2012 by Chris Schonberger at Complex; Sean Evans became a co-owner in 2024 but did not found it"
+   },
+   {
+    "name": "Wolfram Research",
+    "reason": "Founded in Champaign by Stephen Wolfram while he was UIUC faculty; he studied at Oxford and Caltech"
+   },
+   {
+    "name": "Grubhub",
+    "reason": "Founded by Matt Maloney (Michigan State, UChicago) and Mike Evans; no UIUC founder"
+   },
+   {
+    "name": "Groupon",
+    "reason": "Founded by Andrew Mason (Northwestern), Eric Lefkofsky and Brad Keywell (Michigan); no UIUC founder"
+   },
+   {
+    "name": "Instacart",
+    "reason": "Founded by Apoorva Mehta (Waterloo), Max Mullen and Brandon Leonardo; no UIUC founder"
+   },
+   {
+    "name": "Fiverr",
+    "reason": "Founded in Israel by Micha Kaufman and Shai Wininger; no UIUC founder"
+   },
+   {
+    "name": "Sprout Social",
+    "reason": "No UIUC founder found (co-founder Aaron Rankin studied at Carnegie Mellon)"
+   },
+   {
+    "name": "Vivid Seats",
+    "reason": "Founded by Jerry Bednyak and Eric Vassilatos, reportedly roommates at the University of Iowa"
+   },
+   {
+    "name": "VSCO",
+    "reason": "Founded by Joel Flory and Greg Lutze; UIUC's list credits early CTO Mike Wu, who was not a founder"
+   },
+   {
+    "name": "Ring of Honor",
+    "reason": "Tony Khan bought it in 2022; it was founded in 2002 by Rob Feinstein (AEW counts)"
+   },
+   {
+    "name": "Jacksonville Jaguars",
+    "reason": "Shahid Khan bought the team in 2012; he did not found it"
+   },
+   {
+    "name": "Fulham",
+    "reason": "Shahid Khan bought the club in 2013; he did not found it"
+   },
+   {
+    "name": "Ticketmaster",
+    "reason": "Irving Azoff ran it after it bought his Front Line Management; he did not found it"
+   },
+   {
+    "name": "Live Nation",
+    "reason": "Irving Azoff was chairman, not a founder"
+   },
+   {
+    "name": "General Electric",
+    "reason": "Jack Welch (UIUC MS, PhD) was CEO, not a founder"
+   },
+   {
+    "name": "IBM",
+    "reason": "Arvind Krishna (UIUC PhD) is CEO, not a founder"
+   },
+   {
+    "name": "McDonald's",
+    "reason": "Jim Cantalupo (UIUC) was CEO, not a founder"
+   },
+   {
+    "name": "Texas Instruments",
+    "reason": "Jack Kilby (UIUC BS) invented the integrated circuit there but did not found it"
+   },
+   {
+    "name": "Mortal Kombat",
+    "reason": "A game co-created by Ed Boon (UIUC) at Midway, not a company he founded"
+   },
+   {
+    "name": "Midway",
+    "reason": "Ed Boon worked at Midway; he did not found it"
+   },
+   {
+    "name": "JavaScript",
+    "reason": "A language Brendan Eich created, not a company (Mozilla and Brave count)"
+   },
+   {
+    "name": "Deadspin",
+    "reason": "Will Leitch (UIUC) was founding editor; Gawker Media launched the site"
+   },
+   {
+    "name": "Jimmy John's",
+    "reason": "Jimmy John Liautaud started it in Charleston, IL right after high school; no UIUC founder"
+   },
+   {
+    "name": "Insomnia Cookies",
+    "reason": "Started by Seth Berkowitz at the University of Pennsylvania"
+   },
+   {
+    "name": "National Wheelchair Basketball Association",
+    "reason": "Founded at UIUC by Tim Nugent, a staff member who had not studied there"
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "Loom vs Bloom Energy: one letter apart; dropped the bare \"Bloom\" alias so typos of it do not land on Loom (\"bloom\" still prefix-matches Bloom Energy)",
+   "Quill vs QuillBot: \"quill\" is exact for Quill (office supplies); \"quil\" style typos of QuillBot are kept distinct by length",
+   "Mosaic: plain \"Mosaic\" is in rejected (the browser), while \"Mosaic Communications\" is a Netscape alias; the game checks held names before prefix matches",
+   "Lotus: \"Lotus\" is rejected, \"Lotus Notes\" is an Iris Associates alias"
+  ],
+  "closed_or_uncertain": [
+   "GoFundMe (uncertain)",
+   "Crunchyroll (uncertain)",
+   "Cuil (closed)"
+  ],
+  "untiered": []
+ }
+}

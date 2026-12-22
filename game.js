@@ -83,7 +83,12 @@
   // Prompts whose lists overlap. When a guess misses here but is on a sibling's list,
   // the player is told why (e.g. a Nobel-winning professor who isn't an alum).
   // Lists whose 'closed' answers are retired things, not shut-down places.
-  const RETIRED_NOT_CLOSED = new Set(['invented_at_uiuc', 'traditions'])
+  // What a "closed" answer means on each list; '' shows nothing (a former coach is just history).
+  const CLOSED_NOTE = {
+    invented_at_uiuc: 'Retired now, but it counts.', traditions: 'Retired now, but it counts.',
+    illini_chants: 'Retired now, but it counts.', icard_freebies: 'No longer free, but it counts.',
+    alum_founded: 'Defunct now, but it counts.', illini_coaches: '',
+  }
   const GROUPS = [
     ['late_night_food', 'green_st_food', 'pizza', 'boba', 'brunch', 'dessert', 'coffee', 'dining', 'bars'],
     ['alums', 'nobel', 'illini_legends', 'pro_athletes'],
@@ -607,7 +612,8 @@
       const pct = lastCrowd.share * 100
       bits.push(`${pct < 1 ? 'Under 1%' : `${Math.round(pct)}%`} of ${lastCrowd.n} players said this.`)
     } else if (t) bits.push(t.note)
-    if (answer && answer.status === 'closed') bits.push(RETIRED_NOT_CLOSED.has(p.key) ? 'Retired now, but it counts.' : 'Closed now, but it counts.')
+    const closedNote = p.key in CLOSED_NOTE ? CLOSED_NOTE[p.key] : 'Closed now, but it counts.'
+    if (answer && answer.status === 'closed' && closedNote) bits.push(closedNote)
     el.rvNote.textContent = bits.join(' ')
     fillReportRow(p, answer, typed)
     el.rvVote.querySelectorAll('button').forEach(x => x.classList.remove('picked'))

@@ -1,0 +1,1106 @@
+{
+ "prompt": "Name something free with your i-card",
+ "label": "i-card freebie",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Things a current UIUC student gets at no charge at the point of use just by being a student (i-card or NetID). Services paid for by mandatory student fees (transportation, service, health service fees) count, and the area says so. Campus museums and Illini games that are free to everyone count too. Discounts, add-on memberships and generic .edu deals from companies do not.",
+ "gem": {
+  "name": "Kaplan test prep",
+  "why": "A state appropriation pays for Kaplan All Access: current Illinois students can take 40+ Kaplan prep courses (MCAT, LSAT, GRE, GMAT, DAT...) at no cost, courses that normally run hundreds of dollars or more. Almost nobody knows it exists."
+ },
+ "too_clever": [
+  "Krannert Art Museum",
+  "I-Share",
+  "Student Legal Service",
+  "Writers Workshop",
+  "Free condoms"
+ ],
+ "answers": [
+  {
+   "name": "MTD bus rides",
+   "aliases": [
+    "bus",
+    "buses",
+    "the bus",
+    "MTD",
+    "CUMTD",
+    "bus rides",
+    "free bus",
+    "bus pass",
+    "free bus rides",
+    "Mass Transit District"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Unlimited rides on every MTD route; paid by the student transportation fee",
+   "sources": [
+    "https://mtd.org/maps-and-schedules/uiuc-learn-to-ride/campus-service/",
+    "https://mtd.org/UIUC"
+   ]
+  },
+  {
+   "name": "SafeRides",
+   "aliases": [
+    "safe rides",
+    "safe ride",
+    "SafeRides Connect",
+    "night van",
+    "late night ride"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MTD on-demand night van for people traveling alone; i-card covers it",
+   "sources": [
+    "https://mtd.org/maps-and-schedules/uiuc-learn-to-ride/saferides/",
+    "https://mtd.org/UIUC"
+   ]
+  },
+  {
+   "name": "SafeWalks",
+   "aliases": [
+    "safe walks",
+    "safe walk",
+    "Student Patrol",
+    "walking escort",
+    "night escort"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free student-patrol walking escort at night, 9 pm to 2:30-3 am",
+   "sources": [
+    "https://odos.illinois.edu/community-of-care/basic-needs/transportation",
+    "https://fs.illinois.edu/transit-2"
+   ]
+  },
+  {
+   "name": "ARC and CRCE gym access",
+   "aliases": [
+    "gym",
+    "the gym",
+    "ARC",
+    "CRCE",
+    "Activities and Recreation Center",
+    "Campus Recreation Center East",
+    "campus rec",
+    "rec center",
+    "gym membership",
+    "workout",
+    "swimming",
+    "lap swim",
+    "pool",
+    "pools",
+    "swimming pool"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Campus Rec membership; paid by the Student Service Fee (full-time students)",
+   "sources": [
+    "https://www.campusrec.illinois.edu/membership/types-eligibility/students-alumni",
+    "https://campusrec.illinois.edu/membership/facility-access"
+   ]
+  },
+  {
+   "name": "Ice skating at the Ice Arena",
+   "aliases": [
+    "ice skating",
+    "skating",
+    "Ice Arena",
+    "open skate",
+    "public skate",
+    "lunch skate"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Public and lunch skates free with a valid i-card (skate rental extra)",
+   "sources": [
+    "https://www.campusrec.illinois.edu/fitness/ice-skating",
+    "https://www.campusrec.illinois.edu/membership/types-eligibility/students-alumni"
+   ]
+  },
+  {
+   "name": "McKinley doctor visits",
+   "aliases": [
+    "McKinley",
+    "McKinley Health Center",
+    "doctor",
+    "doctor visits",
+    "doctors appointment",
+    "health center",
+    "clinic",
+    "health care",
+    "gyno visits",
+    "x-rays",
+    "telehealth"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Office and telehealth visits covered by the Health Service Fee",
+   "sources": [
+    "https://www.mckinley.illinois.edu/fees/health-service-fee",
+    "https://mckinley.illinois.edu/medical-services/medical-clinics"
+   ]
+  },
+  {
+   "name": "Counseling Center sessions",
+   "aliases": [
+    "counseling",
+    "Counseling Center",
+    "therapy",
+    "therapist",
+    "counselor",
+    "counselling",
+    "mental health",
+    "mental health counseling"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "No extra charge once the Health Service Fee is paid",
+   "sources": [
+    "https://counselingcenter.illinois.edu/node/40568",
+    "https://counselingcenter.illinois.edu/counseling/frequently-asked-questions/student-frequently-asked-questions",
+    "https://www.mckinley.illinois.edu/fees/health-service-fee"
+   ]
+  },
+  {
+   "name": "Flu shot",
+   "aliases": [
+    "flu shots",
+    "flu vaccine",
+    "flu shot clinic",
+    "flu jab"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "McKinley gives students free flu shots each fall (bring your i-card)",
+   "sources": [
+    "https://mckinley.illinois.edu/flu-shot-information",
+    "https://news.illinois.edu/mckinley-health-center-offers-free-flu-shots-for-faculty-and-staff-members-and-students/"
+   ]
+  },
+  {
+   "name": "Free condoms",
+   "aliases": [
+    "condoms",
+    "condom",
+    "condom pack",
+    "lube",
+    "lubricant",
+    "latex barriers",
+    "dental dams",
+    "safer sex supplies"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "McKinley Self-Care Stations, one condom pack a month; covered by the Health Service Fee",
+   "sources": [
+    "https://www.mckinley.illinois.edu/health-wellness/self-care-stations",
+    "https://wellness.illinois.edu/sexual-health"
+   ]
+  },
+  {
+   "name": "Self-Care Station cold meds",
+   "aliases": [
+    "Self-Care Station",
+    "self care stations",
+    "cold medicine",
+    "cold meds",
+    "cough medicine",
+    "cough syrup",
+    "ibuprofen",
+    "Tylenol",
+    "Advil",
+    "acetaminophen",
+    "throat lozenges",
+    "cough drops",
+    "allergy pack",
+    "allergy meds",
+    "band aids",
+    "wound care pack",
+    "first aid kit",
+    "over the counter meds"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Free cold-care, allergy and wound packs at McKinley Self-Care Stations; show your i-card",
+   "sources": [
+    "https://www.mckinley.illinois.edu/health-wellness/self-care-stations",
+    "https://www.mckinley.illinois.edu/fees/health-service-fee"
+   ]
+  },
+  {
+   "name": "Pregnancy tests",
+   "aliases": [
+    "pregnancy test",
+    "pregnancy test kit",
+    "home pregnancy test"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Two-test kit every two months from a Self-Care Station",
+   "sources": [
+    "https://www.mckinley.illinois.edu/health-wellness/self-care-stations"
+   ]
+  },
+  {
+   "name": "Narcan",
+   "aliases": [
+    "naloxone",
+    "Narcan nasal spray"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "One Narcan nasal spray a month from a Self-Care Station",
+   "sources": [
+    "https://www.mckinley.illinois.edu/health-wellness/self-care-stations"
+   ]
+  },
+  {
+   "name": "Sleep pack",
+   "aliases": [
+    "sleep kit",
+    "McKinley sleep pack"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Once a semester from the Self-Care Stations at McKinley and the Illini Union",
+   "sources": [
+    "https://www.mckinley.illinois.edu/health-wellness/self-care-stations"
+   ]
+  },
+  {
+   "name": "Dial-A-Nurse",
+   "aliases": [
+    "dial a nurse",
+    "nurse line",
+    "nurse hotline",
+    "after hours nurse"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "McKinley's after-hours nurse phone line; covered by the Health Service Fee",
+   "sources": [
+    "https://www.mckinley.illinois.edu/fees/health-service-fee"
+   ]
+  },
+  {
+   "name": "Nutrition counseling",
+   "aliases": [
+    "dietitian",
+    "nutritionist",
+    "health education",
+    "health education visit",
+    "nutrition appointment",
+    "stress management visit"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "McKinley Health Education visits (nutrition, sexual health, stress); Health Service Fee",
+   "sources": [
+    "https://www.mckinley.illinois.edu/fees/health-service-fee"
+   ]
+  },
+  {
+   "name": "DRES accommodations",
+   "aliases": [
+    "DRES",
+    "disability resources",
+    "Disability Resources and Educational Services",
+    "disability services",
+    "accommodations",
+    "testing accommodations",
+    "extra time on exams"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Free accommodations and support for students with disabilities",
+   "sources": [
+    "https://www.ahs.illinois.edu/?p=75",
+    "https://dres.illinois.edu/about/frequently-asked-questions/current-student-faqs/"
+   ]
+  },
+  {
+   "name": "Library books",
+   "aliases": [
+    "library",
+    "library card",
+    "books",
+    "checking out books",
+    "book loans",
+    "borrowing books",
+    "library books",
+    "textbooks on reserve",
+    "course reserves"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Borrow from the University Library with your i-card",
+   "sources": [
+    "https://guides.library.illinois.edu/online-learners/borrow-books",
+    "https://guides.library.illinois.edu/distance_learners/request_uofi_books"
+   ]
+  },
+  {
+   "name": "I-Share",
+   "aliases": [
+    "ishare",
+    "i share",
+    "I-Share books",
+    "CARLI"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Request books from about 90 Illinois academic libraries, free",
+   "sources": [
+    "https://guides.library.illinois.edu/distance_learners/request_ishare_books",
+    "https://www.library.illinois.edu/libinfo/?p=971"
+   ]
+  },
+  {
+   "name": "Interlibrary loan",
+   "aliases": [
+    "ILL",
+    "ILLiad",
+    "inter library loan",
+    "interlibrary loans",
+    "article scans",
+    "document delivery"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Books and scanned articles from outside I-Share; the library says it is free",
+   "sources": [
+    "https://www.library.illinois.edu/libinfo/?p=971"
+   ]
+  },
+  {
+   "name": "Laptop and charger loans",
+   "aliases": [
+    "laptop loan",
+    "laptop loans",
+    "laptop rental",
+    "borrow a laptop",
+    "laptops",
+    "loanable technology",
+    "loanable tech",
+    "charger",
+    "phone charger",
+    "chargers",
+    "calculator",
+    "calculator rental",
+    "camera rental"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Library Loanable Technology (Media Commons, Grainger); late fines apply",
+   "sources": [
+    "https://www.library.illinois.edu/libinfo/services/loanable-technology/",
+    "https://www.library.illinois.edu/sc/technology/"
+   ]
+  },
+  {
+   "name": "New York Times subscription",
+   "aliases": [
+    "New York Times",
+    "NYT",
+    "NY Times",
+    "Wall Street Journal",
+    "WSJ",
+    "USA Today",
+    "newspaper subscription",
+    "free newspapers",
+    "Collegiate Readership Program"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Collegiate Readership Program (NYT, WSJ, USA Today); ended June 30, 2025",
+   "sources": [
+    "https://faq.library.illinois.edu/faq/151721",
+    "https://faq.library.illinois.edu/faq/130971"
+   ]
+  },
+  {
+   "name": "Krannert Art Museum",
+   "aliases": [
+    "KAM",
+    "Krannert Art",
+    "art museum",
+    "Krannert museum",
+    "KAM student membership"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Free admission (to everyone), plus a free student membership",
+   "sources": [
+    "https://kam.illinois.edu/visit/frequently-asked-questions",
+    "https://kam.illinois.edu/student-membership"
+   ]
+  },
+  {
+   "name": "Spurlock Museum",
+   "aliases": [
+    "Spurlock",
+    "Spurlock Museum of World Cultures",
+    "world cultures museum"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Free admission (suggested $3 donation)",
+   "sources": [
+    "https://www.spurlock.illinois.edu/visit"
+   ]
+  },
+  {
+   "name": "Microsoft 365",
+   "aliases": [
+    "Microsoft Office",
+    "Office 365",
+    "Office",
+    "MS Office",
+    "M365",
+    "O365",
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Outlook",
+    "OneDrive",
+    "Microsoft Word",
+    "Microsoft Excel",
+    "Microsoft Teams",
+    "Teams"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "A5 student license: desktop Office apps on 5 PCs/Macs plus phones",
+   "sources": [
+    "https://answers.illinois.edu/102999",
+    "https://answers.uillinois.edu/55157"
+   ]
+  },
+  {
+   "name": "Microsoft Copilot",
+   "aliases": [
+    "Copilot",
+    "Copilot Chat",
+    "Microsoft Copilot Chat",
+    "Bing Chat"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Copilot Chat with data protection, part of the A5 student license",
+   "sources": [
+    "https://genai.illinois.edu/ai-apps/",
+    "https://answers.illinois.edu/102999"
+   ]
+  },
+  {
+   "name": "Google Gemini",
+   "aliases": [
+    "Gemini",
+    "Gemini AI"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Approved for students through the Illinois Google license",
+   "sources": [
+    "https://genai.illinois.edu/ai-apps/"
+   ]
+  },
+  {
+   "name": "Google Apps @ Illinois",
+   "aliases": [
+    "Google Drive",
+    "Gmail",
+    "Google Workspace",
+    "Google Apps",
+    "Google Docs",
+    "Google storage"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Illinois Google account (Drive, Gmail, Docs) enabled with your NetID",
+   "sources": [
+    "https://answers.illinois.edu/54880",
+    "https://www.techservices.illinois.edu/?p=19392"
+   ]
+  },
+  {
+   "name": "Adobe Creative Cloud",
+   "aliases": [
+    "Adobe",
+    "Creative Cloud",
+    "Adobe CC",
+    "Photoshop",
+    "Adobe Photoshop",
+    "Illustrator",
+    "Premiere",
+    "Premiere Pro",
+    "Lightroom",
+    "InDesign",
+    "Adobe Acrobat",
+    "Acrobat"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "Free for students 2022 to Dec 31, 2025; now $80 a year through WebStore",
+   "sources": [
+    "https://answers.illinois.edu/156858"
+   ]
+  },
+  {
+   "name": "MATLAB",
+   "aliases": [
+    "Simulink",
+    "Matlab license"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Universitywide MATLAB and Simulink license, all toolboxes, no cost",
+   "sources": [
+    "https://answers.uillinois.edu/142449",
+    "https://webstore.illinois.edu/shop/category.aspx?zcid=128"
+   ]
+  },
+  {
+   "name": "Mathematica",
+   "aliases": [
+    "Wolfram Mathematica",
+    "Wolfram"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Mathematica Desktop Access, free via WebStore",
+   "sources": [
+    "https://webstore.illinois.edu/shop/product.aspx?zpid=4459"
+   ]
+  },
+  {
+   "name": "LinkedIn Learning",
+   "aliases": [
+    "LinkedIn",
+    "Lynda",
+    "Lynda.com",
+    "LinkedIn courses",
+    "LinkedIn Learning courses"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Whole LinkedIn Learning library, sign in with NetID",
+   "sources": [
+    "https://answers.uillinois.edu/93813",
+    "https://elearning.webstore.illinois.edu/product/4498"
+   ]
+  },
+  {
+   "name": "Zoom",
+   "aliases": [
+    "Zoom account",
+    "Zoom Pro",
+    "Illinois Zoom"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Illinois Zoom account with NetID (Tech Services)",
+   "sources": [
+    "https://techservices.illinois.edu/?p=13419",
+    "https://webstore.illinois.edu/shop/category.aspx?zcid=128"
+   ]
+  },
+  {
+   "name": "Box cloud storage",
+   "aliases": [
+    "Box",
+    "U of I Box",
+    "Illinois Box"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "U of I Box online storage, free for students",
+   "sources": [
+    "https://webstore.illinois.edu/shop/category.aspx?zcid=128",
+    "https://answers.illinois.edu/54880"
+   ]
+  },
+  {
+   "name": "Overleaf Professional",
+   "aliases": [
+    "Overleaf",
+    "Overleaf Pro",
+    "LaTeX"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free premium Overleaf, Grainger Engineering only",
+   "sources": [
+    "https://webstore.illinois.edu/shop/product.aspx?zpid=5982",
+    "https://www.overleaf.com/edu/illinois"
+   ]
+  },
+  {
+   "name": "Illinois AnyWare",
+   "aliases": [
+    "AnyWare",
+    "UIUC AnyWare",
+    "Citrix",
+    "virtual desktop",
+    "virtual apps"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "100+ academic apps in a virtual desktop, no charge",
+   "sources": [
+    "https://help.uillinois.edu/TDClient/42/UIUC/Requests/ServiceDet?ID=631",
+    "https://answers.illinois.edu/105054"
+   ]
+  },
+  {
+   "name": "Campus VPN",
+   "aliases": [
+    "VPN",
+    "Cisco VPN",
+    "Cisco Secure Connect",
+    "AnyConnect"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Cisco Secure Connect VPN, free on WebStore",
+   "sources": [
+    "https://webstore.illinois.edu/shop/category.aspx?zcid=128",
+    "https://techservices.illinois.edu/?p=13419"
+   ]
+  },
+  {
+   "name": "Read&Write",
+   "aliases": [
+    "Read and Write",
+    "Texthelp",
+    "EquatIO"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Texthelp Read&Write and EquatIO, free on WebStore",
+   "sources": [
+    "https://webstore.illinois.edu/shop/category.aspx?zcid=128"
+   ]
+  },
+  {
+   "name": "Campus Wi-Fi",
+   "aliases": [
+    "wifi",
+    "wi fi",
+    "IllinoisNet",
+    "eduroam",
+    "wireless",
+    "internet",
+    "campus internet"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "IllinoisNet and eduroam, set up with your NetID",
+   "sources": [
+    "https://answers.illinois.edu/90275",
+    "https://help.uillinois.edu/TDClient/42/UIUC/Requests/ServiceDet?ID=181"
+   ]
+  },
+  {
+   "name": "Student Legal Service",
+   "aliases": [
+    "SLS",
+    "Student Legal Services",
+    "lawyer",
+    "free lawyer",
+    "legal help",
+    "legal advice",
+    "attorney",
+    "legal services"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Lawyers for leases, traffic tickets, misdemeanors; paid by the student service fee",
+   "sources": [
+    "https://studentlegal.illinois.edu/services/eligibility-and-services",
+    "https://studentlegal.illinois.edu/about/history"
+   ]
+  },
+  {
+   "name": "Notary services",
+   "aliases": [
+    "notary",
+    "notary public",
+    "notarize",
+    "notarized documents"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Offered by Student Legal Service",
+   "sources": [
+    "https://studentlegal.illinois.edu/services/eligibility-and-services"
+   ]
+  },
+  {
+   "name": "Career Center",
+   "aliases": [
+    "The Career Center",
+    "career services",
+    "resume review",
+    "resume help",
+    "resume reviews",
+    "career coaching",
+    "career advising",
+    "mock interview",
+    "mock interviews",
+    "cover letter review"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Drop-in resume reviews, coaching and mock interviews (Student Affairs)",
+   "sources": [
+    "https://careercenter.illinois.edu/services/resumecoverletterreviews",
+    "https://careercenter.illinois.edu/"
+   ]
+  },
+  {
+   "name": "Professional headshots",
+   "aliases": [
+    "headshot",
+    "headshots",
+    "free headshots",
+    "Portrait Lab",
+    "Professional Portrait Lab",
+    "LinkedIn photo"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Career Center and Illini Union Portrait Lab, Illini Union room 335",
+   "sources": [
+    "https://careercenter.illinois.edu/career-center-services/portrait-lab",
+    "https://union.illinois.edu/portrait-lab"
+   ]
+  },
+  {
+   "name": "Kaplan test prep",
+   "aliases": [
+    "Kaplan",
+    "test prep",
+    "MCAT prep",
+    "LSAT prep",
+    "GRE prep",
+    "GMAT prep",
+    "Kaplan All Access",
+    "Kaplan courses",
+    "DAT prep"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "State-funded Kaplan All Access: 40+ prep courses (MCAT, LSAT, GRE...) at no cost",
+   "sources": [
+    "https://careercenter.illinois.edu/services/kaplantestprep",
+    "https://prelaw.illinois.edu/resources/kaplans-all-access-lsat-test-prep/"
+   ]
+  },
+  {
+   "name": "Writers Workshop",
+   "aliases": [
+    "writing center",
+    "writers workshop",
+    "writing help",
+    "essay help",
+    "paper help",
+    "writing tutor"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Free one-on-one writing consultations for any class",
+   "sources": [
+    "https://writersworkshop.illinois.edu/services/faq/",
+    "https://tutoring.illinois.edu/writers-workshop/"
+   ]
+  },
+  {
+   "name": "Tutoring",
+   "aliases": [
+    "free tutoring",
+    "tutors",
+    "CARE",
+    "CARE center",
+    "Center for Academic Resources in Engineering",
+    "drop in tutoring",
+    "peer tutoring"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "e.g. CARE drop-in tutoring in Grainger Library for 36+ courses",
+   "sources": [
+    "https://care.grainger.illinois.edu/tutoring",
+    "https://tutoring.illinois.edu/college-of-engineering-center-for-academic-resources-in-engineering/"
+   ]
+  },
+  {
+   "name": "Food pantry",
+   "aliases": [
+    "Student Food Pantry",
+    "pantry",
+    "free groceries",
+    "free food",
+    "food bank",
+    "Food Assistance and Well-Being Program"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Shopping-style pantry at the ARC and CRCE, once a week with your i-card",
+   "sources": [
+    "https://campusrec.illinois.edu/wellness/food-assistance/faq",
+    "https://campusrec.illinois.edu/wellness/food-assistance"
+   ]
+  },
+  {
+   "name": "Dorm laundry",
+   "aliases": [
+    "laundry",
+    "free laundry",
+    "washing machines",
+    "washer and dryer",
+    "laundry machines"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "University Housing residents only; built into room and board since 2016",
+   "sources": [
+    "https://www.housing.illinois.edu/MyHousing/Laundry",
+    "https://web.housing.illinois.edu/AnnualReport2016/LaundryIncluded.aspx"
+   ]
+  },
+  {
+   "name": "Illini Union Board movies",
+   "aliases": [
+    "free movies",
+    "movies",
+    "movie night",
+    "weekend films",
+    "IUB movies",
+    "Union movies",
+    "Summer Films on the Quad",
+    "movies on the quad"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Free weekend films at the Illini Union; summer films on the Quad",
+   "sources": [
+    "https://union.illinois.edu/iuboard",
+    "https://calendars.illinois.edu/detail/6543/33462390"
+   ]
+  },
+  {
+   "name": "Illinites",
+   "aliases": [
+    "Illini Nights",
+    "Illinights",
+    "Illini Union Board events",
+    "IUB",
+    "IUB events",
+    "Union events",
+    "Trivia Tuesday"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Monthly late-night Illini Union party: free food, karaoke, games",
+   "sources": [
+    "https://union.illinois.edu/iuboard",
+    "https://calendars.illinois.edu/detail/1771/33540326"
+   ]
+  },
+  {
+   "name": "Volleyball games",
+   "aliases": [
+    "volleyball",
+    "volleyball tickets",
+    "Illini volleyball",
+    "Huff Hall"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Free student ticket at Huff Hall with your i-card on match day",
+   "sources": [
+    "https://fightingillini.com/sports/2023/1/8/tickets-volleyball"
+   ]
+  },
+  {
+   "name": "Women's basketball games",
+   "aliases": [
+    "womens basketball",
+    "womens basketball tickets",
+    "WBB",
+    "Illini womens basketball"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free student general admission at State Farm Center with your i-card",
+   "sources": [
+    "https://fightingillini.com/sports/2023/1/8/tickets-womens-basketball",
+    "https://fightingillini.com/news/2025/10/13/illinois-womens-basketball-single-game-tickets-on-sale-now"
+   ]
+  },
+  {
+   "name": "Soccer, baseball and softball games",
+   "aliases": [
+    "soccer",
+    "soccer games",
+    "baseball",
+    "baseball games",
+    "softball",
+    "softball games",
+    "wrestling",
+    "wrestling meets",
+    "gymnastics",
+    "gymnastics meets",
+    "Olympic sports"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Free regular-season home admission (for everyone, not only students)",
+   "sources": [
+    "https://fightingillini.com/sports/2022/4/12/tickets-home",
+    "https://fightingillini.com/sports/2015/7/25/gameday.aspx"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "GitHub Student Developer Pack",
+    "reason": "A company deal for any .edu email, not a UIUC benefit"
+   },
+   {
+    "name": "Spotify Premium Student",
+    "reason": "Discounted company deal, not from UIUC"
+   },
+   {
+    "name": "Amazon Prime Student",
+    "reason": "Discounted company deal, not from UIUC"
+   },
+   {
+    "name": "Allerton Park",
+    "reason": "Free to the public; not a student perk"
+   },
+   {
+    "name": "Arboretum",
+    "reason": "Free to the public; not a student perk"
+   },
+   {
+    "name": "Daily Illini",
+    "reason": "Free newspaper for anyone; not tied to the i-card"
+   },
+   {
+    "name": "Urbana Free Library",
+    "reason": "City public library, not a UIUC service"
+   },
+   {
+    "name": "Quad Day free stuff",
+    "reason": "RSO giveaways, not an i-card benefit"
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Krannert Center tickets",
+    "reason": "Discounted, not free: U of I students pay at most $10 a ticket (krannertcenter.com)"
+   },
+   {
+    "name": "Football tickets",
+    "reason": "Student season tickets are sold, not free"
+   },
+   {
+    "name": "Men's basketball tickets",
+    "reason": "Student tickets are sold, not free"
+   },
+   {
+    "name": "Men's basketball",
+    "reason": "Student tickets are sold, not free (women's basketball is free)"
+   },
+   {
+    "name": "Basketball",
+    "reason": "Men's student tickets are sold; women's basketball is the free one"
+   },
+   {
+    "name": "Basketball tickets",
+    "reason": "Men's student tickets are sold; women's basketball is the free one"
+   },
+   {
+    "name": "Football",
+    "reason": "Student season tickets are sold, not free"
+   },
+   {
+    "name": "Krannert Center",
+    "reason": "Performances are discounted (max $10 for students), not free; Krannert Art Museum is the free one"
+   },
+   {
+    "name": "Fitness classes",
+    "reason": "Need a separate group fitness membership (Campus Rec)"
+   },
+   {
+    "name": "Orange Krush",
+    "reason": "Members pay to join the student section"
+   },
+   {
+    "name": "Printing",
+    "reason": "Paid per page: $0.10 black and white, $0.40 color (Tech Services, Library)"
+   },
+   {
+    "name": "Group fitness classes",
+    "reason": "Need a separate group fitness membership on top of gym access (Campus Rec)"
+   },
+   {
+    "name": "Intramurals",
+    "reason": "Need an Intramural membership, $30 or $55 a semester (Campus Rec)"
+   },
+   {
+    "name": "Skate rental",
+    "reason": "Ice Arena admission is free with an i-card, but rental is $3"
+   },
+   {
+    "name": "Birth control",
+    "reason": "Contraceptives (pills, IUDs, Depo) are not covered by the Health Service Fee; only condoms are free"
+   },
+   {
+    "name": "Prescriptions",
+    "reason": "$5 copay for most medications at the McKinley pharmacy"
+   },
+   {
+    "name": "ChatGPT Edu",
+    "reason": "Faculty and staff only, paid through WebStore"
+   },
+   {
+    "name": "3D printing",
+    "reason": "IDEA Lab and other campus makerspaces charge per print"
+   },
+   {
+    "name": "Parking",
+    "reason": "Permits are paid"
+   },
+   {
+    "name": "Meal plan",
+    "reason": "Paid"
+   },
+   {
+    "name": "Campus Bike Center",
+    "reason": "First visit free, then a membership is required"
+   },
+   {
+    "name": "Adobe Acrobat Studio",
+    "reason": "Now $30 a year through WebStore (free Creative Cloud ended Dec 31, 2025)"
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "'krannert' prefix-matches Krannert Art Museum; 'Krannert Center' (performances, discounted) is held in rejected",
+   "'basketball' / 'men's basketball' held in rejected; typos like 'basketbal' still offer Women's basketball games",
+   "'free food' is aliased to Food pantry; students may mean RSO/Quad Day free food",
+   "One typo of 'Narcan' (dropping the N) lands on ARC and CRCE gym access",
+   "'Box' and 'Office' are bare-word aliases; nothing else on the list claims them"
+  ],
+  "closed_or_uncertain": [
+   "New York Times subscription [closed] tier=rare",
+   "Adobe Creative Cloud [closed] tier=schooler"
+  ],
+  "untiered": []
+ }
+}

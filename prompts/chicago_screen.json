@@ -1,0 +1,1915 @@
+{
+ "prompt": "Name a movie or TV show set in Chicago",
+ "label": "Set in Chicago",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Feature films, TV series and documentaries whose story is set in Chicago or Chicagoland suburbs (Winnetka, Evanston, the North Shore, Aurora, Oak Park). Films set only partly in Chicago count when a major stretch happens there. Shows only filmed in Chicago (Gotham, Empire) do not. Talk shows, news and reality TV are out.",
+ "gem": {
+  "name": "Two of a Kind",
+  "why": "Mary-Kate and Ashley Olsen's post-Full House sitcom was set in Chicago, where they played the daughters of a widowed college professor. Almost nobody remembers it, and the reveal gets an \"oh, I didn't know that\"."
+ },
+ "too_clever": [
+  "The Last Dance",
+  "Divergent",
+  "The Blues Brothers",
+  "Mean Girls",
+  "Candyman",
+  "Kenan & Kel",
+  "Shake It Up"
+ ],
+ "answers": [
+  {
+   "name": "The Bear",
+   "aliases": [
+    "The Bear FX",
+    "Bear"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "FX restaurant drama, River North, 2022-present",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Bear_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Shameless",
+   "aliases": [
+    "Shameless US",
+    "Shameless (US)"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Showtime, the Gallaghers on the South Side, 2011-2021",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shameless_(American_TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Ferris Bueller's Day Off",
+   "aliases": [
+    "Ferris Bueller",
+    "Ferris Buellers Day Off",
+    "Ferris",
+    "Ferris Bueler",
+    "Bueller"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "John Hughes, 1986; North Shore suburbs and downtown Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ferris_Bueller's_Day_Off",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Home Alone",
+   "aliases": [
+    "Home Alone 1"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "1990; the McCallisters live in Winnetka",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Home_Alone",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Chicago Fire",
+   "aliases": [
+    "Chi Fire",
+    "One Chicago",
+    "Chicago Fire NBC"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "NBC firehouse drama, 2012-present (started One Chicago)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_Fire_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Chicago P.D.",
+   "aliases": [
+    "Chicago PD",
+    "Chi PD",
+    "Chicago Police Department"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "NBC, One Chicago, 2014-present",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_P.D._(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Chicago Med",
+   "aliases": [
+    "Chi Med",
+    "Chicago Medical"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "NBC, One Chicago, 2015-present",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_Med",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Mean Girls",
+   "aliases": [
+    "Mean Girls 2024",
+    "Mean Girls musical"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "2004 and 2024; North Shore High, Evanston",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mean_Girls",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Breakfast Club",
+   "aliases": [
+    "Breakfast Club"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "1985; Saturday detention at Shermer High, a fictional North Shore suburb",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Breakfast_Club",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Divergent",
+   "aliases": [
+    "Insurgent",
+    "Allegiant",
+    "Divergent series",
+    "The Divergent Series"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "2014-2016; a walled, future Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Divergent_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Blues Brothers",
+   "aliases": [
+    "Blues Brothers"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "1980; Jake and Elwood, Joliet to Daley Plaza",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Blues_Brothers_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Chicago",
+   "aliases": [
+    "Chicago musical",
+    "Chicago the musical",
+    "Chicago 2002",
+    "Chicago movie"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "2002 Best Picture musical, Jazz Age Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_(2002_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Family Matters",
+   "aliases": [
+    "Urkel",
+    "Steve Urkel"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "ABC sitcom, 1989-1998; the Winslows",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Family_Matters",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "ER",
+   "aliases": [
+    "E.R."
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "NBC, County General Hospital, 1994-2009",
+   "sources": [
+    "https://en.wikipedia.org/wiki/ER_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Sixteen Candles",
+   "aliases": [
+    "16 Candles"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "1984; John Hughes, North Shore suburbs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sixteen_Candles",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Candyman",
+   "aliases": [
+    "Candy Man",
+    "Candyman 2021"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "1992 and 2021; Cabrini-Green",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Candyman_(2021_film)",
+    "https://en.wikipedia.org/wiki/Candyman_(1992_film)"
+   ]
+  },
+  {
+   "name": "The Untouchables",
+   "aliases": [
+    "Untouchables"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "1987 film and 1959 TV series; Eliot Ness vs. Capone",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Untouchables_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Good Wife",
+   "aliases": [
+    "Good Wife"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CBS legal drama, 2009-2016",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Good_Wife",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Married... with Children",
+   "aliases": [
+    "Married with Children",
+    "Al Bundy"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Fox sitcom, 1987-1997; the Bundys",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Married..._with_Children",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "South Side",
+   "aliases": [
+    "Southside"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Comedy Central/HBO Max, 2019-2022; rent-to-own on the South Side",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_Side_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Chi",
+   "aliases": [
+    "Chi"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Showtime drama by Lena Waithe, 2018-present",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Chi",
+    "https://www.sho.com/the-chi"
+   ]
+  },
+  {
+   "name": "Barbershop",
+   "aliases": [
+    "Barbershop 2",
+    "Barbershop: The Next Cut",
+    "Barber Shop"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "2002-2016; a South Side barbershop",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barbershop_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Kenan & Kel",
+   "aliases": [
+    "Kenan and Kel",
+    "Kenan n Kel"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Nickelodeon, 1996-2000",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kenan_%26_Kel",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Shake It Up",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Disney Channel, 2010-2013; \"Shake It Up, Chicago!\"",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shake_It_Up_(American_TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Raven's Home",
+   "aliases": [
+    "Ravens Home"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Disney Channel; Chicago in seasons 1-4",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Raven's_Home",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Last Dance",
+   "aliases": [
+    "Last Dance"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "ESPN/Netflix docuseries on the 1990s Bulls, 2020",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Last_Dance_(miniseries)",
+    "https://www.espn.com/30for30/thelastdance"
+   ]
+  },
+  {
+   "name": "The Fugitive",
+   "aliases": [
+    "Fugitive"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "1993; Harrison Ford on the run, St. Patrick's Day parade",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Fugitive_(1993_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Uncle Buck",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "John Hughes, 1989; Chicago suburbs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uncle_Buck",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Planes, Trains and Automobiles",
+   "aliases": [
+    "Planes Trains and Automobiles",
+    "Planes Trains & Automobiles",
+    "Planes Trains"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "1987; trying to get home to Chicago for Thanksgiving",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Planes,_Trains_and_Automobiles",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "National Lampoon's Christmas Vacation",
+   "aliases": [
+    "Christmas Vacation",
+    "National Lampoons Christmas Vacation"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "1989; the Griswolds' house in suburban Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/National_Lampoon's_Christmas_Vacation",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Wayne's World",
+   "aliases": [
+    "Waynes World",
+    "Wayne's World 2"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "1992-1993; Aurora, Illinois",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wayne's_World_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "High Fidelity",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "2000 film; a Wicker Park record store (the 2020 series is Brooklyn)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/High_Fidelity_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Break-Up",
+   "aliases": [
+    "Break Up",
+    "Breakup",
+    "The Breakup"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "2006; Vince Vaughn and Jennifer Aniston's condo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Break-Up",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Save the Last Dance",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "2001; South Side high school",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Save_the_Last_Dance",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "I, Robot",
+   "aliases": [
+    "I Robot",
+    "iRobot"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "2004; Chicago in 2035",
+   "sources": [
+    "https://en.wikipedia.org/wiki/I,_Robot_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Transformers: Dark of the Moon",
+   "aliases": [
+    "Transformers 3",
+    "Dark of the Moon",
+    "Transformers Dark of the Moon"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "2011; the Decepticon invasion of Chicago is the climax",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transformers:_Dark_of_the_Moon",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Public Enemies",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "2009; John Dillinger, the Biograph Theater",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_Enemies_(2009_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Cheaper by the Dozen",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "2003; the Bakers move to Evanston",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cheaper_by_the_Dozen_(2003_film)"
+   ]
+  },
+  {
+   "name": "The Trial of the Chicago 7",
+   "aliases": [
+    "Trial of the Chicago 7",
+    "Chicago 7",
+    "Chicago Seven",
+    "Trial of the Chicago Seven"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "2020; the 1968 DNC protest trial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Trial_of_the_Chicago_7"
+   ]
+  },
+  {
+   "name": "Judas and the Black Messiah",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "2021; Fred Hampton and the Illinois Black Panthers",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Judas_and_the_Black_Messiah"
+   ]
+  },
+  {
+   "name": "Bridesmaids",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "2011; Milwaukee and Chicago (the shower is in Chicago)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bridesmaids_(2011_film)"
+   ]
+  },
+  {
+   "name": "Dark Matter",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Apple TV+, 2024; a Chicago physicist in alternate Chicagos",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dark_Matter_(2024_TV_series)"
+   ]
+  },
+  {
+   "name": "Chicago Justice",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "NBC, One Chicago, 2017",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_Justice",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Ironheart",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Marvel, Disney+, 2025",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ironheart_(miniseries)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Lovecraft Country",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "HBO, 2020; starts on the 1950s South Side",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lovecraft_Country_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Good Times",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "CBS sitcom, 1974-1979; South Side housing project",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Good_Times",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Happy Endings",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "ABC sitcom, 2011-2013",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Happy_Endings_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Mike & Molly",
+   "aliases": [
+    "Mike and Molly"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CBS sitcom, 2010-2016",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mike_%26_Molly",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "A Raisin in the Sun",
+   "aliases": [
+    "Raisin in the Sun"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "1961 film (and 2008 TV film) of Hansberry's play; South Side",
+   "sources": [
+    "https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun_(1961_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Widows",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "2018; Steve McQueen heist film, Chicago politics",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Widows_(2018_film)"
+   ]
+  },
+  {
+   "name": "Chicago Hope",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CBS hospital drama, 1994-2000",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_Hope",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Chicago Code",
+   "aliases": [
+    "Chicago Code"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Fox cop drama, 2011",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Chicago_Code",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Good Fight",
+   "aliases": [
+    "Good Fight"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Paramount+, Good Wife spin-off, 2017-2022",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Good_Fight",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Bob Newhart Show",
+   "aliases": [
+    "Bob Newhart Show",
+    "Bob Newhart"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CBS sitcom, 1972-1978; a Chicago psychologist",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Bob_Newhart_Show",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Perfect Strangers",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ABC sitcom, 1986-1993; Larry and Balki",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Perfect_Strangers_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Punky Brewster",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "NBC sitcom, 1984-1988 (revived 2021)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Punky_Brewster",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Webster",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ABC sitcom, 1983-1989",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Webster_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "According to Jim",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ABC sitcom, 2001-2009; Chicago suburbs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/According_to_Jim",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Still Standing",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CBS sitcom, 2002-2006",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Still_Standing_(American_TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The League",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "FX fantasy football sitcom, 2009-2015",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_League",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Whitney",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "NBC sitcom, 2011-2013",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Whitney_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "My Boys",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "TBS sitcom, 2006-2010; a Cubs-beat sportswriter",
+   "sources": [
+    "https://en.wikipedia.org/wiki/My_Boys",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Steve Harvey Show",
+   "aliases": [
+    "Steve Harvey Show"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "WB sitcom, 1996-2002; a Chicago high school",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Steve_Harvey_Show",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "I Didn't Do It",
+   "aliases": [
+    "I Didnt Do It"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Disney Channel, 2014-2015",
+   "sources": [
+    "https://en.wikipedia.org/wiki/I_Didn't_Do_It_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Saturdays",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Disney Channel, 2023; a South Side roller rink",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saturdays_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Real O'Neals",
+   "aliases": [
+    "Real ONeals",
+    "The Real ONeals"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ABC sitcom, 2016-2017",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Real_O'Neals",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Samantha Who?",
+   "aliases": [
+    "Samantha Who"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ABC sitcom, 2007-2009",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samantha_Who%3F",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Hogan Family",
+   "aliases": [
+    "Valerie",
+    "Valerie's Family"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "NBC/CBS sitcom, 1986-1991; suburban Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Hogan_Family",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Boss",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Starz, 2011-2012; Kelsey Grammer as a Chicago mayor",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boss_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Easy",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Netflix anthology, 2016-2019",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Easy_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Sirens",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "USA Network, 2014-2015; Chicago EMTs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sirens_(2014_TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Shining Girls",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Apple TV+, 2022; a Sun-Times researcher",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shining_Girls",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Station Eleven",
+   "aliases": [
+    "Station 11"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "HBO Max, 2021; the pandemic starts in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Station_Eleven_(miniseries)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Time Traveler's Wife",
+   "aliases": [
+    "Time Travelers Wife",
+    "The Time Travelers Wife"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2009 film and 2022 HBO series; the Newberry Library",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Time_Traveler's_Wife_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Chicago Party Aunt",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Netflix animated, 2021-2022",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_Party_Aunt",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Roseanne",
+   "aliases": [
+    "The Conners",
+    "Conners"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ABC, 1988-2018, and The Conners; fictional Lanford, a Kane County exurb",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roseanne",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Prison Break",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "Fox, season 1; a Chicago bank job lands Michael in Fox River prison (shot in Joliet)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Prison_Break_season_1",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Hoop Dreams",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1994 documentary; two West Side high school players",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hoop_Dreams"
+   ]
+  },
+  {
+   "name": "Soul Food",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1997 film and 2000-2004 Showtime series",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Soul_Food_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Love Jones",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1997; poets and romance on the South Side",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Love_Jones_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Cooley High",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1975; Near North Side high schoolers",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cooley_High",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Roll Bounce",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2005; South Side roller skaters, 1978",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roll_Bounce",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Chi-Raq",
+   "aliases": [
+    "Chiraq"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Spike Lee, 2015",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chi-Raq",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Adventures in Babysitting",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1987; suburbs to downtown Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adventures_in_Babysitting",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Weird Science",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "John Hughes, 1985; Shermer, Illinois",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Weird_Science_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Risky Business",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1983; Tom Cruise in Glencoe on the North Shore",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Risky_Business",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Home Alone 3",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1997; a new kid in the Chicago suburbs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Home_Alone_3",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Baby's Day Out",
+   "aliases": [
+    "Babys Day Out"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1994; a baby loose in downtown Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Baby's_Day_Out",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Rookie of the Year",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1993; a kid pitcher for the Cubs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rookie_of_the_Year_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Blues Brothers 2000",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1998 sequel",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blues_Brothers_2000",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Backdraft",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1991; Chicago firefighters",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Backdraft_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Road to Perdition",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2002; Depression-era mob, Rock Island and Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Road_to_Perdition",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Eight Men Out",
+   "aliases": [
+    "8 Men Out"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1988; the 1919 Black Sox scandal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eight_Men_Out",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Some Like It Hot",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1959; opens in 1929 Chicago, then Florida",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Some_Like_It_Hot",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Sting",
+   "aliases": [
+    "Sting"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1973; con men in Joliet and Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Sting",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Wanted",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2008; James McAvoy, a Chicago office worker",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wanted_(2008_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Source Code",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2011; a bomb on a commuter train into Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Source_Code",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Rampage",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2018; the Rock and giant animals in the Loop",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rampage_(2018_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Jupiter Ascending",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2015; a Chicago housecleaner turns space royalty",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jupiter_Ascending",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Lake House",
+   "aliases": [
+    "Lake House"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2006; Keanu Reeves and Sandra Bullock",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Lake_House_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "My Best Friend's Wedding",
+   "aliases": [
+    "My Best Friends Wedding"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1997; Julia Roberts",
+   "sources": [
+    "https://en.wikipedia.org/wiki/My_Best_Friend's_Wedding",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "While You Were Sleeping",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1995; a CTA token collector",
+   "sources": [
+    "https://en.wikipedia.org/wiki/While_You_Were_Sleeping_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Stranger than Fiction",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2006; Will Ferrell as an IRS agent",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stranger_than_Fiction_(2006_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Never Been Kissed",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1999; Drew Barrymore, a Sun-Times copy editor",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Never_Been_Kissed",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "What Women Want",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2000; a Chicago ad agency",
+   "sources": [
+    "https://en.wikipedia.org/wiki/What_Women_Want",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Wicker Park",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2004; Josh Hartnett",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wicker_Park_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Dilemma",
+   "aliases": [
+    "Dilemma"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2011; Vince Vaughn and Kevin James",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Dilemma",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Office Christmas Party",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2016; a Chicago tech branch",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Office_Christmas_Party",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Little Fockers",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2010; Greg and Pam's house in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Little_Fockers"
+   ]
+  },
+  {
+   "name": "Christmas with the Kranks",
+   "aliases": [
+    "Kranks"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2004; Riverside, Illinois",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Christmas_with_the_Kranks"
+   ]
+  },
+  {
+   "name": "The Bikeriders",
+   "aliases": [
+    "Bikeriders",
+    "Bike Riders"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2024; a 1960s Chicago motorcycle club",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Bikeriders"
+   ]
+  },
+  {
+   "name": "Child's Play",
+   "aliases": [
+    "Childs Play",
+    "Chucky"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1988; Chucky in a Chicago apartment",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Child's_Play_(1988_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Flatliners",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1990; medical students near-death experiments",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flatliners",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Negotiator",
+   "aliases": [
+    "Negotiator"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1998; Samuel L. Jackson, a Chicago hostage negotiator",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Negotiator",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Primal Fear",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1996; Richard Gere, Edward Norton, an archbishop's murder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Primal_Fear_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Ordinary People",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1980 Best Picture; Lake Forest",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ordinary_People",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Curly Sue",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "John Hughes, 1991",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Curly_Sue",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Dhoom 3",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2013 Bollywood blockbuster; Aamir Khan robs Chicago banks",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dhoom_3",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Native Son",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Richard Wright adaptations, 1951, 1986 and 2019 (HBO)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Native_Son_(2019_film)"
+   ]
+  },
+  {
+   "name": "Till",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2022; Mamie Till-Mobley, Chicago and Mississippi",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Till_(film)"
+   ]
+  },
+  {
+   "name": "Southside with You",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2016; Barack and Michelle Obama's first date",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Southside_with_You"
+   ]
+  },
+  {
+   "name": "Brian's Song",
+   "aliases": [
+    "Brians Song"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1971 TV film; Brian Piccolo and Gale Sayers on the Bears",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brian's_Song"
+   ]
+  },
+  {
+   "name": "The Dresden Files",
+   "aliases": [
+    "Dresden Files"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Sci Fi Channel, 2007; a Chicago wizard-detective",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Dresden_Files_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "We Grown Now",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2024; two boys in Cabrini-Green, 1992",
+   "sources": [
+    "https://en.wikipedia.org/wiki/We_Grown_Now",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Two of a Kind",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ABC sitcom, 1998-1999; Mary-Kate and Ashley Olsen",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Two_of_a_Kind_(American_TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Early Edition",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CBS, 1996-2000; tomorrow's Sun-Times arrives today",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Early_Edition",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Due South",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1994-1999; a Mountie in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Due_South",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "Kolchak: The Night Stalker",
+   "aliases": [
+    "Kolchak",
+    "The Night Stalker",
+    "Night Stalker"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ABC, 1974-1975; a Chicago reporter hunts monsters",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kolchak:_The_Night_Stalker",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago#Television"
+   ]
+  },
+  {
+   "name": "The Relic",
+   "aliases": [
+    "Relic"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1997; a monster loose in a Chicago natural history museum",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Relic",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Proof",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2005; a UChicago mathematician's daughter",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Proof_(2005_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Medium Cool",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1969; shot during the 1968 DNC protests",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medium_Cool",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Thief",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Michael Mann, 1981; James Caan as a Chicago safecracker",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thief_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Red Heat",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1988; Schwarzenegger as a Soviet cop in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Red_Heat_(1988_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Chain Reaction",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1996; Keanu Reeves, a UChicago energy lab",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chain_Reaction_(1996_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Stir of Echoes",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1999; Kevin Bacon in a Chicago row house",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stir_of_Echoes",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Shall We Dance",
+   "aliases": [
+    "Shall We Dance?"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2004 remake; Richard Gere as a Chicago lawyer",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shall_We_Dance%3F_(2004_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Derailed",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2005; Clive Owen and Jennifer Aniston on a commuter train",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Derailed_(2005_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Hardball",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2001; Keanu Reeves coaches a Cabrini-Green Little League team",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hardball_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Weather Man",
+   "aliases": [
+    "Weather Man",
+    "Weatherman"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2005; Nicolas Cage as a Chicago TV forecaster",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Weather_Man",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Return to Me",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2000; David Duchovny and Minnie Driver",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Return_to_Me",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "The Oprah Winfrey Show",
+    "reason": "Talk show taped in Chicago, not a story set there"
+   },
+   {
+    "name": "The Jerry Springer Show",
+    "reason": "Talk show taped in Chicago"
+   },
+   {
+    "name": "The Real World: Chicago",
+    "reason": "Reality TV"
+   },
+   {
+    "name": "Shameless (UK)",
+    "reason": "The original is set in Manchester; the US remake is on the list"
+   },
+   {
+    "name": "High Fidelity (2020 series)",
+    "reason": "The Hulu series moved to Brooklyn; the 2000 film counts"
+   }
+  ],
+  "rejected": [
+   {
+    "name": "The Dark Knight",
+    "reason": "Filmed in Chicago, but set in Gotham City"
+   },
+   {
+    "name": "Batman Begins",
+    "reason": "Filmed partly in Chicago, set in Gotham City"
+   },
+   {
+    "name": "The Dark Knight Rises",
+    "reason": "Set in Gotham City"
+   },
+   {
+    "name": "The Batman",
+    "reason": "Set in Gotham City (2022)"
+   },
+   {
+    "name": "Man of Steel",
+    "reason": "Downtown Chicago played Metropolis"
+   },
+   {
+    "name": "Batman v Superman: Dawn of Justice",
+    "reason": "Set in Gotham and Metropolis; filmed partly in Chicago and Detroit"
+   },
+   {
+    "name": "Home Alone 2: Lost in New York",
+    "reason": "Kevin is lost in New York City; only the opening is in the Chicago suburbs"
+   },
+   {
+    "name": "Empire",
+    "reason": "Filmed in Chicago, but the show is set in New York"
+   },
+   {
+    "name": "The Bernie Mac Show",
+    "reason": "Set in Los Angeles; Chicago is only Bernie's hometown"
+   },
+   {
+    "name": "Groundhog Day",
+    "reason": "Set in Punxsutawney, Pennsylvania; filmed in Woodstock, Illinois"
+   },
+   {
+    "name": "Halloween",
+    "reason": "Haddonfield is a fictional downstate Illinois town, not Chicagoland"
+   },
+   {
+    "name": "Stranger Things",
+    "reason": "Set in Hawkins, Indiana; only one season 2 episode goes to Chicago"
+   },
+   {
+    "name": "The Boondocks",
+    "reason": "The Freemans move FROM Chicago to the suburb of Woodcrest"
+   },
+   {
+    "name": "Ozark",
+    "reason": "Marty leaves Chicago in the first episode; set in Missouri"
+   },
+   {
+    "name": "Sinners",
+    "reason": "Set in 1932 Mississippi; the twins just came back from Chicago"
+   },
+   {
+    "name": "Meet the Parents",
+    "reason": "Greg lives in Chicago, but the film is set on Long Island"
+   },
+   {
+    "name": "When Harry Met Sally",
+    "reason": "Opens leaving the University of Chicago; set in New York"
+   },
+   {
+    "name": "Sleepless in Seattle",
+    "reason": "Sam leaves Chicago for Seattle; Annie is in Baltimore"
+   },
+   {
+    "name": "A League of Their Own",
+    "reason": "The Peaches play in Rockford, not Chicagoland"
+   },
+   {
+    "name": "Rudy",
+    "reason": "Opens in Joliet, set mostly at Notre Dame in Indiana"
+   },
+   {
+    "name": "Air",
+    "reason": "Set at Nike in Oregon"
+   },
+   {
+    "name": "Capone",
+    "reason": "Set in Capone's final years in Florida (2020)"
+   },
+   {
+    "name": "Gotham",
+    "reason": "Gotham City; filmed in New York"
+   },
+   {
+    "name": "Newhart",
+    "reason": "The 1982 Newhart is set at a Vermont inn (The Bob Newhart Show is Chicago)"
+   },
+   {
+    "name": "The Matrix",
+    "reason": "An unnamed city; filmed in Sydney"
+   },
+   {
+    "name": "Happy Days",
+    "reason": "Set in Milwaukee"
+   },
+   {
+    "name": "That '70s Show",
+    "reason": "Set in Point Place, Wisconsin"
+   },
+   {
+    "name": "Parks and Recreation",
+    "reason": "Set in Pawnee, Indiana"
+   },
+   {
+    "name": "Superstore",
+    "reason": "Set in St. Louis"
+   },
+   {
+    "name": "Scarface",
+    "reason": "The 1983 Al Pacino film is set in Miami"
+   },
+   {
+    "name": "Bad Boys",
+    "reason": "The Will Smith films are set in Miami"
+   },
+   {
+    "name": "Dreamgirls",
+    "reason": "Set in Detroit"
+   },
+   {
+    "name": "Step by Step",
+    "reason": "Set in Port Washington, Wisconsin"
+   },
+   {
+    "name": "Pretty in Pink",
+    "reason": "Setting never named on screen"
+   },
+   {
+    "name": "The Office",
+    "reason": "Set in Scranton, Pennsylvania"
+   },
+   {
+    "name": "Friends",
+    "reason": "Set in New York City"
+   },
+   {
+    "name": "The Boys",
+    "reason": "Set in New York City"
+   },
+   {
+    "name": "The Santa Clause",
+    "reason": "Fictional Lakeside, Illinois is never placed near Chicago on screen"
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "Typing \"Chicago\" (the 2002 musical) is an exact hit; \"Chicago 7\", \"Chicago Fire\", \"Chicago Med\" etc. each have their own entries, but a guess that drops the 7 lands on Chicago.",
+   "\"One Chicago\" (the franchise) is an alias of Chicago Fire, the show that started it.",
+   "\"Boss\" (Starz series) is one letter from \"Boys\"; \"The Boys\" is in rejected. The 2016 film The Boss was left off so it would not collide with Boss.",
+   "\"Bear\"/\"Bears\" match The Bear; no Bears film uses that word except Brian's Song.",
+   "\"Southside\" goes to South Side; Southside with You must be typed in full.",
+   "\"Transformers\" alone suggests Transformers: Dark of the Moon (the player confirms)."
+  ],
+  "closed_or_uncertain": [
+   "Prison Break (status uncertain): season 1 starts with a Chicago bank robbery and Lincoln's Chicago case, but the show never names Fox River prison's town (it was shot at Joliet prison).",
+   "Roseanne / The Conners: Lanford is fictional. Wikipedia puts it in Kane County (near Aurora and Elgin), but early episodes placed it hours from Chicago.",
+   "Transformers: Dark of the Moon is kept as an answer even though the task brief listed it as filmed-elsewhere: the final act is the invasion of Chicago, named on screen.",
+   "Partly-set films kept: Bridesmaids (Milwaukee + Chicago), Some Like It Hot (opens in Chicago), Road to Perdition, Till, Planes Trains and Automobiles."
+  ],
+  "untiered": []
+ }
+}

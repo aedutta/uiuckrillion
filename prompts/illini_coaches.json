@@ -1,0 +1,1657 @@
+{
+ "prompt": "Name an Illini head coach (any sport, any era)",
+ "label": "Illini coach",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Head coaches of University of Illinois Urbana-Champaign varsity teams, current or past, in any sport, including interim head coaches and the head of the track and cross country program. Assistant coaches, coordinators, athletic directors who never coached, and famous players who never coached here do not count. Football, men's and women's basketball and volleyball are complete; other sports cover current coaches and notable past ones.",
+ "gem": {
+  "name": "Jill Ellis",
+  "why": "The coach who won two Women's World Cups with the USWNT (2015, 2019) started the Illinois soccer program and coached it in 1997-98."
+ },
+ "too_clever": [
+  "Lou Henson",
+  "Bill Self",
+  "Bob Zuppke",
+  "Lovie Smith"
+ ],
+ "answers": [
+  {
+   "name": "Bret Bielema",
+   "aliases": [
+    "Bielema",
+    "Coach Bielema",
+    "Bret Bielma",
+    "Brett Bielema",
+    "Bielma"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Football, 2021-present",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches",
+    "https://fightingillini.com/sports/football/coaches"
+   ]
+  },
+  {
+   "name": "Lovie Smith",
+   "aliases": [
+    "Lovie",
+    "Coach Lovie",
+    "Lovie Lee Smith"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "Football, 2016-2020",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Ron Zook",
+   "aliases": [
+    "Zook",
+    "Coach Zook",
+    "The Zooker",
+    "Zooker",
+    "Ronald Zook"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "Football, 2005-2011 (2008 Rose Bowl)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Bob Zuppke",
+   "aliases": [
+    "Robert Zuppke",
+    "Zuppke",
+    "Zup",
+    "Robert C. Zuppke"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Football, 1913-1941 (coached Red Grange; Zuppke Field is named for him)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "George Huff",
+   "aliases": [
+    "Huff",
+    "George A. Huff"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Football 1895-1899 and baseball 1896-1919 (Huff Hall is named for him)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches",
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+   ]
+  },
+  {
+   "name": "Tim Beckman",
+   "aliases": [
+    "Beckman"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Football, 2012-2014",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Bill Cubit",
+   "aliases": [
+    "Cubit",
+    "Billy Cubit"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, 2015",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Ron Turner",
+   "aliases": [
+    "Turner"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, 1997-2004 (2001 Big Ten title)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Lou Tepper",
+   "aliases": [
+    "Tepper"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, 1991-1996",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "John Mackovic",
+   "aliases": [
+    "Mackovic"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, 1988-1991",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Mike White",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, 1980-1987",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Gary Moeller",
+   "aliases": [
+    "Moeller"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, 1977-1979 (later Michigan head coach)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Bob Blackman",
+   "aliases": [
+    "Blackman"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, 1971-1976",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Jim Valek",
+   "aliases": [
+    "Valek"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1967-1970",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Pete Elliott",
+   "aliases": [
+    "Elliott",
+    "Peter Elliott"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, 1960-1966 (won the 1964 Rose Bowl)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Ray Eliot",
+   "aliases": [
+    "Eliot",
+    "Ray Eliot Nusspickel",
+    "Mr. Illini"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, 1942-1959 (two Rose Bowl wins)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Vic Koenning",
+   "aliases": [
+    "Koenning"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, interim head coach for the 2011 bowl game",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Rod Smith",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Football, interim head coach in 2020",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Arthur R. Hall",
+   "aliases": [
+    "Arthur Hall",
+    "Art Hall"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1904 and 1907-1912",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Justa Lindgren",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1904 and 1906",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Fred Lowenthal",
+   "aliases": [
+    "Lowenthal"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1904-1905",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Clyde Mathews",
+   "aliases": [
+    "Clyde Matthews"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1904",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "George Woodruff",
+   "aliases": [
+    "George Washington Woodruff",
+    "Woodruff"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1903 (also coached Penn)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Edgar Holt",
+   "aliases": [
+    "Holt"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1901-1902",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Fred L. Smith",
+   "aliases": [
+    "Fred Smith"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1900",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Louis Vail",
+   "aliases": [
+    "Vail"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1894",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Edward K. Hall",
+   "aliases": [
+    "Edward Hall",
+    "Ed Hall"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football 1892-1893 and baseball 1892-1894",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches",
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+   ]
+  },
+  {
+   "name": "Robert A. Lackey",
+   "aliases": [
+    "Robert Lackey",
+    "Lackey"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1891",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Scott Williams",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Football, 1890 (the first Illinois football coach)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_head_football_coaches"
+   ]
+  },
+  {
+   "name": "Brad Underwood",
+   "aliases": [
+    "Underwood",
+    "Coach Underwood",
+    "Bradley Underwood",
+    "Brad Underwod"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Men's basketball, 2017-present (2026 Final Four)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches",
+    "https://fightingillini.com/sports/mens-basketball/coaches"
+   ]
+  },
+  {
+   "name": "Bruce Weber",
+   "aliases": [
+    "Weber",
+    "Coach Weber"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "Men's basketball, 2003-2012 (2005 national runner-up)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Lou Henson",
+   "aliases": [
+    "Henson",
+    "Coach Henson",
+    "Louis Henson",
+    "Lou Hensen"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "Men's basketball, 1975-1996 (1989 Final Four; Lou Henson Court)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Bill Self",
+   "aliases": [
+    "Self",
+    "Coach Self",
+    "Billy Self"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "Men's basketball, 2000-2003 (later Kansas)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "John Groce",
+   "aliases": [
+    "Groce"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "Men's basketball, 2012-2017",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Lon Kruger",
+   "aliases": [
+    "Kruger"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Men's basketball, 1996-2000",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Jamall Walker",
+   "aliases": [
+    "Walker"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Men's basketball, interim head coach in 2017",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Gene Bartow",
+   "aliases": [
+    "Bartow"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Men's basketball, 1974-1975 (then followed John Wooden at UCLA)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Harv Schmidt",
+   "aliases": [
+    "Harvey Schmidt",
+    "Schmidt"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Men's basketball, 1967-1974",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Harry Combes",
+   "aliases": [
+    "Combes"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Men's basketball, 1947-1967 (three Final Fours)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Douglas Mills",
+   "aliases": [
+    "Doug Mills",
+    "Douglas R. Mills"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's basketball, 1936-1947 (built the Whiz Kids; later athletic director)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "J. Craig Ruby",
+   "aliases": [
+    "Craig Ruby",
+    "JC Ruby",
+    "Ruby"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's basketball, 1922-1936",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Frank Winters",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's basketball, 1920-1922",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Ralph Jones",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's basketball, 1912-1920 (later coached the Chicago Bears to the 1932 title)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Thomas E. Thompson",
+   "aliases": [
+    "Thomas Thompson",
+    "Tom Thompson"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's basketball, 1910-1912",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Herb Juul",
+   "aliases": [
+    "Juul",
+    "Herbert Juul"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's basketball, 1908-1910",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Fletcher Lane",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's basketball, 1907-1908",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Frank Pinckney",
+   "aliases": [
+    "Frank L. Pinckney",
+    "Pinckney"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's basketball, 1906-1907",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Elwood Brown",
+   "aliases": [
+    "Elwood S. Brown"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's basketball, 1905-1906 (the first Illinois basketball coach)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Illinois_Fighting_Illini_men%27s_basketball_head_coaches"
+   ]
+  },
+  {
+   "name": "Shauna Green",
+   "aliases": [
+    "Coach Green",
+    "Shauna"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Women's basketball, 2022-present",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball",
+    "https://fightingillini.com/sports/womens-basketball/coaches"
+   ]
+  },
+  {
+   "name": "Nancy Fahey",
+   "aliases": [
+    "Fahey"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Women's basketball, 2017-2022",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball"
+   ]
+  },
+  {
+   "name": "Matt Bollant",
+   "aliases": [
+    "Bollant"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Women's basketball, 2012-2017",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball"
+   ]
+  },
+  {
+   "name": "Jolette Law",
+   "aliases": [
+    "Jolette"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Women's basketball, 2007-2012",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball"
+   ]
+  },
+  {
+   "name": "Theresa Grentz",
+   "aliases": [
+    "Grentz",
+    "Theresa Shank Grentz"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Women's basketball, 1995-2007 (also coached the 1992 U.S. Olympic team)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball"
+   ]
+  },
+  {
+   "name": "Kathy Lindsey",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's basketball, 1990-1995",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball"
+   ]
+  },
+  {
+   "name": "Laura Golden",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's basketball, 1984-1990",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball"
+   ]
+  },
+  {
+   "name": "Jane Schroeder",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's basketball, 1979-1984",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball"
+   ]
+  },
+  {
+   "name": "Carla Thompson",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's basketball, 1976-1979",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball"
+   ]
+  },
+  {
+   "name": "Steven Douglas",
+   "aliases": [
+    "Steve Douglas"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's basketball, 1974-1976 (the first coach)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_basketball"
+   ]
+  },
+  {
+   "name": "Chris Tamas",
+   "aliases": [
+    "Tamas",
+    "Coach Tamas"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Volleyball, 2017-present (2018 Final Four)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball",
+    "https://fightingillini.com/sports/womens-volleyball/coaches"
+   ]
+  },
+  {
+   "name": "Kevin Hambly",
+   "aliases": [
+    "Hambly"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Volleyball, 2009-2016 (2011 national runner-up)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
+   ]
+  },
+  {
+   "name": "Don Hardin",
+   "aliases": [
+    "Hardin"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Volleyball, 1996-2008",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
+   ]
+  },
+  {
+   "name": "Mike Hebert",
+   "aliases": [
+    "Hebert"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Volleyball, 1983-1995 (1987 and 1989 Final Fours)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
+   ]
+  },
+  {
+   "name": "John Blair",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Volleyball, 1980-1983",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
+   ]
+  },
+  {
+   "name": "Chris Accornero",
+   "aliases": [
+    "Accornero"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Volleyball, 1977-1979",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
+   ]
+  },
+  {
+   "name": "Terry Hite",
+   "aliases": [
+    "Terri Hite"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Volleyball, 1975-1976",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
+   ]
+  },
+  {
+   "name": "Kathleen Haywood",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Volleyball, 1974 (the first coach)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
+   ]
+  },
+  {
+   "name": "Dan Hartleb",
+   "aliases": [
+    "Hartleb",
+    "Coach Hartleb"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Baseball, 2006-present",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball",
+    "https://fightingillini.com/sports/baseball/coaches"
+   ]
+  },
+  {
+   "name": "Itch Jones",
+   "aliases": [
+    "Richard Itch Jones",
+    "Richard Jones"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Baseball, 1991-2005",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+   ]
+  },
+  {
+   "name": "Augie Garrido",
+   "aliases": [
+    "Garrido"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Baseball, 1988-1990 (later won two national titles at Texas)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+   ]
+  },
+  {
+   "name": "Tom Dedin",
+   "aliases": [
+    "Dedin"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Baseball, 1979-1987",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+   ]
+  },
+  {
+   "name": "Lee Eilbracht",
+   "aliases": [
+    "Eilbracht"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Baseball, 1952-1978",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+   ]
+  },
+  {
+   "name": "Wally Roettger",
+   "aliases": [
+    "Roettger",
+    "Walter Roettger"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Baseball, 1935-1951",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+   ]
+  },
+  {
+   "name": "Carl Lundgren",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Baseball, 1920-1934",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+   ]
+  },
+  {
+   "name": "George Clark",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Baseball, 1920",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
+   ]
+  },
+  {
+   "name": "Jenna Hall",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Softball, 2026-present (third coach in program history, a former Illini player)",
+   "sources": [
+    "https://fightingillini.com/sports/softball/coaches",
+    "https://fightingillini.com/news/2026/6/2/fighting-illini-great-jenna-hall-hired-as-head-softball-coach"
+   ]
+  },
+  {
+   "name": "Tyra Perry",
+   "aliases": [
+    "Perry"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Softball, 2016-2026",
+   "sources": [
+    "https://fightingillini.com/news/2026/5/4/illinois-announces-softball-coaching-change",
+    "https://fightingillini.com/news/2015/6/26/SB_0626152443"
+   ]
+  },
+  {
+   "name": "Terri Sullivan",
+   "aliases": [
+    "Sullivan"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Softball, 2000-2015 (the first coach)",
+   "sources": [
+    "https://fightingillini.com/news/2015/6/26/SB_0626152443"
+   ]
+  },
+  {
+   "name": "Katie Hultin",
+   "aliases": [
+    "Hultin"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Women's soccer, 2025-present",
+   "sources": [
+    "https://fightingillini.com/sports/womens-soccer/coaches",
+    "https://fightingillini.com/news/2024/12/10/katie-hultin-named-illinois-soccer-head-coach"
+   ]
+  },
+  {
+   "name": "Janet Rayfield",
+   "aliases": [
+    "Rayfield"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Women's soccer, 2002-2024",
+   "sources": [
+    "https://www.soccerwire.com/news/illinois-soccer-head-coach-janet-rayfield-retires-after-23-seasons-at-the-helm/"
+   ]
+  },
+  {
+   "name": "Tricia Taliaferro",
+   "aliases": [
+    "Taliaferro"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's soccer, 1999-2001",
+   "sources": [
+    "https://fightingillini.com/news/1999/8/2/Taliaferro_Names_Assistants.aspx",
+    "https://www.soccerwire.com/news/illinois-soccer-head-coach-janet-rayfield-retires-after-23-seasons-at-the-helm/"
+   ]
+  },
+  {
+   "name": "Jill Ellis",
+   "aliases": [
+    "Ellis",
+    "Jillian Ellis"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's soccer, 1997-1998 (the first coach; later won two World Cups with the USWNT)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jill_Ellis"
+   ]
+  },
+  {
+   "name": "Jeremy Hunter",
+   "aliases": [
+    "Hunter"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Wrestling, 2026-present",
+   "sources": [
+    "https://fightingillini.com/sports/wrestling/coaches",
+    "https://fightingillini.com/news/2026/2/26/jeremy-hunter-named-fighting-illini-wrestling-head-coach"
+   ]
+  },
+  {
+   "name": "Mike Poeta",
+   "aliases": [
+    "Poeta"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Wrestling, 2021-2025",
+   "sources": [
+    "https://fightingillini.com/news/2026/2/26/jeremy-hunter-named-fighting-illini-wrestling-head-coach"
+   ]
+  },
+  {
+   "name": "Jim Heffernan",
+   "aliases": [
+    "Heffernan",
+    "Jim Heffernen"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Wrestling, 2009-2021",
+   "sources": [
+    "https://fightingillini.com/news/2021/4/8/illini-wrestling-coach-jim-heffernan-announces-retirement",
+    "https://fightingillini.com/sports/2016/5/3/wrestling-history"
+   ]
+  },
+  {
+   "name": "Mark Johnson",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Wrestling, 1992-2009 (2005 Big Ten title)",
+   "sources": [
+    "https://fightingillini.com/sports/2016/5/3/wrestling-history",
+    "https://fightingillini.com/news/2026/2/26/jeremy-hunter-named-fighting-illini-wrestling-head-coach"
+   ]
+  },
+  {
+   "name": "Hek Kenney",
+   "aliases": [
+    "Harold Kenney",
+    "Harold Hek Kenney"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Wrestling, 1929-1943 and 1946-1947",
+   "sources": [
+    "https://fightingillini.com/honors/hall-of-fame/harold-hek-kenney/101"
+   ]
+  },
+  {
+   "name": "Paul Prehn",
+   "aliases": [
+    "Prehn"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Wrestling, 1920s (seven Big Ten titles)",
+   "sources": [
+    "https://fightingillini.com/honors/hall-of-fame/paul-prehn/95"
+   ]
+  },
+  {
+   "name": "Daniel Ribeiro",
+   "aliases": [
+    "Ribeiro",
+    "Dan Ribeiro"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Men's gymnastics, 2022-present",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics",
+    "https://fightingillini.com/sports/mens-gymnastics/coaches"
+   ]
+  },
+  {
+   "name": "Justin Spring",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Men's gymnastics, 2010-2022 (2012 NCAA title; Olympic bronze medalist as a gymnast)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
+   ]
+  },
+  {
+   "name": "Yoshi Hayasaki",
+   "aliases": [
+    "Hayasaki",
+    "Yoshi"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Men's gymnastics, 1974-1993 and 1996-2009",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
+   ]
+  },
+  {
+   "name": "Don Osborne",
+   "aliases": [
+    "Osborne"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's gymnastics, 1994-1996",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
+   ]
+  },
+  {
+   "name": "Charlie Pond",
+   "aliases": [
+    "Charles Pond",
+    "Pond"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's gymnastics, 1949-1973",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
+   ]
+  },
+  {
+   "name": "Hartley Price",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's gymnastics, 1930-1948",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
+   ]
+  },
+  {
+   "name": "Josh Nilson",
+   "aliases": [
+    "Nilson",
+    "Josh Nelson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Women's gymnastics, 2025-present",
+   "sources": [
+    "https://fightingillini.com/sports/womens-gymnastics/coaches",
+    "https://fightingillini.com/news/2025/5/20/womens-gymnastics-nilson-named-head-coach-of-illinois-womens-gymnastics"
+   ]
+  },
+  {
+   "name": "Nadalie Walsh",
+   "aliases": [
+    "Walsh",
+    "Natalie Walsh"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Women's gymnastics, 2017-2025",
+   "sources": [
+    "https://fightingillini.com/news/2017/6/12/walsh-named-fighting-illini-womens-gymnastics-coach",
+    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
+   ]
+  },
+  {
+   "name": "Kim Landrus",
+   "aliases": [
+    "Landrus"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's gymnastics, 2010-2017",
+   "sources": [
+    "https://fightingillini.com/news/2011/5/6/Landrus_Named_Head_Coach_of_Illinois_Women_s_Gymnastics.aspx",
+    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
+   ]
+  },
+  {
+   "name": "Bob Starkell",
+   "aliases": [
+    "Starkell"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's gymnastics, 2000-2010 seasons",
+   "sources": [
+    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
+   ]
+  },
+  {
+   "name": "Lynn Brueckman",
+   "aliases": [
+    "Brueckman"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's gymnastics, 1994-1999 seasons",
+   "sources": [
+    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
+   ]
+  },
+  {
+   "name": "Bev Mackes",
+   "aliases": [
+    "Mackes",
+    "Beverly Mackes"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's gymnastics, 1978-1993 seasons",
+   "sources": [
+    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
+   ]
+  },
+  {
+   "name": "Mike Small",
+   "aliases": [
+    "Small"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Men's golf, 2000-present",
+   "sources": [
+    "https://fightingillini.com/sports/mens-golf/coaches"
+   ]
+  },
+  {
+   "name": "Renee Slone",
+   "aliases": [
+    "Slone",
+    "Renee Heiken Slone"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Women's golf, 2006-present",
+   "sources": [
+    "https://fightingillini.com/sports/2016/7/12/wgolf-coaching-history",
+    "https://fightingillini.com/sports/womens-golf/coaches"
+   ]
+  },
+  {
+   "name": "Paula Smith",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's golf, 1978-2006",
+   "sources": [
+    "https://fightingillini.com/sports/2016/7/12/wgolf-coaching-history"
+   ]
+  },
+  {
+   "name": "Betsy Kimpel",
+   "aliases": [
+    "Kimpel"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's golf, 1974-1978 (UI's first-ever women's varsity coach)",
+   "sources": [
+    "https://fightingillini.com/sports/2016/7/12/wgolf-coaching-history"
+   ]
+  },
+  {
+   "name": "Brad Dancer",
+   "aliases": [
+    "Dancer"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Men's tennis, 2005-present",
+   "sources": [
+    "https://fightingillini.com/sports/mens-tennis/coaches",
+    "https://fightingillini.com/documents/download/2022/9/15/09-10_MTN_Guide.pdf"
+   ]
+  },
+  {
+   "name": "Craig Tiley",
+   "aliases": [
+    "Tiley"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Men's tennis, 1992-2005 (2003 national title; later ran the Australian Open)",
+   "sources": [
+    "https://fightingillini.com/honors/hall-of-fame/craig-tiley/73",
+    "https://en.wikipedia.org/wiki/Craig_Tiley"
+   ]
+  },
+  {
+   "name": "Neil Adams",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's tennis, 1986-1992",
+   "sources": [
+    "https://fightingillini.com/documents/download/2022/9/15/09-10_MTN_Guide.pdf",
+    "https://en.wikipedia.org/wiki/Craig_Tiley"
+   ]
+  },
+  {
+   "name": "Howard Braun",
+   "aliases": [
+    "Braun"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's tennis, 1938-1942 and 1946-1964",
+   "sources": [
+    "https://fightingillini.com/documents/download/2022/9/15/09-10_MTN_Guide.pdf"
+   ]
+  },
+  {
+   "name": "Elizabeth Lumpkin Robinson",
+   "aliases": [
+    "Elizabeth Lumpkin",
+    "Lumpkin Robinson",
+    "Lumpkin"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Women's tennis, 2026-present",
+   "sources": [
+    "https://fightingillini.com/sports/womens-tennis/coaches",
+    "https://fightingillini.com/news/2026/6/17/general-elizabeth-lumpkin-robinson-named-illinois-womens-tennis-head-coach"
+   ]
+  },
+  {
+   "name": "Evan Clark",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Women's tennis, 2015-2026 (winningest coach in program history)",
+   "sources": [
+    "https://fightingillini.com/news/2026/4/28/womens-tennis-evan-clark-announces-retirement"
+   ]
+  },
+  {
+   "name": "Michelle Dasso",
+   "aliases": [
+    "Dasso"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's tennis, until 2015",
+   "sources": [
+    "https://dailyillini.com/sports-stories/2015/08/17/new-leadership-looking-to-break-illinois-womens-tennis-out-of-tourney-drought"
+   ]
+  },
+  {
+   "name": "Jeana Kempe",
+   "aliases": [
+    "Kempe",
+    "Jeana Fuccillo Kempe",
+    "Jeana Fuccillo"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Swimming and diving, 2022-present",
+   "sources": [
+    "https://fightingillini.com/sports/womens-swimming-and-diving/coaches",
+    "https://fightingillini.com/news/2022/4/27/illinois-native-jeana-fuccillo-kempe-named-fighting-illini-swimming-diving-coach"
+   ]
+  },
+  {
+   "name": "Sue Novitsky",
+   "aliases": [
+    "Novitsky"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Swimming and diving, 2000-2022",
+   "sources": [
+    "https://fightingillini.com/news/2022/3/17/swimming-diving-longtime-illinois-swimming-and-diving-head-coach-sue-novitsky-retires-after-22-seasons-at-the-helm.aspx"
+   ]
+  },
+  {
+   "name": "Petros Kyprianou",
+   "aliases": [
+    "Kyprianou",
+    "Petros"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Track and field and cross country director, 2022-present",
+   "sources": [
+    "https://fightingillini.com/sports/mens-track-and-field/coaches",
+    "https://fightingillini.com/news/2022/7/26/mens-track-field-kyprianou-named-director-of-illinois-track-field-and-cross-country"
+   ]
+  },
+  {
+   "name": "Eric Johannigmeier",
+   "aliases": [
+    "Johannigmeier"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Head cross country and distance coach (current)",
+   "sources": [
+    "https://fightingillini.com/sports/mens-track-and-field/coaches"
+   ]
+  },
+  {
+   "name": "Mike Turk",
+   "aliases": [
+    "Turk"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Track and field and cross country, 2010s to 2022 (men's coach, then director)",
+   "sources": [
+    "https://fightingillini.com/coaches.aspx?rc=1352",
+    "https://fightingillini.com/news/2022/7/26/mens-track-field-kyprianou-named-director-of-illinois-track-field-and-cross-country"
+   ]
+  },
+  {
+   "name": "Ron Garner",
+   "aliases": [
+    "Garner"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's track and field, 2013-2010s",
+   "sources": [
+    "https://dailyillini.com/uncategorized/2013/07/29/new-era-for-womens-track-and-field-with-return-of-ron-garner"
+   ]
+  },
+  {
+   "name": "Tonja Buford-Bailey",
+   "aliases": [
+    "Tonja Buford Bailey",
+    "Tonja Buford",
+    "Buford-Bailey"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's track and field, 2008-2013 (Olympic hurdles medalist and Illini alum)",
+   "sources": [
+    "https://gec150.web.illinois.edu/1990s/tonja-buford-bailey/"
+   ]
+  },
+  {
+   "name": "Wayne Angel",
+   "aliases": [
+    "Angel"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's track and field and cross country, 2003-2009",
+   "sources": [
+    "https://fightingillini.com/news/2003/6/5/Wayne_Angel_Named_Illinois_Men_s_Track_And_Field_Coach"
+   ]
+  },
+  {
+   "name": "Gary Winckler",
+   "aliases": [
+    "Winckler",
+    "Gary Winkler"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Women's track and field, 1985-2008",
+   "sources": [
+    "https://fightingillini.com/honors/hall-of-fame/gary-winckler/147"
+   ]
+  },
+  {
+   "name": "Gary Wieneke",
+   "aliases": [
+    "Wieneke"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Men's track and field 1974-2003, cross country for 36 years",
+   "sources": [
+    "https://fightingillini.com/honors/hall-of-fame/gary-wieneke/76"
+   ]
+  },
+  {
+   "name": "Leo Johnson",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Track and field, 1938-1965 (three NCAA titles)",
+   "sources": [
+    "https://www.ustfccca.org/?p=1649"
+   ]
+  },
+  {
+   "name": "Harry Gill",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Track and field, 1904-1929 and 1931-1933",
+   "sources": [
+    "https://usatf.org/athlete-bios/harry-gill"
+   ]
+  },
+  {
+   "name": "Vic Heyliger",
+   "aliases": [
+    "Heyliger"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Ice hockey, 1939-1943 (Illinois had a varsity hockey team then)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vic_Heyliger"
+   ]
+  },
+  {
+   "name": "Maxwell Garret",
+   "aliases": [
+    "Max Garret",
+    "Mac Garret",
+    "Maxwell Garrett"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Fencing, 1941-1972 (two NCAA titles; fencing was varsity until 1993)",
+   "sources": [
+    "https://fightingillini.com/honors/hall-of-fame/maxwell-garret/28"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "Ann Pollock",
+    "reason": "Coached Illinois women's swimming to a 1977 state title, but her title and years as head coach could not be confirmed; left out."
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Josh Whitman",
+    "reason": "Illinois athletic director since 2016 and a former Illini tight end; he was never a head coach at Illinois."
+   },
+   {
+    "name": "Ron Guenther",
+    "reason": "Illinois athletic director (1992-2011), not a coach."
+   },
+   {
+    "name": "George Halas",
+    "reason": "Played football, basketball and baseball at Illinois and coached the Chicago Bears, but never coached at Illinois."
+   },
+   {
+    "name": "Red Grange",
+    "reason": "Famous Illini player under Bob Zuppke, never an Illinois head coach."
+   },
+   {
+    "name": "Dick Butkus",
+    "reason": "Famous Illini player, never an Illinois coach."
+   },
+   {
+    "name": "Dee Brown",
+    "reason": "Famous Illini point guard, never an Illinois head coach."
+   },
+   {
+    "name": "Ayo Dosunmu",
+    "reason": "Illini player, not a coach."
+   },
+   {
+    "name": "Orlando Antigua",
+    "reason": "Illinois men's basketball associate head coach, not the head coach."
+   },
+   {
+    "name": "Chester Frazier",
+    "reason": "Former Illini player and Illinois basketball assistant coach, never head coach."
+   },
+   {
+    "name": "Ryan Walters",
+    "reason": "Illinois defensive coordinator (2021-22) who became Purdue's head coach; never Illinois head coach."
+   },
+   {
+    "name": "Barry Lunney Jr.",
+    "reason": "Illinois offensive coordinator under Bret Bielema, not head coach."
+   },
+   {
+    "name": "Bill Belichick",
+    "reason": "Never coached at Illinois."
+   },
+   {
+    "name": "Mike Ditka",
+    "reason": "Chicago Bears coach, never coached at Illinois."
+   },
+   {
+    "name": "Ben Johnson",
+    "reason": "Chicago Bears head coach, not an Illinois coach."
+   },
+   {
+    "name": "Billy Donovan",
+    "reason": "Chicago Bulls coach, never coached at Illinois."
+   },
+   {
+    "name": "Gene Keady",
+    "reason": "Purdue basketball coach (an Illinois rival), never coached at Illinois."
+   },
+   {
+    "name": "Tom Izzo",
+    "reason": "Michigan State basketball coach, never coached at Illinois."
+   },
+   {
+    "name": "Matt Painter",
+    "reason": "Purdue basketball coach, never coached at Illinois."
+   },
+   {
+    "name": "Kevin Kruger",
+    "reason": "Lon Kruger's son; on the Illinois men's basketball staff, not head coach."
+   },
+   {
+    "name": "Mike Krzyzewski",
+    "reason": "Duke coach, never coached at Illinois (\"Coach K\")."
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "No last-name alias for the shared surnames: Smith (Lovie, Rod, Fred L., Paula), Hall (Edward K., Arthur R., Jenna), Johnson (Mark, Leo), Jones (Ralph, Itch), Clark (George, Evan), Thompson (Thomas E., Carla). Typing just \"Smith\" or \"Johnson\" returns nothing or an ambiguous pick.",
+   "Justa Lindgren (football 1904) and Carl Lundgren (baseball 1920s) differ by one letter; neither has a last-name alias.",
+   "Ray Eliot and Pete Elliott: \"Eliot\" and \"Elliott\" are exact aliases, but \"Elliot\" is ambiguous between them.",
+   "Maxwell Garret and Ron Garner: \"Garret\" and \"Garner\" are two letters apart.",
+   "Douglas Mills (men's basketball) and Steven Douglas (women's basketball) both contain \"Douglas\"."
+  ],
+  "closed_or_uncertain": [
+   "Mike Turk: exact start and end years not confirmed (fightingillini lists him as Director of Track & Field and Cross Country; Kyprianou replaced him in July 2022).",
+   "Ron Garner: start (2013) confirmed, end year not confirmed.",
+   "Michelle Dasso: start year not confirmed; she was not retained in 2015.",
+   "Mike Poeta: placed on administrative leave Dec. 19, 2025; Jeremy Hunter named head coach Feb. 26, 2026.",
+   "Craig Tiley start year: Illinois says 1992, Wikipedia says 1993.",
+   "Eric Johannigmeier: title is \"Head Cross Country and Distance Coach\" under director Petros Kyprianou; included because cross country is a varsity sport, but the team may want to drop him."
+  ],
+  "untiered": []
+ }
+}

@@ -1,0 +1,486 @@
+{
+ "prompt": "Name an Illini song, cheer or game-day chant",
+ "label": "Illini chant",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Songs, cheers and chants tied to Illinois athletics and the university: the fight song and alma maters, Marching Illini pieces (the Three-In-One, pregame and stands tunes), spirit cheers like I-L-L / I-N-I, and songs a source ties to Illini games specifically. Retired songs and yells count as closed. Generic arena songs and chants every school uses, and other schools’ fight songs, do not count.",
+ "gem": {
+  "name": "University of Illinois March",
+  "why": "John Philip Sousa, the March King, wrote Illinois its own march in 1929 and came to campus to conduct it in 1930. His whole music library ended up here too, in the Sousa Archives in the Harding Band Building."
+ },
+ "too_clever": [
+  "Hail to the Orange",
+  "Three-In-One",
+  "William Tell Overture",
+  "Low Brass"
+ ],
+ "answers": [
+  {
+   "name": "Oskee Wow-Wow",
+   "aliases": [
+    "Oskee Wow Wow",
+    "Oskee",
+    "Oskee-Wow-Wow",
+    "Oskeewowwow",
+    "Oskee Wow",
+    "Oskie Wow Wow",
+    "Oski Wow Wow",
+    "Oskee Wowwow",
+    "Illinois fight song",
+    "Illini fight song"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Official fight song (Hill and Green, 1910); played after first downs and touchdowns",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oskee_Wow-Wow",
+    "https://exhibits.library.illinois.edu/s/MPAL/page/marching-illini-songs"
+   ]
+  },
+  {
+   "name": "I-L-L! I-N-I!",
+   "aliases": [
+    "I-L-L",
+    "I-L-L I-N-I",
+    "I-L-L-I-N-I",
+    "ILL INI chant",
+    "ILL INI cheer",
+    "I-L-L chant",
+    "Go ILL INI",
+    "Go! I-L-L! I-N-I!",
+    "I L L I N I"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Call-and-response cheer: one side yells I-L-L, the other answers I-N-I (in print since at least 1974)",
+   "sources": [
+    "https://uiaa.org/2024/10/11/illini-411-when-did-the-i-l-l-i-n-i-stadium-cheer-begin/",
+    "https://uiaa.org/2019/09/19/winning-ways/",
+    "https://dailyillini.com/life_and_culture-stories/2025/08/22/sights-sounds-welcomes-new-students-to-campus/"
+   ]
+  },
+  {
+   "name": "Illinois Loyalty",
+   "aliases": [
+    "We're Loyal to You Illinois",
+    "We're Loyal to You, Illinois",
+    "Loyal to You Illinois",
+    "We're Loyal to You",
+    "Loyalty",
+    "Illinois Loyalty song",
+    "Loyalty song"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "School song and alma mater (Thacher Guild, 1906); played at the start and end of games and after kicks",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_Loyalty",
+    "https://exhibits.library.illinois.edu/s/MPAL/page/marching-illini-songs"
+   ]
+  },
+  {
+   "name": "Hail to the Orange",
+   "aliases": [
+    "Hail to the Orange, Hail to the Blue",
+    "Hail to the Orange and Blue",
+    "Alma Mater",
+    "Illinois Alma Mater",
+    "Hail Alma Mater"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Alma mater (Hill and Green, 1910); closes every halftime show, sung a cappella after home games",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hail_to_the_Orange",
+    "https://en.wikipedia.org/wiki/Marching_Illini",
+    "https://exhibits.library.illinois.edu/s/MPAL/page/marching-illini-songs"
+   ]
+  },
+  {
+   "name": "Three-In-One",
+   "aliases": [
+    "Three in One",
+    "3 in 1",
+    "3-in-1",
+    "Three-in-One halftime",
+    "Three in One medley"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Marching Illini halftime finale: Pride of the Illini, March of the Illini and Hail to the Orange, with the ILLINI formation",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marching_Illini",
+    "https://www.espn.com/blog/bigten/post/_/id/10600/big-ten-game-day-traditions-illinois",
+    "https://uiaa.org/2017/10/20/band-lessons-the-marching-illini-story/"
+   ]
+  },
+  {
+   "name": "William Tell Overture",
+   "aliases": [
+    "William Tell",
+    "William Tell dance",
+    "the William Tell",
+    "William Tell Overture dance"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Marching Illini pregame and tunnel tune; the student section does the William Tell dance",
+   "sources": [
+    "https://uiaa.org/2017/10/20/band-lessons-the-marching-illini-story/",
+    "https://www.espn.com/blog/bigten/post/_/id/10600/big-ten-game-day-traditions-illinois",
+    "https://dailyillini.com/life_and_culture-stories/2025/08/22/sights-sounds-welcomes-new-students-to-campus/"
+   ]
+  },
+  {
+   "name": "Low Brass",
+   "aliases": [
+    "Low Brass dance",
+    "Low Brass cheer",
+    "the Low Brass"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Marching Illini blues riff played at football games for decades; students dance to it",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marching_Illini",
+    "https://dailyillini.com/life_and_culture-stories/2025/08/22/sights-sounds-welcomes-new-students-to-campus/"
+   ]
+  },
+  {
+   "name": "Pride of the Illini",
+   "aliases": [
+    "Pride of Illini"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Karl King march, 1928; first part of the Three-In-One",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marching_Illini",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs",
+    "https://exhibits.library.illinois.edu/s/MPAL/page/marching-illini-songs"
+   ]
+  },
+  {
+   "name": "March of the Illini",
+   "aliases": [
+    "March of Illini"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Harry Alford march, 1928; middle of the Three-In-One",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marching_Illini",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs",
+    "https://exhibits.library.illinois.edu/s/MPAL/page/marching-illini-songs"
+   ]
+  },
+  {
+   "name": "Fighting Illini War Chant",
+   "aliases": [
+    "War Chant",
+    "Illini War Chant",
+    "Third down chant",
+    "Illinois War Chant"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Marching Illini tune for defensive third downs and basketball warmups; retired in 2017",
+   "sources": [
+    "https://dailyillini.com/news-stories/2017/08/25/university-retires-fighting-illini-war-chant/",
+    "https://will.illinois.edu/news/story/u-of-i-athletic-department-retiring-war-chant-music"
+   ]
+  },
+  {
+   "name": "Zombie Nation (Kernkraft 400)",
+   "aliases": [
+    "Zombie Nation",
+    "Kernkraft 400",
+    "Kernkraft"
+   ],
+   "tier": "rare",
+   "status": "uncertain",
+   "area": "Orange Krush game-day song at State Farm Center (Assembly Hall), 2004-2011",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Orange_Krush"
+   ]
+  },
+  {
+   "name": "Illini Anthem",
+   "aliases": [
+    "Low Brass remix",
+    "Illini Anthem remix"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Hip-hop remix of the band's Low Brass riff with rapper Jarrel Young, debuted Aug. 28, 2021",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marching_Illini"
+   ]
+  },
+  {
+   "name": "Patriotic Medley",
+   "aliases": [
+    "American Medley",
+    "Patriotic Medley pregame",
+    "USA formation"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Part of the Marching Illini pregame show, played in a USA formation",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marching_Illini",
+    "https://www.espn.com/blog/bigten/post/_/id/10600/big-ten-game-day-traditions-illinois"
+   ]
+  },
+  {
+   "name": "Cheer Illini",
+   "aliases": [
+    "Cheer Illini song"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Hill and Green song, 1910-11, sold to the U. of I. Supply Store; still in the band book",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs",
+    "https://exhibits.library.illinois.edu/s/MPAL/page/marching-illini-songs"
+   ]
+  },
+  {
+   "name": "\"Illinois\" (state song)",
+   "aliases": [
+    "Illinois state song",
+    "By Thy Rivers Gently Flowing",
+    "By Thy Rivers"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State song, regularly played by the Marching Illini",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs",
+    "https://exhibits.library.illinois.edu/s/MPAL/page/historic-u-of-i-songs"
+   ]
+  },
+  {
+   "name": "University of Illinois March",
+   "aliases": [
+    "Sousa march",
+    "Sousa's University of Illinois March",
+    "Sousa",
+    "Sousa University of Illinois March",
+    "U of I March"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "John Philip Sousa march, finished June 6, 1929; Sousa conducted it on campus in 1930",
+   "sources": [
+    "https://www.library.illinois.edu/sousa/?p=1873",
+    "https://www.library.illinois.edu/sousa/?p=548",
+    "https://www.marineband.marines.mil/Audio-Resources/The-Complete-Marches-of-John-Philip-Sousa/University-of-Illinois/",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs"
+   ]
+  },
+  {
+   "name": "Fight, Illini! (The Stadium Song)",
+   "aliases": [
+    "Fight Illini",
+    "The Stadium Song",
+    "Stadium Song",
+    "Fight Illini Stadium Song"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "1921 Daily Illini contest winner; sheet music sales helped build Memorial Stadium",
+   "sources": [
+    "https://archive.storied.illinois.edu/fight-illini/",
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs",
+    "https://en.wikipedia.org/wiki/Samson_Raphaelson"
+   ]
+  },
+  {
+   "name": "Rah-Hoo-Rah! Zip-Boom-Bah!",
+   "aliases": [
+    "Rah Hoo Rah",
+    "Zip Boom Bah",
+    "Illinois' Oldest Yell",
+    "Oldest yell",
+    "Jimmy blow your bazoo",
+    "Rah Hoo Rah Zip Boom Bah"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Illinois’ oldest known yell, from the 1890s",
+   "sources": [
+    "https://exhibits.library.illinois.edu/s/MPAL/page/historic-u-of-i-songs"
+   ]
+  },
+  {
+   "name": "For Good Old Illinois",
+   "aliases": [
+    "Good Old Illinois"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Vernon Stevens song, 1914; per Wikipedia the only one the university ever officially recognized (1916)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs",
+    "https://en.wikipedia.org/wiki/Hail_to_the_Orange"
+   ]
+  },
+  {
+   "name": "Where the Boneyard Flows",
+   "aliases": [
+    "Boneyard Flows"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "1915 song about Boneyard Creek (Fites and Clark)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs"
+   ]
+  },
+  {
+   "name": "Loyal Sons of Illinois (The Homecoming Song)",
+   "aliases": [
+    "Loyal Sons of Illinois",
+    "The Homecoming Song",
+    "Homecoming Song",
+    "Loyal Sons"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "1921 Homecoming song (Donahue and Buchanan)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs"
+   ]
+  },
+  {
+   "name": "Illini Fantasy",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "James Curnow piece, 1970, still in the Marching Illini repertoire",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_songs"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "Chief Illiniwek",
+    "reason": "Former mascot (retired 2007), not a song or chant. The music he danced to is the Three-In-One."
+   },
+   {
+    "name": "Orange Krush",
+    "reason": "The basketball student section, not a chant."
+   },
+   {
+    "name": "Block I",
+    "reason": "The football student card section, not a chant."
+   },
+   {
+    "name": "Altgeld Chimes",
+    "reason": "The bells that play Illinois Loyalty and Hail to the Orange, not a song."
+   },
+   {
+    "name": "The Star-Spangled Banner",
+    "reason": "Played in the pregame show but not an Illini song."
+   },
+   {
+    "name": "Illinois March",
+    "reason": "Real (Edwin Franko Goldman, 1953) but obscure, and the name is too close to March of the Illini and Sousa’s University of Illinois March."
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Fighting Illini",
+    "reason": "The team nickname, not a song. Held so it does not fuzzy-match Fight, Illini! (The Stadium Song)."
+   },
+   {
+    "name": "Hail to the Purple",
+    "reason": "Sigma Alpha Epsilon’s reworking of Hail to the Orange (1915), not an Illini song."
+   },
+   {
+    "name": "Hail to the Victors",
+    "reason": "Michigan’s fight song."
+   },
+   {
+    "name": "On Wisconsin",
+    "reason": "Wisconsin’s fight song."
+   },
+   {
+    "name": "Jump Around",
+    "reason": "Wisconsin’s Camp Randall tradition."
+   },
+   {
+    "name": "Hang on Sloopy",
+    "reason": "Ohio State’s tradition."
+   },
+   {
+    "name": "Go U Northwestern",
+    "reason": "Northwestern’s fight song."
+   },
+   {
+    "name": "Victory for MSU",
+    "reason": "Michigan State’s fight song."
+   },
+   {
+    "name": "Hail Purdue",
+    "reason": "Purdue’s fight song."
+   },
+   {
+    "name": "Sweet Caroline",
+    "reason": "Generic stadium sing-along; no source ties it to Illini games."
+   },
+   {
+    "name": "Mr. Brightside",
+    "reason": "Generic stadium sing-along; no source ties it to Illini games."
+   },
+   {
+    "name": "Seven Nation Army",
+    "reason": "Generic stadium chant; no source ties it to Illini games."
+   },
+   {
+    "name": "Shout",
+    "reason": "Generic stadium song; no source ties it to Illini games."
+   },
+   {
+    "name": "YMCA",
+    "reason": "Generic arena sing-along, not an Illini tradition."
+   },
+   {
+    "name": "Airball",
+    "reason": "Generic chant every student section uses."
+   },
+   {
+    "name": "Refs suck",
+    "reason": "Generic chant, not an Illini tradition."
+   },
+   {
+    "name": "Illini",
+    "reason": "Just the team name, not a cheer. The cheer is I-L-L! I-N-I!"
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "'ILL INI' and 'Ill-ini' normalize to 'illini', so typing just 'Illini' counts as the I-L-L / I-N-I cheer",
+   "'Alma Mater' goes to Hail to the Orange; Illinois Loyalty is also called the alma mater (and the traditions list has the Alma Mater statue)",
+   "'Loyalty' (Illinois Loyalty) vs 'Loyal Sons' (Loyal Sons of Illinois); a bare 'loyal' is offered as a choice",
+   "'Fight Illini' (Stadium Song) vs the team nickname 'Fighting Illini' (held in rejected)",
+   "'Low Brass' vs 'Low Brass remix' (Illini Anthem)",
+   "'Illini fight song' goes to Oskee Wow-Wow; a separate 1938 'Illini Fight Song' exists but is not on the list"
+  ],
+  "closed_or_uncertain": [
+   "Fighting Illini War Chant [closed] tier=rare",
+   "Zombie Nation (Kernkraft 400) [uncertain] tier=rare",
+   "\"Chief!\" shout [uncertain] tier=deep_cut",
+   "Fight, Illini! (The Stadium Song) [closed] tier=krillion",
+   "Rah-Hoo-Rah! Zip-Boom-Bah! [closed] tier=krillion",
+   "For Good Old Illinois [closed] tier=krillion",
+   "Where the Boneyard Flows [closed] tier=krillion",
+   "Loyal Sons of Illinois (The Homecoming Song) [closed] tier=krillion"
+  ],
+  "untiered": []
+ }
+}
