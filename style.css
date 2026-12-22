@@ -435,3 +435,25 @@ li b { float: right; }
   main { padding-bottom: calc(48vw + 12px); }
   img { left: 50%; right: auto; bottom: 6px; width: 84px; margin-left: -42px; }
 }
+
+/* Start screen: a compact dock instead of a big card, so the quad stays in view
+   (title up top, scene in the middle, Begin at the bottom). Game screens keep the full card. */
+body:not(.playing) .status { display: none; }
+body:not(.playing) section { width: min(100%, 430px); padding: 16px 22px 12px; }
+body:not(.playing) #count { font-size: 30px; margin: 0 auto 4px; }
+body:not(.playing) #count .count-sub { font-size: 13px; margin-top: 2px; }
+body:not(.playing) .rank { font-size: 13px; margin: 8px auto 2px; }
+body:not(.playing) #begin { margin: 12px auto 12px; }
+body:not(.playing) #start .link { margin: -4px auto 2px; font-size: 12px; }
+body:not(.playing) section > small { font-size: 11px; }
+body:not(.playing) { display: flex; flex-direction: column; }
+body:not(.playing) main { flex: 1; }
+@media (min-width: 761px) {
+  body:not(.playing) main { display: flex; flex-direction: column; padding-bottom: 3vh; }
+  body:not(.playing) main section { margin: auto auto 0; }
+}
+@media (max-width: 760px) {
+  body:not(.playing) main { padding-top: 2vh; display: flex; flex-direction: column; justify-content: center; }
+  body:not(.playing) main section { margin: 0 auto; }
+  body:not(.playing) .tagline { margin-bottom: 16px; }
+}
