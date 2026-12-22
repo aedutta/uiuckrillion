@@ -1,18 +1,22 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { createRound, tiers } = require('./round.js');
+const { createRound, bank, scorecard } = require('./round.js');
 
-test('all 13 buildings and their aliases return the canonical result', () => {
-  const names = new Set();
-  for (const { label, points, buildings } of tiers) {
-    for (const [name, ...aliases] of buildings) {
-      names.add(name);
-      for (const text of [name, ...aliases]) {
-        assert.deepEqual(createRound(0).submit(text, 123), { name, label, points });
+test('every canonical answer and alias returns its assigned score', () => {
+  assert.equal(bank.length, 7);
+  bank.forEach(({ groups }, index) => {
+    assert.equal(groups.length, 4);
+    groups.forEach((rows, tier) => {
+      assert.ok(rows.length);
+      for (const names of rows) {
+        for (const text of names) {
+          const result = createRound(0, index).submit(text, 123);
+          assert.equal(result.name, names[0]);
+          assert.equal(result.points, 25 * (tier + 1));
+        }
       }
-    }
-  }
-  assert.equal(names.size, 13);
+    });
+  });
 });
 
 test('spacing, case, punctuation and former names work across tiers', () => {
@@ -47,4 +51,38 @@ test('a tick or submission at or after the deadline times out', () => {
       assert.equal(round.submit('Harker', time + 1).points, 0);
     }
   }
+});
+
+
+function play(guesses) {
+  return guesses.map((text, i) => {
+    const start = i * 60000;
+    const round = createRound(start, i);
+    assert.equal(round.remaining(start), 25);
+    return round.submit(text, start + (text ? 1000 : 25000));
+  });
+}
+
+test('category-specific aliases, miss, timeout and spoiler-free scorecard', () => {
+  const results = play(['Harker', 'Canes', 'I.S.R.', 'Harker', '', 'cs + econ', 'KCPA']);
+  assert.deepEqual(results.map(r => r.points), [100, 50, 25, 0, 0, 75, 50]);
+  const card = scorecard(results);
+  assert.equal(card.total, 300);
+  assert.equal(card.text.split('\n').length, 8);
+  assert.match(card.text, /300\/700/);
+  assert.doesNotMatch(card.text, /Harker|Raising|Krannert|Economics/);
+});
+
+test('perfect score and an independent zero-score game', () => {
+  const guesses = ['FLB', 'Zorbas', 'Carr', 'XC', 'Eternal Flame', 'Agronomy', 'Busey Woods'];
+  assert.equal(scorecard(play(guesses)).total, 700);
+  assert.equal(scorecard(play(Array(7).fill(''))).total, 0);
+});
+
+
+test('qualifying a sport with a team preserves its rarity', () => {
+  const guess = text => createRound(0, 3).submit(text, 100);
+  assert.deepEqual(guess("women's basketball"), guess('Basketball'));
+  assert.deepEqual(guess("men's golf"), guess('Golf'));
+  assert.equal(guess("men's soccer").points, 0);
 });

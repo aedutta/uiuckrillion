@@ -6,6 +6,7 @@
   <title>UIUC Krillion • Campus trivia</title>
   <link rel="icon" href="assets/squirrel.png">
   <link rel="stylesheet" href="style.css">
+  <script defer src="questions.js"></script>
   <script defer src="round.js"></script>
   <script defer src="game.js"></script>
 </head>
@@ -20,45 +21,57 @@
   <main>
     <h1>UIUC <span>Krillion</span></h1>
     <p class="tagline">Think like an Illini. Pick what others miss.</p>
-    <section aria-label="Main Quad round">
-      <div class="status">
-        <b>ROUND 1 / 1</b>
+    <section aria-label="Campus trivia">
+      <div class="status" id="status">
+        <b id="count">ROUND 1 / 7</b>
         <span class="steps" aria-hidden="true"><i id="meter"></i></span>
         <b id="clock"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M9 2h6m-3 3V2m0 11V8m6-1 2-2"/></svg><span id="seconds" role="timer">25s</span></b>
       </div>
       <div id="welcome">
-        <h2>Know the Main Quad?</h2>
-        <p>One question. One guess. Rarer buildings earn more points.</p>
-        <button class="primary" id="start">Start round <span aria-hidden="true">→</span></button>
+        <h2>How well do you know UIUC?</h2>
+        <p>Seven questions. 25 seconds each. Rarer answers earn more points.</p>
+        <button class="primary" id="start">Start game <span aria-hidden="true">→</span></button>
       </div>
       <form id="entry" hidden>
-        <label for="answer">Name a UIUC building on the Main Quad.</label>
-        <input id="answer" maxlength="64" required pattern=".*\S.*" placeholder="Type your answer…" autocomplete="off">
+        <label for="answer" id="prompt"></label>
+        <input id="answer" maxlength="100" required pattern=".*\S.*" placeholder="Type your answer…" autocomplete="off">
         <button class="primary">Submit answer <span aria-hidden="true">→</span></button>
       </form>
       <div id="result" hidden>
         <h2 id="response" tabindex="-1" aria-describedby="score detail"></h2>
         <p><strong id="score"></strong><br><span id="detail"></span></p>
+        <button class="primary" id="next">Next question</button>
+      </div>
+      <small id="running">700 points possible · Handpicked rarity tiers</small>
+      <div id="card" hidden>
+        <small>UIUC KRILLION · FINAL SCORE</small>
+        <h2 id="total" tabindex="-1"></h2>
+        <ul id="breakdown" aria-label="Points by category"></ul>
+        <div class="actions">
+          <button id="copy">Copy results</button>
+          <button id="download">Save card</button>
+        </div>
+        <small role="status" id="notice">Share without revealing your answers.</small>
+        <textarea hidden id="manual" readonly aria-label="Copy your results"></textarea>
         <button class="primary" id="reset">Play again</button>
       </div>
-      <small>Practice round · Handpicked rarity tiers</small>
     </section>
     <img src="assets/squirrel.png" alt="Pixel squirrel in a blue scarf holding an acorn">
   </main>
   <dialog id="rules" aria-labelledby="guide">
     <h2 id="guide">How to play</h2>
-    <p>Press Start round to reveal the question. Submit one building in 25 seconds. The clock keeps running in menus.</p>
-    <p>We count buildings around the Main Quad, including the corners. Common nicknames and abbreviations count.</p>
-    <p>Correct answers earn 25, 50, 75 or 100 points based on estimated rarity. Unrecognized answers and timeouts earn zero. Scores stay on this screen.</p>
+    <p>Submit one answer per question. You have 25 seconds each. The clock keeps running in menus.</p>
+    <p>Take a break between questions. We use a curated list with common aliases. Some valid answers may be missing.</p>
+    <p>Correct answers earn 25, 50, 75 or 100 points based on estimated rarity. Unrecognized answers and timeouts earn zero. Copy or save your scorecard after seven rounds.</p>
     <form method="dialog"><button class="primary">Got it</button></form>
   </dialog>
   <dialog id="leaders" aria-labelledby="ranking">
     <h2 id="ranking">Leaderboard</h2>
     <small>Sample data · Fictional players</small>
     <ol>
-      <li>QuadSquirrel <b>100 pts</b></li>
-      <li>GreenStreetGuy <b>75 pts</b></li>
-      <li>MorrowPlots <b>50 pts</b></li>
+      <li>QuadSquirrel <b>625 pts</b></li>
+      <li>GreenStreetGuy <b>550 pts</b></li>
+      <li>MorrowPlots <b>475 pts</b></li>
     </ol>
     <form method="dialog"><button class="primary">Close</button></form>
   </dialog>

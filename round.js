@@ -1,49 +1,28 @@
-// Editorial tiers for playtesting. Each row is [canonical name, ...aliases].
-const tiers = [
-  { label: 'Campus classic', points: 25, buildings: [
-    ['Illini Union', 'Union', 'IU'],
-    ['Foellinger Auditorium', 'Foellinger', 'Foellinger Aud', 'Follinger', 'Foelinger'],
-  ] },
-  { label: 'Quad regular', points: 50, buildings: [
-    ['Altgeld Hall', 'Altgeld', 'Altgeld Tower', 'Altgeld Bell Tower'],
-    ['Lincoln Hall', 'Lincoln', 'LH'],
-    ['English Building', 'English', 'English Bldg', 'EB'],
-    ['Noyes Laboratory', 'Noyes', 'Noyes Lab', 'Noyes Laboratory of Chemistry'],
-  ] },
-  { label: 'Campus insider', points: 75, buildings: [
-    ['Gregory Hall', 'Gregory', 'Greg Hall'],
-    ['Davenport Hall', 'Davenport'],
-    ['Natural History Building', 'Natural History', 'Natural History Bldg', 'NHB'],
-    ['Henry Administration Building', 'Henry Administration', 'Henry Admin', 'Henry Admin Building',
-      'Henry Admin Bldg', 'HAB', 'David D Henry Administration Building', 'David Dodds Henry Administration Building'],
-  ] },
-  { label: 'Hidden gem', points: 100, buildings: [
-    ['Harker Hall', 'Harker'],
-    ['Chemistry Annex', 'Chem Annex', 'Chemistry Annex Building'],
-    ['Literatures, Cultures & Linguistics Building', 'LCLB', 'LCL', 'FLB',
-      'Foreign Languages Building', 'Foreign Language Building', 'Foreign Languages',
-      'Literatures Cultures and Linguistics', 'Literatures Cultures Linguistics Building'],
-  ] },
-];
+const bank = typeof module !== 'undefined' ? require('./questions.js') : questions;
+const labels = ['Campus classic', 'Quad regular', 'Campus insider', 'Hidden gem'];
 
 function normalize(text) {
-  return text.toLowerCase().trim().replace(/^the\s+/, '')
-    .replaceAll('&', 'and').replace(/[\s.,’'\-]/g, '');
+  return text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim()
+    .replace(/^the\s+/, '').replaceAll('&', 'and').replace(/([a-z])\s*\+\s*(?=[a-z])/g, '$1and')
+    .replace(/[\s.,’'–-]/g, '');
 }
 
-const answers = new Map();
-for (const { buildings, label, points } of tiers) {
-  for (const names of buildings) {
-    for (const name of names) {
-      const key = normalize(name);
-      if (!key || answers.has(key)) throw new Error('Invalid alias: ' + name);
-      answers.set(key, { name: names[0], label, points });
+const answerMaps = bank.map(({ groups }) => {
+  const answers = new Map();
+  groups.forEach((rows, tier) => {
+    for (const names of rows) {
+      for (const name of names) {
+        const key = normalize(name);
+        if (!key || answers.has(key)) throw new Error('Invalid alias: ' + name);
+        answers.set(key, { name: names[0], label: labels[tier], points: (tier + 1) * 25 });
+      }
     }
-  }
-}
+  });
+  return answers;
+});
 
 const duration = 25;
-function createRound(start) {
+function createRound(start, index = 0) {
   const deadline = start + duration * 1000;
   let result;
   function remaining(now) {
@@ -54,7 +33,7 @@ function createRound(start) {
     if (!remaining(now)) {
       result = { name: 'Time’s up!', label: 'Out of time', points: 0 };
     } else if (text.trim()) {
-      result = answers.get(normalize(text)) ??
+      result = answerMaps[index].get(normalize(text)) ??
         { name: text.trim(), label: 'Unrecognized answer', points: 0 };
     }
     return result;
@@ -62,5 +41,15 @@ function createRound(start) {
   return { remaining, submit };
 }
 
-// Keep the browser version usable from file:// without a bundler.
-if (typeof module !== 'undefined') module.exports = { createRound, tiers };
+
+function scorecard(results) {
+  const total = results.reduce((sum, result) => sum + result.points, 0);
+  const rows = results.map(({ points }, i) => {
+    const blocks = points / 25;
+    const bar = '🟧'.repeat(blocks) + '⬜'.repeat(4 - blocks);
+    return bar + ' ' + bank[i].category + ' · ' + points;
+  });
+  return { total, text: ['UIUC Krillion · ' + total + '/700', ...rows].join('\n') };
+}
+
+if (typeof module !== 'undefined') module.exports = { createRound, scorecard, bank };
