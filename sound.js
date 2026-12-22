@@ -14,9 +14,13 @@
       const AC = root.AudioContext || root.webkitAudioContext
       if (!AC) return null
       ctx = new AC()
+      // Louder master into a compressor, so stacked chimes don't clip.
       master = ctx.createGain()
-      master.gain.value = 0.45
-      master.connect(ctx.destination)
+      master.gain.value = 0.9
+      const comp = ctx.createDynamicsCompressor()
+      comp.threshold.value = -10
+      comp.ratio.value = 4
+      master.connect(comp).connect(ctx.destination)
     }
     if (ctx.state === 'suspended') ctx.resume()
     return ctx
@@ -38,6 +42,29 @@
     o.stop(t + dur + 0.05)
   }
 
+  // iPhones mute Web Audio when the ringer switch is on silent. Marking the page's audio as
+  // 'playback' (Safari 16.4+) keeps it audible, like a video would be. Older iOS: playing an
+  // <audio> element once in a tap has the same effect.
+  let silentDone = false
+  function playThroughSilentSwitch() {
+    if (silentDone || !on) return
+    silentDone = true
+    try { if (navigator.audioSession) { navigator.audioSession.type = 'playback'; return } } catch (_) {}
+    try {
+      const rate = 8000, n = 800, buf = new ArrayBuffer(44 + n), v = new DataView(buf)
+      const str = (o, t) => [...t].forEach((c, k) => v.setUint8(o + k, c.charCodeAt(0)))
+      str(0, 'RIFF'); v.setUint32(4, 36 + n, true); str(8, 'WAVEfmt ')
+      v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true)
+      v.setUint32(24, rate, true); v.setUint32(28, rate, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true)
+      str(36, 'data'); v.setUint32(40, n, true)
+      for (let k = 0; k < n; k++) v.setUint8(44 + k, 128)
+      const el = new Audio(URL.createObjectURL(new Blob([buf], { type: 'audio/wav' })))
+      el.setAttribute('playsinline', '')
+      const p = el.play()
+      if (p && p.catch) p.catch(() => {})
+    } catch (_) {}
+  }
+
   // C major pentatonic, two octaves: every combination sounds pleasant.
   const SCALE = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51, 1567.98]
 
@@ -51,7 +78,7 @@
       return on
     },
     // Call from a click handler so mobile browsers allow audio later.
-    unlock() { audio() },
+    unlock() { playThroughSilentSwitch(); audio() },
 
     go() { tone({ type: 'triangle', freq: 784, dur: 0.12, vol: 0.18 }) },
     tick(last) { tone({ type: 'square', freq: last ? 1046 : 880, dur: 0.05, vol: 0.05 }) },
