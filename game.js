@@ -299,6 +299,7 @@
       : `${n} random prompts from ${bank.length} · ${SECONDS} seconds each`
     el.begin.firstChild.textContent = done ? 'Practice with random prompts ' : 'Begin '
     el.begin.disabled = !bank.length
+    el.round.textContent = mode === 'single' ? 'ONE PROMPT' : DAILY && mode === 'daily' ? 'TODAY’S FIELD' : 'BETA FIELD'
     const meRank = $('me-rank')
     meRank.hidden = mode === 'single' || !myScores().length
     if (!meRank.hidden) paintRank(meRank, myRank())
@@ -662,6 +663,7 @@
     el.rateMore.hidden = true
     el.rateMore.reset()
     show(el.summary)
+    requestAnimationFrame(fitCaptions)
     Sound.done()
     el.share.focus()
   }
@@ -722,6 +724,17 @@
   el.begin.addEventListener('click', begin)
   el.entry.addEventListener('submit', submit)
   el.next.addEventListener('click', next)
+  // Shrink each stalk caption until its longest word fits the column; only break words as a last resort.
+  function fitCaptions() {
+    el.field.querySelectorAll('.cap b').forEach(b => {
+      b.style.fontSize = ''
+      b.style.overflowWrap = 'normal'
+      let size = parseFloat(getComputedStyle(b).fontSize)
+      while (b.scrollWidth > b.clientWidth + 1 && size > 7) { size -= 0.5; b.style.fontSize = `${size}px` }
+      if (b.scrollWidth > b.clientWidth + 1) b.style.overflowWrap = 'anywhere'
+    })
+  }
+  addEventListener('resize', () => { if (!el.summary.hidden) fitCaptions() })
   // "Fun prompt?" thumbs on every round's reveal card: which prompts are fun, which are boring. Sent to the ratings tab.
   el.rvVote.addEventListener('click', e => {
     const b = e.target.closest('button[data-pv]')

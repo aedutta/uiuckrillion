@@ -324,7 +324,7 @@ html.dark #theme .sun { display: inline; }
 .field { height: 290px; }
 .field .stalk { justify-content: flex-end; min-width: 0; }
 .field .cap { position: absolute; top: 6px; left: 1px; right: 1px; display: flex; flex-direction: column; align-items: center; gap: 1px; text-align: center; line-height: 1.1; z-index: 1; }
-.field .cap b { float: none; font: bold 11px/1.15 Arial, sans-serif; color: #142447; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; word-break: break-word; }
+.field .cap b { float: none; font: bold 11px/1.15 Arial, sans-serif; color: #142447; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; hyphens: auto; width: 100%; box-sizing: border-box; }
 .field .cap em { font: 10px/1.15 Arial, sans-serif; color: #2b3a5c; font-style: normal; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; word-break: break-word; }
 html.dark .field .cap b { color: #fff; }
 html.dark .field .cap em { color: #d7e0f5; }
