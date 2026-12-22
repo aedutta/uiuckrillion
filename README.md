@@ -1,6 +1,6 @@
 # UIUC Krillion
 
-An unofficial UIUC trivia UI prototype. Open `index.html` in a modern browser. All assets are local and there is no package install or build step.
+An unofficial UIUC trivia game, in public beta at https://uiuckrillion.pages.dev/ (Cloudflare Pages; every push to `main` deploys automatically). All assets are local and there is no package install or build step.
 
 For local development with Python 3, run this from the checkout and visit http://127.0.0.1:8000/.
 
