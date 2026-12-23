@@ -140,7 +140,7 @@
         "ACES Funk Library",
         "ACES"
       ],
-      "tier": "schooler",
+      "tier": "plankton",
       "status": "open",
       "area": "library (South Quad, Urbana)",
       "sources": [
@@ -265,7 +265,7 @@
         "Champaign Library",
         "Champaign Public Library"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "public library (Green St, Champaign)",
       "sources": [
@@ -373,7 +373,7 @@
         "KCPA",
         "Krannert lobby"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "arts venue (Urbana)",
       "sources": [
@@ -628,7 +628,8 @@
       "name": "Chemistry Library",
       "aliases": [
         "Chem Library",
-        "Chemistry Library"
+        "Chemistry Library",
+        "Noyes library"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -698,9 +699,10 @@
       "aliases": [
         "Presidents Lounge",
         "President's Lounge",
-        "Presidential Lounge"
+        "Presidential Lounge",
+        "President's Room"
       ],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "student union lounge",
       "sources": [
@@ -782,7 +784,8 @@
       "name": "Mathematics Library",
       "aliases": [
         "Math Library",
-        "Mathematics Library"
+        "Mathematics Library",
+        "Altgeld library"
       ],
       "tier": "deep_cut",
       "status": "uncertain",
@@ -799,7 +802,7 @@
         "School of Music Library",
         "Music Building"
       ],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "library (Music Building, Room 1300, Urbana)",
       "sources": [
@@ -948,6 +951,54 @@
       "sources": [
         "https://las.illinois.edu/news/blog/las-insider/2024-04-29/whats-most-popular-las-study-spot",
         "https://www.hercampus.com/school/illinois/new-study-spots-campus-try-out"
+      ]
+    },
+    {
+      "name": "Natural History Building",
+      "aliases": [
+        "NHB",
+        "Natural History Building",
+        "The Core",
+        "Core at NHB",
+        "NHB Core",
+        "SESE Core"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "1301 W Green St, Urbana: renovated building with lobbies on each floor and the SESE student commons (\"the Core\")",
+      "sources": [
+        "https://las.illinois.edu/giving/building/naturalhistorybuilding",
+        "https://las.illinois.edu/news/2017-10-10/going-extra-mile-natural-history-building"
+      ]
+    },
+    {
+      "name": "Beckman Institute",
+      "aliases": [
+        "Beckman",
+        "Beckman Institute for Advanced Science and Technology",
+        "Beckman atrium"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "405 N Mathews Ave, Urbana: public atrium with tables and spinning chairs, open weekdays",
+      "sources": [
+        "https://beckman.illinois.edu/visit/explore-beckman",
+        "https://beckman.illinois.edu/news/article/2022/01/20/new-year-new-look-for-the-beckman-atrium"
+      ]
+    },
+    {
+      "name": "BakeLab",
+      "aliases": [
+        "Bake Lab",
+        "BakeLab Urbana",
+        "Bakelab cafe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "cafe/bakery, 410 N Lincoln Ave, Urbana (Yugo building lobby)",
+      "sources": [
+        "https://dailyillini.com/?p=264171",
+        "https://joe.coffee/locations/il/urbana/bakelab-urbana-3b46bd5b-0925-49b6-9b12-b08d24364e3e"
       ]
     }
   ],

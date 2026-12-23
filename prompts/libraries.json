@@ -144,7 +144,9 @@
     },
     {
       "name": "Chemistry Library",
-      "aliases": [],
+      "aliases": [
+        "Noyes library"
+      ],
       "tier": "rare",
       "status": "open",
       "area": "Noyes Laboratory, Room 170",
@@ -156,7 +158,8 @@
     {
       "name": "Mathematics Library",
       "aliases": [
-        "Math Library"
+        "Math Library",
+        "Altgeld library"
       ],
       "tier": "rare",
       "status": "open",
@@ -219,7 +222,7 @@
     {
       "name": "Communications Library",
       "aliases": [],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "Gregory Hall, Room 122",
       "sources": [

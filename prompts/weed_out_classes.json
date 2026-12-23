@@ -322,7 +322,7 @@
         "ECE210",
         "Analog Signal Processing"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "Electrical & Computer Engineering",
       "sources": [
@@ -415,7 +415,7 @@
         "Linear Algebra",
         "Lin Alg"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "Math",
       "sources": [
@@ -597,7 +597,7 @@
         "ECE340",
         "Semiconductors"
       ],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "Electrical & Computer Engineering",
       "sources": [
@@ -924,6 +924,36 @@
       "area": "Physics",
       "sources": [
         "https://wiki.hkn.illinois.edu/Course%20Wiki/PHYS%20Course%20Offerings/PHYS325/",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CS 128: Introduction to Computer Science II",
+      "aliases": [
+        "CS 128",
+        "CS128",
+        "Intro to CS II",
+        "Intro to Computer Science II"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Computer Science",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2026/fall/CS/128",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ECE 120: Introduction to Computing",
+      "aliases": [
+        "ECE 120",
+        "ECE120"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Electrical & Computer Engineering",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2026/fall/ECE/120",
         "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
       ]
     }

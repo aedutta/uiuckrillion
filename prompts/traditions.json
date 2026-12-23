@@ -336,7 +336,7 @@
         "INI",
         "ILL INI cheer"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "Call-and-response chant at games and anywhere Illini meet",
       "sources": [
@@ -382,7 +382,7 @@
         "Rub Lincoln's nose",
         "Rub Lincolns nose for luck"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "Good-luck ritual at the Lincoln bust in Lincoln Hall during exams",
       "sources": [
@@ -837,6 +837,24 @@
       "status": "open",
       "tier_source": "teammate list",
       "review": "from teammate hand-checked list; confirm scope + sources"
+    },
+    {
+      "name": "The Altgeld DQ",
+      "aliases": [
+        "Altgeld DQ",
+        "Altgeld Dairy Queen",
+        "Dairy Queen in Altgeld",
+        "DQ in Altgeld",
+        "Altgeld Hall Dairy Queen",
+        "Finding the Altgeld DQ"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "Running campus joke (since ~2010) that a Dairy Queen hides in Altgeld Hall. Students send freshmen to find it, and the Illini Union Board stages a pop-up DQ in Altgeld every two years.",
+      "sources": [
+        "https://dailyillini.com/news-stories/2024/04/22/illini-union-board-establishes-pop-up-dairy-queen-at-altgeld-hall",
+        "https://las.illinois.edu/news/2022-02-22/can-you-tell-me-how-get-dairy-queen"
+      ]
     }
   ],
   "excluded": {

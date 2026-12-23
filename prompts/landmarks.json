@@ -198,7 +198,8 @@
       "aliases": [
         "Japan House",
         "Japan House gardens",
-        "Bier Gardens"
+        "Bier Gardens",
+        "Japanese Garden"
       ],
       "tier": "schooler",
       "status": "open",
@@ -309,7 +310,8 @@
         "UI Observatory",
         "Astronomical Observatory",
         "University of Illinois Observatory",
-        "UIUC Observatory"
+        "UIUC Observatory",
+        "Astro Observatory"
       ],
       "tier": "rare",
       "status": "open",
@@ -366,7 +368,8 @@
       "aliases": [
         "Gregory's grave",
         "John Milton Gregory grave",
-        "Gregory grave"
+        "Gregory grave",
+        "Regent Gregory's grave"
       ],
       "tier": "rare",
       "status": "open",

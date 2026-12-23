@@ -673,7 +673,8 @@
       "name": "Middle Fork River Forest Preserve",
       "aliases": [
         "Middle Fork",
-        "Middle Fork Forest Preserve"
+        "Middle Fork Forest Preserve",
+        "Dark Sky Park"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1001,6 +1002,24 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Moline,_Illinois",
         "https://www.visitquadcities.com/"
+      ]
+    },
+    {
+      "name": "Harvest Moon Drive-In",
+      "aliases": [
+        "Harvest Moon",
+        "Harvest Moon Twin Drive-In",
+        "Harvest Moon Twin Drive-In Theatre",
+        "Harvest Moon Drive In",
+        "Gibson City drive-in",
+        "Gibson City"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Gibson City, ~40 mi NW of Urbana; two-screen drive-in, 71st season in 2026",
+      "sources": [
+        "https://chambanatoday.com/?p=21133",
+        "https://www.atlasobscura.com/places/harvest-moon-twin-drive-in-theatre-illinois"
       ]
     }
   ],

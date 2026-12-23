@@ -4567,6 +4567,70 @@
    "sources": [
     "https://www.songkick.com/venues/11174-krannert-center-for-the-performing-arts/gigography"
    ]
+  },
+  {
+   "name": "bbno$",
+   "aliases": [
+    "bbno",
+    "baby no money"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Star Course show, Foellinger Auditorium, Feb 5, 2022",
+   "sources": [
+    "https://www.pizzafm.org/blog/bbno-brings-the-energy-and-the-veggies-to-foellinger"
+   ]
+  },
+  {
+   "name": "Joywave",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Star Course show, Foellinger Auditorium, Oct 11, 2017",
+   "sources": [
+    "https://www.broadwayworld.com/bwwmusic/article/Joywave-Announce-Headlining-2017-Tour-With-The-Aces-Maybird-The-Demos-20170926",
+    "https://wpgu.com/?p=59855"
+   ]
+  },
+  {
+   "name": "Grace Bowers",
+   "aliases": [
+    "Grace Bowers and the Hodge Podge"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center Opening Night / ELLNORA, Sept 4, 2025",
+   "sources": [
+    "https://krannertcenter.com/node/25445",
+    "https://news.illinois.edu/krannert-center-for-the-performing-arts-announces-ellnora-guests-2025-26-season-performances/"
+   ]
+  },
+  {
+   "name": "The Messthetics",
+   "aliases": [
+    "Messthetics",
+    "The Messthetics with James Brandon Lewis"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center Opening Night / ELLNORA, Sept 4, 2025",
+   "sources": [
+    "https://krannertcenter.com/node/25445"
+   ]
+  },
+  {
+   "name": "BERTHA: Grateful Drag",
+   "aliases": [
+    "Bertha Grateful Drag",
+    "BERTHA"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center outdoor amphitheatre, Opening Night / ELLNORA, Sept 4, 2025",
+   "sources": [
+    "https://krannertcenter.com/node/24845",
+    "https://ipmnewsroom.org/bertha-rocks-ellnora-guitar-festival-with-grateful-drag/"
+   ]
   }
  ],
  "excluded": {

@@ -264,9 +264,10 @@
       "name": "Seven07",
       "aliases": [
         "Seven 07",
-        "707 S Fourth"
+        "707 S Fourth",
+        "707"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "707 S Fourth St, Champaign (Campustown)",
       "sources": [
@@ -333,7 +334,8 @@
     {
       "name": "1008 S Fourth",
       "aliases": [
-        "1008 S Fourth St"
+        "1008 S Fourth St",
+        "1008 S 4th St"
       ],
       "tier": "deep_cut",
       "status": "open",

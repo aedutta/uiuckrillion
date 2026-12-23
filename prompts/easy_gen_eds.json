@@ -707,7 +707,7 @@
         "RLST110",
         "World Religions"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "UIUC Gen Ed - Humanities Hist & Phil / Non-Western",
       "sources": [
@@ -1381,6 +1381,45 @@
       "sources": [
         "https://courses.illinois.edu/schedule/2026/fall/ASTR/330",
         "https://waf.cs.illinois.edu/discovery/gpa_of_every_course/"
+      ]
+    },
+    {
+      "name": "GER 251: Grimm's Fairy Tales in Context",
+      "aliases": [
+        "GER 251",
+        "GER251",
+        "CWL 254",
+        "CWL254",
+        "ENGL 266",
+        "ENGL266",
+        "Grimm's Fairy Tales",
+        "Grimms Fairytales",
+        "Grimms Fairy Tales",
+        "Grimm Fairy Tales"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts / Western Comparative Culture",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://courses.illinois.edu/schedule/2025/fall/GER/251"
+      ]
+    },
+    {
+      "name": "ECE 101: Exploring Digital Information Technologies for Non-Engineers",
+      "aliases": [
+        "ECE 101",
+        "ECE101",
+        "Exploring Digital Information Technologies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical Sciences / Quantitative Reasoning II",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "https://courses.grainger.illinois.edu/ECE101/fa2026"
       ]
     }
   ],

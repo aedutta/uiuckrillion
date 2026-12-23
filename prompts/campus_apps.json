@@ -1362,6 +1362,20 @@
     "https://peer.asee.org/mallard-asynchronous-learning-on-the-world-wide-web",
     "https://archive.cra.org/Activities/snowbird/slides/seidman/tsld013.htm"
    ]
+  },
+  {
+   "name": "FusionPLAY",
+   "aliases": [
+    "Fusion Play",
+    "FusionPlay",
+    "FusionPLAY app"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Campus Rec mobile app for intramural team and league registration (paired with Active Illini for the membership)",
+   "sources": [
+    "https://campusrec.illinois.edu/activities/intramurals/sign-up"
+   ]
   }
  ],
  "excluded": {
