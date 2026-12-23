@@ -88,6 +88,7 @@
     invented_at_uiuc: 'Retired now, but it counts.', traditions: 'Retired now, but it counts.',
     illini_chants: 'Retired now, but it counts.', icard_freebies: 'No longer free, but it counts.',
     alum_founded: 'Defunct now, but it counts.', illini_coaches: '',
+    greek_life: 'Not on campus now, but it counts.',
   }
   const GROUPS = [
     ['late_night_food', 'green_st_food', 'pizza', 'boba', 'brunch', 'dessert', 'coffee', 'dining', 'bars'],

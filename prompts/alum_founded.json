@@ -100,7 +100,8 @@
     "Mosaic Communications",
     "Mosaic Communications Corporation",
     "Netscape Communications",
-    "Netscape Navigator"
+    "Netscape Navigator",
+    "Mosaic"
    ],
    "tier": "schooler",
    "status": "open",
@@ -1566,6 +1567,4858 @@
     "https://en.wikipedia.org/wiki/Hot_Ones",
     "https://en.wikipedia.org/wiki/Sean_Evans_(interviewer)"
    ]
+  },
+  {
+   "name": "12 Line Studio",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10550\r"
+   ]
+  },
+  {
+   "name": "3E Love",
+   "aliases": [
+    "3E Love, LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10504\r"
+   ]
+  },
+  {
+   "name": "3ipe Pavement Engineering",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10786\r"
+   ]
+  },
+  {
+   "name": "6C Solutions",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10510\r"
+   ]
+  },
+  {
+   "name": "78Madison",
+   "aliases": [
+    "78Madison, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 1983)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10652\r"
+   ]
+  },
+  {
+   "name": "Actif",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10451\r"
+   ]
+  },
+  {
+   "name": "Action Bits for Kids!",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2001)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10410\r"
+   ]
+  },
+  {
+   "name": "Advanced Analytics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1983)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10666\r"
+   ]
+  },
+  {
+   "name": "Advanced Diamond Technologies",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2003)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10551\r"
+   ]
+  },
+  {
+   "name": "Advent",
+   "aliases": [
+    "Advent Corporation"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2004)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10188\r"
+   ]
+  },
+  {
+   "name": "Aegis AI",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10552\r"
+   ]
+  },
+  {
+   "name": "Aegis Analytical",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1997)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10540\r"
+   ]
+  },
+  {
+   "name": "Affiliated Marketing Partners",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10589\r"
+   ]
+  },
+  {
+   "name": "Affinity Labs",
+   "aliases": [
+    "Affinity Labs, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10470\r"
+   ]
+  },
+  {
+   "name": "After School",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10471\r"
+   ]
+  },
+  {
+   "name": "AgaMatrix",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2001)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10651\r"
+   ]
+  },
+  {
+   "name": "Agrible",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10191\r"
+   ]
+  },
+  {
+   "name": "Aisle50",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10479\r"
+   ]
+  },
+  {
+   "name": "Akelos",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10705\r"
+   ]
+  },
+  {
+   "name": "Akkula",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10365\r"
+   ]
+  },
+  {
+   "name": "Aligni Incorporated",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10580\r"
+   ]
+  },
+  {
+   "name": "Amber Agriculture",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10495\r"
+   ]
+  },
+  {
+   "name": "AmpUp",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10790\r"
+   ]
+  },
+  {
+   "name": "Analytics Fire",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10366\r"
+   ]
+  },
+  {
+   "name": "AnalyzeDirect",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10411\r"
+   ]
+  },
+  {
+   "name": "Anemone",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10753\r"
+   ]
+  },
+  {
+   "name": "Animal Ultrasound Services",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 1990)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10682\r"
+   ]
+  },
+  {
+   "name": "Apertio",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2002)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10412\r"
+   ]
+  },
+  {
+   "name": "Apervita",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10413\r"
+   ]
+  },
+  {
+   "name": "AppGrow",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10667\r"
+   ]
+  },
+  {
+   "name": "Appurify",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10364\r"
+   ]
+  },
+  {
+   "name": "AskWhai",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10559\r"
+   ]
+  },
+  {
+   "name": "ASL Aspire",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10827\r"
+   ]
+  },
+  {
+   "name": "Aten Ventures",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10791\r"
+   ]
+  },
+  {
+   "name": "Atlas",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2024)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10896\r"
+   ]
+  },
+  {
+   "name": "Atlas5D",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10480\r"
+   ]
+  },
+  {
+   "name": "Auto-Tune (by Antares Audio Technologies)",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1997)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10491\r"
+   ]
+  },
+  {
+   "name": "AutoScout 24",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10203\r"
+   ]
+  },
+  {
+   "name": "Avail",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10447\r"
+   ]
+  },
+  {
+   "name": "Avatria",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10560\r"
+   ]
+  },
+  {
+   "name": "AwardSpring",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10767\r"
+   ]
+  },
+  {
+   "name": "Axelson Realty",
+   "aliases": [
+    "Axelson Realty LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2003)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10668\r"
+   ]
+  },
+  {
+   "name": "B2 Enterprises",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, AHS, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10541\r"
+   ]
+  },
+  {
+   "name": "Badu Tax Services",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10792\r"
+   ]
+  },
+  {
+   "name": "BAIOTEQ",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10774\r"
+   ]
+  },
+  {
+   "name": "Beacons",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10771\r"
+   ]
+  },
+  {
+   "name": "BearPaw",
+   "aliases": [
+    "BearPaw Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, AHS, founded 1995)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10724\r"
+   ]
+  },
+  {
+   "name": "Benford Brown & Associates",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1996)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10553\r"
+   ]
+  },
+  {
+   "name": "Betterworks",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10206\r"
+   ]
+  },
+  {
+   "name": "BioAnalytics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, LAS, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10207\r"
+   ]
+  },
+  {
+   "name": "Bitbaza.io",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10793\r"
+   ]
+  },
+  {
+   "name": "Black Spectacles",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10601\r"
+   ]
+  },
+  {
+   "name": "Blekko",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10368\r"
+   ]
+  },
+  {
+   "name": "Bloc",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10208\r"
+   ]
+  },
+  {
+   "name": "Blockspring",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10481\r"
+   ]
+  },
+  {
+   "name": "BloomReach",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10210\r"
+   ]
+  },
+  {
+   "name": "BlueCrew",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10506\r"
+   ]
+  },
+  {
+   "name": "Bluestem Financial Advisors",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10542\r"
+   ]
+  },
+  {
+   "name": "BODO",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10650\r"
+   ]
+  },
+  {
+   "name": "Boka Restaurant Group",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, AHS, founded 2002)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10440\r"
+   ]
+  },
+  {
+   "name": "Boom Financial",
+   "aliases": [
+    "Boom Financial, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10387\r"
+   ]
+  },
+  {
+   "name": "BorderX Lab",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10369\r"
+   ]
+  },
+  {
+   "name": "Brik + Clik",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10761\r"
+   ]
+  },
+  {
+   "name": "Brius",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, LAS, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10532\r"
+   ]
+  },
+  {
+   "name": "Business Logic",
+   "aliases": [
+    "Business Logic Corporation"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2005)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10212\r"
+   ]
+  },
+  {
+   "name": "BUYin",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10725\r"
+   ]
+  },
+  {
+   "name": "Calimetrix",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10649\r"
+   ]
+  },
+  {
+   "name": "Calypto Design Systems",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2003)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10370\r"
+   ]
+  },
+  {
+   "name": "Candi",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Law, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10779\r"
+   ]
+  },
+  {
+   "name": "CareGiving.com",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1996)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10543\r"
+   ]
+  },
+  {
+   "name": "CarrotSticks",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10215\r"
+   ]
+  },
+  {
+   "name": "CartoChrome",
+   "aliases": [
+    "CartoChrome LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10736\r"
+   ]
+  },
+  {
+   "name": "Cast21",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10492\r"
+   ]
+  },
+  {
+   "name": "caterva",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10217\r"
+   ]
+  },
+  {
+   "name": "CDW (Computer Discount Warehouse)",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1984)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10683\r"
+   ]
+  },
+  {
+   "name": "Center for Special Education Services",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10894\r"
+   ]
+  },
+  {
+   "name": "Central States Tower",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10568\r"
+   ]
+  },
+  {
+   "name": "CFO Anywhere",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2002)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10414\r"
+   ]
+  },
+  {
+   "name": "Channel 19",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10759\r"
+   ]
+  },
+  {
+   "name": "Charleston Orwig",
+   "aliases": [
+    "Charleston Orwig, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1992)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10684\r"
+   ]
+  },
+  {
+   "name": "Chocolate Chip Media",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Other, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10740\r"
+   ]
+  },
+  {
+   "name": "Christopher and",
+   "aliases": [
+    "Christopher and Co."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1978)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10221\r"
+   ]
+  },
+  {
+   "name": "Chromawheel",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10507\r"
+   ]
+  },
+  {
+   "name": "CityVille",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10222\r"
+   ]
+  },
+  {
+   "name": "ClarNan Editions",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 1982)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10681\r"
+   ]
+  },
+  {
+   "name": "Cleverbridge",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2005)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10461\r"
+   ]
+  },
+  {
+   "name": "College Path Consulting",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2024)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10889\r"
+   ]
+  },
+  {
+   "name": "Command Performance Firearms & Training",
+   "aliases": [
+    "Command Performance Firearms & Training LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10648\r"
+   ]
+  },
+  {
+   "name": "CONECK",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10224\r"
+   ]
+  },
+  {
+   "name": "Conroy Media",
+   "aliases": [
+    "Conroy Media, Ltd."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1990)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10561\r"
+   ]
+  },
+  {
+   "name": "Conservis",
+   "aliases": [
+    "Conservis Corp."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10581\r"
+   ]
+  },
+  {
+   "name": "Contendable",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10372\r"
+   ]
+  },
+  {
+   "name": "Convey Software",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10613\r"
+   ]
+  },
+  {
+   "name": "Corvae",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10614\r"
+   ]
+  },
+  {
+   "name": "Crafted Fun",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10373\r"
+   ]
+  },
+  {
+   "name": "Craig Technologies",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10794\r"
+   ]
+  },
+  {
+   "name": "Crane and Pelican Cafe",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10536\r"
+   ]
+  },
+  {
+   "name": "Crisp Media Lab",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10600\r"
+   ]
+  },
+  {
+   "name": "CSPA: Computer Science Proficiency Assessment",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10526\r"
+   ]
+  },
+  {
+   "name": "CureSkin",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10515\r"
+   ]
+  },
+  {
+   "name": "Curiosoft",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10226\r"
+   ]
+  },
+  {
+   "name": "CurlMix",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10741\r"
+   ]
+  },
+  {
+   "name": "CxE Group",
+   "aliases": [
+    "CxE Group LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10685\r"
+   ]
+  },
+  {
+   "name": "Davis Pet Hospital",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, VetMed, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10570\r"
+   ]
+  },
+  {
+   "name": "Deco Software",
+   "aliases": [
+    "Deco Software, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10449\r"
+   ]
+  },
+  {
+   "name": "DeepWalk",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10808\r"
+   ]
+  },
+  {
+   "name": "Definition Theatre Company",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10647\r"
+   ]
+  },
+  {
+   "name": "Delcross Technologies",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10530\r"
+   ]
+  },
+  {
+   "name": "Denali Software",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1995)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10227\r"
+   ]
+  },
+  {
+   "name": "DesignDot",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10599\r"
+   ]
+  },
+  {
+   "name": "DETech",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 1995)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10228\r"
+   ]
+  },
+  {
+   "name": "Digital Adventures",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10669\r"
+   ]
+  },
+  {
+   "name": "Dive In Digital",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10646\r"
+   ]
+  },
+  {
+   "name": "Division Street Capital",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10703\r"
+   ]
+  },
+  {
+   "name": "Djangy.com",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10374\r"
+   ]
+  },
+  {
+   "name": "Dorian Solutions",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10572\r"
+   ]
+  },
+  {
+   "name": "Dowling Street",
+   "aliases": [
+    "Dowling Street, LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10737\r"
+   ]
+  },
+  {
+   "name": "Draftbit",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10562\r"
+   ]
+  },
+  {
+   "name": "DreamLot",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10417\r"
+   ]
+  },
+  {
+   "name": "Driven Strategic",
+   "aliases": [
+    "Driven Strategic LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, AHS, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10704\r"
+   ]
+  },
+  {
+   "name": "Duraflex",
+   "aliases": [
+    "Duraflex, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 2003)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10893\r"
+   ]
+  },
+  {
+   "name": "EagleRail Container Logistics",
+   "aliases": [
+    "EagleRail Container Logistics, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10778\r"
+   ]
+  },
+  {
+   "name": "Earnest Agriculture",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10748\r"
+   ]
+  },
+  {
+   "name": "earnJARVIS",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10785\r"
+   ]
+  },
+  {
+   "name": "EcoTextures",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10232\r"
+   ]
+  },
+  {
+   "name": "ecoThermics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2005)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10233\r"
+   ]
+  },
+  {
+   "name": "Eden Technology Services",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10375\r"
+   ]
+  },
+  {
+   "name": "eGov Strategies",
+   "aliases": [
+    "eGov Strategies LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10590\r"
+   ]
+  },
+  {
+   "name": "Electrolyte",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2026)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10971\r"
+   ]
+  },
+  {
+   "name": "Elk Grove Family Dental",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10573\r"
+   ]
+  },
+  {
+   "name": "eParel",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10743\r"
+   ]
+  },
+  {
+   "name": "EscaWheel",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10418\r"
+   ]
+  },
+  {
+   "name": "Everypath",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1998)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10376\r"
+   ]
+  },
+  {
+   "name": "ezhome",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10482\r"
+   ]
+  },
+  {
+   "name": "EZOfficeInventory",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10503\r"
+   ]
+  },
+  {
+   "name": "Fabbri Law Offices, P.C.",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10713\r"
+   ]
+  },
+  {
+   "name": "Fairwood Sustainability",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, ACES, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10756\r"
+   ]
+  },
+  {
+   "name": "FarFaria",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10377\r"
+   ]
+  },
+  {
+   "name": "FarmAfield",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10625\r"
+   ]
+  },
+  {
+   "name": "Ferritiva",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Medicine, founded 2022)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10807\r"
+   ]
+  },
+  {
+   "name": "First Resonance",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10535\r"
+   ]
+  },
+  {
+   "name": "FlipWord",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10434\r"
+   ]
+  },
+  {
+   "name": "Flying S",
+   "aliases": [
+    "Flying S, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2001)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10419\r"
+   ]
+  },
+  {
+   "name": "Flytenow",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10516\r"
+   ]
+  },
+  {
+   "name": "Fourth and Kirby Apparel and Design",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10602\r"
+   ]
+  },
+  {
+   "name": "Freckle Education",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10603\r"
+   ]
+  },
+  {
+   "name": "FreeSkies",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10437\r"
+   ]
+  },
+  {
+   "name": "Fulcrum Reliability Systems",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10714\r"
+   ]
+  },
+  {
+   "name": "Funl",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10420\r"
+   ]
+  },
+  {
+   "name": "Funzio",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10243\r"
+   ]
+  },
+  {
+   "name": "FutureAdvisor",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10473\r"
+   ]
+  },
+  {
+   "name": "gaatha story",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10686\r"
+   ]
+  },
+  {
+   "name": "Gabriella New York Bridal Salon",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10244\r"
+   ]
+  },
+  {
+   "name": "Geni",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10462\r"
+   ]
+  },
+  {
+   "name": "Geomagical Labs",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10747\r"
+   ]
+  },
+  {
+   "name": "GetGo Carsharing",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2023)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10892\r"
+   ]
+  },
+  {
+   "name": "Giant Pixel",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10245\r"
+   ]
+  },
+  {
+   "name": "Gibson House Press",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, iSchool, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10591\r"
+   ]
+  },
+  {
+   "name": "Gift Caddie",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10246\r"
+   ]
+  },
+  {
+   "name": "Gigster",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10381\r"
+   ]
+  },
+  {
+   "name": "Global Girlfriend",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, SW, founded 2003)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10247\r"
+   ]
+  },
+  {
+   "name": "Global Scaling Academy",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10582\r"
+   ]
+  },
+  {
+   "name": "Glow",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10463\r"
+   ]
+  },
+  {
+   "name": "Go Global Art",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10443\r"
+   ]
+  },
+  {
+   "name": "Gotara",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10765\r"
+   ]
+  },
+  {
+   "name": "Gradient Ventures (at Google)",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10656\r"
+   ]
+  },
+  {
+   "name": "graffitiGeo",
+   "aliases": [
+    "graffitiGeo, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10517\r"
+   ]
+  },
+  {
+   "name": "GRAIL",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10615\r"
+   ]
+  },
+  {
+   "name": "Gray Matter Experience",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10709\r"
+   ]
+  },
+  {
+   "name": "GridX",
+   "aliases": [
+    "GridX, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10687\r"
+   ]
+  },
+  {
+   "name": "Guildery",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10329\r"
+   ]
+  },
+  {
+   "name": "Hackpad",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10518\r"
+   ]
+  },
+  {
+   "name": "Halal Beauty Cosmetics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10544\r"
+   ]
+  },
+  {
+   "name": "Hanauer Strategies",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10715\r"
+   ]
+  },
+  {
+   "name": "Handle",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10249\r"
+   ]
+  },
+  {
+   "name": "Haptik",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10814\r"
+   ]
+  },
+  {
+   "name": "Haylon Technologies",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10797\r"
+   ]
+  },
+  {
+   "name": "HexNest",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10533\r"
+   ]
+  },
+  {
+   "name": "HeyGears",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10757\r"
+   ]
+  },
+  {
+   "name": "HirexHire",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10812\r"
+   ]
+  },
+  {
+   "name": "Hobbico",
+   "aliases": [
+    "Hobbico, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1985)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10359\r"
+   ]
+  },
+  {
+   "name": "House of Joshua",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10537\r"
+   ]
+  },
+  {
+   "name": "HVF Labs",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10464\r"
+   ]
+  },
+  {
+   "name": "Hyde Park Angels",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10421\r"
+   ]
+  },
+  {
+   "name": "Hyde Park Venture Partners",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10446\r"
+   ]
+  },
+  {
+   "name": "HYX Biotech",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, ACES, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10252\r"
+   ]
+  },
+  {
+   "name": "Ian Fleming Foundation",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1992)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10706\r"
+   ]
+  },
+  {
+   "name": "iCan Collective",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10733\r"
+   ]
+  },
+  {
+   "name": "Iconiq capital",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10253\r"
+   ]
+  },
+  {
+   "name": "ICScape",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2005)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10380\r"
+   ]
+  },
+  {
+   "name": "II-VI EpiWorks",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1997)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10592\r"
+   ]
+  },
+  {
+   "name": "Impossible Aerospace",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10745\r"
+   ]
+  },
+  {
+   "name": "Inkling Markets",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10519\r"
+   ]
+  },
+  {
+   "name": "Inscites",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10263\r"
+   ]
+  },
+  {
+   "name": "Insieme Networks",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10379\r"
+   ]
+  },
+  {
+   "name": "Instarta",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10378\r"
+   ]
+  },
+  {
+   "name": "InteCap",
+   "aliases": [
+    "InteCap, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1998)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10574\r"
+   ]
+  },
+  {
+   "name": "Intelliwheels",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10265\r"
+   ]
+  },
+  {
+   "name": "Interapt",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10575\r"
+   ]
+  },
+  {
+   "name": "Inventables",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2002)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10383\r"
+   ]
+  },
+  {
+   "name": "Invention Mine",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10267\r"
+   ]
+  },
+  {
+   "name": "iPinYou",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10484\r"
+   ]
+  },
+  {
+   "name": "IRekommend",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10798\r"
+   ]
+  },
+  {
+   "name": "Ishimaru and Associates",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1997)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10269\r"
+   ]
+  },
+  {
+   "name": "It's American Press",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10457\r"
+   ]
+  },
+  {
+   "name": "iVet Data",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10604\r"
+   ]
+  },
+  {
+   "name": "J. Chang Piano Studio",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2005)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10605\r"
+   ]
+  },
+  {
+   "name": "Jiobit",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10598\r"
+   ]
+  },
+  {
+   "name": "JMN Associates",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2002)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10680\r"
+   ]
+  },
+  {
+   "name": "Jobstart",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10384\r"
+   ]
+  },
+  {
+   "name": "JurorSearch",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10744\r"
+   ]
+  },
+  {
+   "name": "Kaksha.ai",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10799\r"
+   ]
+  },
+  {
+   "name": "Karma Trade",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2022)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10815\r"
+   ]
+  },
+  {
+   "name": "Katango",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10689\r"
+   ]
+  },
+  {
+   "name": "Kathmandu Yogi",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10716\r"
+   ]
+  },
+  {
+   "name": "Kaviza",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10823\r"
+   ]
+  },
+  {
+   "name": "Keen IO",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10474\r"
+   ]
+  },
+  {
+   "name": "Kestral Capital Group",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10422\r"
+   ]
+  },
+  {
+   "name": "Kid Spa Austin",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10616\r"
+   ]
+  },
+  {
+   "name": "Kiwi Co",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10653\r"
+   ]
+  },
+  {
+   "name": "Kloudio",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10645\r"
+   ]
+  },
+  {
+   "name": "Kombuchade",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10853\r"
+   ]
+  },
+  {
+   "name": "Komprise",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10824\r"
+   ]
+  },
+  {
+   "name": "Kuo Diedrich Chi",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2002)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10690\r"
+   ]
+  },
+  {
+   "name": "LabSimply",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10782\r"
+   ]
+  },
+  {
+   "name": "Ladies of Virtue",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, AHS, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10722\r"
+   ]
+  },
+  {
+   "name": "Lante",
+   "aliases": [
+    "Lante Corporation"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1984)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10628\r"
+   ]
+  },
+  {
+   "name": "Laramar Group",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1989)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10679\r"
+   ]
+  },
+  {
+   "name": "Larrea-Clear",
+   "aliases": [
+    "Larrea-Clear LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10691\r"
+   ]
+  },
+  {
+   "name": "Law Office of Lisa A. Coffey, P.C.",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1996)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10576\r"
+   ]
+  },
+  {
+   "name": "Law Office of Russell D. Knight",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Law, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10723\r"
+   ]
+  },
+  {
+   "name": "LeafyQuick",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10597\r"
+   ]
+  },
+  {
+   "name": "Level Ex Games",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10899\r"
+   ]
+  },
+  {
+   "name": "Lever Works",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 1998)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10385\r"
+   ]
+  },
+  {
+   "name": "Lextech",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10271\r"
+   ]
+  },
+  {
+   "name": "Lightform",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10272\r"
+   ]
+  },
+  {
+   "name": "LILEE Systems",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10617\r"
+   ]
+  },
+  {
+   "name": "LILIA",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10618\r"
+   ]
+  },
+  {
+   "name": "LineSideAI",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2025)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10898\r"
+   ]
+  },
+  {
+   "name": "LitHit",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10520\r"
+   ]
+  },
+  {
+   "name": "Llama Naturals",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10644\r"
+   ]
+  },
+  {
+   "name": "LocalMovers.com",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2023)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10888\r"
+   ]
+  },
+  {
+   "name": "Lohia Mechatronik Private Limited",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10755\r"
+   ]
+  },
+  {
+   "name": "Loop Health",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10619\r"
+   ]
+  },
+  {
+   "name": "LPA Search Partners",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10584\r"
+   ]
+  },
+  {
+   "name": "Mafia Wars",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10273\r"
+   ]
+  },
+  {
+   "name": "MAG Optics",
+   "aliases": [
+    "MAG Optics Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10670\r"
+   ]
+  },
+  {
+   "name": "Majamas Earth",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10606\r"
+   ]
+  },
+  {
+   "name": "Makeena",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Law, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10924\r"
+   ]
+  },
+  {
+   "name": "MakerGirl",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10499\r"
+   ]
+  },
+  {
+   "name": "Mammoth Water",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, ACES, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10275\r"
+   ]
+  },
+  {
+   "name": "Manton Communications",
+   "aliases": [
+    "Manton Communications Corp."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1996)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10423\r"
+   ]
+  },
+  {
+   "name": "MapTitan",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10529\r"
+   ]
+  },
+  {
+   "name": "Martinez Creative Group",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2004)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10944\r"
+   ]
+  },
+  {
+   "name": "MBA Veterans Network",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10811\r"
+   ]
+  },
+  {
+   "name": "MealPlot",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, ACES, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10276\r"
+   ]
+  },
+  {
+   "name": "Medical Utility Scientific Equipment (MUSEinc)",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10460\r"
+   ]
+  },
+  {
+   "name": "Medivance",
+   "aliases": [
+    "Medivance, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1998)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10545\r"
+   ]
+  },
+  {
+   "name": "MedSpeed",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10927\r"
+   ]
+  },
+  {
+   "name": "MedWrite AI",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2025)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10891\r"
+   ]
+  },
+  {
+   "name": "Meliora Cleaning Products",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10712\r"
+   ]
+  },
+  {
+   "name": "Meraki Brands",
+   "aliases": [
+    "Meraki Brands LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10817\r"
+   ]
+  },
+  {
+   "name": "Merge.fm",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10435\r"
+   ]
+  },
+  {
+   "name": "Mesh++",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10513\r"
+   ]
+  },
+  {
+   "name": "MessageMe",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10475\r"
+   ]
+  },
+  {
+   "name": "MetriTech",
+   "aliases": [
+    "MetriTech, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1982)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10665\r"
+   ]
+  },
+  {
+   "name": "Mezli",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10810\r"
+   ]
+  },
+  {
+   "name": "Microlution",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2005)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10424\r"
+   ]
+  },
+  {
+   "name": "Milhouse Engineering",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2001)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10788\r"
+   ]
+  },
+  {
+   "name": "Mind Pirate",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10386\r"
+   ]
+  },
+  {
+   "name": "Miss Possible",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10438\r"
+   ]
+  },
+  {
+   "name": "MLS Automotive",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10739\r"
+   ]
+  },
+  {
+   "name": "Moneyjar",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10620\r"
+   ]
+  },
+  {
+   "name": "MoonX.AI",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10770\r"
+   ]
+  },
+  {
+   "name": "mpressInteractive",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10281\r"
+   ]
+  },
+  {
+   "name": "Much Shelist",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1970)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10629\r"
+   ]
+  },
+  {
+   "name": "Music Firsthand",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LER, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10642\r"
+   ]
+  },
+  {
+   "name": "MyMiniLife",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10283\r"
+   ]
+  },
+  {
+   "name": "NASADYA",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10777\r"
+   ]
+  },
+  {
+   "name": "National Negro Network",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1954)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10285\r"
+   ]
+  },
+  {
+   "name": "Natrion",
+   "aliases": [
+    "Natrion LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10796\r"
+   ]
+  },
+  {
+   "name": "Nee Plata Law",
+   "aliases": [
+    "Nee Plata Law LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Law, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10564\r"
+   ]
+  },
+  {
+   "name": "Neocova",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10731\r"
+   ]
+  },
+  {
+   "name": "Nephra",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10806\r"
+   ]
+  },
+  {
+   "name": "NetherRealm Studios",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1992)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10850\r"
+   ]
+  },
+  {
+   "name": "NetSpeed Systems",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10657\r"
+   ]
+  },
+  {
+   "name": "Network Geographics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10286\r"
+   ]
+  },
+  {
+   "name": "Neurovision Medical Products",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1973)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10425\r"
+   ]
+  },
+  {
+   "name": "Neutral Design Studio",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10450\r"
+   ]
+  },
+  {
+   "name": "Nine Four Ventures",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10678\r"
+   ]
+  },
+  {
+   "name": "Nourish Net",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10671\r"
+   ]
+  },
+  {
+   "name": "Nuvestan",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10763\r"
+   ]
+  },
+  {
+   "name": "Ocient",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10658\r"
+   ]
+  },
+  {
+   "name": "Octopart",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10485\r"
+   ]
+  },
+  {
+   "name": "Ogloza Fortney LLP",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10548\r"
+   ]
+  },
+  {
+   "name": "one",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10289\r"
+   ]
+  },
+  {
+   "name": "Onesoftdigm (OSD)",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10766\r"
+   ]
+  },
+  {
+   "name": "Opal Kelly Incorporated",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2004)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10585\r"
+   ]
+  },
+  {
+   "name": "Open Prairie Ventures",
+   "aliases": [
+    "Open Prairie Ventures, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10728\r"
+   ]
+  },
+  {
+   "name": "Optivolt",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10607\r"
+   ]
+  },
+  {
+   "name": "Orali Health",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10512\r"
+   ]
+  },
+  {
+   "name": "OrangeQC",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10292\r"
+   ]
+  },
+  {
+   "name": "Orate",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10456\r"
+   ]
+  },
+  {
+   "name": "Orbital",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10692\r"
+   ]
+  },
+  {
+   "name": "Orchard",
+   "aliases": [
+    "Orchard, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10558\r"
+   ]
+  },
+  {
+   "name": "Origin Ventures",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10630\r"
+   ]
+  },
+  {
+   "name": "OSO Technologies",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10293\r"
+   ]
+  },
+  {
+   "name": "Otobot",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10925\r"
+   ]
+  },
+  {
+   "name": "Outfield",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10452\r"
+   ]
+  },
+  {
+   "name": "Pangea Properties",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10477\r"
+   ]
+  },
+  {
+   "name": "Pansophic Systems",
+   "aliases": [
+    "Pansophic Systems, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1969)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10717\r"
+   ]
+  },
+  {
+   "name": "Pantheon Systems",
+   "aliases": [
+    "Pantheon Systems Inc"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10389\r"
+   ]
+  },
+  {
+   "name": "Parakweet",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10390\r"
+   ]
+  },
+  {
+   "name": "Parallel Works",
+   "aliases": [
+    "Parallel Works Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10693\r"
+   ]
+  },
+  {
+   "name": "Pay By Group",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10391\r"
+   ]
+  },
+  {
+   "name": "Pelago",
+   "aliases": [
+    "Pelago, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10478\r"
+   ]
+  },
+  {
+   "name": "Penrose Brewing Company",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10362\r"
+   ]
+  },
+  {
+   "name": "Perimeter Advisors",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2004)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10631\r"
+   ]
+  },
+  {
+   "name": "Petronics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10493\r"
+   ]
+  },
+  {
+   "name": "PhiOptics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10298\r"
+   ]
+  },
+  {
+   "name": "Photonic Technologies",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, , founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10800\r"
+   ]
+  },
+  {
+   "name": "Pick'n Run",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10426\r"
+   ]
+  },
+  {
+   "name": "Pickled Stamps",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, iSchool, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10826\r"
+   ]
+  },
+  {
+   "name": "Pipeline Foods",
+   "aliases": [
+    "Pipeline Foods LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10735\r"
+   ]
+  },
+  {
+   "name": "Pocket Aces",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10500\r"
+   ]
+  },
+  {
+   "name": "PocketPet",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10818\r"
+   ]
+  },
+  {
+   "name": "Poll Everywhere",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10523\r"
+   ]
+  },
+  {
+   "name": "Ponce Realty Group",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10586\r"
+   ]
+  },
+  {
+   "name": "Populix",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10768\r"
+   ]
+  },
+  {
+   "name": "Postini",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10596\r"
+   ]
+  },
+  {
+   "name": "Prairiefire Consulting",
+   "aliases": [
+    "Prairiefire Consulting, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10392\r"
+   ]
+  },
+  {
+   "name": "Primary Global Research",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2004)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10393\r"
+   ]
+  },
+  {
+   "name": "PrintEco",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10300\r"
+   ]
+  },
+  {
+   "name": "Product Manufactory",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10331\r"
+   ]
+  },
+  {
+   "name": "Proteus Digital Health",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2001)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10301\r"
+   ]
+  },
+  {
+   "name": "Protonex Technology",
+   "aliases": [
+    "Protonex Technology Corporation"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2000)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10694\r"
+   ]
+  },
+  {
+   "name": "Qfpay",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10813\r"
+   ]
+  },
+  {
+   "name": "Qred",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10608\r"
+   ]
+  },
+  {
+   "name": "QSM Diagnostics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10641\r"
+   ]
+  },
+  {
+   "name": "Quantum Marketing Communications",
+   "aliases": [
+    "Quantum Marketing Communications, LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10695\r"
+   ]
+  },
+  {
+   "name": "Quicket Solutions",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10427\r"
+   ]
+  },
+  {
+   "name": "Rao Research and Consulting",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10303\r"
+   ]
+  },
+  {
+   "name": "RATIO Architects",
+   "aliases": [
+    "RATIO Architects, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 1982)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10711\r"
+   ]
+  },
+  {
+   "name": "Realmware",
+   "aliases": [
+    "Realmware Corporation"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10436\r"
+   ]
+  },
+  {
+   "name": "Recurly",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10394\r"
+   ]
+  },
+  {
+   "name": "Recykal",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10801\r"
+   ]
+  },
+  {
+   "name": "Red Clay Digital",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10696\r"
+   ]
+  },
+  {
+   "name": "Red Cup Distillery",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10621\r"
+   ]
+  },
+  {
+   "name": "Redcarpet",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10524\r"
+   ]
+  },
+  {
+   "name": "REO Speedwagon",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1967)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10306\r"
+   ]
+  },
+  {
+   "name": "Repairtech International",
+   "aliases": [
+    "Repairtech International, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1978)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10707\r"
+   ]
+  },
+  {
+   "name": "ReSchedule Med",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10467\r"
+   ]
+  },
+  {
+   "name": "ResetSmile",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2022)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10852\r"
+   ]
+  },
+  {
+   "name": "Revery AI",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10803\r"
+   ]
+  },
+  {
+   "name": "rf IDEAS",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1996)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10887\r"
+   ]
+  },
+  {
+   "name": "RingWing",
+   "aliases": [
+    "RingWing, LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, FAA, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10531\r"
+   ]
+  },
+  {
+   "name": "Rithmio",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10307\r"
+   ]
+  },
+  {
+   "name": "Rivet Ventures",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10309\r"
+   ]
+  },
+  {
+   "name": "Rocky Rococo",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Law, founded 1974)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10660\r"
+   ]
+  },
+  {
+   "name": "RogerEbert.com",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2003)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10661\r"
+   ]
+  },
+  {
+   "name": "Royal Properties",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1979)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10697\r"
+   ]
+  },
+  {
+   "name": "Runtime Verification",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10310\r"
+   ]
+  },
+  {
+   "name": "SafeBase",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10758\r"
+   ]
+  },
+  {
+   "name": "Salesforce Essentials",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10305\r"
+   ]
+  },
+  {
+   "name": "Samara Aerospace",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2022)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10947\r"
+   ]
+  },
+  {
+   "name": "Sanders RF Consulting",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10946\r"
+   ]
+  },
+  {
+   "name": "Scapegoat",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10448\r"
+   ]
+  },
+  {
+   "name": "Scheedule",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10486\r"
+   ]
+  },
+  {
+   "name": "Scott Morrison Consulting",
+   "aliases": [
+    "Scott Morrison Consulting, LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10677\r"
+   ]
+  },
+  {
+   "name": "Search Party",
+   "aliases": [
+    "Search Party LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, iSchool, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10593\r"
+   ]
+  },
+  {
+   "name": "Sense Photonics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10587\r"
+   ]
+  },
+  {
+   "name": "Sensely",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10396\r"
+   ]
+  },
+  {
+   "name": "Sequoia Realty Group",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 1993)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10640\r"
+   ]
+  },
+  {
+   "name": "Serionix",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10313\r"
+   ]
+  },
+  {
+   "name": "Shadow Safe",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10578\r"
+   ]
+  },
+  {
+   "name": "Shrimpy",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10732\r"
+   ]
+  },
+  {
+   "name": "SiByte",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1998)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10454\r"
+   ]
+  },
+  {
+   "name": "Silverscreen",
+   "aliases": [
+    "Silverscreen, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10316\r"
+   ]
+  },
+  {
+   "name": "SimBioSys",
+   "aliases": [
+    "SimBioSys, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10555\r"
+   ]
+  },
+  {
+   "name": "Simply AI Talent",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2022)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10821\r"
+   ]
+  },
+  {
+   "name": "SimplyBe",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10825\r"
+   ]
+  },
+  {
+   "name": "Skinny Souping",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10676\r"
+   ]
+  },
+  {
+   "name": "Skyqraft",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10781\r"
+   ]
+  },
+  {
+   "name": "Slice Rides",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10415\r"
+   ]
+  },
+  {
+   "name": "Smart Dating Academy",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2009)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10318\r"
+   ]
+  },
+  {
+   "name": "SmartHealth Activator",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Media, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10428\r"
+   ]
+  },
+  {
+   "name": "SnapCheck",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10397\r"
+   ]
+  },
+  {
+   "name": "Snapshot Energy",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10738\r"
+   ]
+  },
+  {
+   "name": "Snooz",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10319\r"
+   ]
+  },
+  {
+   "name": "Soil Diagnostics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10320\r"
+   ]
+  },
+  {
+   "name": "SolarBOS",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2004)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10490\r"
+   ]
+  },
+  {
+   "name": "Solihull Alternative Provision Multi Academy Trust",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2022)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10943\r"
+   ]
+  },
+  {
+   "name": "Solstice",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2001)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10577\r"
+   ]
+  },
+  {
+   "name": "Someoddpilot",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 1999)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10702\r"
+   ]
+  },
+  {
+   "name": "Sonistic",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10322\r"
+   ]
+  },
+  {
+   "name": "SoundJam MP",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1998)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10323\r"
+   ]
+  },
+  {
+   "name": "Specsight",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2026)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10926\r"
+   ]
+  },
+  {
+   "name": "Spindle",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10488\r"
+   ]
+  },
+  {
+   "name": "SponsorNet New Media",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 1995)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10325\r"
+   ]
+  },
+  {
+   "name": "Stackend Solutions",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10514\r"
+   ]
+  },
+  {
+   "name": "Sting",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10698\r"
+   ]
+  },
+  {
+   "name": "Strand Therapeutics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10772\r"
+   ]
+  },
+  {
+   "name": "Strikingly",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10588\r"
+   ]
+  },
+  {
+   "name": "StudyCloud",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10487\r"
+   ]
+  },
+  {
+   "name": "Substrate",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2023)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10895\r"
+   ]
+  },
+  {
+   "name": "Sugar Monkey Cupcakes",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10672\r"
+   ]
+  },
+  {
+   "name": "Sugarbox",
+   "aliases": [
+    "Sugarbox Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10398\r"
+   ]
+  },
+  {
+   "name": "Sun King",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10749\r"
+   ]
+  },
+  {
+   "name": "Sunniemade",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10809\r"
+   ]
+  },
+  {
+   "name": "Suze Orman Financial Group",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, SW, founded 1987)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10633\r"
+   ]
+  },
+  {
+   "name": "SwaTaleem",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Education, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10752\r"
+   ]
+  },
+  {
+   "name": "Syapse",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10623\r"
+   ]
+  },
+  {
+   "name": "Synergy Law Group",
+   "aliases": [
+    "Synergy Law Group, LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Law, founded 2000)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10429\r"
+   ]
+  },
+  {
+   "name": "TaniHub",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10764\r"
+   ]
+  },
+  {
+   "name": "Tanso Biosciences",
+   "aliases": [
+    "Tanso Biosciences, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10638\r"
+   ]
+  },
+  {
+   "name": "TapCommerce",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10363\r"
+   ]
+  },
+  {
+   "name": "TeaSquares",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10496\r"
+   ]
+  },
+  {
+   "name": "Teneez",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10751\r"
+   ]
+  },
+  {
+   "name": "The Boss Up",
+   "aliases": [
+    "The Boss Up LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10816\r"
+   ]
+  },
+  {
+   "name": "The Luminary Collective",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2023)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10945\r"
+   ]
+  },
+  {
+   "name": "Third Wave Coffee",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10775\r"
+   ]
+  },
+  {
+   "name": "TiE Angels",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10334\r"
+   ]
+  },
+  {
+   "name": "Tiesta Tea",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10335\r"
+   ]
+  },
+  {
+   "name": "Toberman Becker Wealth",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, ACES, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10973\r"
+   ]
+  },
+  {
+   "name": "Tokarz Group Advisers",
+   "aliases": [
+    "Tokarz Group Advisers LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2006)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10430\r"
+   ]
+  },
+  {
+   "name": "tomford Design",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 1998)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10637\r"
+   ]
+  },
+  {
+   "name": "Top Tier Lessons",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2022)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10822\r"
+   ]
+  },
+  {
+   "name": "Topix",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2002)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10399\r"
+   ]
+  },
+  {
+   "name": "Toro",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10304\r"
+   ]
+  },
+  {
+   "name": "Touchlight Innovations",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10538\r"
+   ]
+  },
+  {
+   "name": "TrackBill",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10338\r"
+   ]
+  },
+  {
+   "name": "Trala",
+   "aliases": [
+    "Trala, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10511\r"
+   ]
+  },
+  {
+   "name": "Transocean",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 1974)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10339\r"
+   ]
+  },
+  {
+   "name": "Trapeze Networks",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2002)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10400\r"
+   ]
+  },
+  {
+   "name": "Traverse Science",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, LAS, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10610\r"
+   ]
+  },
+  {
+   "name": "Trimpe Music Publishing",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2007)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10675\r"
+   ]
+  },
+  {
+   "name": "True Advantage",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2017)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10501\r"
+   ]
+  },
+  {
+   "name": "Turkbox",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10534\r"
+   ]
+  },
+  {
+   "name": "Twyngo",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10401\r"
+   ]
+  },
+  {
+   "name": "Umamy",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2025)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10928\r"
+   ]
+  },
+  {
+   "name": "Upstart Power",
+   "aliases": [
+    "Upstart Power, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10699\r"
+   ]
+  },
+  {
+   "name": "Urban Brain and Body",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10441\r"
+   ]
+  },
+  {
+   "name": "Verge Pets",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10635\r"
+   ]
+  },
+  {
+   "name": "Verplex",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1996)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10402\r"
+   ]
+  },
+  {
+   "name": "Vibe",
+   "aliases": [
+    "Vibe, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10403\r"
+   ]
+  },
+  {
+   "name": "ViroCyt",
+   "aliases": [
+    "ViroCyt, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10547\r"
+   ]
+  },
+  {
+   "name": "Virtroid",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10664\r"
+   ]
+  },
+  {
+   "name": "VirtualSpeech",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2015)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10497\r"
+   ]
+  },
+  {
+   "name": "Vitamail",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Engineering, founded 2024)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10890\r"
+   ]
+  },
+  {
+   "name": "Vocareum",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10439\r"
+   ]
+  },
+  {
+   "name": "Voelker Litigation Group",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10674\r"
+   ]
+  },
+  {
+   "name": "Vonberg Valve",
+   "aliases": [
+    "Vonberg Valve, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 1971)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10708\r"
+   ]
+  },
+  {
+   "name": "Voxel",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10404\r"
+   ]
+  },
+  {
+   "name": "VSCO (Visual Supply Co)",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2011)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10405\r"
+   ]
+  },
+  {
+   "name": "Vuics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Business, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10804\r"
+   ]
+  },
+  {
+   "name": "Water High Creative",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2018)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10539\r"
+   ]
+  },
+  {
+   "name": "Watson IP Group, PLC",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Law, founded 2005)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10594\r"
+   ]
+  },
+  {
+   "name": "Wentsel Wealth Management",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2016)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10720\r"
+   ]
+  },
+  {
+   "name": "Whodini",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10406\r"
+   ]
+  },
+  {
+   "name": "Wicker Park Logistics",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2021)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10897\r"
+   ]
+  },
+  {
+   "name": "Williams Capital Advisors",
+   "aliases": [
+    "Williams Capital Advisors, LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Business, founded 2002)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10673\r"
+   ]
+  },
+  {
+   "name": "Workr",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2014)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10408\r"
+   ]
+  },
+  {
+   "name": "Workspot",
+   "aliases": [
+    "Workspot, Inc."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10407\r"
+   ]
+  },
+  {
+   "name": "Y Ventures",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10409\r"
+   ]
+  },
+  {
+   "name": "Yammer",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2008)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10468\r"
+   ]
+  },
+  {
+   "name": "Yellow Box",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2010)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10734\r"
+   ]
+  },
+  {
+   "name": "YoDJ",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2020)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10819\r"
+   ]
+  },
+  {
+   "name": "Zen Marketing",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2012)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10351\r"
+   ]
+  },
+  {
+   "name": "Zero Percent",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (student founders, Media, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10352\r"
+   ]
+  },
+  {
+   "name": "ZG Worldwide Consultants",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, LAS, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10508\r"
+   ]
+  },
+  {
+   "name": "Zlevor Design",
+   "aliases": [
+    "Zlevor Design LLC"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, FAA, founded 2019)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10776\r"
+   ]
+  },
+  {
+   "name": "ZowPow",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "From the university's Illini-Founded Companies list (alumni founders, Engineering, founded 2013)",
+   "sources": [
+    "https://entrepreneurship.illinois.edu/node/10525"
+   ]
   }
  ],
  "excluded": {
@@ -1623,10 +6476,6 @@
    {
     "name": "SpaceX",
     "reason": "Elon Musk did not study at UIUC (PayPal counts through Levchin and Nosek)"
-   },
-   {
-    "name": "Mosaic",
-    "reason": "The browser was a product built at UIUC's NCSA, not a company; its makers then founded Mosaic Communications, renamed Netscape (which counts)"
    },
    {
     "name": "NCSA Mosaic",
@@ -1739,6 +6588,10 @@
    {
     "name": "National Wheelchair Basketball Association",
     "reason": "Founded at UIUC by Tim Nugent, a staff member who had not studied there"
+   },
+   {
+    "name": "Intel",
+    "reason": "Founded by Robert Noyce and Gordon Moore; neither studied at UIUC"
    }
   ]
  },

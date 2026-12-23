@@ -23,6 +23,7 @@
     return String(s == null ? '' : s)
       .normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
       .toLowerCase()
+      .replace(/[α-ω]/g, c => ' ' + (GREEK[c] || '') + ' ')   // ΤΚΕ -> tau kappa epsilon
       .replace(/&amp;/g, '&').replace(/&/g, ' and ')
       .replace(/['’‘`´]/g, '')            // joe's -> joes
       .replace(/[^a-z0-9]+/g, ' ')
@@ -34,6 +35,10 @@
       .replace(/\b(i{1,3}|iv|v)\b/g, r => ROMAN[r])
   }
   const ROMAN = { i: '1', ii: '2', iii: '3', iv: '4', v: '5' }
+  // Greek letters typed on a Greek keyboard, spelled out the way the lists name them.
+  const GREEK = Object.fromEntries([...'αβγδεζηθικλμνξοπρςστυφχψω'].map((c, k) => [c, [
+    'alpha', 'beta', 'gamma', 'delta', 'epsilon', 'zeta', 'eta', 'theta', 'iota', 'kappa', 'lambda', 'mu', 'nu',
+    'xi', 'omicron', 'pi', 'rho', 'sigma', 'sigma', 'tau', 'upsilon', 'phi', 'chi', 'psi', 'omega'][k]]))
 
   function tokens(norm) { return norm ? norm.split(' ') : [] }
 
