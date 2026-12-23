@@ -523,6 +523,14 @@
       {
         "name": "Light Pole",
         "reason": "Too generic. Lamp posts are everywhere on campus, so they aren't a named Quad fixture."
+      },
+      {
+        "name": "Missionaries",
+        "reason": "People, not a physical feature (same as Quad preachers)."
+      },
+      {
+        "name": "Frisbee",
+        "reason": "An activity, not something physically on the Quad."
       }
     ]
   },

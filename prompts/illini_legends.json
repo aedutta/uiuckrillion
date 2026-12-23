@@ -1467,6 +1467,20 @@
         "https://en.wikipedia.org/wiki/Zvonimir_Ivišić"
       ],
       "status": "open"
+    },
+    {
+      "status": "open",
+      "name": "Quentin Coleman",
+      "aliases": [
+        "Q Coleman",
+        "Quentin"
+      ],
+      "tier": "schooler",
+      "area": "men's basketball; 2026-present; G (USA U18 team; led the Illini with 24 vs Penn State)",
+      "sources": [
+        "https://fightingillini.com/news/2026/4/19/mens-basketball-coleman-signs-with-fighting-illini",
+        "player report"
+      ]
     }
   ],
   "excluded": {

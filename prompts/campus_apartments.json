@@ -677,6 +677,22 @@
       "sources": [
         "https://jsmliving.com/buildings"
       ]
+    },
+    {
+      "status": "open",
+      "name": "303 S. Wright",
+      "aliases": [
+        "303 S Wright",
+        "303 South Wright",
+        "303 Wright",
+        "Wright Street Apartments"
+      ],
+      "tier": "deep_cut",
+      "area": "303 S Wright St, Champaign (JSM)",
+      "sources": [
+        "https://jsmliving.com/node/129611",
+        "player report"
+      ]
     }
   ],
   "excluded": {

@@ -2221,6 +2221,14 @@
       {
         "name": "Jefferson Park",
         "reason": "Jefferson Park is a Chicago neighborhood (community area 11) inside city limits, not a suburb. Same treatment as Edison Park and Norwood Park."
+      },
+      {
+        "name": "Bloomington",
+        "reason": "Bloomington-Normal is in central Illinois, about an hour from C-U, not a Chicago suburb."
+      },
+      {
+        "name": "Normal",
+        "reason": "Bloomington-Normal is in central Illinois, about an hour from C-U, not a Chicago suburb."
       }
     ]
   },

@@ -492,6 +492,10 @@
       {
         "name": "Marie Curie",
         "reason": "Marie Curie had no UIUC connection. She studied and worked in Paris."
+      },
+      {
+        "name": "Albert Einstein",
+        "reason": "No UIUC connection."
       }
     ]
   },

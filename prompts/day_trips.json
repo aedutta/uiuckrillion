@@ -1070,6 +1070,10 @@
       {
         "name": "s51dev.smilepolitely.com source (Turkey Run)",
         "reason": "Dev-mirror domain, not a real published source; removed."
+      },
+      {
+        "name": "Savoy",
+        "reason": "Right next to Champaign, so not a day trip."
       }
     ]
   },

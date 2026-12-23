@@ -1253,6 +1253,10 @@
       {
         "name": "SGD Tofu House",
         "reason": "This is SGD Tofu & Korean BBQ (SGD Tofu House), which is real and open per the ExperienceCU July 2026 map. But its address is 707 S 6th St #105, south of Green, so it fails the scope's Green St address rule. It could count under a lenient corner rule, the same call as Panda Express and Cravings."
+      },
+      {
+        "name": "Zhangliang Malatang",
+        "reason": "Real, but it is at 607 S. Sixth St., just off Green. It counts on the Chinese food list."
       }
     ]
   },

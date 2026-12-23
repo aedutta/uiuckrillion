@@ -1242,6 +1242,23 @@
       "sources": [
         "https://ece.illinois.edu/about/dailybyte"
       ]
+    },
+    {
+      "status": "open",
+      "name": "Naya Indian Cuisine",
+      "aliases": [
+        "Naya",
+        "Naya's",
+        "Nayas",
+        "Naya's Cuisine",
+        "NAYA"
+      ],
+      "tier": "rare",
+      "area": "Campustown Champaign (212 E. Green St.) - upscale Indian",
+      "sources": [
+        "https://www.doordash.com/store/naya-indian-cuisine-26114827/",
+        "player report"
+      ]
     }
   ],
   "excluded": {
@@ -1263,6 +1280,14 @@
       {
         "name": "Krannert (alias on Krannert Art Museum)",
         "reason": "It clashes with Krannert Center, so map bare 'Krannert' only to Krannert Center."
+      },
+      {
+        "name": "Circle K",
+        "reason": "A gas station, not a date spot. It counts on the late-night food list."
+      },
+      {
+        "name": "Allen Hall",
+        "reason": "A residence hall, not a date spot."
       }
     ]
   },

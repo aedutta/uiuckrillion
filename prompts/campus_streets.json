@@ -881,6 +881,10 @@
       {
         "name": "George Huff Drive",
         "reason": "Real, but OpenStreetMap places it in Southeast Urbana (lat about 40.092), far outside the scope. The harvest's 'Champaign (campus drive)' tag was wrong and is corrected to Urbana. Dropped the unsourced alias 'Huff Drive'."
+      },
+      {
+        "name": "Harvard Street",
+        "reason": "Real, but W. Harvard St. is southwest of downtown Champaign, west of Neil St., outside the Campustown box."
       }
     ],
     "rejected": [
@@ -907,6 +911,18 @@
       {
         "name": "Huff Drive (alias on George Huff Drive)",
         "reason": "Unsourced short form. Removed."
+      },
+      {
+        "name": "Yale Street",
+        "reason": "No Yale Street in or near Campustown."
+      },
+      {
+        "name": "Georgia Street",
+        "reason": "No Georgia Street in or near Campustown."
+      },
+      {
+        "name": "West",
+        "reason": "Too vague. Western Avenue (Urbana) counts."
       }
     ]
   },

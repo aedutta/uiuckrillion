@@ -761,6 +761,10 @@
       {
         "name": "McDonald's",
         "reason": "A fast-food chain, not a place where dessert is the main thing. McFlurries don't make it a dessert spot under the scope."
+      },
+      {
+        "name": "Circle K",
+        "reason": "A gas station, not a dessert spot. It counts on the late-night food list."
       }
     ]
   },
