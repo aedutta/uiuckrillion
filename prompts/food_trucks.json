@@ -210,14 +210,19 @@
    "aliases": [
     "Jurassic Grill truck",
     "Jurassic",
-    "Jurassic Grill food truck"
+    "Jurassic Grill food truck",
+    "Empanada House",
+    "Empanadas House",
+    "The Empanadas House"
    ],
    "tier": "schooler",
    "status": "open",
-   "area": "Dino-themed burger truck from the Green St restaurant, with Empanada House empanadas",
+   "area": "Dino-themed burger and empanada truck from the Green St restaurant; the empanadas are The Empanadas House's, a vendor at the 2017 Urbana truck rallies",
    "sources": [
     "https://www.smilepolitely.com/splog/jurassic-grill-restaurant-now-has-a-burger-and-empanada-food-truck/",
-    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/"
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://dailyillini.com/features/2017/06/29/urbana-food-truck-rallies-showcase-diverse-food-scene",
+    "https://www.allmenus.com/il/champaign/424068-the-empanadas-house/menu/"
    ]
   },
   {
@@ -309,13 +314,15 @@
     "Caribbean Grill food truck"
    ],
    "tier": "rare",
-   "status": "uncertain",
-   "area": "Jerk-chicken truck from 2015 (Thursdays at Goodwin and Oregon); became a Neil St restaurant in 2017",
+   "status": "closed",
+   "area": "Jerk-chicken truck from 2015 (Thursdays at Goodwin and Oregon); became a Neil St restaurant in 2017, which closed for good (one last lunch in Sept 2023)",
    "sources": [
     "https://dailyillini.com/uncategorized/2014/10/02/university-alumnus-planning-food-truck-for-caribbean-grill",
     "https://www.wandtv.com/news/caribbean-grill-food-truck-becomes-restaurant/article_ed9c0616-2f6e-5e84-8520-b3a4c3a055d7.html",
     "https://spoonuniversity.com/school/uiuc/the-5-best-uiuc-campus-food-trucks/",
-    "https://roaminghunger.com/food-trucks/champaign-il/"
+    "https://roaminghunger.com/food-trucks/champaign-il/",
+    "https://dailyillini.com/news/2017/05/24/caribbean-grill-set-open-permanent-location",
+    "https://www.smilepolitely.com/splog/get-one-final-taste-of-caribbean-grill-this-saturday/"
    ]
   },
   {
@@ -379,10 +386,11 @@
    ],
    "tier": "rare",
    "status": "open",
-   "area": "Chicago-style hot dog, burger and Italian beef truck on Springfield Ave by the engineering campus (near CIF)",
+   "area": "Chicago-style hot dog, burger and Italian beef trailer on Springfield Ave by CIF on the engineering campus; formerly Dave's Dogs",
    "sources": [
     "https://startpage.phoenix.aws.mapquest.com/us/illinois/chicago-grill-667793937",
-    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-hot-dogs/"
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-hot-dogs/",
+    "https://www.mapquest.com/us/illinois/chicago-grill-667793937"
    ]
   },
   {
@@ -393,11 +401,12 @@
     "Derald's truck"
    ],
    "tier": "deep_cut",
-   "status": "uncertain",
-   "area": "Breakfast and lunch truck by the Union and the Main Quad for 30+ years, called the longest-running campus truck in 2016; also ran a Law Building cafe. Current status unknown",
+   "status": "closed",
+   "area": "Breakfast and lunch truck on Mathews Ave by Noyes Lab and the Main Quad for 30+ years (longest-running campus truck in 2016); Maize later took over its campus truck spot",
    "sources": [
     "https://spoonuniversity.com/school/uiuc/the-5-best-uiuc-campus-food-trucks/",
-    "https://dailyillini.com/life_and_culture-stories/2010/09/06/catering-business-to-open-1st-diner-location"
+    "https://dailyillini.com/life_and_culture-stories/2010/09/06/catering-business-to-open-1st-diner-location",
+    "https://s51dev.smilepolitely.com/?p=177393"
    ]
   },
   {
@@ -458,9 +467,10 @@
    ],
    "tier": "deep_cut",
    "status": "open",
-   "area": "Chicago-style truck (Italian beef, pizza puffs) at a Washington St gas station in Urbana",
+   "area": "Black-owned Chicago-style truck (Italian beef, pizza puffs) since 2022, usually at the Shell at Washington and Lierman in Urbana",
    "sources": [
-    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/"
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://s51dev.smilepolitely.com/?p=185504"
    ]
   },
   {
@@ -474,7 +484,8 @@
    "status": "open",
    "area": "Paletas, Mexican ice cream and elote truck from the Urbana shop",
    "sources": [
-    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/"
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://www.chambanamoms.com/2020/10/06/la-michoacana-express-urbana/"
    ]
   },
   {
@@ -503,10 +514,11 @@
    ],
    "tier": "deep_cut",
    "status": "uncertain",
-   "area": "Event taco truck from the La Mixteca restaurant on Cunningham Ave, Urbana",
+   "area": "Taco truck you can book for events and offices, from the La Mixteca restaurant on Cunningham Ave, Urbana (around 2021); no recent public sightings",
    "sources": [
     "https://s51dev.smilepolitely.com/splog/get_tacos_at_your_event_with_la_mixtecas_taco_truck/",
-    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-tacos/"
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-tacos/",
+    "https://s51dev.smilepolitely.com/?p=186816"
    ]
   },
   {
@@ -619,7 +631,7 @@
    ],
    "tier": "deep_cut",
    "status": "open",
-   "area": "Campus dining's own truck; build-your-own Indian bowls on the Vet Med lot in fall 2026",
+   "area": "Truck on the Vet Med lot rotation in fall 2026 (build-your-own Indian bowls); may be campus dining's Good2Go truck under a new name",
    "sources": [
     "https://calendars.illinois.edu/detail/8322?eventId=33565052",
     "https://calendars.illinois.edu/detail/8322?eventId=33566650"
@@ -660,19 +672,24 @@
    ]
   },
   {
-   "name": "Good to Go truck",
+   "name": "Good2Go Food Truck",
    "aliases": [
+    "Good to Go truck",
     "Good2Go truck",
     "Good 2 Go truck",
-    "Good2Go food truck",
+    "Good 2 Go Food Truck",
     "Good to Go food truck",
-    "University Dining food truck"
+    "University Dining food truck",
+    "University Housing food truck"
    ],
-   "tier": "krillion",
-   "status": "uncertain",
-   "area": "University Dining's own truck; it can't get a county health permit, so campus inspects it itself",
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "University Housing's orange-and-blue dining truck with a world menu that changes weekly (dinner by ISR); still taking Illini Cash in fall 2025",
    "sources": [
-    "https://cam.illinois.edu/policies/mobile-food-vendor-policy/"
+    "https://cam.illinois.edu/policies/mobile-food-vendor-policy/",
+    "https://housing.illinois.edu/explore/blogs/dining-pro-tips",
+    "https://vetmed.illinois.edu/designgroup/portfolio-items/good-2-go-food-truck/",
+    "https://massmail.illinois.edu/massmail/593052759.html"
    ]
   },
   {
@@ -683,26 +700,13 @@
     "Chesters Barbecue"
    ],
    "tier": "krillion",
-   "status": "uncertain",
-   "area": "Festival BBQ truck from the owner of Project 47 in Mahomet; Urbana and Champaign rallies",
+   "status": "closed",
+   "area": "Competition BBQ truck from Mahomet's Brent Chester: Tumble Inn on Neil St (2013), Taste of C-U best food truck (2014), C-U rallies through 2019; no sign of it since",
    "sources": [
     "https://dailyillini.com/features/2017/06/29/urbana-food-truck-rallies-showcase-diverse-food-scene",
-    "https://champaign.org/event/1955047"
-   ]
-  },
-  {
-   "name": "The Snack Shack",
-   "aliases": [
-    "Snack Shack",
-    "Snack Shack & Ice Cream Truck",
-    "Snack Shack ice cream truck"
-   ],
-   "tier": "krillion",
-   "status": "uncertain",
-   "area": "Snack and ice cream truck at the 2017 Urbana and 2019 Champaign rallies",
-   "sources": [
-    "https://dailyillini.com/?p=162201",
-    "https://champaign.org/event/1955047"
+    "https://champaign.org/event/1955047",
+    "https://eatingtheworld.net/2013/08/14/discovering-chesters-bbq-in-champaign-il",
+    "https://mahometdaily.com/?p=8135"
    ]
   },
   {
@@ -754,9 +758,10 @@
    ],
    "tier": "krillion",
    "status": "open",
-   "area": "Chicago- and Greek-style gyros around Champaign",
+   "area": "Truck from the Niro's Gyros restaurants (Chicago- and Greek-style gyros), often around Champaign",
    "sources": [
-    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/"
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://www.doordash.com/store/niros-gyros-champaign-157007/"
    ]
   },
   {
@@ -820,6 +825,51 @@
    "tier": "krillion",
    "status": "open",
    "area": "Taco and burrito truck covering Champaign and Ford counties",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/"
+   ]
+  },
+  {
+   "name": "Sugga Shaii's Sweets",
+   "aliases": [
+    "Sugga Shaii's",
+    "Sugga Shaiis Sweets",
+    "Sugga Shay's Sweets",
+    "Sugga Shaii"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Bright pink truck from a Southern-style bakery (cake jars, chocolate turtles); Champaign Farmers' Market on Tuesdays, rolling since 2023",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://chambanatoday.com/?p=2358"
+   ]
+  },
+  {
+   "name": "Marnie's Minis",
+   "aliases": [
+    "Marnies Minis",
+    "Marnie's Mini Donuts",
+    "Marnie's",
+    "Marnies"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Pink truck with iced coffee and snack-size mini donuts, new in C-U",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/"
+   ]
+  },
+  {
+   "name": "Levi's Chuck Wagon",
+   "aliases": [
+    "Levis Chuck Wagon",
+    "Levi's Chuckwagon",
+    "Levis Chuckwagon"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Burgers, ribeyes and pork chops; new to Champaign County",
    "sources": [
     "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/"
    ]
@@ -890,25 +940,27 @@
     "Honey Pie truck"
    ],
    "tier": "krillion",
-   "status": "uncertain",
-   "area": "Mini-pie truck at Urbana's Market at the Square and the 2019 Champaign truck rally; its website is now gone",
+   "status": "closed",
+   "area": "Mini-pie truck at Urbana's Market at the Square and the 2019 Champaign truck rally; its website is gone and it's missing from the 2026 truck guide",
    "sources": [
     "https://champaign.org/event/1955047",
-    "https://www.smilepolitely.com/splog/treat_yourself_to_oh_honey_pie/"
+    "https://www.smilepolitely.com/splog/treat_yourself_to_oh_honey_pie/",
+    "https://dev.foodtrucksin.com/oh-honey-pie-truck"
    ]
   },
   {
-   "name": "The Empanadas House",
+   "name": "Izalco Grill",
    "aliases": [
-    "Empanadas House",
-    "Empanada House"
+    "Izalco",
+    "Izalco food truck",
+    "Izalco truck",
+    "Izalco Grill truck"
    ],
    "tier": "krillion",
-   "status": "uncertain",
-   "area": "Empanada vendor at the 2017 Urbana truck rallies; its empanadas later rode on the Jurassic Grill truck",
+   "status": "open",
+   "area": "Food truck in C-U; added from a player report (2026-12-23)",
    "sources": [
-    "https://dailyillini.com/features/2017/06/29/urbana-food-truck-rallies-showcase-diverse-food-scene",
-    "https://www.smilepolitely.com/splog/jurassic-grill-restaurant-now-has-a-burger-and-empanada-food-truck/"
+    "player report, krillion errata sheet, 2026-12-23"
    ]
   }
  ],
@@ -976,21 +1028,23 @@
  },
  "review": {
   "alias_collisions": [
-   "Chicago Grill takes \"Dave's Dogs\": a ChambanaMoms list says Chicago Grill was formerly Dave's Dogs (the old 5th and Green late-night hot dog truck)",
-   "Good to Go truck (2019-22 policy) and Dinin' Illini Food Truck (2026 calendar) are both campus dining trucks and may be the same vehicle; kept separate"
+   "Chicago Grill takes \"Dave's Dogs\": an older ChambanaMoms truck guide calls Chicago Grill (1301 W Springfield) \"formerly Dave's Dogs\", the old 5th and Green late-night hot dog truck",
+   "Good2Go Food Truck (University Housing, active fall 2025) and Dinin' Illini Food Truck (Vet Med lot, fall 2026) may be the same campus dining vehicle renamed; no source links them, so kept separate",
+   "Jurassic Grill takes \"Empanada House\": The Empanadas House sells out of Jurassic Grill at 404 E Green and its empanadas ride on the Jurassic Grill truck; merged into that answer"
   ],
   "closed_or_uncertain": [
    "Cracked: The Egg Came First: closed - Yellow breakfast truck started by 2012 grads; the truck left C-U in 2020, the Green St restaurant stays",
    "Pandamonium Doughnuts: closed - Doughnut truck from 2014; Best of C-U food truck 2020 and 2021; closed for good in 2025",
-   "Derald's: uncertain - Breakfast and lunch truck by the Union and the Main Quad for 30+ years, called the longest-running campus truck in 2016; also ran a Law Building cafe. Current status unknown",
-   "Caribbean Grill: uncertain - Jerk-chicken truck from 2015 (Thursdays at Goodwin and Oregon); became a Neil St restaurant in 2017",
+   "Caribbean Grill: closed - Jerk-chicken truck from 2015 (Thursdays at Goodwin and Oregon); became a Neil St restaurant in 2017, which closed for good (one last lunch in Sept 2023)",
    "Dragon Fire Pizza: closed - Wood-fired pizza truck at Market at the Square; moved to Naperville in fall 2020",
-   "La Mixteca taco truck: uncertain - Event taco truck from the La Mixteca restaurant on Cunningham Ave, Urbana",
-   "Good to Go truck: uncertain - University Dining's own truck; it can't get a county health permit, so campus inspects it itself",
-   "Chester's BBQ: uncertain - Festival BBQ truck from the owner of Project 47 in Mahomet; Urbana and Champaign rallies",
-   "The Snack Shack: uncertain - Snack and ice cream truck at the 2017 Urbana and 2019 Champaign rallies",
-   "Oh, Honey Pie!: uncertain - Mini-pie truck at Urbana's Market at the Square and the 2019 Champaign truck rally; its website is now gone",
-   "The Empanadas House: uncertain - Empanada vendor at the 2017 Urbana truck rallies; its empanadas later rode on the Jurassic Grill truck"
+   "Derald's: closed - Breakfast and lunch truck on Mathews Ave by Noyes Lab and the Main Quad for 30+ years (longest-running campus truck in 2016); Maize later took over its campus truck spot",
+   "La Mixteca taco truck: uncertain - Taco truck you can book for events and offices, from the La Mixteca restaurant on Cunningham Ave, Urbana (around 2021); no recent public sightings",
+   "Chester's BBQ: closed - Competition BBQ truck from Mahomet's Brent Chester: Tumble Inn on Neil St (2013), Taste of C-U best food truck (2014), C-U rallies through 2019; no sign of it since",
+   "Oh, Honey Pie!: closed - Mini-pie truck at Urbana's Market at the Square and the 2019 Champaign truck rally; its website is gone and it's missing from the 2026 truck guide",
+   "The Snack Shack: removed - only seen in the 2017 Urbana and 2019 Champaign rally vendor lists; no page, location or later sighting, and the name is generic",
+   "The Empanadas House: merged into Jurassic Grill (see alias_collisions)",
+   "Single-source trucks (only the undated 2026 ChambanaMoms guide; no second source found in search): Taqueria El Goso, Cocina Latina, Keke's Lemonade, The Mix BBQ, Mini Bronuts, Lucky Eddy's Wok-n-Roll, Cafecito Cubano, Guerrero Azteca, The German Food Truck, Marnie's Minis, Levi's Chuck Wagon; La Guera's Kitchen rests on one Smile Politely post",
+   "Not added, leads only: Marrakesh Grill (gyro truck seen downtown Champaign in an undated Smile Politely review, s51dev.smilepolitely.com/?p=185786); The Burrito Lab food trailer (announced Dec 2025 to open in 2026, foodtruckoperator.com; no sign it opened)"
   ],
   "untiered": []
  }
