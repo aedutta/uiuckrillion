@@ -598,9 +598,46 @@
       setHeight(h)
       el.height.textContent = fmtFt(k === 1 ? ft : ftAt(h))
       if (k < 1) requestAnimationFrame(frame)
-      else setTimeout(() => revealCard(p, answer, typed, tierKey, ft), t ? 200 : 350)
+      else setTimeout(() => revealCard(p, answer, typed, tierKey, ft), t ? tierFx(tierKey) : 350)
     }
     requestAnimationFrame(frame)
+  }
+
+  // Each tier finishes differently at the top of the stalk: popcorn pops, leaves drift down,
+  // a bird flies past, the bell rings, and a Cornion bursts. Visual only; returns how long to
+  // wait before the reveal card so the effect is seen. Skipped with reduced motion.
+  function tierFx(tierKey) {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return 200
+    const box = document.createElement('div')
+    box.className = 'fx'
+    const add = (cls, vars, html) => {
+      const n = document.createElement('i')
+      n.className = cls
+      for (const [k, v] of Object.entries(vars)) n.style.setProperty(k, v)
+      if (html) n.innerHTML = html
+      box.appendChild(n)
+    }
+    if (tierKey === 'plankton') {
+      for (let n = 0; n < 7; n++) add('fx-kernel', { '--dx': `${rand(-48, 48)}px`, '--dy': `${rand(-75, -35)}px`, '--r': `${rand(-220, 220)}deg`, '--d': `${n * 45}ms` })
+      Sound.pop()
+    } else if (tierKey === 'schooler') {
+      for (let n = 0; n < 4; n++) add('fx-leaf', { '--dx': `${rand(-55, 55)}px`, '--d': `${n * 110}ms` })
+    } else if (tierKey === 'rare') {
+      add('fx-bird', {}, PixelIcons.svg('bird'))
+      for (let n = 0; n < 3; n++) add('fx-wind', { '--y': `${-34 + n * 20}px`, '--d': `${n * 130}ms` })
+    } else if (tierKey === 'deep_cut') {
+      for (let n = 0; n < 3; n++) add('fx-ring', { '--d': `${n * 230}ms` })
+      Sound.bell()
+    } else if (tierKey === 'krillion') {
+      const colors = ['#ff6728', '#ffd84d', '#fff3d6', '#f7c843']
+      for (let n = 0; n < 20; n++) {
+        const a = n / 20 * 2 * Math.PI + rand(-0.15, 0.15), r = rand(65, 125)
+        add('fx-spark', { '--dx': `${(Math.cos(a) * r).toFixed(1)}px`, '--dy': `${(Math.sin(a) * r).toFixed(1)}px`, '--c': colors[n % 4], '--d': `${Math.round(rand(0, 120))}ms` })
+      }
+    }
+    tip.appendChild(box)
+    setTimeout(() => box.remove(), 2000)
+    return { plankton: 380, schooler: 320, rare: 750, deep_cut: 650, krillion: 750 }[tierKey] || 200
   }
 
   function revealCard(p, answer, typed, tierKey, ft) {

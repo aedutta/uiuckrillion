@@ -176,6 +176,20 @@
       'kkkkkkkkkk..',
     ],
   }
+  ART.bird = [
+    '............',
+    '............',
+    '.kk.........',
+    'kbbk........',
+    '.kbbk...kkk.',
+    '..kbbkkkbbbk',
+    '.kbbbbbbbnbo',
+    'kbbbbbbbbbk.',
+    '.kkbbbbbbk..',
+    '...kkkkkk...',
+    '............',
+    '............',
+  ]
   ART.down = ART.up.slice().reverse()
 
   const cache = {}

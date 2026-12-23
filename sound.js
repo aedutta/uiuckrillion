@@ -124,6 +124,15 @@
       const notes = { plankton: [0], schooler: [0, 2], rare: [0, 2, 3], deep_cut: [0, 2, 3, 5] }[tier] || [0]
       notes.forEach((n, k) => tone({ type: 'triangle', freq: SCALE[n], start: k * 0.09, dur: 0.45, vol: 0.18 }))
     },
+    // Tier effects at the top of the stalk (game.js tierFx): popcorn pops, the Bell Tower rings.
+    pop() { [0, 0.07, 0.13, 0.22, 0.3].forEach((s, k) => tone({ type: 'square', freq: 1500 - k * 120, to: 420, start: s, dur: 0.035, vol: 0.05 })) },
+    bell() {
+      ;[[1318.5, 0], [1046.5, 0.34]].forEach(([f, s]) => {
+        tone({ type: 'sine', freq: f, start: s, dur: 1.4, vol: 0.1 })
+        tone({ type: 'sine', freq: f * 2.76, start: s, dur: 0.45, vol: 0.025 })
+        tone({ type: 'triangle', freq: f / 2, start: s, dur: 1.1, vol: 0.05 })
+      })
+    },
     done() { [0, 3, 5].forEach((n, k) => tone({ type: 'triangle', freq: SCALE[n], start: k * 0.12, dur: 0.5, vol: 0.15 })) },
   }
 
