@@ -218,7 +218,7 @@
       "aliases": [
         "Shawarma"
       ],
-      "tier": "schooler",
+      "tier": "plankton",
       "status": "open",
       "area": "627 E. Green St., Champaign",
       "sources": [
@@ -271,7 +271,7 @@
         "Pho 911",
         "Bangkok Thai Restaurant"
       ],
-      "tier": "rare",
+      "tier": "plankton",
       "status": "open",
       "area": "410 E. Green St., Champaign",
       "sources": [
@@ -406,7 +406,7 @@
         "Midsummer Lounge",
         "Mid-Summer Lounge"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "623 E. Green St., Champaign",
       "sources": [
@@ -871,8 +871,8 @@
         "Qdoba Mexican Grill"
       ],
       "tier": "deep_cut",
-      "status": "closed",
-      "area": "Green St., Champaign (closed 2013); Illini Union, 1401 W. Green St., Urbana (former)",
+      "status": "open",
+      "area": "Green St., Champaign (closed 2013); Illini Union, 1401 W. Green St., Urbana (former); reopened in Campustown Nov 2024",
       "sources": [
         "https://dailyillini.com/news/2014/09/15/qdoba-to-return-to-campus-in-illini-union-food-court/",
         "https://cu-citizenaccess.org/2024/01/illini-union-recovering-from-losing-most-of-its-restaurants/"
@@ -905,7 +905,7 @@
       "aliases": [
         "Shiquan"
       ],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "210 E. Green St., Champaign",
       "sources": [
@@ -926,7 +926,7 @@
     {
       "name": "Sticky Rice",
       "aliases": [],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "403 E. Green St., Champaign",
       "sources": [
@@ -1033,7 +1033,7 @@
       "aliases": [
         "Yogi"
       ],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "608 E. Green St., Champaign",
       "sources": [
@@ -1089,7 +1089,7 @@
     {
       "name": "Northern Cuisine",
       "aliases": [],
-      "tier": "krillion",
+      "tier": "rare",
       "status": "open",
       "area": "404 E. Green St., Champaign",
       "sources": [
@@ -1130,6 +1130,56 @@
       "status": "open",
       "tier_source": "teammate list",
       "review": "from teammate hand-checked list; confirm scope + sources"
+    },
+    {
+      "name": "Pho Cafe",
+      "aliases": [
+        "Pho Café"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "611 E. Green St., Champaign (former; became Taco Shack in 2021)",
+      "sources": [
+        "https://www.yelp.com/biz/pho-cafe-champaign",
+        "https://www.mapquest.com/us/illinois/pho-cafe-358756830"
+      ]
+    },
+    {
+      "name": "Taco Shack",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "611 E. Green St., Ste B, Champaign; on a CUPHD listing Oct 2024",
+      "sources": [
+        "https://www.c-uphd.org/new-restaurants/champaign-new-opening/taco-shack.html",
+        "https://dailyillini.com/buzz/2021/02/03/taco-shack-offers-convenient-fast-food/"
+      ]
+    },
+    {
+      "name": "Golden Wheat",
+      "aliases": [
+        "Lao Biao"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "611 E. Green St., Champaign; Chinese noodles. Listings conflict (temporarily closed vs. open)",
+      "sources": [
+        "https://www.smilepolitely.com/splog/golden_wheat_is_a_new_chinese_restaurant_in_campustown/",
+        "https://wanderlog.com/place/details/887883/golden-wheatlao-biao-%E8%80%81%E8%A1%A8"
+      ]
+    },
+    {
+      "name": "Zyggyz",
+      "aliases": [
+        "Ziggy's",
+        "Ziggys"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "410 E. Green St., Champaign (former; space now Bangkok Thai)",
+      "sources": [
+        "https://www.yelp.com/biz/zyggyz-champaign-2"
+      ]
     }
   ],
   "excluded": {

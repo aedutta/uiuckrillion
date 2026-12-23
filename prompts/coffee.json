@@ -252,7 +252,7 @@
         "Page Roasting",
         "Page Roasting Company"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "Midtown/downtown Champaign (202 S 1st St)",
       "sources": [
@@ -405,7 +405,7 @@
         "Artmart",
         "Art Mart cafe"
       ],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "South Champaign (1705 S Prospect Ave)",
       "sources": [
@@ -484,7 +484,8 @@
         "Daily Byte Cafe",
         "Daily Bite",
         "ECEB cafe",
-        "ECE cafe"
+        "ECE cafe",
+        "Cafe Byte"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -521,7 +522,7 @@
         "Hopscotch",
         "Hopscotch Bakery"
       ],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "West Champaign (802 W John St)",
       "sources": [
@@ -692,9 +693,10 @@
         "Cafeteria & Company",
         "Cafeteria and Company",
         "Cafeteria & Co",
-        "Caf & Co"
+        "Caf & Co",
+        "Cafe & Co"
       ],
-      "tier": "krillion",
+      "tier": "rare",
       "status": "closed",
       "area": "Downtown Urbana (208 W Main St)",
       "sources": [

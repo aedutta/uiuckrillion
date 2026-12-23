@@ -38,7 +38,8 @@
       "name": "Japan House",
       "aliases": [
         "Japan House gardens",
-        "Japan House tea ceremony"
+        "Japan House tea ceremony",
+        "Japanese Garden"
       ],
       "tier": "plankton",
       "status": "open",
@@ -113,7 +114,8 @@
       "aliases": [
         "Illini Union bowling",
         "Illini Union Rec Center",
-        "Illini Union"
+        "Illini Union",
+        "Union bowling"
       ],
       "tier": "schooler",
       "status": "open",
@@ -159,7 +161,8 @@
       "aliases": [
         "Krannert Center",
         "Krannert",
-        "KCPA"
+        "KCPA",
+        "Krannert roof"
       ],
       "tier": "schooler",
       "status": "open",
@@ -732,7 +735,7 @@
         "Meadowbrook",
         "Wandell Sculpture Garden"
       ],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "Urbana - park & sculpture garden",
       "sources": [
@@ -757,7 +760,8 @@
     {
       "name": "Old Orchard",
       "aliases": [
-        "Old Orchard mini golf"
+        "Old Orchard mini golf",
+        "Old Orchard Lanes"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -905,7 +909,7 @@
         "Sunsinger",
         "Sun Singer Wine & Spirits"
       ],
-      "tier": "deep_cut",
+      "tier": "rare",
       "status": "open",
       "area": "Champaign - restaurant & wine shop",
       "sources": [
@@ -1029,7 +1033,7 @@
         "Harvest Moon",
         "Harvest Moon Drive-In Theatre"
       ],
-      "tier": "krillion",
+      "tier": "rare",
       "status": "open",
       "area": "Gibson City (about 30 mi from C-U) - drive-in movies",
       "sources": [
@@ -1041,7 +1045,7 @@
       "aliases": [
         "Jane Addams Bookshop"
       ],
-      "tier": "krillion",
+      "tier": "rare",
       "status": "open",
       "area": "Downtown Champaign - used bookstore",
       "sources": [
@@ -1159,6 +1163,67 @@
         "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
         "https://mycoffeeexplorer.com/shops/mad-goat-coffee-champaign-il",
         "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-spots-to-enjoy-coffee/"
+      ]
+    },
+    {
+      "name": "Biaggi's",
+      "aliases": [
+        "Biaggi's Ristorante Italiano",
+        "Biaggis"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Italian restaurant, 2235 S. Neil St., Champaign",
+      "sources": [
+        "https://biaggis.com/locations/illinois-champaign/"
+      ]
+    },
+    {
+      "name": "Busey Woods",
+      "aliases": [
+        "Busey Woods boardwalk"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana Park District woods with boardwalk, north end of Crystal Lake Park",
+      "sources": [
+        "https://www.chambanamoms.com/2025/08/12/busey-woods-urbana/"
+      ]
+    },
+    {
+      "name": "Caprae",
+      "aliases": [
+        "Caprae at Prairie Fruits Farm"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Farm restaurant at Prairie Fruits Farm, 4410 N. Lincoln Ave., Champaign",
+      "sources": [
+        "https://www.prairiefruits.com/caprae-restaurant"
+      ]
+    },
+    {
+      "name": "Cocomero",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "Froyo & bubble tea, 709 S. Wright St., Champaign",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+      ]
+    },
+    {
+      "name": "Red Herring",
+      "aliases": [
+        "Red Herring Vegetarian Restaurant",
+        "The Red Herring"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Vegetarian restaurant, Channing-Murray Foundation, 1209 W. Oregon St., Urbana. The foundation site says temporarily closed, but Yelp (2026) shows hours",
+      "sources": [
+        "https://www.channingmurray.org/",
+        "https://www.yelp.com/biz/the-red-herring-vegetarian-restaurant-urbana-2"
       ]
     }
   ],

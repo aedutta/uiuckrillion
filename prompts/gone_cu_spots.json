@@ -969,18 +969,6 @@
    ]
   },
   {
-   "name": "KFC",
-   "aliases": [
-    "Kentucky Fried Chicken"
-   ],
-   "tier": "rare",
-   "status": "closed",
-   "area": "Fried chicken chain; every C-U store closed in Aug 2024 when the franchisee shut about 25 restaurants",
-   "sources": [
-    "https://www.chambanamoms.com/2024/09/11/closings-openings-restaurants-champaign-urbana/"
-   ]
-  },
-  {
    "name": "Clark Bar",
    "aliases": [
     "The Clark Bar",
@@ -1311,9 +1299,10 @@
    "aliases": [
     "Cafeteria and Company",
     "Caf & Co",
-    "Cafeteria & Co"
+    "Cafeteria & Co",
+    "Cafe & Co"
    ],
-   "tier": "deep_cut",
+   "tier": "rare",
    "status": "closed",
    "area": "Café, 208 W. Main, downtown Urbana",
    "sources": [
@@ -2204,6 +2193,184 @@
    "sources": [
     "https://www.chambanamoms.com/2022/04/12/openings-closings-restaurants/"
    ]
+  },
+  {
+   "name": "Oberweis Ice Cream and Dairy Store",
+   "aliases": [
+    "Oberweis",
+    "Oberweis Champaign"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Ice cream & dairy store (shared with That Burger Joint), 1905 S. Neil St., Champaign; closed Dec. 8, 2024 and never reopened in C-U; SangEat took the space in Feb 2026",
+   "sources": [
+    "https://www.news-gazette.com/business/restaurants/oberweis-to-close-champaign-location-after-sunday/article_9e15a71e-b576-11ef-94a6-8f813b5a02bf.html",
+    "https://www.wcia.com/news/champaign-county/oberweis-that-burger-joint-to-close-in-champaign/",
+    "https://www.smilepolitely.com/splog/look-at-food-by-sangeat-indian-restaurant-now-open/"
+   ]
+  },
+  {
+   "name": "Lai Lai Wok",
+   "aliases": [
+    "Lailai Wok"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Chinese, 402 E. Green St., Champaign (Fourth & Green); closed, space now The King's Kitchen",
+   "sources": [
+    "https://www.mapquest.com/us/illinois/lai-lai-wok-305989459",
+    "https://dailyillini.com/?p=323921"
+   ]
+  },
+  {
+   "name": "A-Ri-Rang",
+   "aliases": [
+    "Arirang",
+    "A Ri Rang"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Korean, 607 S. Wright St., Champaign; the owners retired in June 2022 after 23 years, and the listings now show it closed",
+   "sources": [
+    "https://www.smilepolitely.com/splog/a-ri-rangs_owners_retiring_after_23_years_new_owners_will_reopen_in_july/",
+    "https://www.yelp.com/biz/a-ri-rang-champaign"
+   ]
+  },
+  {
+   "name": "Pho Cafe",
+   "aliases": [
+    "Pho Café"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Vietnamese, 611 E. Green St., Champaign; closed ~Jan 2021 and became Taco Shack",
+   "sources": [
+    "https://www.yelp.com/biz/pho-cafe-champaign",
+    "https://www.mapquest.com/us/illinois/pho-cafe-358756830"
+   ]
+  },
+  {
+   "name": "Tenko Tea",
+   "aliases": [
+    "Tenko"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Bubble tea, 700 S. Gregory St., Urbana (campus)",
+   "sources": [
+    "https://www.yelp.com/biz/tenko-tea-urbana",
+    "https://www.smilepolitely.com/splog/have_you_tried_tenko_tea_c_us_newest_boba_tea_shop/"
+   ]
+  },
+  {
+   "name": "Taipei Cafe",
+   "aliases": [
+    "Taipei Café"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Bubble tea, 512 E. Green St., Champaign",
+   "sources": [
+    "https://www.yelp.com/biz/taipei-cafe-champaign",
+    "https://dailyillini.com/news-stories/2018/05/07/restaurant-turnover-in-champaign-urbana-area/"
+   ]
+  },
+  {
+   "name": "8°F Ice Cream & Crepe",
+   "aliases": [
+    "8°F",
+    "8F",
+    "8 Degrees",
+    "8 Degrees Fahrenheit",
+    "8F Ice Cream"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Rolled ice cream & crepes, 508 E. Green St., Champaign; opened 2016, closed by 2017",
+   "sources": [
+    "https://www.yelp.com/biz/8f-ice-cream-and-crepe-champaign",
+    "https://dailyillini.com/life_and_culture-stories/2017/09/13/paris-super-crepe-asian-style-ice-cream-crepe-store-opens-monday/"
+   ]
+  },
+  {
+   "name": "Koto Ramen",
+   "aliases": [
+    "Koto"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Ramen, 508 E. Green St., Champaign; opened 2014",
+   "sources": [
+    "https://www.yelp.com/biz/koto-ramen-champaign-5",
+    "https://dailyillini.com/uncategorized/2014/10/14/koto-ramen-brings-authentic-japanese-style-ramen-to-campustown/"
+   ]
+  },
+  {
+   "name": "Zyggyz",
+   "aliases": [
+    "Ziggy's",
+    "Ziggys",
+    "Zyggyz Grill"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Grill, 410 E. Green St., Champaign",
+   "sources": [
+    "https://www.yelp.com/biz/zyggyz-champaign-2",
+    "https://www.mapquest.com/us/illinois/zyggyz-grill-439690309"
+   ]
+  },
+  {
+   "name": "Kamakura",
+   "aliases": [
+    "Kamakura Japanese Restaurant"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Japanese restaurant, 715 S. Neil St., Champaign",
+   "sources": [
+    "https://m.yelp.com/biz/kamakura-japanese-restaurant-champaign",
+    "https://www.mapquest.com/us/illinois/kamakura-japanese-restaurant-405195935"
+   ]
+  },
+  {
+   "name": "Prime Time Pizza",
+   "aliases": [
+    "Primetime Pizza"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Pizza, 505 E. University Ave., Champaign",
+   "sources": [
+    "https://www.yelp.com/biz/prime-time-pizza-champaign",
+    "https://www.yellowpages.com/champaign-il/mip/prime-time-pizza-468014046"
+   ]
+  },
+  {
+   "name": "One World Pizza",
+   "aliases": [
+    "One World"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Pizza, 508 E. Green St., Champaign (former)",
+   "sources": [
+    "https://reviews.birdeye.com/d/pizza/champaign-il"
+   ]
+  },
+  {
+   "name": "Smallcakes Cupcakery and Creamery",
+   "aliases": [
+    "Smallcakes",
+    "Small Cakes"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Cupcakes/ice cream, 2005 S. Neil St., Champaign; Crumbl took the space",
+   "sources": [
+    "https://www.chambanamoms.com/2023/09/23/crumbl-cookies-coming-to-champaign-urbana/",
+    "https://wanderlog.com/list/geoCategory/449315"
+   ]
   }
  ],
  "excluded": {
@@ -2413,6 +2580,10 @@
    {
     "name": "Neil Street Blues",
     "reason": "Still open at 301 N. Neil St."
+   },
+   {
+    "name": "KFC",
+    "reason": "Reopened: the Urbana store on University Ave came back in Nov 2025 and Champaign was set to reopen in Apr 2026 (News-Gazette)."
    }
   ]
  },

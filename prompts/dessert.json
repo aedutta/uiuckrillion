@@ -194,7 +194,7 @@
         "Hopscotch",
         "Hopscotch Bakery"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "Champaign (802 W John St; also a counter inside The Literary) - bakery",
       "sources": [
@@ -232,8 +232,8 @@
         "Oberweis"
       ],
       "tier": "rare",
-      "status": "uncertain",
-      "area": "Champaign (1905 S Neil St) - ice cream, chain",
+      "status": "closed",
+      "area": "Champaign (1905 S Neil St) - ice cream, chain; closed Dec 8, 2024 (SangEat took the space)",
       "sources": [
         "https://dailyillini.com/?p=335350",
         "https://www.chambanamoms.com/2018/04/09/champaign-oberweis-store-that-burger-joint-opening-april-11/",
@@ -289,7 +289,7 @@
         "Ricks",
         "Ricks Bakery"
       ],
-      "tier": "rare",
+      "tier": "schooler",
       "status": "open",
       "area": "Urbana (124 W Main St) - bakery/pastries",
       "sources": [
@@ -347,8 +347,8 @@
         "8 Degrees"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
-      "area": "Champaign (Campustown, 508 E Green St) - rolled ice cream / crepes",
+      "status": "closed",
+      "area": "Champaign (Campustown, 508 E Green St) - rolled ice cream / crepes; closed by 2017",
       "sources": [
         "https://dailyillini.com/features/2016/08/25/new-ice-cream-shop-offers-unique-dessert-experience/",
         "https://spoonuniversity.com/school/uiuc/i-tried-8-f-ice-cream-crepe-and-here-why-you-should-too/"
@@ -672,8 +672,8 @@
     {
       "name": "Tasty Tart",
       "aliases": [],
-      "tier": "krillion",
-      "status": "uncertain",
+      "tier": "rare",
+      "status": "open",
       "area": "Champaign (405 S Neil St Ste C) - tart bakery and tea",
       "sources": [
         "https://www.chambanamoms.com/2020/04/30/tasty-tart-opens-in-champaign-on-may-1/"
