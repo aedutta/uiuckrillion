@@ -113,7 +113,7 @@
         res.textContent = `🤔 Could be: ${r.options.map(o => o.name).join(' / ')} (the game asks the player to pick)`
       } else {
         res.textContent = '❌ Not on the list. If it should count, report it.'
-        $('report').hidden = !CFG.feedbackUrl
+        $('report').hidden = !CFG.feedbackUrl || CFG.send === false
       }
     }
     $('guess').addEventListener('input', check)

@@ -1,4 +1,4 @@
-# Cloudflare Pages headers. Code and prompt files change often during the beta, so browsers must
+# Cloudflare Pages headers. Code and prompt files change often, so browsers must
 # re-check them on every visit (a cheap 304 when unchanged); otherwise a new index.html can run
 # against a stale game.js. Art can be cached for a day.
 /*

@@ -24,7 +24,7 @@
  *
  * GET ?view=stats    per prompt: distinct players who played it, who gave a matched answer, and how many gave each answer.
  *                    The game uses it to re-tier answers by what players really type (crowd.js).
- * GET ?view=leaders  beta leaderboard: players with 3+ games, ranked by their average over their last 10.
+ * GET ?view=leaders  leaderboard: players with 3+ daily games since launch, ranked by their average over their last 10.
  * Both are counts only (no ids, no typed text) and are cached for a few minutes.
  *
  * The endpoint is public, so this keeps only known fields, trims them, and caps how many rows one
@@ -83,6 +83,11 @@ const SKIP_PLAYERS = { 'test-setup': true }
 // Nicknames containing any of these are shown as "Squirrel xxxx" instead.
 const BLOCKED_NAME = /fuck|shit|bitch|cunt|nigg|fag|retard|whore|slut|dick|cock|pussy|porn|nazi|hitler|rape|penis|vagina|cum|sex|kkk/i
 const PLACEMENT_GAMES = 3
+// Leaderboard season: only games this sheet received from launch (midnight Central, December 25, 2026) count,
+// and only daily-field games (the game sends a game row only for the first play of each day's field). Playtest
+// games stay in the sheet but don't rank. Crowd stats (stats) still use every round, playtests included.
+const LEADERBOARD_FROM = new Date('2026-12-25T06:00:00Z')
+const RANKED_MODES = { daily: true, archive: true }
 const RANK_WINDOW = 10
 
 function doGet(e) {
@@ -131,7 +136,7 @@ function stats() {
 function leaders() {
   const by = {}
   for (const r of rows('games')) {
-    if (!r.player) continue
+    if (!r.player || !RANKED_MODES[r.mode] || !(new Date(r.received) >= LEADERBOARD_FROM)) continue
     const p = by[r.player] || (by[r.player] = { pts: [], name: '' })
     p.pts.push(Number(r.pts) || 0)
     if (r.name) p.name = BLOCKED_NAME.test(String(r.name).replace(/[^a-z]/gi, '')) ? '' : String(r.name)

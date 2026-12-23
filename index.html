@@ -62,7 +62,6 @@
           <button class="primary" id="submit">Plant it <span aria-hidden="true">▲</span></button>
           <div class="timebar"><span id="timebar"></span></div>
           <p id="hint" aria-live="polite"></p>
-          <button type="button" class="link" id="report-now" hidden></button>
           <div id="choices"></div>
         </div>
       </form>
@@ -75,11 +74,6 @@
           <b id="rv-pts"></b>
           <p id="rv-note"></p>
           <div id="rv-report" class="report"></div>
-          <div id="rv-vote" class="pv" role="group" aria-label="Rate this prompt">
-            <span>Fun prompt?</span>
-            <button type="button" data-pv="up" aria-label="Fun prompt"><span data-px="up"></span></button>
-            <button type="button" data-pv="down" aria-label="Boring prompt"><span data-px="down"></span></button>
-          </div>
           <button class="primary" id="next">Next ▲</button>
         </div>
       </div>
@@ -90,25 +84,14 @@
         <div id="field" class="field" role="list" aria-label="Your cornfield: one stalk per round"></div>
         <p id="dug"></p>
         <details class="details"><summary>Round details</summary><ol id="log"></ol></details>
-        <div class="rate" id="rate">
-          <span>Was this fun?</span>
-          <button type="button" data-vote="up" aria-label="Yes, fun"><span data-px="up"></span></button>
-          <button type="button" data-vote="down" aria-label="Not really"><span data-px="down"></span></button>
-        </div>
-        <form id="rate-more" class="rate-more" hidden>
-          <input id="rate-note" maxlength="300" placeholder="What would make it better? (optional)" aria-label="Feedback">
-          <button type="submit">Send</button>
-        </form>
         <pre id="share-preview" class="share-preview" aria-label="Your share text"></pre>
         <div class="row">
           <button id="share" type="button" class="share-btn">Share results</button>
           <button type="button" data-calendar>Past fields</button>
-          <button id="report-all" type="button" hidden></button>
           <button type="button" data-suggest>Suggest a question</button>
         </div>
         <button class="primary" id="again">Play again</button>
       </div>
-      <small>Beta · Answers are logged anonymously to tune rarity</small>
     </section>
     <img src="assets/squirrel.png" alt="Pixel squirrel in a navy and orange Illini scarf and beanie">
   </main>
@@ -142,10 +125,10 @@
     <form method="dialog"><button class="primary">Close</button></form>
   </dialog>
   <dialog id="leaders" aria-labelledby="ranking">
-    <h2 id="ranking">Beta leaderboard</h2>
+    <h2 id="ranking">Leaderboard</h2>
     <div id="lb-me" class="rank"></div>
     <ol id="lb-list" class="lb"><li>Loading…</li></ol>
-    <small>Ranked by your average over your last 10 games. Play 3 games to place.</small>
+    <small>Ranked by your average over your last 10 games<span class="daily-only"> (first play of each day’s field; practice and replays don’t count)</span>. Play 3 games to place.</small>
     <form id="lb-name-form" class="lb-name">
       <label for="lb-name">Show me as</label>
       <input id="lb-name" maxlength="20" placeholder="Nickname (optional)" autocomplete="nickname">

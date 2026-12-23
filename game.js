@@ -5,6 +5,8 @@
   'use strict'
 
   const CFG = window.GAME_CONFIG || {}
+  // Post plays and reports to the sheet? config.js turns this off on localhost; reads (stats, leaderboard) still work.
+  const SEND = !!CFG.feedbackUrl && CFG.send !== false
   const Sound = window.GameSound || { isOn: () => false, toggle() {}, unlock() {}, go() {}, tick() {}, nope() {}, maybe() {}, plant() {}, grow() {}, reveal() {}, done() {} }
 
   const SECONDS = 25
@@ -53,7 +55,7 @@
   const fmtFt = ft => ft < 10 ? `${ft.toFixed(1)} ft` : `${Math.round(ft)} ft`
 
   const GEM_ONLY_KRILLION = true // only the prompt's gem scores Cornion
-  // Crowd rarity (crowd.js): once enough beta players have played a prompt, what they actually typed
+  // Crowd rarity (crowd.js): once enough players have played a prompt, what they actually typed
   // decides each answer's tier. Loaded from the sheet's web app; until then the file tiers stand.
   let crowd = null, lastCrowd = null
   function scoreTier(p, answer) {
@@ -70,13 +72,12 @@
     round: $('round'), steps: $('steps'), clock: $('clock'), sound: $('sound'),
     start: $('start'), count: $('count'), begin: $('begin'),
     entry: $('entry'), q: $('q'), answer: $('answer'), hint: $('hint'), choices: $('choices'),
-    submit: $('submit'), bar: $('timebar'), ready: $('ready'), reportNow: $('report-now'),
+    submit: $('submit'), bar: $('timebar'), ready: $('ready'),
     grow: $('grow'), world: $('world'), height: $('height'), score: $('score'),
     reveal: $('reveal'), rvTier: $('rv-tier'), rvAnswer: $('rv-answer'), rvPts: $('rv-pts'), rvNote: $('rv-note'),
     rvReport: $('rv-report'), next: $('next'),
-    summary: $('summary'), total: $('total'), rating: $('rating'), rankBox: $('rank'), dug: $('dug'), field: $('field'), rvVote: $('rv-vote'), log: $('log'),
-    share: $('share'), sharePreview: $('share-preview'), reportAll: $('report-all'), again: $('again'),
-    rate: $('rate'), rateMore: $('rate-more'), rateNote: $('rate-note'),
+    summary: $('summary'), total: $('total'), rating: $('rating'), rankBox: $('rank'), dug: $('dug'), field: $('field'), log: $('log'),
+    share: $('share'), sharePreview: $('share-preview'), again: $('again'),
     suggest: $('suggest'), suggestForm: $('suggest-form'), suggestMsg: $('suggest-msg'),
   }
   let plant, tip, tag
@@ -101,6 +102,7 @@
   ]
 
   let all = [], bank = [], rounds = [], results = [], misses = []
+  let schedule = null   // { 'YYYY-MM-DD': [7 prompt keys] } from prompts/schedule.json
   let i = 0, deadline = 0, timer = null, barFrame = 0, readyTimer = null, totalFt = 0, totalPts = 0, live = false, lastLeft = 0
 
   const show = (...shown) => {
@@ -110,7 +112,7 @@
   const rand = (a, b) => a + Math.random() * (b - a)
   const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
 
-  // ---------- beta: anonymous player id, daily set, answer logging ----------
+  // ---------- anonymous player id, daily set, answer logging ----------
   const store = {
     get(k) { try { return localStorage.getItem(k) } catch (_) { return null } },
     set(k, v) { try { localStorage.setItem(k, v) } catch (_) {} },
@@ -124,7 +126,7 @@
     }
     return id
   })()
-  // ---------- beta rank: placement games, then a rank from your recent average (like a ranked beta) ----------
+  // ---------- rank: placement games, then a rank from your recent average ----------
   const LADDER = [[600, 'Alma Mater'], [450, 'Super senior'], [300, 'Upperclassman'], [150, 'Sophomore'], [0, 'Freshman']]
   const PLACEMENT = 3, WINDOW = 10
   function myScores() { try { return JSON.parse(store.get('scores') || '[]') } catch (_) { return [] } }
@@ -146,8 +148,8 @@
     const line = document.createElement('p')
     if (r.placing) {
       line.innerHTML = '<span aria-hidden="true">' + PixelIcons.svg('target') + '</span> '
-      line.append(r.played ? `Placement ${r.played}/${PLACEMENT}: ${PLACEMENT - r.played} more ${PLACEMENT - r.played === 1 ? 'game' : 'games'} to get your beta rank`
-        : `Play ${PLACEMENT} games to get your beta rank`)
+      line.append(r.played ? `Placement ${r.played}/${PLACEMENT}: ${PLACEMENT - r.played} more ${PLACEMENT - r.played === 1 ? 'game' : 'games'} to get your rank`
+        : `Play ${PLACEMENT} games to get your rank`)
       box.append(line)
       return
     }
@@ -157,7 +159,7 @@
     if (before && before.placing) tag = ' · Placed!'
     else if (before && before.label !== r.label) tag = r.avg > before.avg ? ' · ▲ Ranked up!' : ' · ▼ Dropped'
     else if (before) tag = r.avg > before.avg ? ` · +${r.avg - before.avg}` : r.avg < before.avg ? ` · −${before.avg - r.avg}` : ''
-    line.append('Beta rank: ', b, ` · avg ${r.avg} over last ${Math.min(r.games, WINDOW)}${tag}`)
+    line.append('Rank: ', b, ` · avg ${r.avg} over last ${Math.min(r.games, WINDOW)}${tag}`)
     box.append(line)
     if (r.next) {
       const bar = document.createElement('div')
@@ -174,16 +176,22 @@
     return fetch(`${CFG.feedbackUrl}?view=${view}`, { signal: ctl.signal })
       .then(r => (r.ok ? r.json() : null)).catch(() => null).finally(() => clearTimeout(t))
   }
-  // The game day turns over at midnight Central time.
-  const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
-  const DAY = Math.round(Date.UTC(+TODAY.slice(0, 4), +TODAY.slice(5, 7) - 1, +TODAY.slice(8, 10)) / 864e5)
-  const DAILY = CFG.daily === true
-  if (!DAILY) document.documentElement.classList.add('no-daily')
-  let mode = DAILY ? 'daily' : 'practice', roundStart = 0, attempts = [], guessLog = [], vote = '', pending = null
   // Day numbers are days since 1970 (UTC dates). Game #1 is launch day; archive games replay a past day.
   const dayOf = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5)
   const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
-  const LAUNCH_DAY = Math.min(dayOf(CFG.launch || '2026-12-22'), DAY)
+  // The game day turns over at midnight Central time. On localhost, ?day=YYYY-MM-DD pretends it is that day.
+  const fakeDay = CFG.local && new URLSearchParams(location.search).get('day')
+  const TODAY = fakeDay && /^\d{4}-\d{2}-\d{2}$/.test(fakeDay) ? fakeDay
+    : new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
+  const DAY = dayOf(TODAY)
+  // Daily mode starts on launch day; before it the game stays in random mode, so it can deploy any time.
+  const LAUNCH = dayOf(CFG.launch || TODAY)
+  const DAILY = CFG.daily === true && DAY >= LAUNCH
+  if (!DAILY) document.documentElement.classList.add('no-daily')
+  let mode = DAILY ? 'daily' : 'practice', roundStart = 0, attempts = [], guessLog = [], pending = null
+  const LAUNCH_DAY = Math.min(LAUNCH, DAY)
+  // Ranks start fresh at launch, like the leaderboard: scores from before it (playtests) are dropped once.
+  if (DAILY && store.get('rankFrom') !== isoOf(LAUNCH)) { store.set('scores', '[]'); store.set('rankFrom', isoOf(LAUNCH)) }
   const gameNo = day => day - LAUNCH_DAY + 1
   let playDay = DAY
   function history() {
@@ -213,7 +221,7 @@
     for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(rnd() * (k + 1)); [a[k], a[j]] = [a[j], a[k]] }
     return a
   }
-  // Beta draw: random, but tilted toward prompts that few players have tried (so every prompt collects
+  // Random draw: tilted toward prompts that few players have tried (so every prompt collects
   // enough answers to re-tier) and away from ones this player saw recently (so games don't repeat).
   function mySeen() { try { return JSON.parse(store.get('seen') || '{}') } catch (_) { return {} } }
   function drawPrompts(list, count) {
@@ -233,10 +241,17 @@
     store.set('seen', JSON.stringify(seen))
     return picks
   }
-  // Everyone gets the same prompts each day. They're dealt from a shuffled deck, so no prompt
-  // repeats until the deck runs out (30 prompts = a new deck every 4 days).
-  // Adding prompts to the manifest reshuffles future days.
+  // Everyone gets the same prompts each day: the day's entry in prompts/schedule.json (scripts/schedule.js),
+  // so adding or removing prompts never changes a day players have already seen.
   function dailySet(list, day = DAY) {
+    const planned = ((schedule && schedule[isoOf(day)]) || []).map(k => list.find(p => p.key === k)).filter(Boolean)
+    if (planned.length >= Math.min(ROUNDS, list.length)) return planned.slice(0, ROUNDS)
+    // Past the end of the schedule, or a scheduled prompt was removed: fill from the computed deck.
+    return planned.concat(computedSet(list, day).filter(p => !planned.includes(p))).slice(0, ROUNDS)
+  }
+  // Fallback: a shuffled deck, so no prompt repeats until the deck runs out. It depends on the whole
+  // prompt list, so adding a prompt reshuffles every day it covers; keep the schedule ahead of today.
+  function computedSet(list, day) {
     const sorted = list.slice().sort((a, b) => (a.key < b.key ? -1 : 1))
     const days = Math.max(1, Math.floor(sorted.length / ROUNDS))
     const deck = shuffle(sorted, seeded(Math.floor(day / days) * 7919 + 13))
@@ -247,7 +262,7 @@
 
   // Anonymous play log: every round's guesses and final answer, so tiers can come from real answers.
   function track(type, data) {
-    if (!CFG.feedbackUrl) return
+    if (!SEND) return
     const item = { type, player: PLAYER, mode, day: mode === 'archive' ? isoOf(playDay) : TODAY, build: CFG.build || 'dev', at: new Date().toISOString(), ...data }
     for (const k of Object.keys(item)) if (typeof item[k] === 'string') item[k] = item[k].slice(0, 400)
     fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) }).catch(() => {})
@@ -290,11 +305,13 @@
   }
 
   async function load() {
-    // no-cache: answer lists change often in the beta, so always check for a newer copy (cheap 304 if unchanged).
+    // no-cache: answer lists change often, so always check for a newer copy (cheap 304 if unchanged).
+    const planned = fetch('prompts/schedule.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null)
     const manifest = await (await fetch('prompts/manifest.json', { cache: 'no-cache' })).json()
     const files = await Promise.all(manifest.prompts.map(k =>
       fetch(`prompts/${k}.json`, { cache: 'no-cache' }).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))
     all = bank = files.filter(d => d && d.answers && d.answers.length)
+    schedule = ((await planned) || {}).days || null
     KrillionMatcher.shareAliases(all)
     KrillionMatcher.borrowAnswers(all)
     const only = new URLSearchParams(location.search).get('prompt')
@@ -308,19 +325,21 @@
     const done = DAILY && mode !== 'single' && dailyDone()
     if (done) mode = 'practice'
     const n = Math.min(ROUNDS, bank.length)
-    el.count.textContent = done ? `You played #${gameNo(DAY)}: ${done.pts} pts. New field at midnight!`
-      : mode === 'single' ? `1 prompt · ${SECONDS} seconds`
-      : DAILY ? `Field #${gameNo(DAY)} · ${n} prompts · ${SECONDS} seconds each`
-      : `${n} questions · ${SECONDS}s each`
-    if (!DAILY && mode !== 'single' && !done) {
+    // Headline plus a smaller line under it, so the big pixel text stays on one line.
+    const [head, subText] = done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New field at midnight!']
+      : mode === 'single' ? [`1 prompt · ${SECONDS} seconds`, '']
+      : DAILY ? [`Field #${gameNo(DAY)}`, `${n} prompts · ${SECONDS} seconds each`]
+      : [`${n} questions · ${SECONDS}s each`, 'New mix every game']
+    el.count.textContent = head
+    if (subText) {
       const sub = document.createElement('small')
       sub.className = 'count-sub'
-      sub.textContent = 'New mix every game'
+      sub.textContent = subText
       el.count.append(sub)
     }
     el.begin.firstChild.textContent = done ? 'Practice with random prompts ' : 'Begin '
     el.begin.disabled = !bank.length
-    el.round.textContent = mode === 'single' ? 'ONE PROMPT' : DAILY && mode === 'daily' ? 'TODAY’S FIELD' : 'BETA FIELD'
+    el.round.textContent = mode === 'single' ? 'ONE PROMPT' : DAILY && mode === 'daily' ? 'TODAY’S FIELD' : DAILY ? 'PRACTICE FIELD' : 'NEW FIELD'
     const meRank = $('me-rank')
     meRank.hidden = mode === 'single' || !myScores().length
     if (!meRank.hidden) paintRank(meRank, myRank())
@@ -348,7 +367,6 @@
     clearPending()
     el.answer.value = ''
     el.hint.textContent = ''
-    el.reportNow.hidden = true
     el.choices.innerHTML = ''
     el.clock.lastChild.textContent = `${SECONDS}s`
     el.clock.classList.remove('low')
@@ -467,11 +485,10 @@
     const elsewhere = r.status === 'none' ? knownElsewhere(rounds[i], typed) : null
     let miss = misses.find(m => m.round === i && m.text.toLowerCase() === typed.toLowerCase())
     if (!miss) {
-      miss = { round: i, key: rounds[i].key, prompt: rounds[i].prompt, text: typed, known_in: elsewhere ? elsewhere.where : '', reported: false }
+      miss = { round: i, key: rounds[i].key, prompt: rounds[i].prompt, text: typed, known_in: elsewhere ? elsewhere.where : '' }
       misses.push(miss)
     }
     el.choices.innerHTML = ''
-    el.reportNow.hidden = true
     if (r.status === 'ambiguous') {
       Sound.maybe()
       el.hint.textContent = 'Did you mean…'
@@ -492,32 +509,9 @@
       // a ruling, and plenty of answers fit two prompts. Which list knew it still goes in the report (known_in).
       if (elsewhere) entry.outcome = `rejected (on ${elsewhere.where})`
       el.hint.textContent = `“${typed}” didn’t take root. Try another!`
-      offerReport(miss)
       el.entry.classList.remove('shake'); void el.entry.offsetWidth; el.entry.classList.add('shake')
     }
     el.answer.select()
-  }
-
-  // Report a rejected guess right away; the clock keeps running so they can keep guessing.
-  function offerReport(miss) {
-    el.reportNow.hidden = false
-    el.reportNow.disabled = miss.reported
-    el.reportNow.dataset.text = miss.text
-    el.reportNow.textContent = miss.reported ? `Reported “${miss.text}”. Keep guessing!` : `Should “${miss.text}” count? Report it`
-    el.reportNow.onclick = async () => {
-      if (miss.reported) return
-      miss.reported = true
-      el.reportNow.disabled = true
-      el.reportNow.textContent = 'Reporting…'
-      await sendFeedback(missPayload(miss))
-      if (el.reportNow.dataset.text === miss.text) el.reportNow.textContent = `Reported “${miss.text}”. Keep guessing!`
-      if (live) el.answer.focus()
-    }
-  }
-
-  function missPayload(m) {
-    const r = results.find(x => x.key === m.key)
-    return { type: 'missing_answer', prompt_key: m.key, prompt: m.prompt, typed: m.text, final_answer: r && r.answer ? r.answer.name : '', note: m.known_in ? `known in: ${m.known_in}` : '' }
   }
 
   // One entry per guess, sent with the round to the sheet's "guesses" tab: what was typed, what the matcher
@@ -536,7 +530,6 @@
   function askConfirm(answer, typed, entry) {
     pending = { answer, typed, entry }
     Sound.maybe()
-    el.reportNow.hidden = true
     el.choices.innerHTML = ''
     el.hint.textContent = 'Did you mean this? Enter to plant it, or edit it.'
     el.answer.value = answer.name
@@ -706,7 +699,6 @@
     if (answer && answer.status === 'closed' && closedNote) bits.push(closedNote)
     el.rvNote.textContent = bits.join(' ')
     fillReportRow(p, answer, typed)
-    el.rvVote.querySelectorAll('button').forEach(x => x.classList.remove('picked'))
     el.next.textContent = i + 1 < rounds.length ? 'Next ▲' : 'See your cornfield ▲'
     el.reveal.hidden = false
     el.reveal.className = `reveal in${tierKey === 'krillion' ? ' gold' : ''}`
@@ -720,8 +712,7 @@
   }
 
   // ---------- reports ----------
-  // A player can flag (a) something they typed that we didn't recognize, and
-  // (b) a match that isn't what they meant. Both go to the team for review.
+  // A player can flag a match that isn't what they meant ("I didn't mean …"). It goes to the team for review.
   function looseMatch(typed, answer) {
     const n = KrillionMatcher.normalize
     const want = n(typed)
@@ -755,11 +746,11 @@
     try { localStorage.setItem('feedback', JSON.stringify(q.slice(-300))) } catch (_) {}
   }
 
-  // Sends to CFG.feedbackUrl (Apps Script web app). Without one, keeps it on this device.
+  // Sends to CFG.feedbackUrl (Apps Script web app). Without one (or on localhost), keeps it on this device.
   async function sendFeedback(payload) {
     const item = { ...payload, player: PLAYER, mode, day: TODAY, build: CFG.build || 'dev', at: new Date().toISOString() }
     for (const k of Object.keys(item)) if (typeof item[k] === 'string') item[k] = item[k].slice(0, 400)
-    if (CFG.feedbackUrl) {
+    if (SEND) {
       try {
         // text/plain + no-cors: a "simple" request Apps Script accepts without a CORS preflight.
         await fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) })
@@ -768,20 +759,6 @@
     }
     const q = readQueue(); q.push(item); saveQueue(q)
     return 'saved'
-  }
-
-  function updateReportAll() {
-    const unreported = misses.filter(m => !m.reported).length
-    const queued = CFG.feedbackUrl ? 0 : readQueue().length
-    el.reportAll.disabled = false
-    if (unreported) {
-      el.reportAll.textContent = `Report ${unreported} unrecognized answer${unreported === 1 ? '' : 's'}`
-      el.reportAll.dataset.mode = 'report'
-    } else if (queued) {
-      el.reportAll.textContent = `Copy ${queued} saved report${queued === 1 ? '' : 's'}`
-      el.reportAll.dataset.mode = 'copy'
-    }
-    el.reportAll.hidden = !unreported && !queued
   }
 
   // ---------- results ----------
@@ -826,28 +803,34 @@
       li.dataset.tier = r.tier || 'none'
       el.log.appendChild(li)
     }
-    updateReportAll()
     const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
-    if (mode === 'daily' || mode === 'archive') savePlayed(playDay, totalPts, grid)
-    track('game', { pts: totalPts, note: grid, name: store.get('name') || '' })
+    // Rank and leaderboard: in daily mode only the first play of each day's field counts (today's or a past
+    // day's), so practice games and replays of a day you've seen can't lift your average.
+    const fieldGame = mode === 'daily' || mode === 'archive'
+    const ranked = DAILY ? fieldGame && !history()[isoOf(playDay)] : mode !== 'single'
+    if (fieldGame) savePlayed(playDay, totalPts, grid)
+    if (ranked) track('game', { pts: totalPts, note: grid, name: store.get('name') || '' })
     el.rankBox.hidden = mode === 'single'
     if (mode !== 'single') {
       const before = myRank()
-      const list = myScores()
-      list.push(totalPts)
-      store.set('scores', JSON.stringify(list.slice(-100)))
-      paintRank(el.rankBox, myRank(), before)
+      if (ranked) {
+        const list = myScores()
+        list.push(totalPts)
+        store.set('scores', JSON.stringify(list.slice(-100)))
+      }
+      paintRank(el.rankBox, myRank(), ranked ? before : null)
+      if (!ranked) {
+        const note = document.createElement('p')
+        note.className = 'rank-note'
+        note.textContent = mode === 'practice' ? 'Practice games don’t count toward your rank.' : 'Replays don’t count toward your rank.'
+        el.rankBox.append(note)
+      }
     }
     // The preview draws the pixel icons; the text that is shared or copied keeps real emoji (shareText).
     const [title, pts] = shareText().split('\n')
     el.sharePreview.textContent = title.replace(/\s*🌽(🎄)?$/u, '') + ' '
     el.sharePreview.insertAdjacentHTML('beforeend', PixelIcons.svg('corn') + '\n' + pts + '\n\n' + results.map(iconOf).join(''))
     el.again.textContent = mode === 'single' || !DAILY ? 'Play again' : mode === 'practice' ? 'Another practice round' : 'Practice with random prompts'
-    vote = ''
-    el.rate.hidden = false
-    el.rate.querySelectorAll('button').forEach(b => b.classList.remove('picked'))
-    el.rateMore.hidden = true
-    el.rateMore.reset()
     show(el.summary)
     requestAnimationFrame(fitCaptions)
     Sound.done()
@@ -860,23 +843,6 @@
     button.textContent = 'Copied!'
     setTimeout(() => { button.textContent = old }, 1500)
     return true
-  }
-
-  async function reportAll() {
-    if (el.reportAll.dataset.mode === 'copy') {
-      return copy(readQueue().map(x => JSON.stringify(x)).join('\n'), el.reportAll)
-    }
-    el.reportAll.disabled = true
-    for (const m of misses.filter(m => !m.reported)) {
-      m.reported = true
-      await sendFeedback(missPayload(m))
-    }
-    updateReportAll()
-    if (el.reportAll.hidden) {
-      el.reportAll.hidden = false
-      el.reportAll.disabled = true
-      el.reportAll.textContent = 'Reported. Thanks!'
-    }
   }
 
   // ---------- suggest a prompt ----------
@@ -894,7 +860,6 @@
     const examples = ['ex1', 'ex2', 'ex3'].map(k => String(f.get(k) || '').trim()).filter(Boolean)
     const how = await sendFeedback({ type: 'prompt_idea', prompt, typed: examples.join(' | '), note: String(f.get('note') || '').trim() })
     el.suggestMsg.textContent = how === 'sent' ? 'Sent! Thanks for the idea.' : 'Saved on this device. Thanks!'
-    if (!el.summary.hidden) updateReportAll()
     setTimeout(() => el.suggest.close(), 1100)
   }
 
@@ -916,20 +881,11 @@
       b.style.fontSize = ''
       b.style.overflowWrap = 'normal'
       let size = parseFloat(getComputedStyle(b).fontSize)
-      while (b.scrollWidth > b.clientWidth + 1 && size > 7) { size -= 0.5; b.style.fontSize = `${size}px` }
+      while (b.scrollWidth > b.clientWidth + 1 && size > 6) { size -= 0.5; b.style.fontSize = `${size}px` }
       if (b.scrollWidth > b.clientWidth + 1) b.style.overflowWrap = 'anywhere'
     })
   }
   addEventListener('resize', () => { if (!el.summary.hidden) fitCaptions() })
-  // "Fun prompt?" thumbs on every round's reveal card: which prompts are fun, which are boring. Sent to the ratings tab.
-  el.rvVote.addEventListener('click', e => {
-    const b = e.target.closest('button[data-pv]')
-    const r = results[results.length - 1]
-    if (!b || !r || b.classList.contains('picked')) return
-    el.rvVote.querySelectorAll('button').forEach(x => x.classList.toggle('picked', x === b))
-    track('rating', {   // a rating row with prompt_key = a vote on that prompt; without = the whole game
-      prompt_key: r.key, prompt: r.prompt, vote: b.dataset.pv, final_answer: r.answer ? r.answer.name : '', tier: r.tier || '' })
-  })
   el.again.addEventListener('click', () => { if (mode !== 'single') mode = 'practice'; begin() })
 
   // ---------- share ----------
@@ -937,7 +893,7 @@
   function shareText() {
     const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
     const icon = XMAS ? '🌽🎄' : '🌽'
-    const title = mode === 'daily' || mode === 'archive' ? `UIUC Cornion #${gameNo(playDay)} ${icon}` : DAILY ? `UIUC Cornion practice ${icon}` : `UIUC Cornion (beta) ${icon}`
+    const title = mode === 'daily' || mode === 'archive' ? `UIUC Cornion #${gameNo(playDay)} ${icon}` : DAILY ? `UIUC Cornion practice ${icon}` : `UIUC Cornion ${icon}`
     return `${title}\n${totalPts}\n\n${grid}`
   }
   el.share.addEventListener('click', async () => {
@@ -993,23 +949,6 @@
   cal.prev.addEventListener('click', () => { calMonth--; paintCalendar() })
   cal.next.addEventListener('click', () => { calMonth++; paintCalendar() })
   document.querySelectorAll('[data-calendar]').forEach(b => b.addEventListener('click', openCalendar))
-  // One-tap "was this fun?" with an optional comment.
-  el.rate.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-    vote = b.dataset.vote
-    el.rate.querySelectorAll('button').forEach(x => x.classList.toggle('picked', x === b))
-    track('rating', { vote, pts: totalPts })
-    el.rateMore.hidden = false
-    el.rateNote.focus()
-  }))
-  el.rateMore.addEventListener('submit', e => {
-    e.preventDefault()
-    const note = el.rateNote.value.trim()
-    if (note) track('rating', { vote, pts: totalPts, note })
-    el.rateMore.hidden = true
-    el.rate.hidden = true
-    el.dug.textContent += ' Thanks for the feedback!'
-  })
-  el.reportAll.addEventListener('click', reportAll)
   el.answer.addEventListener('input', () => {
     if (!pending) return
     pending.entry.outcome = 'edited'
@@ -1096,7 +1035,7 @@
     store.set('theme', dark ? 'dark' : 'light')
     setTheme(dark)
   })
-  // ---------- beta leaderboard (from the sheet's web app) ----------
+  // ---------- leaderboard (from the sheet's web app) ----------
   const lb = { list: $('lb-list'), me: $('lb-me'), form: $('lb-name-form'), name: $('lb-name') }
   async function openLeaders() {
     lb.name.value = store.get('name') || ''

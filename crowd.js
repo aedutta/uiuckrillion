@@ -1,4 +1,4 @@
-// Crowd rarity: re-tier answers from what beta players actually type.
+// Crowd rarity: re-tier answers from what players actually type.
 //
 // The sheet's web app serves, per prompt, how many distinct players gave a matched answer (n) and how many
 // of them gave each answer. An answer's share of players decides its tier, the way Krillion ranks answers.
