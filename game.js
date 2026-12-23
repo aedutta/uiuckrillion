@@ -575,8 +575,26 @@
     el.reveal.hidden = true
     el.reveal.className = 'reveal'
     tag.textContent = answer ? answer.name : (typed ? typed : 'no answer')
-    tip.className = `tip${tierKey === 'krillion' ? ' gold' : ''}${t ? '' : ' seed'}`
-    plant.className = `plant${tierKey === 'krillion' ? ' gold' : ''}`
+    // The ear starts as a Popcorn bud and evolves each time the stalk climbs into the next tier's
+    // band, so a Cornion only turns gold if it makes it all the way up.
+    tip.className = `tip${t ? '' : ' seed'}`
+    plant.className = 'plant'
+    let stage = -1
+    const evolve = (n, quiet) => {
+      const z = ZONES[n].tier
+      tip.dataset.stage = z
+      tip.classList.toggle('gold', z === 'krillion')
+      plant.classList.toggle('gold', z === 'krillion')
+      stage = n
+      if (quiet) return
+      tip.classList.remove('evolve')
+      void tip.offsetWidth   // restart the CSS animation
+      tip.classList.add('evolve')
+      Sound.evolve(n)
+      if (z === 'deep_cut') Sound.bell()
+    }
+    if (t) evolve(0, true)
+    else delete tip.dataset.stage
     show(el.grow)
     setHeight(0)
     el.grow.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' })
@@ -597,40 +615,33 @@
       const h = target * ease(k)
       setHeight(h)
       el.height.textContent = fmtFt(k === 1 ? ft : ftAt(h))
+      if (t) {
+        const n = k === 1 ? ZONES.findIndex(Z => Z.tier === tierKey) : ZONES.findIndex(Z => ftAt(h) < Z.to)
+        if (n > stage) evolve(n === -1 ? ZONES.length - 1 : n)
+      }
       if (k < 1) requestAnimationFrame(frame)
       else setTimeout(() => revealCard(p, answer, typed, tierKey, ft), t ? tierFx(tierKey) : 350)
     }
     requestAnimationFrame(frame)
   }
 
-  // Every scoring answer ends in a burst of kernels at the top of the stalk. Rarer tiers get a
-  // bigger, wider burst in their own colours, building up to the Cornion. Popcorn pops and the
-  // Bell Tower rings. Visual only; returns how long to wait before the reveal card so the burst
-  // is seen. Skipped with reduced motion.
-  const FX = {
-    plankton: { n: 6, r: [26, 46], size: 7, colors: ['#fff3d6', '#f7c843'], wait: 380 },
-    schooler: { n: 9, r: [34, 62], size: 7, colors: ['#a6dc5e', '#4caf3a', '#fff3d6'], wait: 420 },
-    rare: { n: 12, r: [44, 82], size: 8, colors: ['#cfe6ef', '#ffffff', '#f7c843', '#7fb3dc'], wait: 560 },
-    deep_cut: { n: 16, r: [54, 102], size: 8, colors: ['#f2b632', '#ffd84d', '#fff3d6', '#b8801a'], wait: 660 },
-    krillion: { n: 22, r: [65, 125], size: 9, colors: ['#ff6728', '#ffd84d', '#fff3d6', '#f7c843'], wait: 760 },
-  }
+  // The Cornion ends with a burst of kernels at the top of the stalk; the other tiers' effect is
+  // the ear evolving on the way up. Returns how long to wait before the reveal card.
   function tierFx(tierKey) {
-    const f = FX[tierKey]
-    if (!f || matchMedia('(prefers-reduced-motion: reduce)').matches) return 200
+    if (tierKey !== 'krillion' || matchMedia('(prefers-reduced-motion: reduce)').matches) return 250
     const box = document.createElement('div')
     box.className = 'fx'
-    for (let n = 0; n < f.n; n++) {
-      const a = n / f.n * 2 * Math.PI + rand(-0.15, 0.15), r = rand(f.r[0], f.r[1])
+    const colors = ['#ff6728', '#ffd84d', '#fff3d6', '#f7c843']
+    for (let n = 0; n < 22; n++) {
+      const a = n / 22 * 2 * Math.PI + rand(-0.15, 0.15), r = rand(65, 125)
       const k = document.createElement('i')
       k.className = 'fx-spark'
-      k.style.cssText = `--dx:${(Math.cos(a) * r).toFixed(1)}px;--dy:${(Math.sin(a) * r).toFixed(1)}px;--c:${f.colors[n % f.colors.length]};--s:${f.size}px;--d:${Math.round(rand(0, 120))}ms`
+      k.style.cssText = `--dx:${(Math.cos(a) * r).toFixed(1)}px;--dy:${(Math.sin(a) * r).toFixed(1)}px;--c:${colors[n % 4]};--s:9px;--d:${Math.round(rand(0, 120))}ms`
       box.appendChild(k)
     }
     tip.appendChild(box)
     setTimeout(() => box.remove(), 2000)
-    if (tierKey === 'plankton') Sound.pop()
-    if (tierKey === 'deep_cut') Sound.bell()
-    return f.wait
+    return 760
   }
 
   function revealCard(p, answer, typed, tierKey, ft) {
