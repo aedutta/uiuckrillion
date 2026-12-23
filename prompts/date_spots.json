@@ -1142,6 +1142,21 @@
         "https://www.chambanamoms.com/2025/07/07/scratching-post-cat-cafe-champaign/"
       ],
       "status": "open"
+    },
+    {
+      "name": "Mad Goat Coffee",
+      "aliases": [
+        "Mad Goat",
+        "Madgoat"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Champaign (57 E Main St) - coffee shop, opened April 2024",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://mycoffeeexplorer.com/shops/mad-goat-coffee-champaign-il",
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-spots-to-enjoy-coffee/"
+      ]
     }
   ],
   "excluded": {

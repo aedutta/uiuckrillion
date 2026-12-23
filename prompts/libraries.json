@@ -270,7 +270,9 @@
     },
     {
       "name": "Literatures and Languages Library",
-      "aliases": [],
+      "aliases": [
+        "English Library"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Main Library, Rooms 200 & 225",

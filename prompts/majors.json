@@ -2178,6 +2178,10 @@
       {
         "name": "Business",
         "reason": "Gies is a college; the majors are Accountancy, Finance, etc. 'Business Undeclared' is not a major."
+      },
+      {
+        "name": "Jewish History",
+        "reason": "There's no Jewish History major. Jewish Studies at UIUC is a minor (Program in Jewish Culture & Society) and is already an alias of Interdisciplinary Studies."
       }
     ]
   },

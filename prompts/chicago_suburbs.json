@@ -2213,6 +2213,14 @@
       {
         "name": "Rockford",
         "reason": "A separate city and metro area in Winnebago County, not a Chicago suburb. It is a common UIUC hometown and appears on all 6 honors lists checked."
+      },
+      {
+        "name": "Lincoln",
+        "reason": "Lincoln, IL is a downstate city in Logan County, not a Chicago suburb. The suburbs are Lincolnwood and Lincolnshire, both on the list, and the matcher already offers those. Lincoln Park is a Chicago neighborhood."
+      },
+      {
+        "name": "Jefferson Park",
+        "reason": "Jefferson Park is a Chicago neighborhood (community area 11) inside city limits, not a suburb. Same treatment as Edison Park and Norwood Park."
       }
     ]
   },

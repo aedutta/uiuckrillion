@@ -986,6 +986,22 @@
       "sources": [
         "https://www.chambanamoms.com/tag/clinton-lake/"
       ]
+    },
+    {
+      "name": "Quad Cities (Moline)",
+      "aliases": [
+        "Moline",
+        "Moline IL",
+        "Quad Cities",
+        "John Deere Pavilion"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Moline, IL (Quad Cities), about 175 mi NW via I-74",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moline,_Illinois",
+        "https://www.visitquadcities.com/"
+      ]
     }
   ],
   "excluded": {

@@ -1199,6 +1199,10 @@
       {
         "name": "Red Lion (211 E. Green St.) / KAMS (102 E. Green St.)",
         "reason": "Both appear on the 2026 map's Campustown Food & Drink list but are bars whose main business is not food, so they are excluded by the scope. Not in the candidate list; noted only so later passes do not add them."
+      },
+      {
+        "name": "SGD Tofu House",
+        "reason": "This is SGD Tofu & Korean BBQ (SGD Tofu House), which is real and open per the ExperienceCU July 2026 map. But its address is 707 S 6th St #105, south of Green, so it fails the scope's Green St address rule. It could count under a lenient corner rule, the same call as Panda Express and Cravings."
       }
     ]
   },

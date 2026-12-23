@@ -511,6 +511,18 @@
       {
         "name": "Quad preachers",
         "reason": "Wrong kind of thing: people, not a physical feature. The Daily Illini (2016) confirms George Edward Smock Jr. ('Brother Jed') preaches there, but people are out of scope for this prompt."
+      },
+      {
+        "name": "Picket",
+        "reason": "Picketers and protests are people and events, not something physically on the Quad (same treatment as Quad preachers)."
+      },
+      {
+        "name": "Amish People",
+        "reason": "People, not a structure or fixture (same treatment as Quad preachers). I found no source for Amish vendors on the Quad either."
+      },
+      {
+        "name": "Light Pole",
+        "reason": "Too generic. Lamp posts are everywhere on campus, so they aren't a named Quad fixture."
       }
     ]
   },

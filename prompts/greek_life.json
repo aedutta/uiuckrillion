@@ -1670,7 +1670,12 @@
     "reason": "Eta Kappa Nu, the ECE honor society, not a social fraternity"
    }
   ],
-  "rejected": []
+  "rejected": [
+   {
+    "name": "Beta Kappa Beta",
+    "reason": "No chapter by this name is recognized at UIUC, or that I know of anywhere. It's likely a garble of Beta Theta Pi, Beta Chi Theta or Kappa Pi Beta."
+   }
+  ]
  },
  "review": {
   "alias_collisions": [

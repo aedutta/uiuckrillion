@@ -1093,6 +1093,18 @@
       {
         "name": "Note on missing answers",
         "reason": "The shared web-search budget ran out partway through validation, so I could not run a full check for well-known answers missing from the list. I added none rather than guess. The current status of Upwells and Tree of Life Fantasy, and the HKN monument's location, are also unconfirmed for that reason."
+      },
+      {
+        "name": "Corn",
+        "reason": "Too vague to count as a landmark. 'Cornfields' already counts as the Morrow Plots, so a player who means the corn plots can type that or 'Morrow Plots'."
+      },
+      {
+        "name": "Scott Park",
+        "reason": "Scott Park is a Champaign city park at Sixth and Springfield, not a campus landmark. It's already on outdoor_spots, and the landmarks list already excludes the Gallo silhouette there because it's in a city park."
+      },
+      {
+        "name": "Football Practice Field",
+        "reason": "A practice field (Irwin Indoor Football Facility and the fields beside it) is not a statue, sculpture or famous landmark."
       }
     ]
   },

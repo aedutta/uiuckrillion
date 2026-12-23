@@ -1930,6 +1930,10 @@
       {
         "name": "Lucas Neff",
         "reason": "Wrong campus. His article says he earned a BFA in Theater from the University of Illinois at Chicago in 2008 and is in the UIC alumni category. The UIUC people list includes him by mistake, and the prompt excludes UIC."
+      },
+      {
+        "name": "Mark Papermaster",
+        "reason": "AMD's CTO studied at UT Austin (BS EE) and the University of Vermont (MS EE), not UIUC."
       }
     ]
   },

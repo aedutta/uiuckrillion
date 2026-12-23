@@ -651,6 +651,22 @@
       {
         "name": "ARC casual gaming titles (Mario Kart 8 Deluxe, Super Mario Party, Nintendo Switch Sports, Just Dance, NBA 2K26)",
         "reason": "Listed only as drop-in gaming reservations, not intramural tournaments. Do not add them as separate answers."
+      },
+      {
+        "name": "Putt Putt",
+        "reason": "Campus Rec doesn't list a mini-golf or putt-putt intramural that I could find. Old one-off golf tournaments (2011) are already out_of_scope."
+      },
+      {
+        "name": "Water Polo",
+        "reason": "Water polo at Illinois is a club sport, not an intramural. Inner tube water polo was already rejected as unverified."
+      },
+      {
+        "name": "Handball",
+        "reason": "I found no current or recent Campus Rec intramural for handball. The ARC/CRCE courts are open rec."
+      },
+      {
+        "name": "Racquetball",
+        "reason": "Racquetball: the ARC and CRCE have racquetball courts for open rec, but I found no current racquetball intramural league or tournament on Campus Rec pages."
       }
     ]
   },

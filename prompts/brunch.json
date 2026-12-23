@@ -546,6 +546,26 @@
       {
         "name": "Hub on Campus Champaign - Daniel",
         "reason": "An apartment complex that Wanderlog's algorithmic breakfast lists include by mistake. It is not a restaurant. It was not a candidate, but I list it so the matcher never accepts it."
+      },
+      {
+        "name": "Pancakes",
+        "reason": "A generic food, not a named place. The player may have meant Original Pancake House or Sammy's Pancake House, but a generic category shouldn't count."
+      },
+      {
+        "name": "Daily Byte",
+        "reason": "A weekday grab-and-go café in the ECE Building, open 7:30am-6:30pm Monday to Friday. It's not a breakfast or brunch restaurant."
+      },
+      {
+        "name": "Panda Express",
+        "reason": "Almost certainly 'Panda Express' with the P missed; I found no business called 'Oanda Express'. It was typed 4 times, which may be a running joke. Panda Express doesn't serve breakfast. Consider adding 'Panda Express' to brunch excluded.rejected so the same miss doesn't keep coming back."
+      },
+      {
+        "name": "Fiesta Cafe",
+        "reason": "A Mexican restaurant at 216 S First St, listed as open 11am-11pm, and it's not on Chambana Moms' brunch roundup. I found no breakfast or brunch menu. The 'big breakfast' Fiesta Cafe in search results is in Milwaukee. It's already a date_spots answer."
+      },
+      {
+        "name": "Dunkin'",
+        "reason": "Borderline. Dunkin' sells breakfast sandwiches, but it's a coffee and donut counter, and the scope leaves out pure coffee shops unless they're known for breakfast. The team could accept it as a deep_cut chain, as Einstein Bros and Panera are on the list."
       }
     ]
   },

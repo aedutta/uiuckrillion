@@ -754,6 +754,10 @@
       {
         "name": "The Cake Artist's Studio",
         "reason": "Not on the cited Chambanamoms desserts page when fetched, and no other source was found. Unverified."
+      },
+      {
+        "name": "McDonald's",
+        "reason": "A fast-food chain, not a place where dessert is the main thing. McFlurries don't make it a dessert spot under the scope."
       }
     ]
   },

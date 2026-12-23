@@ -804,7 +804,8 @@
         "Literatures, Cultures & Linguistics Building",
         "Foreign Languages Building",
         "Foreign Language Building",
-        "FLB"
+        "FLB",
+        "FLCB"
       ],
       "tier": "rare",
       "status": "open",
@@ -6766,7 +6767,12 @@
   ],
   "excluded": {
     "out_of_scope": [],
-    "rejected": []
+    "rejected": [
+      {
+        "name": "309 E Green",
+        "reason": "309 Green is a private apartment tower, not a university building. It's on the campus_apartments list."
+      }
+    ]
   },
   "review": {
     "alias_collisions": [

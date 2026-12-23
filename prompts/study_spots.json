@@ -915,6 +915,39 @@
       "sources": [
         "https://www.library.illinois.edu/libinfo/library-spaces/library-maps/"
       ]
+    },
+    {
+      "name": "Newman Hall",
+      "aliases": [
+        "Newman",
+        "Newman Center",
+        "St. John's Catholic Newman Center",
+        "St Johns Newman Center",
+        "Newman Hall library"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "604 E Armory Ave, Champaign; study lounges and 24-hour library (mainly for residents)",
+      "sources": [
+        "https://sjcnc.org/live/amenities",
+        "https://en.wikipedia.org/wiki/St._John%27s_Catholic_Newman_Center"
+      ]
+    },
+    {
+      "name": "English Building",
+      "aliases": [
+        "English Building basement",
+        "English Building atrium",
+        "English Bldg",
+        "English basement"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "608 S Wright St, Main Quad; basement study space and computer lab, atrium",
+      "sources": [
+        "https://las.illinois.edu/news/blog/las-insider/2024-04-29/whats-most-popular-las-study-spot",
+        "https://www.hercampus.com/school/illinois/new-study-spots-campus-try-out"
+      ]
     }
   ],
   "excluded": {

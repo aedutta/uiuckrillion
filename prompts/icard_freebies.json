@@ -1086,6 +1086,14 @@
    {
     "name": "Adobe Acrobat Studio",
     "reason": "Now $30 a year through WebStore (free Creative Cloud ended Dec 31, 2025)"
+   },
+   {
+    "name": "Thermometers",
+    "reason": "Not stocked. McKinley's self-care station list (cold care, pregnancy test, yeast infection kit, condoms, lube, dental dams, wound care, allergy pack, sleep pack, Narcan) has no thermometers. Side note: the yeast infection treatment kit isn't on the list yet and could be added as an alias of Self-Care Station."
+   },
+   {
+    "name": "Fusion 360",
+    "reason": "Autodesk gives Fusion 360 free to any student or educator with an education account, so it's a generic company deal, not a UIUC i-card benefit. Same rule as the GitHub Student Pack."
    }
   ]
  },

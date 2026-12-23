@@ -484,7 +484,16 @@
   ],
   "excluded": {
     "out_of_scope": [],
-    "rejected": []
+    "rejected": [
+      {
+        "name": "Siebel",
+        "reason": "Tom Siebel is a UIUC alum and businessman, not a Nobel laureate. Siebel Center is a building."
+      },
+      {
+        "name": "Marie Curie",
+        "reason": "Marie Curie had no UIUC connection. She studied and worked in Paris."
+      }
+    ]
   },
   "review": {
     "alias_collisions": [],

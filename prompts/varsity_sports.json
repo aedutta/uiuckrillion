@@ -3,7 +3,7 @@
   "label": "Varsity sport",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
-  "scope": "Current NCAA varsity sports at the University of Illinois (fightingillini.com), split by men's/women's where they are separate teams. Aliases should include the bare sport name (e.g. \"basketball\").",
+  "scope": "Current NCAA varsity sports at the University of Illinois (fightingillini.com), split by men's/women's where they are separate teams. Aliases should include the bare sport name (e.g. \"basketball\"). Exception: the men's and women's wheelchair basketball teams (DRES adapted varsity, not NCAA) count too.",
   "gem": {
     "name": "Cross Country",
     "why": "Manual fix: the pipeline merged men's/women's teams, so 'gymnastics' alone scored the gem. Cross country is a real Illinois varsity sport few people think of.",
@@ -246,11 +246,51 @@
         "https://fightingillini.com/sports/mens-cross-country",
         "https://fightingillini.com/sports/womens-cross-country"
       ]
+    },
+    {
+      "name": "Wheelchair Basketball",
+      "aliases": [
+        "wheelchair basketball",
+        "men's wheelchair basketball",
+        "women's wheelchair basketball",
+        "adapted basketball",
+        "Illini wheelchair basketball",
+        "Gizz Kids"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Adapted varsity (DRES), men's and women's teams; not NCAA",
+      "sources": [
+        "https://dres.illinois.edu/athletics/",
+        "https://dres.illinois.edu/athletics/illini-adapted-athletics-history/",
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Wheelchair_Basketball"
+      ]
     }
   ],
   "excluded": {
     "out_of_scope": [],
-    "rejected": []
+    "rejected": [
+      {
+        "name": "Water Polo",
+        "reason": "Club sport at Illinois. Illinois has no NCAA varsity water polo, only men's and women's water polo clubs."
+      },
+      {
+        "name": "Rowing",
+        "reason": "Club sport at Illinois (Illini Rowing). Illinois has no NCAA varsity rowing team."
+      },
+      {
+        "name": "Hockey",
+        "reason": "Club sport at Illinois (ACHA club at the Ice Arena). Illinois ended its study of NCAA men's hockey in 2022, and no program has been announced since."
+      },
+      {
+        "name": "Fencing",
+        "reason": "Not varsity anymore. Illinois cut varsity men's fencing in 1993, after NCAA titles in 1956 and 1958. Today it's a club, the Fencing Illini."
+      },
+      {
+        "name": "Rugby",
+        "reason": "Rugby (typo). Club sport at Illinois, with no NCAA varsity rugby team."
+      }
+    ]
   },
   "review": {
     "alias_collisions": [

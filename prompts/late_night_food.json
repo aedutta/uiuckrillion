@@ -483,6 +483,51 @@
         "https://dailyillini.com/?p=323921",
         "https://spinach.guide/venues/c-u-la-la-noodle-7112/"
       ]
+    },
+    {
+      "name": "Circle K",
+      "aliases": [
+        "CircleK",
+        "Circle K Green St"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campustown west (59 E Green St, Champaign; listed as open 24 hours); also 609 E University Ave, Champaign. Chain; a gas-station convenience store.",
+      "sources": [
+        "https://webapps.sfm.illinois.gov/USTSearch/Facility.aspx?ID=4007141",
+        "https://mapdoor.com/us/il/savoy/circle-k",
+        "https://usbranches.bmo.com/il/champaign/CK001403"
+      ]
+    },
+    {
+      "name": "Dave's Hot Chicken",
+      "aliases": [
+        "Daves Hot Chicken",
+        "Dave's",
+        "Daves"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "South Champaign, off campus (2009 S Neil St). Official hours are 10am-midnight most days and until 1am Saturday; the official page markets 'late-night food'. Chain.",
+      "sources": [
+        "https://restaurants.daveshotchicken.com/il/champaign/best-hot-chicken-sandwich-in-champaign"
+      ]
+    },
+    {
+      "name": "Perkins Restaurant & Bakery",
+      "aliases": [
+        "Perkins",
+        "Perkin's",
+        "Perkins Diner",
+        "Perkin's Diner"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana, near campus (1214 W University Ave). Open about 6am-midnight daily; not 24 hours. Chain.",
+      "sources": [
+        "https://perkinsrestaurants.com/locations/us/il/urbana/1214-west-university-ave",
+        "https://maps.roadtrippers.com/us/urbana-il/food-drink/perkins-restaurant-bakery-urbana-il"
+      ]
     }
   ],
   "excluded": {
@@ -556,6 +601,14 @@
       {
         "name": "Pandamonium Doughnuts",
         "reason": "Wrong kind of thing: Spoon says the doughnuts are baked overnight but sold from the morning opening until they sell out. It is not a place students eat late at night."
+      },
+      {
+        "name": "Cao's Hot Pot",
+        "reason": "This means Cao's Hot Pot, at 608 S 6th St in Campustown (Smile Politely; ExperienceCU 2026 map). It's real and open. But the only hours I found run from 11-11:30am to about 11pm, and no source calls it a late-night spot. Add it only if the team counts closing at 11pm as late."
+      },
+      {
+        "name": "Hot pot",
+        "reason": "A generic food type, not a named place. The campus hot pot spots don't stay open late either: Mala Parlor (112 E Green) closes at 9pm per Spinach Guide, and Cao's at about 11pm."
       }
     ]
   },

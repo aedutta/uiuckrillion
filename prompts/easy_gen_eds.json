@@ -1347,6 +1347,41 @@
         "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv"
       ],
       "status": "open"
+    },
+    {
+      "name": "ASTR 350: The Big Bang, Black Holes, and the End of the Universe",
+      "aliases": [
+        "ASTR 350",
+        "ASTR350",
+        "Big Bang Black Holes",
+        "The Big Bang, Black Holes, and the End of the Universe",
+        "Intro to Cosmology",
+        "Cosmology"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Nat Sci & Tech - Phys Sciences; avg GPA ~3.65 since 2022",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2027/spring/ASTR/350",
+        "https://waf.cs.illinois.edu/discovery/gpa_of_every_course/"
+      ]
+    },
+    {
+      "name": "ASTR 330: Extraterrestrial Life",
+      "aliases": [
+        "ASTR 330",
+        "ASTR330",
+        "Extraterrestrial Life",
+        "Aliens class",
+        "ET Life"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Nat Sci & Tech - Phys Sciences; avg GPA ~3.6 since 2022",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2026/fall/ASTR/330",
+        "https://waf.cs.illinois.edu/discovery/gpa_of_every_course/"
+      ]
     }
   ],
   "excluded": {
@@ -1364,6 +1399,10 @@
       {
         "name": "NRES 102: Introduction to NRES",
         "reason": "Not a Gen Ed. It is absent from the Spring 2027 Gen Ed list (gened-courses.csv) and the Fall 2018/2019 and Spring 2023 history lists. It is a real NRES orientation course (GPA ~3.53), but it is the wrong kind of answer. NRES 100/101 are the NRES Gen Eds and are kept."
+      },
+      {
+        "name": "CLCV 221",
+        "reason": "CLCV 221 (Odysseus and Other Heroes) is a real Gen Ed (Humanities Lit & Arts, Western), but its GPA is about 2.96 since 2022 (3.12 all-time) with small enrollment, which is not easy-A territory. CLCV 115 and CLCV 224 are the classics easy As."
       }
     ]
   },

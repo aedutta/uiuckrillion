@@ -701,7 +701,12 @@
   ],
   "excluded": {
     "out_of_scope": [],
-    "rejected": []
+    "rejected": [
+      {
+        "name": "15",
+        "reason": "MTD has no current route 15. An old '15 Link' was retired, and today's Link is the 24."
+      }
+    ]
   },
   "review": {
     "alias_collisions": [

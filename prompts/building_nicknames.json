@@ -1031,6 +1031,23 @@
         "https://fs.illinois.edu/building-list-a-z"
       ],
       "status": "open"
+    },
+    {
+      "name": "Wymer",
+      "aliases": [
+        "Wymer Hall",
+        "Steven S. Wymer Hall",
+        "Steven Wymer Hall",
+        "Waimer"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Steven S. Wymer Hall, Gies College of Business, 503 E Gregory Dr; opened Aug 2025",
+      "sources": [
+        "https://giesbusiness.illinois.edu/news/2025/10/15/steven-s.-wymer-hall-dedicated",
+        "https://business.illinois.edu/wymerhall",
+        "https://fs.illinois.edu/building-list-a-z"
+      ]
     }
   ],
   "excluded": {
@@ -1060,6 +1077,10 @@
       {
         "name": "LOPE",
         "reason": "Wrong kind of thing. LOPE is a research lab that moved into the ECE Building in 2016 (lope.ece.illinois.edu; ece.illinois.edu/news/3633), not a building. Even the ECE buildings page does not use the abbreviation."
+      },
+      {
+        "name": "College Of Education",
+        "reason": "That's the name of the college, not a building nickname. The building is the Education Building, which is on the buildings list with alias 'College of Education'."
       }
     ]
   },

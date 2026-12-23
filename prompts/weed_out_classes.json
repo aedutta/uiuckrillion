@@ -939,7 +939,24 @@
         "reason": "The evidence is mild ('somewhat challenging') and the GPA is high. Nothing calls it weed-out or infamous, so it is out of scope unless you want a very lenient list."
       }
     ],
-    "rejected": []
+    "rejected": [
+      {
+        "name": "ACCY 201",
+        "reason": "Real Gies gateway course (Accounting and Accountancy I), but the GPA is about 3.3 since 2022 (3.18 since 2005, over 20k students), and I found no non-reddit source calling it weed-out. The team may want to add it anyway if many players type it, since it's the accounting gate for every Gies major."
+      },
+      {
+        "name": "ECE 205",
+        "reason": "ECE 205 (circuits for non-ECE engineers) is real, but its GPA is about 3.66 since 2022, which is not weed-out territory. ECE 110 and ECE 210 are the circuits weed-outs on the list."
+      },
+      {
+        "name": "SE 190",
+        "reason": "No SE 190 exists in the 2026-27 catalogs or the GPA dataset (SE 100, 101 and 199 do)."
+      },
+      {
+        "name": "SE 101",
+        "reason": "SE 101 (Engineering Graphics & Design, a CAD course) is real, but its GPA is about 3.53 since 2022 and nobody calls it weed-out."
+      }
+    ]
   },
   "review": {
     "alias_collisions": [

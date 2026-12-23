@@ -58,7 +58,8 @@
     {
       "name": "Teamoji",
       "aliases": [
-        "Tea Moji"
+        "Tea Moji",
+        "Tmoji"
       ],
       "tier": "plankton",
       "status": "open",
@@ -401,6 +402,14 @@
       {
         "name": "VALIDATOR NOTE: search budget exhausted",
         "reason": "WebSearch was out of quota for this whole run, so the check for well-known missing answers relied only on pages I could fetch: Boba Places' Champaign list, the bubbleteas.moe IL directory, the Chambana Moms boba list and the July 2026 ExperienceCU map. Those turned up no other boba shops. Smile Politely, Yelp (except Tsaocaa), LocalWiki and Uber Eats returned 403, and MapQuest pages came back empty. Entries that rest only on those sources are marked uncertain."
+      },
+      {
+        "name": "Cotti Coffee",
+        "reason": "Cotti Coffee (509 E Green St) is a coffee chain. Boba isn't a main item: some overseas stores add brown-sugar boba to one latte, but that's all I found. It's already accepted on the coffee prompt."
+      },
+      {
+        "name": "HeyTea",
+        "reason": "HeyTea's US stores are in NYC, Philadelphia, Houston and elsewhere. I found no Champaign-Urbana location, and C-U boba directories don't list one. The player may have meant Hey Bobo Cafe, but that's too far to treat as an alias."
       }
     ]
   },

@@ -6419,6 +6419,21 @@
    "sources": [
     "https://entrepreneurship.illinois.edu/node/10525"
    ]
+  },
+  {
+   "name": "OceanComm",
+   "aliases": [
+    "Ocean Comm",
+    "OceanComm Inc"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Founded 2014 by Thomas Riedl (ECE PhD '14) and Prof. Andrew Singer; subsea wireless; Research Park, now Chicago",
+   "sources": [
+    "https://csl.illinois.edu/news-and-media/start-aims-bring-high-speed-wireless-communications-subsea-industry",
+    "https://researchpark.illinois.edu/impact/startup-graduates/oceancomm",
+    "https://ece.illinois.edu/news/3728"
+   ]
   }
  ],
  "excluded": {
@@ -6592,6 +6607,14 @@
    {
     "name": "Intel",
     "reason": "Founded by Robert Noyce and Gordon Moore; neither studied at UIUC"
+   },
+   {
+    "name": "Cognition",
+    "reason": "Cognition (Devin) was founded in 2023 by Scott Wu, Steven Hao and Walden Yan (Harvard and MIT). No UIUC founder."
+   },
+   {
+    "name": "Openai",
+    "reason": "None of OpenAI's well-documented co-founders studied at UIUC: Altman (Stanford), Brockman (Harvard/MIT), Sutskever (Toronto), Karpathy, Schulman, Zaremba, Musk and the rest. I didn't trace every minor 2015 co-founder."
    }
   ]
  },
