@@ -1225,6 +1225,23 @@
         "https://www.channingmurray.org/",
         "https://www.yelp.com/biz/the-red-herring-vegetarian-restaurant-urbana-2"
       ]
+    },
+    {
+      "name": "Daily Byte Café",
+      "aliases": [
+        "Daily Byte",
+        "Daily Byte Cafe",
+        "Daily Bite",
+        "ECEB cafe",
+        "ECE cafe",
+        "Cafe Byte"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Café in the ECE Building lobby (306 N Wright St); a cheap coffee date between classes",
+      "sources": [
+        "https://ece.illinois.edu/about/dailybyte"
+      ]
     }
   ],
   "excluded": {

@@ -5,8 +5,8 @@
  "built": "research agent 2026-12-23",
  "scope": "Food trucks, carts and food bikes that operate (or recently operated) in Champaign-Urbana: campus trucks (Wright St, Springfield Ave by the engineering campus, the Vet Med lot), downtown and Green St trucks, and trucks at C-U rallies and markets. A restaurant counts only through its own truck (Maize, Burrito King, Watson's, Jurassic Grill, Huaraches Moroleon). Trucks that left town or shut down still count, marked closed. Trucks based in other towns count only if they park on campus (Patty Daddy's, House of Brisket); ones that mostly serve Mahomet, Danville or Rantoul are out.",
  "gem": {
-  "name": "Stango Bites",
-  "why": "The truck of Stango Cuisine, billed as the first Zambian restaurant in the US. It sells Zambian handpies, samosas and beignets around C-U, often on campus."
+  "name": "Izalco Grill",
+  "why": "A C-U food truck that a local player knew and our research missed. Only people who have actually eaten there will name it."
  },
  "too_clever": [
   "Cracked",

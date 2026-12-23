@@ -3,7 +3,7 @@
  "label": "Campus app",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",
- "scope": "Websites, apps and online systems UIUC students use for classes, registration, money, housing, health, transit and campus life: official university systems, course tools the campus licenses or built (PrairieLearn, Gradescope, iClicker), and a few UIUC-specific student or faculty-made tools (the GPA-of-every-course site, UIUC Bus). Retired systems still count (status closed). General apps the university does not provide (Instagram, GroupMe, Venmo, ChatGPT) do not count; Google Docs counts because students get them through Google Apps @ Illinois. Rate My Professors and Reddit are rejected: everyone reads them, but they are national sites the university neither provides nor requires.",
+ "scope": "Websites, apps and online systems UIUC students use for classes, registration, money, housing, health, transit and campus life: official university systems, course tools the campus licenses or built (PrairieLearn, Gradescope, iClicker), and a few UIUC-specific student or faculty-made tools (the GPA-of-every-course site, UIUC Bus). Retired systems still count (status closed). General apps the university does not provide (Instagram, GroupMe, Venmo) do not count; Google Docs counts because students get them through Google Apps @ Illinois. Rate My Professors and Reddit are rejected: everyone reads them, but they are national sites the university neither provides nor requires. Popular AI assistants (ChatGPT, Claude, Gemini) count too, since nearly every student uses one.",
  "gem": {
   "name": "Compass 2g",
   "why": "Before Canvas there was Compass 2g, the Blackboard site Illini used from 2012 until it was retired in May 2022. Almost no current undergrad ever logged into it."
@@ -1376,6 +1376,49 @@
    "sources": [
     "https://campusrec.illinois.edu/activities/intramurals/sign-up"
    ]
+  },
+  {
+   "name": "ChatGPT",
+   "aliases": [
+    "Chat GPT",
+    "chatgpt.com",
+    "OpenAI ChatGPT",
+    "GPT"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Not campus-licensed, but every Illini has it open",
+   "sources": [
+    "https://chatgpt.com"
+   ]
+  },
+  {
+   "name": "Claude",
+   "aliases": [
+    "claude.ai",
+    "Anthropic Claude"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "AI assistant by Anthropic; not campus-licensed",
+   "sources": [
+    "https://claude.ai"
+   ]
+  },
+  {
+   "name": "Gemini",
+   "aliases": [
+    "Google Gemini",
+    "gemini.google.com",
+    "Bard",
+    "Google Bard"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Google's AI assistant; not campus-licensed",
+   "sources": [
+    "https://gemini.google.com"
+   ]
   }
  ],
  "excluded": {
@@ -1429,10 +1472,6 @@
    {
     "name": "Gmail",
     "reason": "Illinois student email is Microsoft Outlook, not Gmail."
-   },
-   {
-    "name": "ChatGPT",
-    "reason": "Not campus-licensed; the campus AI tools are Copilot and Illinois Chat."
    },
    {
     "name": "Quizlet",
