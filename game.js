@@ -15,13 +15,14 @@
   // Tier keys stay the same as the data files; names and heights are ours.
   // `land` is the height range (feet) a stalk of that tier grows to.
   const TIERS = {
-    plankton: { label: 'Popcorn', pts: 10, emoji: '🍿', land: [1, 1.8], note: 'Popular pick. Half of campus said this.' },
-    schooler: { label: 'Knee-High', pts: 30, emoji: '🌿', land: [2.6, 4.5], note: 'Solid. Plenty of people got here.' },
-    rare: { label: 'Sky-High', pts: 60, emoji: '🌾', land: [16, 28], note: 'Taller than the Alma. Not many people think of this one.' },
-    deep_cut: { label: 'Bell Tower', pts: 85, emoji: '🔔', land: [70, 128], note: 'Real insider knowledge.' },
-    krillion: { label: 'Cornion', pts: 100, emoji: '🌽', land: [300, 300], note: 'The best answer on the board.' },
+    plankton: { label: 'Popcorn', pts: 10, emoji: '🍿', icon: 'popcorn', land: [1, 1.8], note: 'Popular pick. Half of campus said this.' },
+    schooler: { label: 'Knee-High', pts: 30, emoji: '🌿', icon: 'knee', land: [2.6, 4.5], note: 'Solid. Plenty of people got here.' },
+    rare: { label: 'Sky-High', pts: 60, emoji: '🌾', icon: 'stalk', land: [16, 28], note: 'Taller than the Alma. Not many people think of this one.' },
+    deep_cut: { label: 'Bell Tower', pts: 85, emoji: '🔔', icon: 'bell', land: [70, 128], note: 'Real insider knowledge.' },
+    krillion: { label: 'Cornion', pts: 100, emoji: '🌽', icon: 'corn', land: [300, 300], note: 'The best answer on the board.' },
   }
-  const MISS_EMOJI = '🟫'
+  const MISS_EMOJI = '🟫'   // emoji stay in the share text; the page draws pixel icons (icons.js)
+  const iconOf = r => PixelIcons.svg(r.tier ? TIERS[r.tier].icon : 'miss')
   const RATINGS = [[600, 'Alma Mater'], [450, 'Super senior'], [300, 'Upperclassman'], [150, 'Sophomore'], [0, 'Freshman orientation']]
 
   // Sky bands (feet). Boundaries contain each tier's `land` range.
@@ -144,7 +145,7 @@
     box.textContent = ''
     const line = document.createElement('p')
     if (r.placing) {
-      line.innerHTML = '<span aria-hidden="true">🎯</span> '
+      line.innerHTML = '<span aria-hidden="true">' + PixelIcons.svg('target') + '</span> '
       line.append(r.played ? `Placement ${r.played}/${PLACEMENT}: ${PLACEMENT - r.played} more ${PLACEMENT - r.played === 1 ? 'game' : 'games'} to get your beta rank`
         : `Play ${PLACEMENT} games to get your beta rank`)
       box.append(line)
@@ -726,7 +727,7 @@
       // Caption = what the player said; the prompt is in the tooltip and Round details.
       col.innerHTML = '<div class="cap"><b></b></div><div class="mini"><i></i><i></i><b></b></div><span></span>'
       col.querySelector('.cap b').textContent = r.answer ? r.answer.name : '—'
-      col.lastChild.textContent = r.tier ? TIERS[r.tier].emoji : MISS_EMOJI
+      col.lastChild.innerHTML = iconOf(r)
       el.field.appendChild(col)
     })
     el.log.innerHTML = ''
@@ -734,7 +735,8 @@
       const li = document.createElement('li')
       const t = r.tier ? TIERS[r.tier] : null
       li.innerHTML = '<span></span><b></b>'
-      li.firstChild.textContent = `${t ? t.emoji : MISS_EMOJI} ${r.prompt.replace(/^Name (a|an) /i, '')}: ${r.answer ? r.answer.name : '—'}`
+      li.firstChild.innerHTML = iconOf(r) + ' '
+      li.firstChild.append(`${r.prompt.replace(/^Name (a|an) /i, '')}: ${r.answer ? r.answer.name : '—'}`)
       li.lastChild.textContent = t ? `${t.label} · ${t.pts}` : '0'
       li.dataset.tier = r.tier || 'none'
       el.log.appendChild(li)
@@ -751,7 +753,10 @@
       store.set('scores', JSON.stringify(list.slice(-100)))
       paintRank(el.rankBox, myRank(), before)
     }
-    el.sharePreview.textContent = shareText()
+    // The preview draws the pixel icons; the text that is shared or copied keeps real emoji (shareText).
+    const [title, pts] = shareText().split('\n')
+    el.sharePreview.textContent = title.replace(/\s*🌽(🎄)?$/u, '') + ' '
+    el.sharePreview.insertAdjacentHTML('beforeend', PixelIcons.svg('corn') + '\n' + pts + '\n\n' + results.map(iconOf).join(''))
     el.again.textContent = mode === 'single' || !DAILY ? 'Play again' : mode === 'practice' ? 'Another practice round' : 'Practice with random prompts'
     vote = ''
     el.rate.hidden = false

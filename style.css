@@ -543,3 +543,10 @@ body:not(.playing) main { flex: 1; }
   body[data-panel="entry"] #hint { min-height: 1.3em; margin: 6px 0 2px; font-size: 14px; }
   body[data-panel="entry"] #choices { margin-bottom: 6px; }
 }
+
+/* pixel icons (icons.js): sized like the emoji they replace, 1em square, crisp edges */
+svg.px { stroke: none; stroke-width: 0; width: 1.15em; height: 1.15em; vertical-align: -0.2em; flex: none; display: inline-block; }
+.howto li > span svg.px { width: 20px; height: 20px; vertical-align: middle; }
+.field .stalk > span svg.px { width: 14px; height: 14px; display: block; }
+.rate button svg.px, .reveal .pv button svg.px { vertical-align: -0.15em; }
+.share-preview svg.px { margin-right: 3px; }
