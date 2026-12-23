@@ -138,6 +138,17 @@
         tone({ type: 'triangle', freq: f / 2, start: s, dur: 1.1, vol: 0.05 })
       })
     },
+    // A Cornion's legendary build-up before it grows: a low swell under a shimmering climb.
+    legend() {
+      tone({ type: 'sine', freq: 130.81, to: 261.63, dur: 0.9, vol: 0.12, attack: 0.3 })
+      ;[0, 2, 4, 5, 7, 8].forEach((n, k) => tone({ type: 'triangle', freq: SCALE[n] * 2, start: 0.12 + k * 0.11, dur: 0.22, vol: 0.06 }))
+      ;[0, 1, 2, 3].forEach(k => tone({ type: 'sine', freq: 2637 + k * 330, start: 0.7 + k * 0.05, dur: 0.2, vol: 0.03 }))
+    },
+    // A near miss: the evolve sound starts to climb, then drops back.
+    tease() {
+      ;[0, 0.12, 0.24].forEach((s, k) => tone({ type: 'triangle', freq: SCALE[5 + k] * 2, start: s, dur: 0.1, vol: 0.09 }))
+      tone({ type: 'triangle', freq: SCALE[7] * 2, to: SCALE[2], start: 0.4, dur: 0.4, vol: 0.08 })
+    },
     done() { [0, 3, 5].forEach((n, k) => tone({ type: 'triangle', freq: SCALE[n], start: k * 0.12, dur: 0.5, vol: 0.15 })) },
   }
 

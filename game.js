@@ -576,9 +576,12 @@
     el.reveal.className = 'reveal'
     tag.textContent = answer ? answer.name : (typed ? typed : 'no answer')
     // The ear starts as a Popcorn bud and evolves each time the stalk climbs into the next tier's
-    // band, so a Cornion only turns gold if it makes it all the way up.
+    // band, with a callout for each stage. A Cornion is different, like a legendary card: it glows
+    // from the start, after a short build-up with light rays, then shoots up already gold.
     tip.className = `tip${t ? '' : ' seed'}`
     plant.className = 'plant'
+    tip.querySelectorAll('.call, .rays').forEach(x => x.remove())
+    const legend = tierKey === 'krillion'
     let stage = -1
     const evolve = (n, quiet) => {
       const z = ZONES[n].tier
@@ -590,10 +593,12 @@
       tip.classList.remove('evolve')
       void tip.offsetWidth   // restart the CSS animation
       tip.classList.add('evolve')
+      callout(z)
       Sound.evolve(n)
       if (z === 'deep_cut') Sound.bell()
     }
-    if (t) evolve(0, true)
+    if (legend) evolve(ZONES.length - 1, true)
+    else if (t) evolve(0, true)
     else delete tip.dataset.stage
     show(el.grow)
     setHeight(0)
@@ -605,24 +610,62 @@
     const target = t ? s(ft) : 0
     const duration = !t || reduce ? 0 : GROW_MS * (0.45 + 0.55 * Math.min(1, target / TOP))
     const ease = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2
-    if (t) {
-      Sound.plant()
-      Sound.grow(duration, Array.from({ length: 48 }, (_, n) => ease(n / 47) * target / TOP))
+    // The legendary build-up before a Cornion grows.
+    const wait = legend && !reduce ? LEGEND_MS : 0
+    if (wait) {
+      const rays = document.createElement('i')
+      rays.className = 'rays'
+      tip.appendChild(rays)
+      setTimeout(() => rays.remove(), wait + 1400)
+      tip.classList.add('legend')
+      callout('krillion')
+      Sound.legend()
     }
-    const t0 = performance.now()
-    const frame = now => {
-      const k = duration ? Math.min(1, (now - t0) / duration) : 1
-      const h = target * ease(k)
-      setHeight(h)
-      el.height.textContent = fmtFt(k === 1 ? ft : ftAt(h))
+    // A Bell Tower answer that stops just under the Cornion line nearly evolves, then doesn't.
+    const tease = tierKey === 'deep_cut' && ft >= TEASE_FT && !reduce
+    setTimeout(() => {
       if (t) {
-        const n = k === 1 ? ZONES.findIndex(Z => Z.tier === tierKey) : ZONES.findIndex(Z => ftAt(h) < Z.to)
-        if (n > stage) evolve(n === -1 ? ZONES.length - 1 : n)
+        Sound.plant()
+        Sound.grow(duration, Array.from({ length: 48 }, (_, n) => ease(n / 47) * target / TOP))
       }
-      if (k < 1) requestAnimationFrame(frame)
-      else setTimeout(() => revealCard(p, answer, typed, tierKey, ft), t ? tierFx(tierKey) : 350)
-    }
-    requestAnimationFrame(frame)
+      tip.classList.remove('legend')
+      const t0 = performance.now()
+      const frame = now => {
+        const k = duration ? Math.min(1, (now - t0) / duration) : 1
+        const h = target * ease(k)
+        setHeight(h)
+        el.height.textContent = fmtFt(k === 1 ? ft : ftAt(h))
+        if (t && !legend) {
+          const n = k === 1 ? ZONES.findIndex(Z => Z.tier === tierKey) : ZONES.findIndex(Z => ftAt(h) < Z.to)
+          // One stage per frame, so a slow frame never skips a stage; the last frame lands on the final one.
+          if (n > stage) evolve(k === 1 ? n : stage + 1)
+        }
+        if (k < 1) return requestAnimationFrame(frame)
+        let pause = t ? tierFx(tierKey) : 350
+        if (tease) {
+          tip.classList.add('tease')
+          callout('tease')
+          Sound.tease()
+          setTimeout(() => tip.classList.remove('tease'), 900)
+          pause = 1000
+        }
+        setTimeout(() => revealCard(p, answer, typed, tierKey, ft), pause)
+      }
+      requestAnimationFrame(frame)
+    }, wait)
+  }
+
+  // A pixel tag that pops beside the ear when it evolves ("Sky-High!"), or "So close!" on a near miss.
+  const LEGEND_MS = 900
+  const TEASE_FT = 105   // Bell Tower answers land at 70-128 ft; the Cornion line is 140 ft
+  function callout(kind) {
+    tip.querySelectorAll('.call').forEach(x => x.remove())
+    const c = document.createElement('b')
+    c.className = 'call'
+    c.dataset.tier = kind
+    c.textContent = kind === 'tease' ? 'So close!' : kind === 'krillion' ? 'CORNION!' : `${TIERS[kind].label}!`
+    tip.appendChild(c)
+    setTimeout(() => c.remove(), kind === 'krillion' ? 1700 : 1100)
   }
 
   // The Cornion ends with a burst of kernels at the top of the stalk; the other tiers' effect is
