@@ -257,7 +257,7 @@
         "Green Street Taco Bell"
       ],
       "tier": "schooler",
-      "status": "uncertain",
+      "status": "open",
       "area": "512 E. Green St., Champaign",
       "sources": [
         "https://locations.tacobell.com/il/champaign.html",
@@ -339,7 +339,7 @@
         "Dunkin' Donuts"
       ],
       "tier": "rare",
-      "status": "uncertain",
+      "status": "open",
       "area": "607 E. Green St., Champaign",
       "sources": [
         "https://dailyillini.com/?p=323921",
@@ -1112,7 +1112,9 @@
     {
       "name": "The Empanadas House",
       "aliases": [
-        "Empanadas House"
+        "Empanadas House",
+        "Empanada House",
+        "The Empanada House"
       ],
       "tier": "krillion",
       "status": "open",
@@ -1148,7 +1150,7 @@
       "name": "Taco Shack",
       "aliases": [],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "611 E. Green St., Ste B, Champaign; on a CUPHD listing Oct 2024",
       "sources": [
         "https://www.c-uphd.org/new-restaurants/champaign-new-opening/taco-shack.html",
@@ -1161,7 +1163,7 @@
         "Lao Biao"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "611 E. Green St., Champaign; Chinese noodles. Listings conflict (temporarily closed vs. open)",
       "sources": [
         "https://www.smilepolitely.com/splog/golden_wheat_is_a_new_chinese_restaurant_in_campustown/",

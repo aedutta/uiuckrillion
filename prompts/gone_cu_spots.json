@@ -471,8 +471,8 @@
    "name": "Sushi Kame",
    "aliases": [],
    "tier": "rare",
-   "status": "closed",
-   "area": "Sushi, Champaign (its 132 W. Church St. space became La Bahia Grill by 2022)",
+   "status": "uncertain",
+   "area": "Sushi, Champaign (its 132 W. Church St. space became La Bahia Grill by 2022); it moved to 39 E. Green St. (on the Aug 2025 map) and is missing from the July 2026 map, where Sudama Xiaochi has 39 E. Green",
    "sources": [
     "https://www.chambanamoms.com/2022/04/12/openings-closings-restaurants/",
     "https://www.smilepolitely.com/opinion/reflecting-on-2025/",
@@ -736,21 +736,6 @@
    "sources": [
     "https://www.smilepolitely.com/splog/ambar-india-has-closed-and-mamas-kitchen-is-moving-in/",
     "https://www.smilepolitely.com/splog/monthly-digest-summary-of-food-drink-for-january-2026/"
-   ]
-  },
-  {
-   "name": "Pekara Bakery & Bistro",
-   "aliases": [
-    "Pekara",
-    "Pekara Bakery",
-    "Pekara Bistro"
-   ],
-   "tier": "rare",
-   "status": "closed",
-   "area": "Bakery café; downtown Champaign store closed, then Springfield Ave. store in Sept 2026",
-   "sources": [
-    "https://www.smilepolitely.com/splog/pekaras_downtown_champaign_location_has_permanently_closed/",
-    "https://www.smilepolitely.com/splog/monthly-digest-summary-of-food-drink-for-september-2026/"
    ]
   },
   {
@@ -2385,10 +2370,783 @@
    ],
    "tier": "schooler",
    "status": "closed",
-   "area": "Fried chicken restaurant, 211 N. Neil St., downtown Champaign; the restaurant closed, and Watson's lives on only as a food truck",
+   "area": "Fried-chicken shack and bar, 211 N. Neil St., downtown Champaign (Boltini's old space); the downtown restaurant closed in late 2026, and Watson's lives on only as a food truck and a counter in The Yard on Broadway food hall, Urbana",
    "sources": [
     "player report, krillion errata sheet, 2026-12-23",
-    "r/UIUC food threads (21 mentions)"
+    "r/UIUC food threads (21 mentions)",
+    "https://www.yahoo.com/news/articles/restaurant-roundup-coming-leaving-c-214543220.html",
+    "https://watsons.squarespace.com/home",
+    "https://watsons.squarespace.com/the-yard"
+   ]
+  },
+  {
+   "name": "Lao Sze Chuan",
+   "aliases": [
+    "Lao Sze Chaun",
+    "Lao Szechuan",
+    "Lao Sichuan"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Sichuan restaurant, an outpost of Tony Hu's Chicago restaurant, 608 E. University Ave., Champaign, opened 2017; gone by Feb 2026, when CUPHD logged Chili Bistro in Suite 105 'formerly Lao Sze Chaun'",
+   "sources": [
+    "https://www.c-uphd.org/new-restaurants/champaign-new-opening/chili-bistro.html",
+    "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/"
+   ]
+  },
+  {
+   "name": "Tacool Tacos",
+   "aliases": [
+    "Tacool",
+    "Tacool Taco",
+    "Ta Cool"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Cheap tacos and tortas, 516 E. John St. (Sixth & John), Campustown, closed 2023. J6 Kitchen took the space and is on the 2025 and 2026 visitor maps.",
+   "sources": [
+    "https://www.smilepolitely.com/splog/j6-kitchen-replaces-tacool-tacos-in-campustown/",
+    "https://www.smilepolitely.com/splog/tacool_serves_mexican_cuisine_in_campustown/",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+   ]
+  },
+  {
+   "name": "La Bahía Grill",
+   "aliases": [
+    "La Bahia Grill",
+    "La Bahia",
+    "La Bahía"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Mexican seafood, 132 W. Church St., downtown Champaign (Sushi Kame's old space), 2021 to June 29, 2025; Mezza House opened there in May 2026",
+   "sources": [
+    "https://www.smilepolitely.com/splog/la-bahia-grill-is-shuttering-in-downtown-champaign/",
+    "https://www.chambanamoms.com/2025/06/26/restaurants-champaign-urbana-openings-closings/",
+    "https://www.c-uphd.org/new-restaurants/champaign-new-opening/mezza-house.html"
+   ]
+  },
+  {
+   "name": "Taco John's",
+   "aliases": [
+    "Taco Johns",
+    "Taco John"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Taco chain, 902 Meijer Dr., Champaign, by Meijer. Opened Feb 2017 and closed about six years later (2023), when the company shut its only C-U store.",
+   "sources": [
+    "https://www.smilepolitely.com/splog/taco-johns-in-champaign-is-closed/",
+    "https://www.restaurantnews.com/?p=123910"
+   ]
+  },
+  {
+   "name": "Golden Wheat",
+   "aliases": [
+    "Lao Biao",
+    "Laobiao",
+    "Golden Wheat Lao Biao"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "House-made noodles and braised beef noodle soup, 611 E. Green St. Ste A, Campustown, opened late 2020; Yangguofu Malatang took over the suite as a change of ownership in Oct 2024",
+   "sources": [
+    "https://www.smilepolitely.com/splog/golden_wheat_is_a_new_chinese_restaurant_in_campustown/",
+    "https://www.c-uphd.org/new-restaurants/champaign-new-opening/yangguofu-malatang.html",
+    "https://www.yahoo.com/news/articles/red-yellow-alerts-posted-champaign-230445413.html",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+   ]
+  },
+  {
+   "name": "Taco Shack",
+   "aliases": [
+    "The Taco Shack"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Tacos, 611 E. Green St. Ste B, Campustown. Pho Cafe's owners switched to it in 2021. CUPHD logged a 'menu change' at the suite in Oct 2024, and Thai Fusion is at 611b E. Green on the 2025 and 2026 maps.",
+   "sources": [
+    "https://www.c-uphd.org/new-restaurants/champaign-new-opening/taco-shack.html",
+    "https://dailyillini.com/buzz/2021/02/03/taco-shack-offers-convenient-fast-food/",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+   ]
+  },
+  {
+   "name": "Spicy Tang",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Sichuan, 607 S. Sixth St., Campustown. Its Google listing is marked permanently closed and renamed 'GG Bowl coming soon', and GG Bowl is at 607 S. 6th on the July 2026 map.",
+   "sources": [
+    "https://wanderlog.com/place/details/16210413/",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+   ]
+  },
+  {
+   "name": "Szechuan Taste",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Sichuan from Kung Fu Tea's owner, 707 S. Sixth St. #105, Campustown. On the Aug 2025 visitor map; by July 2026 SGD Tofu & Korean BBQ is listed at 707 S. 6th St. #105.",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://startpage.mapquest.com/us/illinois/szechuan-taste-504233949"
+   ]
+  },
+  {
+   "name": "Moki Sushi",
+   "aliases": [
+    "Moki",
+    "Moki Sushi AYCE"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "All-you-can-eat sushi, 2017 S. Neil St., Champaign; closed by 2025, when Sumo Kitchen opened in the space (Sept 2025)",
+   "sources": [
+    "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/"
+   ]
+  },
+  {
+   "name": "Long John Silver's",
+   "aliases": [
+    "Long John Silvers",
+    "Long John's",
+    "LJS"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Fish chain, 1217 N. Prospect Ave., Champaign; closed March 2023 (Big Sharks opened in the building in 2025)",
+   "sources": [
+    "https://www.chambanamoms.com/2023/09/14/openings-closings-restaurants-in-champaign-urbana/",
+    "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/"
+   ]
+  },
+  {
+   "name": "O'Charley's",
+   "aliases": [
+    "OCharleys",
+    "O Charleys",
+    "O'Charley's Restaurant & Bar"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Chain restaurant and bar, 730 W. Town Center Blvd., Champaign; closed Jan 2021 (a Beef 'O' Brady's later took the site)",
+   "sources": [
+    "https://www.yahoo.com/news/former-ocharleys-champaign-become-beef-154600151.html",
+    "https://www.news-gazette.com/business/ocharleys-closing-permanently/article_d4b38fa3-602f-54b0-80c8-3ef0563d43c5.html"
+   ]
+  },
+  {
+   "name": "TGI Fridays",
+   "aliases": [
+    "TGI Friday's",
+    "TGIF",
+    "Fridays",
+    "T.G.I. Friday's"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Chain restaurant, Marketview Dr., Champaign; shut in spring 2020 and the chain told the News-Gazette it would not reopen",
+   "sources": [
+    "https://www.springfieldbusinessjournal.com/columns/fact-or-fiction-will-tgi-fridays-in-springfield-reopen-14996533/",
+    "https://www.news-gazette.com/business/restaurants/tgi-friday-s-closes-doors-permanently/article_176fd544-cacb-5fdc-b959-332395b466a3.html"
+   ]
+  },
+  {
+   "name": "Hardee's",
+   "aliases": [
+    "Hardees"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Burger chain, 1806 W. Bradley Ave., Champaign, C-U's last Hardee's; the franchisee shut it on Jan. 29, 2024 in a wave of central Illinois closings",
+   "sources": [
+    "https://www.yahoo.com/news/several-hardee-restaurants-close-across-225855471.html",
+    "https://1440wrok.com/hardees-locations-illinois-closed/",
+    "https://www.springfieldbusinessjournal.com/?p=9888"
+   ]
+  },
+  {
+   "name": "Tenkyu",
+   "aliases": [
+    "Tenkyu Izakaya"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Upscale Japanese izakaya, 301 N. Neil St., downtown Champaign (Miga's old space), Jan 2024 to summer 2026 (closure reported Aug 3, 2026)",
+   "sources": [
+    "https://www.smilepolitely.com/splog/tenkyu-has-closed-in-downtown-champaign/",
+    "https://www.smilepolitely.com/splog/tenkyu-izakaya-moving-into-the-old-miga-space/"
+   ]
+  },
+  {
+   "name": "Park Bar & Grill",
+   "aliases": [
+    "The Park Bar",
+    "Park Bar",
+    "Park Bar and Grill",
+    "The Park Bar and Grill"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Bar, 1906 W. Bradley Ave., Champaign (Rafters' old space); the city shut it for a week in May 2025, then the owners closed it for good in July 2025",
+   "sources": [
+    "https://www.news-gazette.com/business/park-bar-grill-announces-permanent-closure/article_b44f0837-b922-4bce-a78b-dd8650b82888.html",
+    "https://www.yahoo.com/news/champaign-bar-closed-safety-concerns-001322863.html"
+   ]
+  },
+  {
+   "name": "Boomerang's Bar & Grill",
+   "aliases": [
+    "Boomerangs",
+    "Boomerang's",
+    "Boomerangs Bar and Grill",
+    "Boomerang's Bar and Grill"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "East Urbana neighborhood bar and grill, 1309 E. Washington St., Urbana; last day Oct. 5, 2024",
+   "sources": [
+    "https://www.yahoo.com/news/urbana-boomerang-bar-grill-announces-232334803.html",
+    "https://www.smilepolitely.com/splog/boomerangs-bar-grill-closed-with-no-reopening-date/",
+    "https://experiencecu.org/things-to-do/food-and-drink?id=524330"
+   ]
+  },
+  {
+   "name": "Ginger Ale's",
+   "aliases": [
+    "Ginger Ales",
+    "Ginger Ale's Savoy"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Specialty-soda shop with pretzels, sandwiches and nachos, Savoy, summer 2023 to Jan 2025; its other stores are in Mattoon, Charleston and Effingham",
+   "sources": [
+    "https://www.yahoo.com/news/ginger-ale-savoy-closes-permanently-205107277.html",
+    "https://www.smilepolitely.com/splog/the-savoy-ginger-ales-is-closed-for-good/"
+   ]
+  },
+  {
+   "name": "Kyle's Corner",
+   "aliases": [
+    "Kyles Corner",
+    "Kyle's"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Greek-inspired restaurant, 501 Commerce Dr., Savoy (Industrial Donut's old space), March to Nov. 14, 2026; The Honey Bistro is taking the space",
+   "sources": [
+    "https://www.yahoo.com/news/articles/kyle-corner-savoy-closing-doors-220652326.html",
+    "https://www.yahoo.com/news/articles/business-beginning-look-lot-christmas-154600319.html",
+    "https://www.smilepolitely.com/splog/kyles-corner-to-close-permanently-november-14/",
+    "https://www.yahoo.com/news/articles/restaurant-roundup-coming-leaving-c-214543220.html"
+   ]
+  },
+  {
+   "name": "Homegrown",
+   "aliases": [
+    "Homegrown Restaurant",
+    "Homegrown at Atkins"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Farm-to-table restaurant at Atkins Golf Club (old Attie's space), 2600 S. Stone Creek Blvd., Urbana, Feb 2022 to fall 2023; Oskee's Sports Pub replaced it in 2024",
+   "sources": [
+    "https://www.chambanamoms.com/2024/09/11/closings-openings-restaurants-champaign-urbana/",
+    "https://fightingillini.com/news/2022/2/4/homegrown-restaurant-at-atkins-golf-club-now-open.aspx",
+    "https://www.smilepolitely.com/opinion/worst-2023/"
+   ]
+  },
+  {
+   "name": "That Burger Joint",
+   "aliases": [
+    "That Burger Joint Champaign"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Burger counter sharing the Oberweis building, 1905 S. Neil St., Champaign; closed with Oberweis in Dec 2024 to Jan 2025 (SangEat took the building)",
+   "sources": [
+    "https://www.wcia.com/news/champaign-county/oberweis-that-burger-joint-to-close-in-champaign/",
+    "https://www.yahoo.com/lifestyle/restaurants-coming-c-u-food-010524100.html",
+    "https://www.chambanamoms.com/2025/12/04/champaign-restaurants-urbana/"
+   ]
+  },
+  {
+   "name": "Jim Gould",
+   "aliases": [
+    "Jim Gould Restaurant",
+    "Jim Gould's"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Restaurant in the One Main building, downtown Champaign; closed Dec 2011",
+   "sources": [
+    "https://www.news-gazette.com/news/downtown-champaign-restaurant-closes/article_76dbfb46-dcb1-500a-8cc5-44cd083498e2.html"
+   ]
+  },
+  {
+   "name": "Wonderdogs",
+   "aliases": [
+    "Wonder Dogs",
+    "Wonderdog",
+    "Wonderdogs Hot Dogs"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Chicago-style hot dogs, 605 S. Wright St., Campustown (earlier 612 S. Sixth); closed July 3, 2013 after 27 years",
+   "sources": [
+    "https://www.smilepolitely.com/opinion/ask_politely_51/",
+    "https://rentertainment.com/campustown-businesses/"
+   ]
+  },
+  {
+   "name": "Memphis on Main",
+   "aliases": [
+    "Memphis on Main Street",
+    "Memphis"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Bar and live-music spot, 55 E. Main St., downtown Champaign; closed Nov. 1, 2018 after the landlords pulled its lease",
+   "sources": [
+    "https://www.smilepolitely.com/splog/memphis_on_main_is_closing_november_1st/",
+    "https://www.wcia.com/news/local-news/downtown-bar-closing/"
+   ]
+  },
+  {
+   "name": "301 Mongolia",
+   "aliases": [
+    "Mongolia",
+    "301 Mongolian Grill"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Build-your-own Mongolian stir-fry, 301 N. Neil St., downtown Champaign; closed for a planned Dublin O'Neil's expansion, reopened in 2014, then closed for good Sept. 30, 2017",
+   "sources": [
+    "https://www.smilepolitely.com/splog/301_mongolia_is_closing_again/",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/"
+   ]
+  },
+  {
+   "name": "Snow Meets Coffee",
+   "aliases": [
+    "Snow Meets"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Shaved snow ice cream and coffee shop, 1 E. Main St. (next to Merry Ann's), downtown Champaign, 2015 to Oct 2017",
+   "sources": [
+    "https://www.smilepolitely.com/splog/snow_meets_coffee_has_closed/"
+   ]
+  },
+  {
+   "name": "Orange & Brew Saloon & Grille",
+   "aliases": [
+    "Orange and Brew",
+    "Orange & Brew",
+    "Orange and Brew Saloon"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Saloon and grill in the old Coca-Cola bottling building, 1201 S. Neil St., Champaign, Dec 2013-Dec 2014 (Papa Del's moved in afterward)",
+   "sources": [
+    "https://www.smilepolitely.com/splog/papa_dels_moving_off_campus_to_old_orange_and_brew_location/",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/"
+   ]
+  },
+  {
+   "name": "Buttitta's Famiglia Ristorante",
+   "aliases": [
+    "Buttitta's",
+    "Buttittas",
+    "Buttita's"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Italian restaurant in the old Coca-Cola bottling building (former Jillian's), 1201 S. Neil St., Champaign, 2010-2011",
+   "sources": [
+    "https://www.smilepolitely.com/splog/papa_dels_moving_off_campus_to_old_orange_and_brew_location/",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/"
+   ]
+  },
+  {
+   "name": "Second Story Pizza",
+   "aliases": [
+    "Second Story",
+    "2nd Story Pizza"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Pizzeria in the attic above the old Illini Inn, 901 S. Fourth St., Campustown; gone by 2018, when the Illini Inn building was rebuilt",
+   "sources": [
+    "https://dailyillini.com/uncategorized/2012/09/14/illini-inn-and-second-story-pizza-reopen/",
+    "https://www.thechampaignroom.com/2018/6/10/17441608/power-rankings-bygone-champaign-urbana-establishments-illinois-fighting-illini",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/"
+   ]
+  },
+  {
+   "name": "The Beef Stand",
+   "aliases": [
+    "Beef Stand",
+    "Beefstand",
+    "The Beefstand"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Chicago-style beef and hot dogs, 611 E. Green St., Campustown, opened 2010; closed by the late 2010s (Pho Cafe later used the address)",
+   "sources": [
+    "https://dailyillini.com/uncategorized/2011/03/31/a-taste-of-chicago/",
+    "https://www.thechampaignroom.com/2018/6/10/17441608/power-rankings-bygone-champaign-urbana-establishments-illinois-fighting-illini",
+    "https://www.mapquest.com/us/illinois/the-beef-stand-405094265"
+   ]
+  },
+  {
+   "name": "Panchero's Mexican Grill",
+   "aliases": [
+    "Pancheros",
+    "Panchero's"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Burrito chain, 2009 S. Neil St. (Carriage Center), Champaign; closed during the 2020 shutdown (Dave's Hot Chicken took the space in 2023)",
+   "sources": [
+    "https://www.wcia.com/news/pancheros-mexican-grill-closes/",
+    "https://www.news-gazette.com/news/local/kathys-mailbag-feb-6-2026/article_695b18ae-1442-49a4-a2fa-9c4a05993bbd.html"
+   ]
+  },
+  {
+   "name": "Istanbul Mediterranean Cuisine",
+   "aliases": [
+    "Istanbul",
+    "Istanbul Mediterranean"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Turkish/Mediterranean restaurant in Pasha's old spot at the Village at the Crossing, southwest Champaign; opened 2009 and closed in the 2010s",
+   "sources": [
+    "https://www.smilepolitely.com/food-drink/istanbul_offers_fine_mediterranean_cuisine/",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/"
+   ]
+  },
+  {
+   "name": "Derailed",
+   "aliases": [
+    "Derailed 57",
+    "Derailed Bar"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Sports/dive bar, 57 E. Main St., downtown Champaign; closed in late 2018 along with Memphis on Main and 51 Main's downtown run",
+   "sources": [
+    "https://www.smilepolitely.com/culture/most_visited_articles_of_the_decade_2010_2019/",
+    "https://www.mapquest.com/us/illinois/derailed-57-bar-345495818",
+    "https://foursquare.com/v/derailed/4d17c6b8816af04d139451c2"
+   ]
+  },
+  {
+   "name": "Drew's Pizzeria",
+   "aliases": [
+    "Drew's Pizza",
+    "Drews Pizza",
+    "Drews"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Late-night pizza, 508 E. Green St. (One World Pizza's old spot), Campustown; notorious 2013 'free pizza for flashing' promo; gone by 2014, when Koto Ramen opened there",
+   "sources": [
+    "https://www.smilepolitely.com/opinion/shame_on_you_drews_pizzeria/",
+    "https://www.smilepolitely.com/culture/most_visited_articles_of_the_decade_2010_2019/"
+   ]
+  },
+  {
+   "name": "Famous Dave's",
+   "aliases": [
+    "Famous Daves",
+    "Famous Dave's BBQ"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Barbecue chain in the historic Round Barn, 1900 Round Barn Rd., west Champaign, about 2001 to Dec. 1, 2010; closed over declining sales",
+   "sources": [
+    "https://www.news-gazette.com/news/economy-blamed-as-champaign-location-of-famous-daves-closes/article_55d236dc-9d39-5de8-9647-811d9b39d003.html"
+   ]
+  },
+  {
+   "name": "Pizza M",
+   "aliases": [
+    "PizzaM"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Pizza café inside Cafeteria & Co., 208 W. Main St., downtown Urbana; left in March for 208 W. Griggs St., then closed for good by 2019",
+   "sources": [
+    "https://www.smilepolitely.com/splog/say_thank_you_and_good_bye_for_now_to_pizza_m/",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/"
+   ]
+  },
+  {
+   "name": "Carmon's",
+   "aliases": [
+    "Carmons",
+    "Carmon's Bistro",
+    "Carmon's Creperie"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Downtown Champaign restaurant on N. Neil St.: a diner from 1947 to 2007, then Carmon's Creperie (closed June 2011), then Carmon's Bistro, which closed Aug. 26, 2012",
+   "sources": [
+    "https://www.urbanaclassof62.com/ThingsToKnow.htm",
+    "https://left2devices.blogspot.com/2011/06/closing-of-carmons.html",
+    "https://www.news-gazette.com/news/carmons-to-close-aug-26/article_43c507fd-1e6c-58cc-93c6-dfdc2032d730.html",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/"
+   ]
+  },
+  {
+   "name": "Buvons",
+   "aliases": [
+    "Buvons Wine Bar",
+    "Buvon's"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Wine bar attached to the Corkscrew wine shop, 203 N. Vine St., downtown Urbana; opened 2010, closed in the 2010s",
+   "sources": [
+    "https://www.smilepolitely.com/food-drink/wine_bar_wars_part_ii/",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/",
+    "https://foursquare.com/v/buvons-wine-bar/4c7b0a04a86837041fad154d"
+   ]
+  },
+  {
+   "name": "Wines at the Pines",
+   "aliases": [
+    "Wines at The Pines"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Wine and coffee bar, The Pines shopping center, Philo Rd., Urbana; closed at the end of April 2013",
+   "sources": [
+    "https://www.smilepolitely.com/splog/wines_at_the_pines_to_close_this_month/",
+    "https://www.news-gazette.com/news/wines-at-the-pines-closing/article_e4859637-7ff1-5ac3-872e-5873ac9c0189.html",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/"
+   ]
+  },
+  {
+   "name": "Red Bicycle Ice Cream",
+   "aliases": [
+    "Red Bicycle"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Seasonal ice cream scoop shop, 2740 S. Philo Rd. (The Pines), Urbana, summers 2017-2019; the shop never reopened, and the brand went on selling quarts through stores",
+   "sources": [
+    "https://www.chambanamoms.com/2017/09/27/mom-review-red-bicycle-ice-cream-urbana/",
+    "https://www.smilepolitely.com/culture/r.i.p._things_in_c_u_2010_2019/"
+   ]
+  },
+  {
+   "name": "Dom's Patio Villa",
+   "aliases": [
+    "Dom's",
+    "Doms",
+    "Dom's Restaurant",
+    "Doms Patio Villa"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Italian restaurant built by Dom Buttitta, 301 Locust St., Champaign, 1966-Dec. 2007",
+   "sources": [
+    "https://www.urbanaclassof62.com/ThingsToKnow.htm",
+    "https://www.news-gazette.com/news/dom-s-restaurant-to-close-after-four-decades/article_4ca3cafe-a1d8-5dc8-84f8-e103c0cc5843.html"
+   ]
+  },
+  {
+   "name": "Elite Diner",
+   "aliases": [
+    "The Elite",
+    "Elite",
+    "The Elite Diner"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Diner in a 1950s diner car, downtown Urbana, 1983-2002; closed on land taken for the county courthouse project, and the car was hauled to Homer and later Detroit",
+   "sources": [
+    "https://mirisdad.blogspot.com/2008/06/whatever-happened-tothe-elite-diner.html",
+    "https://drloihjournal.blogspot.com/2023/04/chuck-wagon-diner-kentucky-fried-chicken-champaign-urbana-illinois.html",
+    "https://www.urbanaclassof62.com/ThingsToKnow.htm"
+   ]
+  },
+  {
+   "name": "Chuck Wagon Diner",
+   "aliases": [
+    "Chuck Wagon",
+    "The Chuck Wagon",
+    "Chuckwagon Diner"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Diner at Neil & Springfield, Champaign, 1956-1976 (also served as the 14th KFC franchise; the car was auctioned off and later became Urbana's Elite Diner)",
+   "sources": [
+    "https://drloihjournal.blogspot.com/2023/04/chuck-wagon-diner-kentucky-fried-chicken-champaign-urbana-illinois.html",
+    "https://www.urbanaclassof62.com/ThingsToKnow.htm"
+   ]
+  },
+  {
+   "name": "Les' Lounge",
+   "aliases": [
+    "Les's Lounge",
+    "Les Lounge"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Bar, 403 N. Coler, Urbana, 1978-June 2004 (closed for the Carle expansion)",
+   "sources": [
+    "https://www.urbanaclassof62.com/ThingsToKnow.htm",
+    "https://uiaa.org/2026/07/10/memory-lane-summertime-and-the-livin-is-easy/"
+   ]
+  },
+  {
+   "name": "Howbowda Bagel",
+   "aliases": [
+    "Howbowda",
+    "Howbowda Bagels",
+    "How Bow Da Bagel"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Bagel shop, 611 E. Green St. (next to Dunkin'), Aug 2008-Nov 19, 2009",
+   "sources": [
+    "https://dailyillini.com/news-stories/2009/11/10/campus-restaurants-optimistic-despite-closing-of-howbowda-bagel/",
+    "https://rentertainment.com/campustown-businesses/"
+   ]
+  },
+  {
+   "name": "Smokey Bones",
+   "aliases": [
+    "Smokey Bones BBQ",
+    "Smoky Bones",
+    "Smokey Bones Bar & Fire Grill"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "BBQ chain, Market Place Mall outlot, Champaign, ~2005-Oct 2007; a return was planned in the old Old Chicago building in 2022-23, and the chain shut every restaurant on April 28, 2026",
+   "sources": [
+    "https://chambanamoms.com/?p=1056866",
+    "https://www.newsweek.com/smokey-bones-chain-closes-all-restaurants-nationwide-11897570"
+   ]
+  },
+  {
+   "name": "Bennigan's",
+   "aliases": [
+    "Bennigans",
+    "Bennigan's Grill & Tavern"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Irish-pub chain, 702 W. Town Center Blvd., Champaign (later a buffet, now a Denny's); gone by 2008, when the chain's corporate stores shut",
+   "sources": [
+    "https://closeddownrestaurants.com/champaign-illinois-a-trip-down-memory-lane-restaurants-that-closed-their-doors-closed-down-places-champaign-restaurant-history/",
+    "https://www.allmenus.com/il/champaign/17026-bennigans-grill-tavern/menu/",
+    "https://www.dailyherald.com/business/20080730/bennigans-declares-bankruptcy-closes-some-stores"
+   ]
+  },
+  {
+   "name": "Chi-Chi's",
+   "aliases": [
+    "Chi Chi's",
+    "ChiChis",
+    "Chi-Chis"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Mexican chain, 103 W. Marketview Dr., Champaign (later TGI Friday's, then Sweet Basil Cafe); the US chain folded in 2004",
+   "sources": [
+    "https://closeddownrestaurants.com/champaign-illinois-a-trip-down-memory-lane-restaurants-that-closed-their-doors-closed-down-places-champaign-restaurant-history/",
+    "https://www.kiplinger.com/article/business/t062-c000-s001-whatever-happened-to-chi-chi-s-restaurants.html"
+   ]
+  },
+  {
+   "name": "Mel's Drive-In",
+   "aliases": [
+    "Mel's",
+    "Mels Drive In"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Drive-in, 601 S. Wright St., Campustown (formerly King's Kastle, opened 1957; the corner later became Papa Del's)",
+   "sources": [
+    "https://rentertainment.com/campustown-businesses/"
+   ]
+  },
+  {
+   "name": "Mister Donut",
+   "aliases": [
+    "Mr. Donut",
+    "Mr Donut",
+    "Mister Donuts"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Doughnut shop, 707 S. Sixth St. (Lando Place), Campustown, from the mid-1970s; became Sweet Daddies, and the chain later folded into Dunkin'",
+   "sources": [
+    "https://rentertainment.com/campustown-businesses/",
+    "https://uiaa.org/2024/02/28/memory-lane-coffee-talk/"
+   ]
+  },
+  {
+   "name": "Gouliards American Cafe",
+   "aliases": [
+    "Gouliards",
+    "Gouliard's",
+    "Gouliards Cafe"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Cafe, 625 E. Green St., closed Nov. 10, 1999",
+   "sources": [
+    "https://rentertainment.com/campustown-businesses/"
+   ]
+  },
+  {
+   "name": "Dino's Red Hots",
+   "aliases": [
+    "Dino's",
+    "Dinos Red Hots",
+    "Dinos"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Hot dogs, 625 E. Green St., closed 1998 (New World Cafe took the space)",
+   "sources": [
+    "https://rentertainment.com/campustown-businesses/"
+   ]
+  },
+  {
+   "name": "Grunt's",
+   "aliases": [
+    "Grunts"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Bar, 621 E. Green St., closed Dec 1981 (became Record Service)",
+   "sources": [
+    "https://rentertainment.com/campustown-businesses/"
+   ]
+  },
+  {
+   "name": "Eddie's A-1 Delicatessen",
+   "aliases": [
+    "Eddie's",
+    "Eddies",
+    "Eddie's Deli",
+    "Eddie's A-1 Deli"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Deli, 706 S. Sixth St., Campustown (1980s)",
+   "sources": [
+    "https://rentertainment.com/campustown-businesses/",
+    "https://archive.storied.illinois.edu/greenstreet/"
    ]
   }
  ],
@@ -2526,7 +3284,7 @@
    },
    {
     "name": "Cracked",
-    "reason": "The truck left C-U in 2020, but we could not confirm the Green St. restaurant closed."
+    "reason": "Still open at 619 E. Green St. (on the July 2026 visitor map and its own site)."
    },
    {
     "name": "Sakanaya",
@@ -2599,6 +3357,94 @@
    {
     "name": "KFC",
     "reason": "Reopened: the Urbana store on University Ave came back in Nov 2025 and Champaign was set to reopen in Apr 2026 (News-Gazette)."
+   },
+   {
+    "name": "Pekara Bakery & Bistro",
+    "reason": "Not gone: it left 811 W. Springfield Ave. on Sept. 27, 2026 and reopened at 500 N. Walnut St., downtown Champaign."
+   },
+   {
+    "name": "Monical's Pizza",
+    "reason": "Not gone: Only the Kirby Ave. store closed (2015). Mattis Ave. and Philo Rd. are still open."
+   },
+   {
+    "name": "Auntie Anne's",
+    "reason": "Not gone: The Illini Union counter closed, but the Market Place Mall store (2000 N. Neil, Space 260) is still listed on Uber Eats."
+   },
+   {
+    "name": "Jersey Mike's Subs",
+    "reason": "Not gone: The Green St. store closed, but Jersey Mike's still has C-U stores (W. Springfield Ave., S. Mattis)."
+   },
+   {
+    "name": "Rainbow Garden",
+    "reason": "Not gone: The Urbana branch closed, but the 1402 S. Neil St. restaurant is open."
+   },
+   {
+    "name": "Flying Machine Coffee",
+    "reason": "Not gone: The original Urbana shop closed, but Avionics at 202 S. First is open (July 2026 map)."
+   },
+   {
+    "name": "Red Herring",
+    "reason": "Not gone: The Channing-Murray Foundation says it is 'temporarily closed' and looks forward to reopening. It is not gone for good."
+   },
+   {
+    "name": "Little Maize",
+    "reason": "Not gone: The small Maize taco shack in Campustown was torn down in 2024, but Maize is still open (Union, truck, new stores); Maize is already in rejected."
+   },
+   {
+    "name": "Buffalo Wild Wings",
+    "reason": "Not gone: The Savoy store (1335 Savoy Plaza Dr.) closed Dec 2026, but the Champaign location at 907 W. Marketview Dr. is still open."
+   },
+   {
+    "name": "83 Vietnamese",
+    "reason": "Not gone: A car drove into the building at 2502 Village Green Pl. in Aug 2026. The owners say it is closed 'indefinitely' and they plan to reopen. Not a permanent closure."
+   },
+   {
+    "name": "Punch! Bar & Lounge",
+    "reason": "Not gone: The bar in the Hyatt Place downtown closed for several weeks in summer 2023 over a liquor-license issue, then reopened Aug. 23, 2023."
+   },
+   {
+    "name": "Burger King",
+    "reason": "Not gone: The Philo Rd. store in Urbana closed, but other Burger Kings in C-U are open."
+   },
+   {
+    "name": "The Space",
+    "reason": "Not gone: The downtown Champaign restaurant plans to close when its lease ends in 2027 unless someone buys it; it is still open."
+   },
+   {
+    "name": "IHOP (Green St.)",
+    "reason": "Not gone: The 308 E. Green St. IHOP was torn down, but IHOP still has a store on N. Prospect in Champaign, so the chain hasn't left C-U."
+   },
+   {
+    "name": "Niro's Gyros",
+    "reason": "Not gone: The 301 E. Green campus store closed, but Niro's Gyros is still open at 401 W. Kirby Ave., Champaign."
+   },
+   {
+    "name": "Sitara",
+    "reason": "Not gone: Closed after a kitchen fire in late 2017, but Smile Politely reports it reopened in downtown Urbana."
+   },
+   {
+    "name": "51 Main",
+    "reason": "Not gone: Left 51 E. Main in 2019 for 1906 W. Bradley Ave.; it moved rather than closed, and its current status is unverified."
+   },
+   {
+    "name": "Fat City Bar & Grill",
+    "reason": "Not gone: Still open at 505 S. Chestnut St."
+   },
+   {
+    "name": "Monical's Pizza (Neil & Kirby)",
+    "reason": "Not gone: That store closed in Oct 2015, but other Monical's are still open in C-U."
+   },
+   {
+    "name": "Ye Olde Donut Shoppe",
+    "reason": "Not gone: The 60 E. Green shop is gone (Maize took it), but Ye Olde Donut Shoppe is still open at 1401 S. Neil St. (opened there Memorial Day 2019)."
+   },
+   {
+    "name": "Po' Boys",
+    "reason": "Not gone: The 1953 Columbia Ave. shack closed in 2006, but new owners reopened Po' Boys in 2009 with the original sauce, and it still runs in C-U. Not gone."
+   },
+   {
+    "name": "Steak 'n Shake",
+    "reason": "Not gone: The Green St. (1935-39) and University Ave. Urbana (1953-98) stores closed, but Steak 'n Shake is still open on Neil, Prospect and Kenyon Rd."
    }
   ]
  },
