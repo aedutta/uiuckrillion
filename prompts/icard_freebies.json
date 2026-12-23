@@ -84,12 +84,7 @@
     "campus rec",
     "rec center",
     "gym membership",
-    "workout",
-    "swimming",
-    "lap swim",
-    "pool",
-    "pools",
-    "swimming pool"
+    "workout"
    ],
    "tier": "plankton",
    "status": "open",
@@ -128,8 +123,6 @@
     "health center",
     "clinic",
     "health care",
-    "gyno visits",
-    "x-rays",
     "telehealth"
    ],
    "tier": "plankton",
@@ -217,7 +210,18 @@
     "band aids",
     "wound care pack",
     "first aid kit",
-    "over the counter meds"
+    "over the counter meds",
+    "yeast infection kit",
+    "yeast infection treatment",
+    "monistat",
+    "pain reliever",
+    "pain relievers",
+    "painkillers",
+    "free advil",
+    "allergy medicine",
+    "band-aids",
+    "bandaids",
+    "wound care"
    ],
    "tier": "rare",
    "status": "open",
@@ -329,7 +333,10 @@
     "borrowing books",
     "library books",
     "textbooks on reserve",
-    "course reserves"
+    "course reserves",
+    "reserve textbooks",
+    "textbook reserve",
+    "free textbooks"
    ],
    "tier": "schooler",
    "status": "open",
@@ -387,7 +394,12 @@
     "video game rental",
     "library video games",
     "ugl video games",
-    "grainger plays"
+    "grainger plays",
+    "gaming console",
+    "gaming consoles",
+    "xbox",
+    "nintendo switch",
+    "playstation"
    ],
    "tier": "deep_cut",
    "status": "open",
@@ -415,7 +427,9 @@
     "acm digital library",
     "web of science",
     "scopus",
-    "proquest"
+    "proquest",
+    "nexis uni",
+    "lexisnexis"
    ],
    "tier": "deep_cut",
    "status": "open",
@@ -440,7 +454,18 @@
     "chargers",
     "calculator",
     "calculator rental",
-    "camera rental"
+    "camera rental",
+    "borrow a camera",
+    "camera loan",
+    "cameras",
+    "tripod",
+    "microphone loan",
+    "headphones",
+    "calculators",
+    "borrow a calculator",
+    "graphing calculator",
+    "ti-84",
+    "ti 84"
    ],
    "tier": "rare",
    "status": "open",
@@ -549,7 +574,10 @@
    "name": "Google Gemini",
    "aliases": [
     "Gemini",
-    "Gemini AI"
+    "Gemini AI",
+    "notebooklm",
+    "notebook lm",
+    "gemini notebook"
    ],
    "tier": "deep_cut",
    "status": "open",
@@ -801,7 +829,10 @@
     "career advising",
     "mock interview",
     "mock interviews",
-    "cover letter review"
+    "cover letter review",
+    "handshake",
+    "career fair",
+    "career fairs"
    ],
    "tier": "schooler",
    "status": "open",
@@ -877,7 +908,9 @@
     "CARE center",
     "Center for Academic Resources in Engineering",
     "drop in tutoring",
-    "peer tutoring"
+    "peer tutoring",
+    "omsa tutoring",
+    "learning center"
    ],
    "tier": "schooler",
    "status": "open",
@@ -895,7 +928,9 @@
     "free groceries",
     "free food",
     "food bank",
-    "Food Assistance and Well-Being Program"
+    "Food Assistance and Well-Being Program",
+    "arc pantry",
+    "food assistance"
    ],
    "tier": "rare",
    "status": "open",
@@ -1001,10 +1036,6 @@
     "baseball games",
     "softball",
     "softball games",
-    "wrestling",
-    "wrestling meets",
-    "gymnastics",
-    "gymnastics meets",
     "Olympic sports"
    ],
    "tier": "rare",
@@ -1013,6 +1044,979 @@
    "sources": [
     "https://fightingillini.com/sports/2022/4/12/tickets-home",
     "https://fightingillini.com/sports/2015/7/25/gameday.aspx"
+   ]
+  },
+  {
+   "name": "X-rays at McKinley",
+   "aliases": [
+    "x-ray",
+    "x-rays",
+    "xray",
+    "radiology",
+    "mckinley x-ray",
+    "ekg"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "McKinley Radiology X-rays and EKGs; \"radiology services\" are covered by the Health Service Fee",
+   "sources": [
+    "https://www.mckinley.illinois.edu/fees/health-service-fee",
+    "https://www.mckinley.illinois.edu/medical-services/radiology"
+   ]
+  },
+  {
+   "name": "Gyno visits",
+   "aliases": [
+    "gyno",
+    "gyno visit",
+    "gynecologist",
+    "gynecology",
+    "pap smear",
+    "pap smears",
+    "women's health",
+    "womens health",
+    "well woman exam"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Women's Health at McKinley: well-woman exams, pap smears, breast exams; covered by the fee",
+   "sources": [
+    "https://www.mckinley.illinois.edu/fees/health-service-fee",
+    "https://www.mckinley.illinois.edu/womens-health"
+   ]
+  },
+  {
+   "name": "STI testing",
+   "aliases": [
+    "sti test",
+    "sti testing",
+    "std test",
+    "std testing",
+    "hiv test",
+    "hiv testing",
+    "chlamydia test",
+    "get tested"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "McKinley screens for chlamydia, gonorrhea, HIV and syphilis with no extra charge",
+   "sources": [
+    "https://www.mckinley.illinois.edu/medical-services/laboratory",
+    "https://www.mckinley.illinois.edu/fees/health-service-fee"
+   ]
+  },
+  {
+   "name": "McKinley psychiatry",
+   "aliases": [
+    "psychiatrist",
+    "psychiatry",
+    "mckinley mental health",
+    "medication management",
+    "adhd evaluation",
+    "psych evaluation"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "McKinley Mental Health: evaluations and medication management, covered by the fee",
+   "sources": [
+    "https://www.mckinley.illinois.edu/mental-health-0",
+    "https://www.mckinley.illinois.edu/fees/health-service-fee"
+   ]
+  },
+  {
+   "name": "Stress management consultations",
+   "aliases": [
+    "stress management",
+    "stress management consultation",
+    "sexual health consultation",
+    "wellness consultation"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "One-on-one McKinley Health Education visits on stress or sexual health, no referral needed",
+   "sources": [
+    "https://www.mckinley.illinois.edu/health-wellness/health-education",
+    "https://www.mckinley.illinois.edu/fees/health-service-fee"
+   ]
+  },
+  {
+   "name": "Physical therapy",
+   "aliases": [
+    "physical therapy",
+    "athletic trainer",
+    "athletic training",
+    "sports therapy",
+    "rehab",
+    "sports medicine",
+    "physical therapist"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "McKinley PT and athletic training at the ARC, about 4 visits a semester with a McKinley referral",
+   "sources": [
+    "https://campusrec.illinois.edu/fitness/physical-therapy-athletic-training",
+    "https://www.mckinley.illinois.edu/medical-services/rehab-sports-therapy"
+   ]
+  },
+  {
+   "name": "Let's Talk",
+   "aliases": [
+    "lets talk",
+    "let's talk",
+    "mental health office hours",
+    "embedded counselor",
+    "embedded counselors"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "15-minute drop-in \"mental health office hours\" with your college's embedded counselor; no fee",
+   "sources": [
+    "https://counselingcenter.illinois.edu/outreach/lets-talk"
+   ]
+  },
+  {
+   "name": "Group therapy",
+   "aliases": [
+    "group therapy",
+    "group counseling",
+    "therapy groups",
+    "support group",
+    "support groups"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Counseling Center therapy groups; no extra charge on top of the Health Service Fee",
+   "sources": [
+    "https://counselingcenter.illinois.edu/counseling/group-counseling",
+    "https://counselingcenter.illinois.edu/frequently-asked-questions"
+   ]
+  },
+  {
+   "name": "Counseling Center workshops",
+   "aliases": [
+    "counseling center workshops",
+    "test anxiety workshop",
+    "perfectionism workshop",
+    "time management workshop",
+    "mental health workshops"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Test anxiety, perfectionism, time management and other Counseling Center workshops",
+   "sources": [
+    "https://counselingcenter.illinois.edu/workshops",
+    "https://counselingcenter.illinois.edu/frequently-asked-questions"
+   ]
+  },
+  {
+   "name": "Alcohol and drug assessments",
+   "aliases": [
+    "aod assessment",
+    "alcohol assessment",
+    "drug assessment",
+    "eating disorder assessment",
+    "substance use assessment"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Counseling Center two-session assessments for alcohol or drug use and disordered eating",
+   "sources": [
+    "https://counselingcenter.illinois.edu/counseling/specialized-assessments"
+   ]
+  },
+  {
+   "name": "TalkCampus",
+   "aliases": [
+    "talk campus",
+    "talkcampus app",
+    "peer support app"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "24/7 anonymous peer-support app, launched Jan 2026; sign up with your Illinois email",
+   "sources": [
+    "https://www.counselingcenter.illinois.edu/talkcampus",
+    "https://massmail.illinois.edu/massmail/1032949983.html"
+   ]
+  },
+  {
+   "name": "Telus Health Student Support",
+   "aliases": [
+    "telus",
+    "telus health",
+    "my ssp"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chat, phone or video counseling app for out-of-state, international and online students",
+   "sources": [
+    "https://counselingcenter.illinois.edu/telus-health"
+   ]
+  },
+  {
+   "name": "Swimming pools",
+   "aliases": [
+    "pool",
+    "pools",
+    "swimming",
+    "arc pool",
+    "outdoor pool",
+    "crce pool",
+    "lap swimming",
+    "water slide",
+    "crce water slide",
+    "swimming pool",
+    "lap swim"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "ARC indoor and outdoor pools and the CRCE pool with its water slide; i-card entry",
+   "sources": [
+    "https://www.campusrec.illinois.edu/membership/types-eligibility/students-alumni",
+    "https://campusrec.illinois.edu/hours"
+   ]
+  },
+  {
+   "name": "Climbing wall",
+   "aliases": [
+    "rock climbing",
+    "climbing wall",
+    "arc climbing wall",
+    "bouldering",
+    "bouldering cave",
+    "rock wall",
+    "climbing"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "ARC climbing wall and bouldering cave after a waiver; free if you bring your own shoes and harness",
+   "sources": [
+    "https://campusrec.illinois.edu/fitness/climbing"
+   ]
+  },
+  {
+   "name": "Sports equipment checkout",
+   "aliases": [
+    "equipment checkout",
+    "borrow a basketball",
+    "racquet rental",
+    "racquetball racquet",
+    "ping pong paddles",
+    "borrow equipment",
+    "ball checkout"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Balls, racquets, paddles and jump ropes lent at the ARC and CRCE desk with your i-card",
+   "sources": [
+    "https://www.campusrec.illinois.edu/facilities/open-rec"
+   ]
+  },
+  {
+   "name": "Massage chairs at the ARC",
+   "aliases": [
+    "massage chairs",
+    "massage chair",
+    "recovery room",
+    "reflection room",
+    "recovery and reflection room",
+    "normatec boots",
+    "compression boots",
+    "massage guns"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ARC Recovery & Reflection Room: massage chairs, Normatec boots, massage guns",
+   "sources": [
+    "https://campusrec.illinois.edu/facilities/arc/recovery-reflection-room"
+   ]
+  },
+  {
+   "name": "Women's Resources Center advocacy",
+   "aliases": [
+    "wrc",
+    "women's resources center",
+    "womens resource center",
+    "confidential advisor",
+    "confidential advising",
+    "survivor advocacy"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free confidential advocacy for survivors of sexual assault, stalking or relationship abuse, any gender",
+   "sources": [
+    "https://wrc.illinois.edu/survivor-support/confidential-advising"
+   ]
+  },
+  {
+   "name": "Q-Closet",
+   "aliases": [
+    "q closet",
+    "qcloset",
+    "gsrc closet",
+    "gender affirming closet"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free clothes and professional wear for trans and queer students at the Gender & Sexuality Resource Center",
+   "sources": [
+    "https://gsrc.illinois.edu/resources/q-closet"
+   ]
+  },
+  {
+   "name": "Student Assistance Center",
+   "aliases": [
+    "student assistance center",
+    "emergency dean",
+    "dean of students",
+    "dean on call",
+    "helpdean",
+    "odos"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Dean of Students help in Turner Hall, plus the after-hours Emergency Dean line",
+   "sources": [
+    "https://odosapps.odos.illinois.edu/community-of-care/emergency-dean"
+   ]
+  },
+  {
+   "name": "Emergency Dean Fund",
+   "aliases": [
+    "emergency dean fund",
+    "emergency grant",
+    "emergency funds",
+    "student emergency fund"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "One-time Dean of Students grant, no repayment, for essential costs in an emergency",
+   "sources": [
+    "https://www.odos.illinois.edu/emergency-dean-fund"
+   ]
+  },
+  {
+   "name": "Gymnastics meets",
+   "aliases": [
+    "gymnastics",
+    "gymnastics meets",
+    "gymnastics meet",
+    "illini gymnastics",
+    "womens gymnastics",
+    "mens gymnastics"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Illini men's and women's gymnastics at Huff Hall; regular-season meets free (a few big ones cost)",
+   "sources": [
+    "https://fightingillini.com/sports/2025/4/15/huff-hall-fan-guide-gymnastics"
+   ]
+  },
+  {
+   "name": "Wrestling duals",
+   "aliases": [
+    "wrestling",
+    "wrestling meets",
+    "wrestling duals",
+    "illini wrestling",
+    "wrestling match"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Illini wrestling home duals at Huff Hall; free for students with an i-card",
+   "sources": [
+    "https://fightingillini.com/news/2023/10/30/illini-wrestling-hosts-siue-dual-meet-for-ikwf"
+   ]
+  },
+  {
+   "name": "Track and field meets",
+   "aliases": [
+    "track",
+    "track and field",
+    "track meets",
+    "track meet",
+    "illini track",
+    "cross country",
+    "armory track meets"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Illini track at the Armory and Demirjian Park, plus cross country; free admission",
+   "sources": [
+    "https://fightingillini.com/sports/2025/4/15/outdoor-track-field-fan-guide",
+    "https://fightingillini.com/sports/2025/4/15/indoor-track-field-fan-guide"
+   ]
+  },
+  {
+   "name": "Swim and dive meets",
+   "aliases": [
+    "swim meets",
+    "swim meet",
+    "swim and dive",
+    "swimming and diving",
+    "diving",
+    "illini swimming"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Illini women's swimming and diving at the ARC pool; free",
+   "sources": [
+    "https://fightingillini.com/news/2025/10/22/swimming-diving-illinois-swim-and-dive-welcomes-southern-illinois-illinois-state-for-house-of-paign-invite"
+   ]
+  },
+  {
+   "name": "Tennis matches",
+   "aliases": [
+    "tennis",
+    "tennis matches",
+    "tennis match",
+    "illini tennis",
+    "atkins tennis center"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Illini tennis at Atkins Tennis Center; regular-season home matches free",
+   "sources": [
+    "https://fightingillini.com/sports/2025/4/9/tennis-fan-guide"
+   ]
+  },
+  {
+   "name": "Krannert Uncorked",
+   "aliases": [
+    "uncorked",
+    "krannert uncorked",
+    "stage 5",
+    "free krannert concerts",
+    "krannert lobby concerts"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Free Thursday-night live music in the Krannert Center lobby, no ticket needed",
+   "sources": [
+    "https://krannertcenter.com/tags/free"
+   ]
+  },
+  {
+   "name": "School of Music recitals",
+   "aliases": [
+    "music recitals",
+    "recitals",
+    "student recitals",
+    "senior recitals",
+    "smith memorial hall",
+    "smith hall recitals",
+    "free concerts"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Student and faculty recitals at Smith Memorial Hall; free",
+   "sources": [
+    "https://music.illinois.edu/tags/student-recitals"
+   ]
+  },
+  {
+   "name": "Engineering Open House",
+   "aliases": [
+    "eoh",
+    "engineering open house"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Grainger Engineering's student-run April expo; all exhibits free",
+   "sources": [
+    "https://news.illinois.edu/engineering-open-house-at-illinois-highlights-creativity/"
+   ]
+  },
+  {
+   "name": "Observatory open house",
+   "aliases": [
+    "observatory",
+    "campus observatory",
+    "stargazing",
+    "astronomy open house",
+    "telescope night"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Monthly Friday telescope nights at the campus Observatory on Mathews; free",
+   "sources": [
+    "https://uias.astro.illinois.edu/Open_House_Information.html"
+   ]
+  },
+  {
+   "name": "Rare Book & Manuscript Library exhibits",
+   "aliases": [
+    "rare book library",
+    "rbml",
+    "rare books",
+    "rare book and manuscript library",
+    "rare book exhibits"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Rotating exhibits in the Main Library's RBML; walk in free",
+   "sources": [
+    "https://www.library.illinois.edu/rbx/current/"
+   ]
+  },
+  {
+   "name": "Sousa Archives",
+   "aliases": [
+    "sousa archives",
+    "sousa",
+    "center for american music",
+    "harding band building"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Sousa Archives and Center for American Music exhibits in the Harding Band Building; free",
+   "sources": [
+    "https://www.library.illinois.edu/sousa/exhibits/"
+   ]
+  },
+  {
+   "name": "Big Interview",
+   "aliases": [
+    "big interview",
+    "biginterview",
+    "interview practice",
+    "mock interview software"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Campus-licensed online interview practice at illinois.biginterview.com; NetID login",
+   "sources": [
+    "https://careercenter.illinois.edu/services/mockinterview"
+   ]
+  },
+  {
+   "name": "Illinois on Coursera",
+   "aliases": [
+    "coursera",
+    "illinois on coursera",
+    "coursera courses",
+    "coursera certificate",
+    "coursera for illinois",
+    "moocs",
+    "free coursera"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "170+ Illinois-made Coursera courses and certificates free with NetID login",
+   "sources": [
+    "https://online.illinois.edu/online-courses/moocs/private",
+    "https://help.uillinois.edu/TDClient/42/UIUC/Requests/ServiceDet?ID=1161"
+   ]
+  },
+  {
+   "name": "Leadership Center workshops",
+   "aliases": [
+    "leadership center",
+    "illinois leadership center",
+    "ilc",
+    "leadership workshops",
+    "leadership labs",
+    "i-programs",
+    "leadership certificate"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Illinois Leadership Center workshops and Leadership Labs; free for students",
+   "sources": [
+    "https://leadership.illinois.edu/Workshops"
+   ]
+  },
+  {
+   "name": "Tax prep software",
+   "aliases": [
+    "tax prep",
+    "free tax prep",
+    "taxes",
+    "tax help",
+    "glacier tax prep",
+    "glacier",
+    "sprintax"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ISSS gives international students free GLACIER Tax Prep for their US returns",
+   "sources": [
+    "https://isss.illinois.edu/resources/income-tax/"
+   ]
+  },
+  {
+   "name": "Single Stop benefits screening",
+   "aliases": [
+    "single stop",
+    "benefits screening",
+    "benefits screener",
+    "snap help",
+    "food stamps help"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Confidential screener for SNAP, Medicaid and tax help at the Dean of Students CARE Center",
+   "sources": [
+    "https://odos.illinois.edu/resources/students/food-resources"
+   ]
+  },
+  {
+   "name": "Off-Campus Community Living",
+   "aliases": [
+    "occl",
+    "off campus community living",
+    "off-campus community living",
+    "tenant union",
+    "lease review",
+    "lease help",
+    "landlord help"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Dean of Students office (successor to the Tenant Union): free lease review and landlord help",
+   "sources": [
+    "https://occl.illinois.edu/about/services"
+   ]
+  },
+  {
+   "name": "Student Money Management Center",
+   "aliases": [
+    "smmc",
+    "student money management center",
+    "financial literacy",
+    "money badges"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free self-paced budgeting, credit and loan courses (Money Badges)",
+   "sources": [
+    "https://studentmoney.uillinois.edu/aboutsmmc"
+   ]
+  },
+  {
+   "name": "Qualtrics",
+   "aliases": [
+    "qualtrics",
+    "qualtrics survey",
+    "qualtrics surveys",
+    "survey software",
+    "qualtrix"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Campus license: build surveys at illinois.qualtrics.com with your NetID",
+   "sources": [
+    "https://webstore.illinois.edu/Shop/category.aspx?zcid=129",
+    "https://help.uillinois.edu/TDClient/42/UIUC/Requests/ServiceDet?ID=1037"
+   ]
+  },
+  {
+   "name": "ArcGIS",
+   "aliases": [
+    "arcgis",
+    "arcgis pro",
+    "arc gis",
+    "esri",
+    "arcgis online",
+    "gis software",
+    "arcmap"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Esri ArcGIS Pro and ArcGIS Online, free to students on the WebStore",
+   "sources": [
+    "https://webstore.illinois.edu/Shop/category.aspx?zcid=129"
+   ]
+  },
+  {
+   "name": "SolidWorks",
+   "aliases": [
+    "solidworks",
+    "solid works",
+    "solidworks student",
+    "creo",
+    "ptc creo",
+    "cad software"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Free SolidWorks Education and PTC Creo licenses for students on the WebStore",
+   "sources": [
+    "https://webstore.illinois.edu/Shop/category.aspx?zcid=129",
+    "https://webstore.illinois.edu/shop/category.aspx?zcid=173"
+   ]
+  },
+  {
+   "name": "Engineering simulation software",
+   "aliases": [
+    "abaqus",
+    "sap2000",
+    "sap 2000",
+    "etabs",
+    "csibridge",
+    "chemcad",
+    "simulia"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free WebStore licenses: Abaqus, SAP2000, ETABS, CSiBridge, Chemcad",
+   "sources": [
+    "https://webstore.illinois.edu/Shop/category.aspx?zcid=129"
+   ]
+  },
+  {
+   "name": "LabVIEW",
+   "aliases": [
+    "labview",
+    "lab view",
+    "ni labview"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "LabVIEW instructional license, free to students on the WebStore",
+   "sources": [
+    "https://webstore.illinois.edu/Shop/category.aspx?zcid=129"
+   ]
+  },
+  {
+   "name": "MathType",
+   "aliases": [
+    "mathtype",
+    "math type",
+    "equation editor"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MathType equation editor, $0 for students on the WebStore",
+   "sources": [
+    "https://webstore.illinois.edu/shop/category.aspx?zcid=173"
+   ]
+  },
+  {
+   "name": "OriginPro",
+   "aliases": [
+    "originpro",
+    "origin pro",
+    "originlab"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "OriginPro graphing and data analysis, free to students on the WebStore",
+   "sources": [
+    "https://webstore.illinois.edu/shop/category.aspx?zcid=173"
+   ]
+  },
+  {
+   "name": "MAXQDA",
+   "aliases": [
+    "maxqda",
+    "max qda",
+    "qualitative analysis software"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MAXQDA qualitative analysis on a campus license, free through the WebStore",
+   "sources": [
+    "https://webstore.illinois.edu/shop/product.aspx?zpid=7203"
+   ]
+  },
+  {
+   "name": "Windows and Visio",
+   "aliases": [
+    "windows",
+    "windows 11",
+    "windows key",
+    "free windows",
+    "windows education",
+    "azure dev tools",
+    "azure dev tools for teaching",
+    "visio",
+    "microsoft project",
+    "microsoft visio"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Free Windows 11, Visio and Project for students on the WebStore (Azure Dev Tools for Teaching)",
+   "sources": [
+    "https://webstore.illinois.edu/shop/product.aspx?zpid=3785"
+   ]
+  },
+  {
+   "name": "O'Reilly Learning",
+   "aliases": [
+    "o'reilly",
+    "oreilly",
+    "o reilly",
+    "oreilly learning",
+    "safari books",
+    "safari books online",
+    "o'reilly books"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Library-paid O'Reilly tech books, videos and courses; sign up with your Illinois email",
+   "sources": [
+    "https://www.library.illinois.edu/mtx/?p=1694"
+   ]
+  },
+  {
+   "name": "Library movies",
+   "aliases": [
+    "kanopy",
+    "library movies",
+    "library dvds",
+    "dvds",
+    "dvd rental",
+    "streaming movies",
+    "free movies streaming"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Stream films on Kanopy with your NetID, or check out the library's DVDs and Blu-rays",
+   "sources": [
+    "https://guides.library.illinois.edu/socialsciencevideos/kanopy",
+    "https://guides.library.illinois.edu/streamingvideo"
+   ]
+  },
+  {
+   "name": "Libby audiobooks and e-books",
+   "aliases": [
+    "libby",
+    "overdrive",
+    "audiobooks",
+    "audiobook",
+    "ebooks",
+    "e-books",
+    "libby app"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Add University of Illinois in the Libby app and sign in with your NetID",
+   "sources": [
+    "https://guides.library.illinois.edu/ebook/eaudiobooks"
+   ]
+  },
+  {
+   "name": "Music and theater streaming",
+   "aliases": [
+    "naxos",
+    "naxos music library",
+    "broadwayhd",
+    "broadway hd",
+    "national theatre",
+    "digital theatre plus",
+    "classical music library"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Library-paid Naxos, BroadwayHD, National Theatre and more; NetID login",
+   "sources": [
+    "https://guides.library.illinois.edu/mpal/streaming"
+   ]
+  },
+  {
+   "name": "Recording studios",
+   "aliases": [
+    "recording studio",
+    "recording studios",
+    "podcast studio",
+    "podcast booth",
+    "green screen",
+    "video studio",
+    "media commons",
+    "media booth"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Book Media Commons self-use studios or the video studio in the Main Library; i-card for the key",
+   "sources": [
+    "https://www.library.illinois.edu/sc/spaces/self-use-media-studios/"
+   ]
+  },
+  {
+   "name": "Library study rooms",
+   "aliases": [
+    "study room",
+    "study rooms",
+    "group study room",
+    "group study rooms",
+    "room reservation",
+    "reserve a room",
+    "grainger study room"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Reserve group study rooms at Grainger, Funk ACES, the Main Library and more with your NetID",
+   "sources": [
+    "https://www.library.illinois.edu/enx/group-study-rooms/"
+   ]
+  },
+  {
+   "name": "Library scanning",
+   "aliases": [
+    "scanning",
+    "scanner",
+    "scanners",
+    "scan to email",
+    "book scanner",
+    "free scanning"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Library book and document scanners are free (printing is what costs money)",
+   "sources": [
+    "https://www.library.illinois.edu/mpal/printing-scanning/"
+   ]
+  },
+  {
+   "name": "Computer labs",
+   "aliases": [
+    "computer lab",
+    "computer labs",
+    "ews",
+    "ews lab",
+    "ews labs",
+    "ics lab",
+    "campus computers"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Tech Services labs and engineering EWS labs; NetID login, no charge to use",
+   "sources": [
+    "https://help.uillinois.edu/TDClient/42/UIUC/Requests/ServiceDet?ID=196",
+    "https://engrit.illinois.edu/services/instructional-services/engineering-workstations-ews"
+   ]
+  },
+  {
+   "name": "Illinois Media Space",
+   "aliases": [
+    "media space",
+    "mediaspace",
+    "illinois media space",
+    "kaltura"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Upload, caption and share videos at mediaspace.illinois.edu with your NetID",
+   "sources": [
+    "https://answers.illinois.edu/54449"
+   ]
+  },
+  {
+   "name": "Bloomberg Terminal",
+   "aliases": [
+    "bloomberg",
+    "bloomberg terminal",
+    "bloomberg terminals",
+    "market information lab",
+    "bloomberg market concepts"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Bloomberg terminals in the Gies Market Information Lab (BIF) for enrolled students",
+   "sources": [
+    "https://faq.library.illinois.edu/faq/130958",
+    "https://giesgroups.illinois.edu/marketlab/certifications/"
    ]
   }
  ],
@@ -1147,6 +2151,198 @@
    {
     "name": "Fusion 360",
     "reason": "Autodesk gives Fusion 360 free to any student or educator with an education account, so it's a generic company deal, not a UIUC i-card benefit. Same rule as the GitHub Student Pack."
+   },
+   {
+    "name": "COVID vaccine",
+    "reason": "Only flu shots are free; other immunizations aren't covered by the Health Service Fee (McKinley fee page)"
+   },
+   {
+    "name": "Immunizations",
+    "reason": "Not covered by the Health Service Fee; only the flu shot is free (McKinley fee page)"
+   },
+   {
+    "name": "Travel vaccines",
+    "reason": "Immunizations aren't covered by the Health Service Fee (McKinley)"
+   },
+   {
+    "name": "TB test",
+    "reason": "The QuantiFERON TB test is not included in the Health Service Fee (McKinley lab page)"
+   },
+   {
+    "name": "Dental care",
+    "reason": "McKinley has no dental service"
+   },
+   {
+    "name": "IUD",
+    "reason": "Contraceptives (IUDs, Nexplanon, Depo) aren't covered by the Health Service Fee; only condoms are free"
+   },
+   {
+    "name": "Allergy shots",
+    "reason": "Not covered: immunizations are excluded and serum shipping is billed (McKinley)"
+   },
+   {
+    "name": "Hot tub",
+    "reason": "The CRCE hot tub is closed until further notice (Campus Rec hours)"
+   },
+   {
+    "name": "Climbing gear rental",
+    "reason": "Shoes and harness are $2 each and the belay test is $15; the wall itself is free"
+   },
+   {
+    "name": "Outdoor gear rental",
+    "reason": "Tents and sleeping bags rent at a member rate through the Campus Bike Center (Campus Rec)"
+   },
+   {
+    "name": "Personal training",
+    "reason": "Paid: a fitness assessment is $30 for students (Campus Rec)"
+   },
+   {
+    "name": "Self-defense class",
+    "reason": "UIPD's A.I.M. class has a $25 registration fee"
+   },
+   {
+    "name": "Crisis hotlines",
+    "reason": "Free to anyone (988, Rosecrance, Crisis Text Line), not a student perk"
+   },
+   {
+    "name": "Therapy dog",
+    "reason": "The Counseling Center dog works with therapy clients; you can't book it"
+   },
+   {
+    "name": "FYCARE",
+    "reason": "A required first-year workshop, not a perk"
+   },
+   {
+    "name": "VITA",
+    "reason": "Gies VITA does free returns for low-income people in the wider community, not as a student perk"
+   },
+   {
+    "name": "Emergency loans",
+    "reason": "Loans must be repaid, so not free (the Emergency Dean Fund is a grant and counts)"
+   },
+   {
+    "name": "Illini-Alert",
+    "reason": "An emergency alert system, not something you get for free"
+   },
+   {
+    "name": "SPSS",
+    "reason": "$37.50 to $50 for students on WebStore; the free license ended Aug 2025"
+   },
+   {
+    "name": "SAS",
+    "reason": "$115 on WebStore"
+   },
+   {
+    "name": "Stata",
+    "reason": "$25 to $50 for students on WebStore"
+   },
+   {
+    "name": "EndNote",
+    "reason": "$110 on WebStore"
+   },
+   {
+    "name": "ChemDraw",
+    "reason": "$45 on WebStore"
+   },
+   {
+    "name": "Minitab",
+    "reason": "$12 to $25 on WebStore"
+   },
+   {
+    "name": "Ansys",
+    "reason": "$25 to $50 on WebStore; Ansys Student is free to anyone"
+   },
+   {
+    "name": "Tableau",
+    "reason": "Tableau for Students is a company deal for any student anywhere"
+   },
+   {
+    "name": "AutoCAD",
+    "reason": "Autodesk Education is a company deal for any student anywhere"
+   },
+   {
+    "name": "JMP",
+    "reason": "JMP Student Edition is free to students everywhere, not a UIUC perk"
+   },
+   {
+    "name": "Grammarly",
+    "reason": "Only ever discounted on WebStore, now no longer offered"
+   },
+   {
+    "name": "Canva",
+    "reason": "No UIUC license; the free tier is for anyone"
+   },
+   {
+    "name": "Slack",
+    "reason": "No campus-wide Slack; Teams comes with Microsoft 365"
+   },
+   {
+    "name": "Pro gear rental",
+    "reason": "Media Commons pro camera and audio kits rent for a daily fee (basic gear loans are free)"
+   },
+   {
+    "name": "Poster printing",
+    "reason": "About $0.71 per linear inch (library poster guide)"
+   },
+   {
+    "name": "Campus Cluster",
+    "reason": "Research computing through a faculty member, not a student perk"
+   },
+   {
+    "name": "Bowling",
+    "reason": "The Illini Union Rec Room charges students $4 a game plus shoes"
+   },
+   {
+    "name": "Billiards",
+    "reason": "The Illini Union Rec Room charges by the hour"
+   },
+   {
+    "name": "Japan House tea ceremony",
+    "reason": "Paid, about $16 for students"
+   },
+   {
+    "name": "Fab Lab",
+    "reason": "The CU Community Fab Lab has a $1/hr fee plus materials"
+   },
+   {
+    "name": "Veo scooters",
+    "reason": "No free student rides or student plan"
+   },
+   {
+    "name": "Zipcar",
+    "reason": "$35 a year for students plus hourly rates"
+   },
+   {
+    "name": "Divvy",
+    "reason": "Chicago bike share, not in Champaign-Urbana"
+   },
+   {
+    "name": "O'Hare shuttle",
+    "reason": "The ISSS shuttle costs $48 a seat"
+   },
+   {
+    "name": "Bus to Chicago",
+    "reason": "No free break bus; Peoria Charter and Amtrak are paid"
+   },
+   {
+    "name": "Passport photos",
+    "reason": "Paid at the i-card ID Center"
+   },
+   {
+    "name": "i-card replacement",
+    "reason": "Your first i-card is free, but a replacement is $20"
+   },
+   {
+    "name": "Hockey games",
+    "reason": "Illini hockey is a club team; tickets cost about $15"
+   },
+   {
+    "name": "Spring game",
+    "reason": "No Orange and Blue spring football game in 2026"
+   },
+   {
+    "name": "Money Mentors",
+    "reason": "Free coaching moved to U of I Extension and is open to anyone"
    }
   ]
  },
