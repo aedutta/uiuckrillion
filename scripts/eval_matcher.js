@@ -9,7 +9,7 @@
 //   none      no match (player gets "not on the list")
 const fs = require('fs')
 const path = require('path')
-const { createMatcher, normalize, shareAliases } = require('../matcher.js')
+const { createMatcher, normalize, shareAliases, borrowAnswers } = require('../matcher.js')
 
 const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
 const NEIGHBORS = {}
@@ -58,6 +58,7 @@ const loaded = {}
 for (const key of new Set([...manifest, ...keys.filter(k => k !== 'manifest' && !k.startsWith('--'))]))
   loaded[key] = { key, ...JSON.parse(fs.readFileSync(path.join(dir, `${key}.json`), 'utf8')) }
 if (!own) shareAliases(manifest.map(k => loaded[k]))
+borrowAnswers(manifest.map(k => loaded[k]))
 
 const totals = { right: 0, wrong: 0, ambiguous: 0, none: 0 }
 for (const key of keys) {

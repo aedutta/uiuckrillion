@@ -296,6 +296,7 @@
       fetch(`prompts/${k}.json`, { cache: 'no-cache' }).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))
     all = bank = files.filter(d => d && d.answers && d.answers.length)
     KrillionMatcher.shareAliases(all)
+    KrillionMatcher.borrowAnswers(all)
     const only = new URLSearchParams(location.search).get('prompt')
     if (only) { bank = all.filter(d => d.key === only); mode = 'single' }
     paintStart()

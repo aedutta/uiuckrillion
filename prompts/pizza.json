@@ -537,10 +537,12 @@
         "Napolis"
       ],
       "tier": "krillion",
-      "status": "uncertain",
-      "area": "Champaign",
+      "status": "open",
+      "area": "Italian restaurant, 1807 S. Neil St., Champaign",
       "sources": [
-        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/"
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-pizza/",
+        "https://napolisir.com/",
+        "r/UIUC"
       ]
     },
     {
@@ -593,6 +595,20 @@
       "area": "Champaign - southwest",
       "sources": [
         "https://www.chambanamoms.com/2015/11/01/restaurantschampaignurbanaclosings/"
+      ]
+    },
+    {
+      "name": "Gumby's Pizza",
+      "aliases": [
+        "Gumby's",
+        "Gumbys"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Campus late-night pizza delivery (Pokey Sticks), 1991-2013; closed",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/",
+        "r/UIUC"
       ]
     }
   ],

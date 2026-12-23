@@ -298,7 +298,41 @@
     return added
   }
 
-  const api = { createMatcher, normalize, core, editDistance, allowance, shareAliases }
+  // A list can count answers from other lists: date_spots has "borrow": { "from": ["coffee", ...], "tier": "deep_cut" },
+  // so any open café, restaurant or bar we know elsewhere is a fine first-date answer. Borrowed answers are copies
+  // (marked borrowed: <source key>) at the borrow tier. Skipped: closed places, anything the list already has by an
+  // exact name or alias, anything the list deliberately leaves out (excluded), and repeats across source lists.
+  // Run it after shareAliases and before building matchers.
+  function borrowAnswers(prompts) {
+    const byKey = new Map(prompts.map(p => [p.key, p]))
+    let added = 0
+    for (const p of prompts) {
+      const b = p.borrow
+      if (!b || !Array.isArray(b.from)) continue
+      const ex = p.excluded || {}
+      const taken = new Set()
+      for (const a of p.answers || []) for (const f of [a.name, ...(a.aliases || [])]) taken.add(normalize(f))
+      for (const x of [...(ex.out_of_scope || []), ...(ex.rejected || [])]) if (x && x.name) taken.add(normalize(x.name))
+      const extra = []
+      for (const key of b.from) {
+        const src = byKey.get(key)
+        if (!src || src === p) continue
+        for (const a of src.answers || []) {
+          if (a.status === 'closed') continue
+          const forms = [a.name, ...(a.aliases || [])].filter(f => normalize(f))
+          if (forms.some(f => taken.has(normalize(f)))) continue
+          for (const f of forms) taken.add(normalize(f))
+          extra.push({ name: a.name, aliases: (a.aliases || []).slice(), tier: b.tier || 'deep_cut',
+            status: a.status || 'open', area: a.area || '', borrowed: key })
+        }
+      }
+      p.answers = [...(p.answers || []), ...extra]
+      added += extra.length
+    }
+    return added
+  }
+
+  const api = { createMatcher, normalize, core, editDistance, allowance, shareAliases, borrowAnswers }
   if (typeof module === 'object' && module.exports) module.exports = api
   else root.KrillionMatcher = api
 })(typeof self !== 'undefined' ? self : this)

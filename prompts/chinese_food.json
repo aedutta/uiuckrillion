@@ -715,13 +715,48 @@
     "Nanjing"
    ],
    "tier": "krillion",
-   "status": "uncertain",
+   "status": "closed",
    "area": "Nanjing-style noodle soups and stews, 508 E. Green St., opened 2017; on the 2025 visitor map but gone from the July 2026 one",
    "sources": [
     "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/",
     "https://s51dev.smilepolitely.com/?p=63604",
     "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
-    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Auntie Lee's",
+   "aliases": [
+    "Auntie Lee's Chinese Kitchen",
+    "Auntie Lees",
+    "Auntie Lee"
+   ],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "Late-night Chinese takeout (crab rangoon, chow mein), 49B E. Green St., Campustown; its website has lapsed and CM Chicken is at 49b E. Green on the July 2026 map",
+   "sources": [
+    "https://www.giftly.com/gift-card/auntie-lees-chinese-kitchen-champaign",
+    "https://frankiapp.com/business/auntie-lee-736581.md",
+    "https://places.singleplatform.com/auntie-lee/menu",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Rice Bowl",
+   "aliases": [
+    "Rice Bowl Green St"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Chinese takeout and bento boxes, 625 E. Green St., Campustown (Howdy Burger's old space), opened 2022; closed (Teamoji is there now)",
+   "sources": [
+    "https://medium.com/university-of-illinois-at-urbana-champaign/satisfy-your-chinese-cuisine-cravings-at-green-streets-rice-bowl-in-champaign-il-dac9a194793a",
+    "https://s51dev.smilepolitely.com/?p=187928",
+    "https://www.foodboss.com/champaign-il/rice-bowl-625-e-green-st-625-e-green-st-champaign-delivery",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "r/UIUC"
    ]
   }
  ],

@@ -1437,6 +1437,88 @@
         "waf.cs.illinois.edu GPA dataset",
         "player report"
       ]
+    },
+    {
+      "name": "ECE 316: Ethics and Engineering",
+      "aliases": [
+        "ECE 316",
+        "ECE316",
+        "Engineering Ethics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Hist & Phil (HP) + Advanced Composition; GPA about 3.70 since 2022",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2027/spring/ECE/316",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "EPSY 220: Career Development: Exploration, Choice, and Skills",
+      "aliases": [
+        "EPSY 220",
+        "EPSY220",
+        "Career Development",
+        "Career Theory and Practice"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Behavioral Sci (BSC); GPA about 3.62 since 2022",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2027/spring/EPSY/220",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "CMN 232: Intro to Intercultural Communication",
+      "aliases": [
+        "CMN 232",
+        "CMN232",
+        "Intercultural Communication",
+        "Intercultural Comm"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western (NW) + Social Sci (SS); GPA about 3.56 since 2022",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2027/spring/CMN/232",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "CPSC 113: Environment, Agriculture, and Society",
+      "aliases": [
+        "CPSC 113",
+        "CPSC113"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Life (LS) + Western (W); GPA about 3.62 since 2022",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2027/spring/CPSC/113",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "ASTR 150: Killer Skies: Astro-Disasters",
+      "aliases": [
+        "ASTR 150",
+        "ASTR150",
+        "Killer Skies",
+        "Astronomy 150"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci Physical (PS); GPA about 3.44 all-time, 3.67 in small recent sections",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2026/fall/ASTR/150",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "r/UIUC"
+      ]
     }
   ],
   "excluded": {

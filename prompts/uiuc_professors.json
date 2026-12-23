@@ -169,14 +169,17 @@
     "Evans",
     "Prof Evans",
     "Professor Evans",
-    "Dr. Evans"
+    "Dr. Evans",
+    "gcevans",
+    "GCE"
    ],
    "tier": "schooler",
    "status": "open",
    "area": "CS 225, CS 173; Computer Science",
    "sources": [
     "https://siebelschool.illinois.edu/about/people/all-faculty/gcevans",
-    "https://github.com/wadefagen/datasets/tree/main/gpa"
+    "https://github.com/wadefagen/datasets/tree/main/gpa",
+    "r/UIUC"
    ]
   },
   {
@@ -460,14 +463,16 @@
     "Alawini",
     "Prof Alawini",
     "Professor Alawini",
-    "Dr. Alawini"
+    "Dr. Alawini",
+    "Abdu"
    ],
    "tier": "rare",
    "status": "open",
    "area": "CS 411; Computer Science",
    "sources": [
     "https://cs.illinois.edu/about/people/all-faculty/alawini",
-    "https://github.com/wadefagen/datasets/tree/main/gpa"
+    "https://github.com/wadefagen/datasets/tree/main/gpa",
+    "r/UIUC"
    ]
   },
   {
@@ -954,14 +959,18 @@
     "Wolters",
     "Prof Wolters",
     "Professor Wolters",
-    "Dr. Wolters"
+    "Dr. Wolters",
+    "Wolters World"
    ],
    "tier": "rare",
    "status": "open",
    "area": "BADM 320 (Principles of Marketing); Gies Business Administration",
    "sources": [
     "https://giesbusiness.illinois.edu/profile/mark-wolters",
-    "https://github.com/wadefagen/datasets/tree/main/gpa"
+    "https://github.com/wadefagen/datasets/tree/main/gpa",
+    "https://giesbusiness.illinois.edu/news/2023/06/02/podcast-gies-professor-and-travel-expert-mark-wolters",
+    "https://will.illinois.edu/21stshow/story/mark-wolters-advice-for-summer-travels",
+    "r/UIUC"
    ]
   },
   {
@@ -1780,14 +1789,17 @@
     "Gupta",
     "Prof Gupta",
     "Professor Gupta",
-    "Dr. Gupta"
+    "Dr. Gupta",
+    "Indy"
    ],
    "tier": "deep_cut",
    "status": "open",
    "area": "CS 425; Computer Science",
    "sources": [
     "https://cs.illinois.edu/about/people/all-faculty/indy",
-    "https://github.com/wadefagen/datasets/tree/main/gpa"
+    "https://github.com/wadefagen/datasets/tree/main/gpa",
+    "https://siebelschool.illinois.edu/about/people/faculty/indy",
+    "r/UIUC"
    ]
   },
   {
@@ -2935,14 +2947,16 @@
     "Schmitz",
     "Prof Schmitz",
     "Professor Schmitz",
-    "Dr. Schmitz"
+    "Dr. Schmitz",
+    "Chris Schmitz"
    ],
    "tier": "krillion",
    "status": "open",
    "area": "ECE 110, ECE 210; Electrical & Computer Engineering",
    "sources": [
     "https://ece.illinois.edu/about/directory/faculty/cdschmit",
-    "https://github.com/wadefagen/datasets/tree/main/gpa"
+    "https://github.com/wadefagen/datasets/tree/main/gpa",
+    "r/UIUC"
    ]
   },
   {
@@ -3154,14 +3168,16 @@
     "Ignacio",
     "Prof Ignacio",
     "Professor Ignacio",
-    "Dr. Ignacio"
+    "Dr. Ignacio",
+    "EJ"
    ],
    "tier": "krillion",
    "status": "open",
    "area": "CEE 420; Civil & Environmental Engineering",
    "sources": [
     "https://cee.illinois.edu/directory/profile/eignaci2",
-    "https://github.com/wadefagen/datasets/tree/main/gpa"
+    "https://github.com/wadefagen/datasets/tree/main/gpa",
+    "r/UIUC"
    ]
   },
   {
@@ -5171,6 +5187,1024 @@
    "sources": [
     "https://physics.illinois.edu/people/directory/profile/geg",
     "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Lawrence Hanks",
+   "aliases": [
+    "Larry Hanks",
+    "Hanks",
+    "Tom Hanks's brother",
+    "Tom Hanks brother"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Entomology (emeritus); Tom Hanks's older brother",
+   "sources": [
+    "https://sib.illinois.edu/directory/profile/hanks",
+    "https://en.wikipedia.org/wiki/Larry_Hanks",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Bill Hammack",
+   "aliases": [
+    "William Hammack",
+    "William S. Hammack",
+    "Hammack",
+    "Engineer Guy",
+    "The Engineer Guy",
+    "Engineering Guy",
+    "engineerguy"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Chemical & Biomolecular Engineering; 'engineerguy' YouTube",
+   "sources": [
+    "https://chbe.illinois.edu/people/profile/whammack",
+    "https://las.illinois.edu/news/2022-10-04/engineer-guy",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Nathan Dunfield",
+   "aliases": [
+    "Dunfield"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MATH 241; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/nmd",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Ryan Shosted",
+   "aliases": [
+    "Shosted"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "LING 100, LING 401; Linguistics",
+   "sources": [
+    "https://clacs.illinois.edu/directory/profile/rshosted",
+    "https://linguistics.illinois.edu/directory/linguistics-faculty",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Jon Solomon",
+   "aliases": [
+    "Solomon CLCV",
+    "CLCV Solomon"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CLCV 115; Classics",
+   "sources": [
+    "https://classics.illinois.edu/directory/profile/josolomo",
+    "https://las.illinois.edu/news/2024-11-04/jon-solomon-deliver-2025-deans-distinguished-lecture",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Stephen Altaner",
+   "aliases": [
+    "Steve Altaner",
+    "Altaner"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "GEOL 118, GEOL 100; Geology (emeritus, retired 2022)",
+   "sources": [
+    "https://esec.illinois.edu/directory/profile/altaner",
+    "https://www.geology.illinois.edu/people/altaner",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Erhan Kudeki",
+   "aliases": [
+    "Kudeki",
+    "Kudecki"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 329, ECE 350 (fields & waves); Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/faculty/erhan",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Jont Allen",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Electrical & Computer Engineering (acoustics/hearing)",
+   "sources": [
+    "https://ece.illinois.edu/about/faculty/jontalle",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Olga Mironenko",
+   "aliases": [
+    "Olga Mironeko",
+    "Mironenko"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 210; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/directory/faculty/olgamiro",
+    "https://ece.illinois.edu/news/mironenko-pratt-award-2025",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Brian Cunningham",
+   "aliases": [
+    "Brian T. Cunningham"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 416 (Biosensors); Electrical & Computer Engineering / Bioengineering",
+   "sources": [
+    "https://nano.ece.illinois.edu/people/brian-t-cunningham/",
+    "https://beckman.illinois.edu/contact/directory/person/bcunning",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Jose Mestre",
+   "aliases": [
+    "José Mestre",
+    "Mestre"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 211; Physics & Educational Psychology",
+   "sources": [
+    "https://per.physics.illinois.edu/people/mestre",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Anthony Pollock",
+   "aliases": [
+    "Tony Pollock",
+    "Pollock"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "English (18th-century literature)",
+   "sources": [
+    "https://english.illinois.edu/directory/faculty",
+    "https://english.illinois.edu/research/areas/eighteenth-century",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Robert Dale Parker",
+   "aliases": [
+    "Robert Parker"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "English (emeritus; American literature, How to Interpret Literature)",
+   "sources": [
+    "https://english.illinois.edu/directory/profile/rparker1",
+    "https://english.illinois.edu/directory/emeritus",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Laurie Johnson",
+   "aliases": [
+    "Laurie R. Johnson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Germanic Languages & Literatures / Comparative & World Literature; Campus Honors Program",
+   "sources": [
+    "https://germanic.illinois.edu/directory/profile/lruthjoh",
+    "https://complit.illinois.edu/directory/profile/lruthjoh",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Samantha Frost",
+   "aliases": [
+    "Frost"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Political Science / Gender & Women's Studies",
+   "sources": [
+    "https://pol.illinois.edu/directory/profile/frost",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Rajmohan Gandhi",
+   "aliases": [
+    "Gandhi"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Research Professor, Education Policy, Organization & Leadership / South Asian Studies; Mahatma Gandhi's grandson",
+   "sources": [
+    "https://csames.illinois.edu/directory/profile/rgandhi",
+    "https://en.wikipedia.org/wiki/Rajmohan_Gandhi",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Nathan Gunn",
+   "aliases": [
+    "Gunn"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Voice, School of Music; Lyric Theatre @ Illinois",
+   "sources": [
+    "https://music.illinois.edu/perform/lyric-theatre/",
+    "https://news.illinois.edu/nathan-gunn-chosen-to-lead-new-u-of-i-lyric-theatre-program/",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Tandy Warnow",
+   "aliases": [
+    "Warnow"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Computer Science (computational biology)",
+   "sources": [
+    "https://siebelschool.illinois.edu/people/faculty/warnow",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Wendy K. Tam Cho",
+   "aliases": [
+    "Wendy Tam Cho",
+    "Wendy Cho",
+    "Tam Cho"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PS 323; Political Science (gerrymandering research)",
+   "sources": [
+    "https://www.stat.illinois.edu/directory/profile/wendycho",
+    "https://las.illinois.edu/news/2018-07-06/can-algorithms-help-end-gerrymandering",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Stephen Long",
+   "aliases": [
+    "Steve Long",
+    "Stephen P. Long"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Plant Biology / Crop Sciences (photosynthesis, RIPE, SoyFACE); died 2025",
+   "sources": [
+    "https://sib.illinois.edu/news/2026-08-14/remembering-stephen-long-legacy-changed-plant-biology",
+    "https://en.wikipedia.org/wiki/Stephen_P._Long",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Nicolas Yunes",
+   "aliases": [
+    "Nico Yunes",
+    "Yunes"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Physics (gravitation); ICASU director",
+   "sources": [
+    "https://astro.illinois.edu/directory/profile/nyunes",
+    "https://en.wikipedia.org/wiki/Nicolas_Yunes",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Peter Adshead",
+   "aliases": [
+    "Adshead"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Physics / Astronomy (cosmology)",
+   "sources": [
+    "https://astro.illinois.edu/directory/profile/adshead",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Esther Ngumbi",
+   "aliases": [
+    "Ngumbi"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Entomology / African American Studies",
+   "sources": [
+    "https://sib.illinois.edu/directory/profile/enn",
+    "https://en.wikipedia.org/wiki/Esther_Ngumbi",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "David Ruzic",
+   "aliases": [
+    "Ruzic",
+    "Daniel Ruzic",
+    "David N. Ruzic",
+    "Illinois EnergyProf",
+    "EnergyProf"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "NPRE 101; Nuclear, Plasma & Radiological Engineering (emeritus 2024); Illinois EnergyProf YouTube",
+   "sources": [
+    "https://npre.illinois.edu/people/profile/druzic",
+    "https://npre.illinois.edu/news/ruzic-videos-extend-energy-lessons-illinois-teachers-worldwide-learners",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Francis Boyle",
+   "aliases": [
+    "Francis A. Boyle",
+    "Boyle"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "College of Law (international law and human rights), 1978-2025",
+   "sources": [
+    "https://law.illinois.edu/?p=15421",
+    "https://en.wikipedia.org/wiki/Francis_Boyle",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Jiawei Han",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Computer Science (data mining)",
+   "sources": [
+    "https://siebelschool.illinois.edu/people/faculty/hanj",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Randy Ewoldt",
+   "aliases": [
+    "Randy H. Ewoldt",
+    "Ewoldt"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Mechanical Science & Engineering (rheology)",
+   "sources": [
+    "https://mechse.illinois.edu/people/profile/ewoldt",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Tugce Baser",
+   "aliases": [
+    "Baser"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Civil & Environmental Engineering (geotechnical; past faculty, now at Saint Louis University)",
+   "sources": [
+    "https://cee.illinois.edu/directory/profile/tbaser",
+    "https://www.slu.edu/science-and-engineering/academics/civil-engineering/faculty/baser-tugce.php",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Mei-Po Kwan",
+   "aliases": [
+    "Kwan"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Geography & GIS (2013-2019; now at CUHK)",
+   "sources": [
+    "https://ggis.illinois.edu/sites/default/files/cv/Kwan_CV.pdf",
+    "https://en.wikipedia.org/wiki/Mei-Po_Kwan",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Janet Carter-Black",
+   "aliases": [
+    "Jan Carter-Black",
+    "Carter-Black"
+   ],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "School of Social Work (Teaching Professor; SOCW Diversity course)",
+   "sources": [
+    "https://socialwork.illinois.edu/news/dr-jan-carter-black-scholarship-for-commitment-to-diversity-and-leadership",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Doyle Moore",
+   "aliases": [
+    "A. Doyle Moore",
+    "Alvin Doyle Moore"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Graphic Design, School of Art & Design (past faculty); founder of Finial Press",
+   "sources": [
+    "https://dimension.faa.illinois.edu/stories-by-unit/art-design/the-evolution-of-an-industry/",
+    "https://www.nga.gov/artists/47768-alvin-doyle-moore",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Nathan Clifford Ricker",
+   "aliases": [
+    "Nathan Ricker",
+    "N. Clifford Ricker",
+    "Clifford Ricker",
+    "Ricker"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Architecture, from 1873; first US architecture graduate; Ricker Library is named for him",
+   "sources": [
+    "https://arch.illinois.edu/about/history-of-the-school-of-architecture/",
+    "https://en.wikipedia.org/wiki/Nathan_Clifford_Ricker",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Jamie Jones",
+   "aliases": [
+    "Jamie L. Jones"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ENGL/ESE 360 (Environmental Writing); English",
+   "sources": [
+    "https://english.illinois.edu/directory/profile/jaljones",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Daniel Andruczyk",
+   "aliases": [
+    "Andruczyk"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Nuclear, Plasma & Radiological Engineering (HIDRA)",
+   "sources": [
+    "https://npre.illinois.edu/people/profile/andruczy",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "John Gallagher",
+   "aliases": [
+    "John R. Gallagher",
+    "Gallagher"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "English (writing studies)",
+   "sources": [
+    "https://english.illinois.edu/directory/profile/johng",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Scott Althaus",
+   "aliases": [
+    "Althaus"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Political Science / Communication; Cline Center",
+   "sources": [
+    "https://pol.illinois.edu/directory/profile/salthaus",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Karrie Karahalios",
+   "aliases": [
+    "Karahalios"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Computer Science (social computing)",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/faculty/kkarahal",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Adam Poetzel",
+   "aliases": [
+    "Poetzel"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Math education; Curriculum & Instruction, College of Education",
+   "sources": [
+    "https://experts.illinois.edu/en/persons/adam-roman-poetzel/",
+    "https://education.illinois.edu/news/2013/07/11/c-amp-i-professor-adam-poetzel-makes-mark-on-mathematics-education-wins-prestigious-max-beberman-award-",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Jim Hansen",
+   "aliases": [
+    "James Hansen"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "English (Hitchcock, modernism; past faculty)",
+   "sources": [
+    "https://test.english.illinois.edu/directory/profile/jhansen1",
+    "https://english.utoronto.ca/people/directories/all-faculty/jim-hansen",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Andres Goza",
+   "aliases": [
+    "Goza"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Aerospace Engineering",
+   "sources": [
+    "https://ae.illinois.edu/directory/profile/agoza",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Ania Loomba",
+   "aliases": [
+    "Loomba"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "English (1999-2003; later at Penn)",
+   "sources": [
+    "https://www.english.upenn.edu/people/ania-loomba",
+    "https://en.wikipedia.org/wiki/Ania_Loomba",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Kyekyoon Kim",
+   "aliases": [
+    "Kevin Kim",
+    "Kyekyoon Kevin Kim"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/faculty/kevinkim",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Scott Ahlgren",
+   "aliases": [
+    "Ahlgren"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MATH 347; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/sahlgren",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Naomi Makins",
+   "aliases": [
+    "Makins"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Physics (nuclear physics)",
+   "sources": [
+    "https://grainger.illinois.edu/about/directory/faculty/makins",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Ashlynn Stillwell",
+   "aliases": [
+    "Stillwell"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Civil & Environmental Engineering",
+   "sources": [
+    "https://cee.illinois.edu/directory/profile/ashlynn",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Venugopal Veeravalli",
+   "aliases": [
+    "Venu Veeravalli",
+    "Veeravalli"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 313; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/faculty/vvv",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Edgar Solomonik",
+   "aliases": [
+    "Solomonik"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Computer Science (HPC, numerical methods)",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/faculty/solomon2",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Iwan Duursma",
+   "aliases": [
+    "Duursma"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Mathematics (emeritus; coding theory)",
+   "sources": [
+    "https://duursma.web.illinois.edu",
+    "https://math.illinois.edu/directory",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Gregory Girolami",
+   "aliases": [
+    "Greg Girolami",
+    "Girolami"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chemistry (inorganic)",
+   "sources": [
+    "https://chemistry.illinois.edu/ggirolam",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Chenhui Shao",
+   "aliases": [
+    "Shao"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ME 340; Mechanical Science & Engineering",
+   "sources": [
+    "https://mechse.illinois.edu/people/profile/chshao",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Mattia Gazzola",
+   "aliases": [
+    "Gazzola"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ME 310; Mechanical Science & Engineering",
+   "sources": [
+    "https://autonomy.illinois.edu/people/mattia-gazzola",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "John Popovics",
+   "aliases": [
+    "Popovics"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CEE 300 (Behavior of Materials); Civil & Environmental Engineering",
+   "sources": [
+    "https://cee.illinois.edu/faculty/johnpopovics",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Ralph Mathisen",
+   "aliases": [
+    "Mathisen"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "History / Classics (Roman history)",
+   "sources": [
+    "https://history.illinois.edu/directory/profile/ralphwm",
+    "https://history.illinois.edu/news/2026-05-28/barbarians-silver-and-relationships-roman-empire",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Robert Skirvin",
+   "aliases": [
+    "Bob Skirvin",
+    "Skirvin"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Horticulture (Intro to Horticulture), 1976-retirement; emeritus",
+   "sources": [
+    "https://files.constantcontact.com/bafefb54701/fd93b6f0-94c9-44a3-8282-549a2b1a5285.pdf",
+    "https://ashs.confex.com/ashs/2009/webprogram/Person9916.html",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Lui Sha",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Computer Science (real-time systems)",
+   "sources": [
+    "https://autonomy.illinois.edu/people/Lui-Sha",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Lane Schwartz",
+   "aliases": [
+    "Schwartz"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "LING 506; Linguistics (past faculty, now at UAF)",
+   "sources": [
+    "https://linguistics.illinois.edu/news/2018-08-07/nsf-del-award-lane-schwartz",
+    "https://dowobeha.github.io/about",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Jeremy Tyson",
+   "aliases": [
+    "Tyson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MATH 286; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/tyson",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Lara Waldrop",
+   "aliases": [
+    "Waldrop"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 210, ECE 329; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/faculty/lwaldrop",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Zach Putnam",
+   "aliases": [
+    "Zachary Putnam",
+    "Zachary R. Putnam",
+    "Putnam"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Aerospace Engineering",
+   "sources": [
+    "https://grainger.illinois.edu/about/directory/faculty/zputnam",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Bruce Reznick",
+   "aliases": [
+    "Reznick"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Mathematics (emeritus); face of the Champagne Problems beer can",
+   "sources": [
+    "https://las.illinois.edu/news/2019-07-30/champaign-champagne-problem-and-mathematician-behind-beer",
+    "https://giving.caltech.edu/news/adding-it-up-the-extraordinary-loyalty-of-bruce-reznick",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Jon Willits",
+   "aliases": [
+    "Willits"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/jwillits",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Brian Allan",
+   "aliases": [
+    "Brian F. Allan",
+    "Allan"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Entomology (department head; disease ecology)",
+   "sources": [
+    "https://sib.illinois.edu/departments/entomology/directory/faculty",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Dan Block",
+   "aliases": [
+    "Daniel Block",
+    "Daniel J. Block"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 486 / ME 461 control systems labs (lab manager and instructor); ECE",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/staff/d-block",
+    "https://robotics.illinois.edu/people/dan-block/",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Carol Symes",
+   "aliases": [
+    "Symes"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "History (medieval)",
+   "sources": [
+    "https://history.illinois.edu/directory/profile/symes",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Jonathan Livengood",
+   "aliases": [
+    "Livengood"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Philosophy",
+   "sources": [
+    "https://philosophy.illinois.edu/directory/profile/jlive",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Andrew Leipold",
+   "aliases": [
+    "Leipold"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "College of Law (criminal law and procedure)",
+   "sources": [
+    "https://law.illinois.edu/?p=1922",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Janice Harrington",
+   "aliases": [
+    "Janice N. Harrington",
+    "Harrington"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "English / Creative Writing (emerita; poet)",
+   "sources": [
+    "https://english.illinois.edu/directory/emeritus",
+    "https://english.illinois.edu/directory/profile/jharr",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Elvira de Mejia",
+   "aliases": [
+    "Elvira Gonzalez de Mejia",
+    "de Mejia"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Food Science & Human Nutrition",
+   "sources": [
+    "https://lemann.illinois.edu/directory/profile/edemejia",
+    "https://en.wikipedia.org/wiki/Elvira_de_Mejia",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "William Brieher",
+   "aliases": [
+    "Bill Brieher",
+    "Brieher"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Molecular & Cellular Biology (Cell & Developmental Biology)",
+   "sources": [
+    "https://mcb.illinois.edu/directory/profile/wbrieher",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Tony Grift",
+   "aliases": [
+    "Tony E. Grift",
+    "Grift"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Agricultural & Biological Engineering",
+   "sources": [
+    "https://grainger.illinois.edu/about/directory/faculty/grift",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Martin Wolske",
+   "aliases": [
+    "Wolske"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "School of Information Sciences (community informatics)",
+   "sources": [
+    "https://ischool.illinois.edu/people/martin-wolske",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Susan Curtis",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ACCY 201; Accountancy",
+   "sources": [
+    "https://giesbusiness.illinois.edu/profile/susan-curtis",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Thomas Faulkner",
+   "aliases": [
+    "Tom Faulkner",
+    "Faulkner"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 212; Physics",
+   "sources": [
+    "https://icmt.illinois.edu/people/tomf",
+    "r/UIUC"
    ]
   }
  ],

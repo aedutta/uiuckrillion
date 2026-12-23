@@ -181,7 +181,7 @@
       ],
       "tier": "rare",
       "status": "open",
-      "area": "Campustown (102 E Green St, Champaign); chain, counts once",
+      "area": "Campustown (55 E. Green St, Champaign); chain, counts once",
       "sources": [
         "https://www.hercampus.com/?p=594160"
       ]
@@ -528,6 +528,21 @@
       "sources": [
         "https://perkinsrestaurants.com/locations/us/il/urbana/1214-west-university-ave",
         "https://maps.roadtrippers.com/us/urbana-il/food-drink/perkins-restaurant-bakery-urbana-il"
+      ]
+    },
+    {
+      "name": "La Paloma",
+      "aliases": [
+        "La Paloma truck",
+        "La Paloma food truck"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Campustown taco and torta truck on Green St by the post office (Third & Green), Thu-Sat nights until about 2am",
+      "sources": [
+        "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+        "https://www.restaurantji.com/il/champaign/la-paloma-food-truck-",
+        "r/UIUC"
       ]
     }
   ],

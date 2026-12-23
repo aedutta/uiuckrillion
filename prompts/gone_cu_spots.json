@@ -838,14 +838,17 @@
   {
    "name": "Geovanti's",
    "aliases": [
-    "Geovantis"
+    "Geovantis",
+    "Geo's",
+    "Geos"
    ],
    "tier": "rare",
    "status": "closed",
    "area": "Bar and pizza, 401 E. Green (later Four Breakfast & More)",
    "sources": [
     "https://isms.illinois.edu/2019/dining_guide.php",
-    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "r/UIUC"
    ]
   },
   {
@@ -2224,14 +2227,20 @@
   {
    "name": "Pho Cafe",
    "aliases": [
-    "Pho Café"
+    "Pho Café",
+    "Pho Thai Kitchen",
+    "Pho Cafe & Thai Kitchen",
+    "Pho Café & Thai Kitchen",
+    "Pho Cafe and Thai Kitchen"
    ],
    "tier": "deep_cut",
    "status": "closed",
    "area": "Vietnamese, 611 E. Green St., Champaign; closed ~Jan 2021 and became Taco Shack",
    "sources": [
     "https://www.yelp.com/biz/pho-cafe-champaign",
-    "https://www.mapquest.com/us/illinois/pho-cafe-358756830"
+    "https://www.mapquest.com/us/illinois/pho-cafe-358756830",
+    "https://dailyillini.com/?p=32372",
+    "r/UIUC"
    ]
   },
   {
@@ -3147,6 +3156,133 @@
    "sources": [
     "https://rentertainment.com/campustown-businesses/",
     "https://archive.storied.illinois.edu/greenstreet/"
+   ]
+  },
+  {
+   "name": "Hot Wok Express",
+   "aliases": [
+    "Hot Wok",
+    "Hot Wok drive thru"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Drive-thru Chinese, 1102 W. University Ave., Urbana; Chong Qing House moved inside near the end, and both are closed",
+   "sources": [
+    "https://wanderlog.com/place/details/3252739/chongqing-house-hot-wok-express",
+    "https://www.smilepolitely.com/splog/chong-qing-house-has-closed-on-green-street/",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Derald's",
+   "aliases": [
+    "Deralds",
+    "Derald's food truck",
+    "Derald's truck"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Breakfast and lunch truck on Mathews Ave by Noyes Lab and the Main Quad for 30+ years (Friday fish sandwich); Maize later took its spot",
+   "sources": [
+    "https://spoonuniversity.com/school/uiuc/the-5-best-uiuc-campus-food-trucks/",
+    "https://dailyillini.com/life_and_culture-stories/2010/09/06/catering-business-to-open-1st-diner-location",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Sushi Rock",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Sushi and Korean, 621 E. Green St., near Brothers (Susuru Ramen Bar is there now)",
+   "sources": [
+    "https://isms.illinois.edu/2019/dining_guide.php",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "NanJing Bistro",
+   "aliases": [
+    "Nan Jing Bistro"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Nanjing-style noodles, 508 E. Green St., opened 2017; gone by mid-2026 (Royal BBQ is at 508 E. Green)",
+   "sources": [
+    "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Hooters",
+   "aliases": [
+    "Hooters Champaign"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Wings and sports bar, 1706 S. State St. (off Neil St.), Champaign, 1998 to Dec 29, 2019",
+   "sources": [
+    "https://www.wcia.com/news/end-of-an-era-for-hooters/",
+    "https://www.news-gazette.com/business/restaurants/update-another-restaurant-at-site-of-former-hooters-would-be-optimal/article_1a5296d6-2a83-11ea-b094-20677ce07cb4.html",
+    "https://www.yelp.com/biz/hooters-champaign",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Cafe Luna",
+   "aliases": [
+    "Luna Cafe",
+    "Café Luna"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Tapas and fine dining; began at 313 E. Green (4th & Green), Campustown, then moved to the old train station on N. Chestnut, downtown Champaign; closed by 2012",
+   "sources": [
+    "https://foodgeekadventures.blogspot.com/2004/11/restaraunt-review-cafe-luna-lunch.html",
+    "https://eatingtheworld.net/2010/01/14/cafe-luna/",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Mykonos",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Greek burger and gyro spot, 313 E. Green St. (4th & Green), Campustown; Cafe Luna had taken the space by 2004",
+   "sources": [
+    "https://foodgeekadventures.blogspot.com/2004/11/restaraunt-review-cafe-luna-lunch.html",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Fazoli's",
+   "aliases": [
+    "Fazolis"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Italian fast-food chain; the last C-U store, 2029 N. Prospect Ave., Champaign, closed in 2024 and was torn down for a car wash (an earlier store reportedly sat at Fourth & Green in Campustown)",
+   "sources": [
+    "https://www.news-gazette.com/business/fazoli-s-on-north-prospect-permanently-closed/image_2b75189d-c182-5009-9b56-958db0f9a51d.html",
+    "https://www.news-gazette.com/business/entrepreneurs/former-champaign-fazolis-to-be-razed-to-make-way-for-crew-carwash/article_0efae670-fd29-4c8b-a2ce-9cecf621585f.html",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Das Cafe",
+   "aliases": [
+    "Das Café"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "German restaurant, 119 W. Main St., downtown Urbana (formerly La Gourmandise; Gallery Art Bar holds the address now); gone by 2013",
+   "sources": [
+    "https://www.smilepolitely.com/?p=118631",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "r/UIUC"
    ]
   }
  ],

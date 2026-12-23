@@ -140,7 +140,10 @@
     "Microsoft Word",
     "Word",
     "Excel",
-    "PowerPoint"
+    "PowerPoint",
+    "OneNote",
+    "Microsoft OneNote",
+    "One Note"
    ],
    "tier": "schooler",
    "status": "open",
@@ -1418,6 +1421,40 @@
    "area": "Google's AI assistant; not campus-licensed",
    "sources": [
     "https://gemini.google.com"
+   ]
+  },
+  {
+   "name": "Illinois AnyWare",
+   "aliases": [
+    "AnyWare",
+    "Anyware",
+    "UIUC AnyWare",
+    "anyware.illinois.edu",
+    "Anyware remote desktop"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Tech Services' Citrix virtual desktop: 100+ campus-licensed apps from any device (formerly UIUC AnyWare)",
+   "sources": [
+    "https://answers.illinois.edu/105054",
+    "https://citl.illinois.edu/citl-101/teaching-learning/teaching-tips-blog/teaching-tips/2020/08/27/uiuc-anyware"
+   ]
+  },
+  {
+   "name": "New York Times (Collegiate Readership Program)",
+   "aliases": [
+    "NYT",
+    "New York Times",
+    "NYTimes",
+    "Collegiate Readership Program"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Free online NYT with your NetID through the student-fee Collegiate Readership Program; ended June 30, 2025 (now only Nexis Uni and the print copy at the Communications Library)",
+   "sources": [
+    "https://faq.library.illinois.edu/faq/151721",
+    "https://collegiatereadership.illinois.edu",
+    "r/UIUC"
    ]
   }
  ],

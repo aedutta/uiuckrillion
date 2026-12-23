@@ -956,6 +956,23 @@
         "https://courses.illinois.edu/schedule/2026/fall/ECE/120",
         "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
       ]
+    },
+    {
+      "name": "TAM 335: Introductory Fluid Mechanics",
+      "aliases": [
+        "TAM 335",
+        "TAM335",
+        "Fluids",
+        "Fluid Mechanics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Engineering Mechanics (TAM); GPA 2.86 all-time",
+      "sources": [
+        "https://courses.illinois.edu/schedule/2027/spring/TAM/335",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
+        "r/UIUC"
+      ]
     }
   ],
   "excluded": {

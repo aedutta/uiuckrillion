@@ -3,7 +3,21 @@
   "label": "First date",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
-  "scope": "Specific places in Champaign-Urbana that students and locals recommend for a date: restaurants, cafes, dessert spots, bars with a date vibe, activities (bowling, mini golf, escape rooms, movie theaters, arcades), parks and gardens. Must be a real named place (tag closed ones). Generic categories (\"a restaurant\") do not count.",
+  "scope": "Specific places in Champaign-Urbana that students and locals recommend for a date: restaurants, cafes, dessert spots, bars with a date vibe, activities (bowling, mini golf, escape rooms, movie theaters, arcades), parks and gardens. Must be a real named place (tag closed ones). Generic categories (\"a restaurant\") do not count. Any open restaurant, cafe, dessert spot, boba shop or bar from our other C-U food and bar lists also counts (borrowed at Bell Tower); this list keeps its own tiers for the classic date spots.",
+  "borrow": {
+    "from": [
+      "green_st_food",
+      "brunch",
+      "coffee",
+      "dessert",
+      "boba",
+      "pizza",
+      "chinese_food",
+      "mexican_food",
+      "bars"
+    ],
+    "tier": "deep_cut"
+  },
   "gem": {
     "name": "University of Illinois Observatory",
     "why": "An on-campus historic observatory with free public telescope nights. It's open, cheap and romantic, and it makes other players say 'oh, that's perfect' even though only a few will type it."
@@ -709,10 +723,12 @@
       "name": "Luna Cafe",
       "aliases": [],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Champaign - upscale restaurant (per one undated blog)",
       "sources": [
-        "https://www.hercampus.com/school/illinois/community-blog-cu-date-guide-fun-nights-town-0/"
+        "https://www.hercampus.com/school/illinois/community-blog-cu-date-guide-fun-nights-town-0/",
+        "https://foodgeekadventures.blogspot.com/2004/11/restaraunt-review-cafe-luna-lunch.html",
+        "https://eatingtheworld.net/2010/01/14/cafe-luna/"
       ]
     },
     {
@@ -1193,7 +1209,10 @@
     {
       "name": "Caprae",
       "aliases": [
-        "Caprae at Prairie Fruits Farm"
+        "Caprae at Prairie Fruits Farm",
+        "Prairie Fruits Farm",
+        "Prairie Fruits Farm & Creamery",
+        "Prairie Fruits"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1258,6 +1277,207 @@
       "sources": [
         "https://www.doordash.com/store/naya-indian-cuisine-26114827/",
         "player report"
+      ]
+    },
+    {
+      "name": "BakeLab",
+      "aliases": [
+        "Bake Lab",
+        "BakeLab Patisserie"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "Urbana (410 N. Lincoln Ave., University & Lincoln) + S Champaign (1807 S. Neil St.) - pâtisserie and coffee",
+      "sources": [
+        "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-bakery/",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Paris Super Crepes",
+      "aliases": [
+        "Paris Crepes",
+        "Paris Super Crepe"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Campustown (601 S. 6th St.) - crepes and rolled ice cream",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://www.chambanamoms.com/2018/06/11/paris-super-crepes-champaign/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Heavy Spoon Co.",
+      "aliases": [
+        "Heavy Spoon",
+        "The Heavy Spoon"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (118 N. Neil St.) - ice cream and cereal bar",
+      "sources": [
+        "https://wanderlog.com/place/details/10699771",
+        "https://www.prospectusnews.com/cereal-and-ice-cream-a-match-made-in-heaven-and-now-the-heavy-spoon-co",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Aroma Cafe",
+      "aliases": [
+        "Aroma Coffee"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (6 Taylor St.) - coffee and pastries; closed March 2023",
+      "sources": [
+        "https://www.smilepolitely.com/splog/aroma-cafe-in-downtown-champaign-is-closed/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Art Mart",
+      "aliases": [
+        "Artmart"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "South Champaign (1705 S. Prospect Ave.) - gourmet shop and cafe",
+      "sources": [
+        "https://979thevibe.com/news/298892-art-mart-co-owners-named-parkland-college-foundations-2026-entrepreneurs-of-the-year/",
+        "https://cremaapp.com/coffee/illinois/urbana",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Gallery Art Bar",
+      "aliases": [
+        "Gallery Artbar"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Urbana (119 W. Main St.) - art bar with live music",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Destihl",
+      "aliases": [
+        "DESTIHL Restaurant & Brew Works",
+        "Destihl Brewery"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (301 N. Neil St.) - brewpub; closed 2020",
+      "sources": [
+        "https://www.chambanamoms.com/2020/04/28/destihl-champaign-closing/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Milo's",
+      "aliases": [
+        "Milos"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Urbana (The Pines, Philo Rd.) - restaurant; closed Feb 2018",
+      "sources": [
+        "https://www.chambanamoms.com/2018/01/25/milos-in-urbana-closing/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "The Great Impasta",
+      "aliases": [
+        "Great Impasta"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Downtown Champaign (114 W. Church St.) - Italian; closed 2008",
+      "sources": [
+        "https://dailyillini.com/features/2008/03/12/great-impasta-to-close-after-25-years",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Wines at the Pines",
+      "aliases": [
+        "Wines by the Pines"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Urbana (The Pines, Philo Rd.) - coffee by day, wine bar by night; closed April 2013",
+      "sources": [
+        "https://www.smilepolitely.com/splog/wines_at_the_pines_to_close_this_month/",
+        "https://www.news-gazette.com/news/wines-at-the-pines-closing/article_e4859637-7ff1-5ac3-872e-5873ac9c0189.html",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Bunny's Tavern",
+      "aliases": [
+        "Bunny's",
+        "Bunnys"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Urbana (119 W. Water St.) - historic tavern since 1936",
+      "sources": [
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "https://localwiki.org/cu/bunny's%20tavern",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Sleepy Creek Vineyards",
+      "aliases": [
+        "Sleepy Creek",
+        "Sleepy Creek Winery"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Fairmount (about 30 mi east of C-U) - winery: tastings, dinners, comedy nights",
+      "sources": [
+        "https://www.sleepycreekvineyards.com/new-events/2026/2/14/cupid-wine-amp-dine-february-14-2026",
+        "https://enjoyillinois.com/explore/listing/sleepy-creek-vineyards",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Middle Fork River Forest Preserve",
+      "aliases": [
+        "Middle Fork",
+        "Middle Fork dark sky park",
+        "Middle Fork Forest Preserve"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Penfield, Champaign County (about 30 mi NE of C-U) - International Dark Sky Park, stargazing",
+      "sources": [
+        "https://champaignforests.org/Forest-Preserves/Locations/Middle-Fork-River/International-Dark-Sky-Park",
+        "https://darksky.org/places/middle-fork-river-forest-preserve-dark-sky-park/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Urbana's Market at the Square",
+      "aliases": [
+        "Market at the Square",
+        "Urbana Farmers Market",
+        "Urbana's Farmers Market"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Downtown Urbana (Illinois & Vine St. lot) - Saturday-morning farmers market, May-Oct",
+      "sources": [
+        "https://www.chambanamoms.com/2026/04/23/farmers-markets-around-champaign-urbana/",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "r/UIUC"
       ]
     }
   ],

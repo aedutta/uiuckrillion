@@ -852,6 +852,20 @@
       "sources": [
         "https://www.hercampus.com/school/illinois/hc-illinois-coffee-shop-guide-0/"
       ]
+    },
+    {
+      "name": "Wines at the Pines",
+      "aliases": [
+        "Wines by the Pines"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "SE Urbana (The Pines, Philo Rd.) - coffee by day, wine bar by night; closed April 2013",
+      "sources": [
+        "https://www.smilepolitely.com/splog/wines_at_the_pines_to_close_this_month/",
+        "https://www.news-gazette.com/news/wines-at-the-pines-closing/article_e4859637-7ff1-5ac3-872e-5873ac9c0189.html",
+        "r/UIUC"
+      ]
     }
   ],
   "excluded": {

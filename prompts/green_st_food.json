@@ -421,11 +421,13 @@
         "Panera"
       ],
       "tier": "rare",
-      "status": "uncertain",
+      "status": "closed",
       "area": "616 E. Green St., Champaign",
       "sources": [
         "https://isms.illinois.edu/2019/dining_guide.php",
-        "https://dailyillini.com/news-stories/2009/05/29/panera-set-to-open-june-8-4/"
+        "https://dailyillini.com/news-stories/2009/05/29/panera-set-to-open-june-8-4/",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "r/UIUC"
       ]
     },
     {
@@ -706,14 +708,17 @@
     {
       "name": "Geovanti's",
       "aliases": [
-        "Geovantis"
+        "Geovantis",
+        "Geo's",
+        "Geos"
       ],
       "tier": "deep_cut",
       "status": "closed",
       "area": "401 E. Green St., Champaign (former)",
       "sources": [
         "https://isms.illinois.edu/2019/dining_guide.php",
-        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "r/UIUC"
       ]
     },
     {
@@ -1080,10 +1085,12 @@
         "Nanjing Bistro"
       ],
       "tier": "krillion",
-      "status": "uncertain",
+      "status": "closed",
       "area": "508 E. Green St., Champaign",
       "sources": [
-        "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf"
+        "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "r/UIUC"
       ]
     },
     {
@@ -1181,6 +1188,75 @@
       "area": "410 E. Green St., Champaign (former; space now Bangkok Thai)",
       "sources": [
         "https://www.yelp.com/biz/zyggyz-champaign-2"
+      ]
+    },
+    {
+      "name": "Wingin' Out",
+      "aliases": [
+        "Wingin Out",
+        "Winging Out"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "301 E. Green St., Champaign (former); late-night wings",
+      "sources": [
+        "https://dailyillini.com/features/2016/02/28/best-drunk-food-unofficial-edition",
+        "https://menupages.com/wingin-out/301-e-green-st-champaign",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Tanaka Ramen",
+      "aliases": [
+        "Tanaka Ramen & Izakaya",
+        "Tanaka Ramen and Izakaya"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "112 E. Green St., Ste A, Champaign (former; closed Oct 2023)",
+      "sources": [
+        "https://www.smilepolitely.com/splog/green-streets-tanaka-ramen-is-closed/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "IHOP",
+      "aliases": [
+        "IHOP Green St",
+        "IHOP on Green"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "308 E. Green St., Champaign (former; torn down)",
+      "sources": [
+        "https://restaurants.ihop.com/en-us/il",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Domino's",
+      "aliases": [
+        "Dominos",
+        "Domino's Pizza"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "55 E. Green St., Champaign",
+      "sources": [
+        "https://jobs.dominos.com/us/jobs/cfc961e6-7fd5-4b00-95af-da10288e2cb5/assistant-manager-02921-55-e-green-st/",
+        "https://postmates.com/city/champaign-il",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Rice Garden",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Illini Union, 1401 W. Green St., Urbana (former; closed May 2014)",
+      "sources": [
+        "https://dailyillini.com/news-stories/2014/07/07/rice-garden-closes-in-illini-union/",
+        "r/UIUC"
       ]
     }
   ],

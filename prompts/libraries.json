@@ -145,7 +145,10 @@
     {
       "name": "Chemistry Library",
       "aliases": [
-        "Noyes library"
+        "Noyes library",
+        "Chem Library",
+        "Chem Lib",
+        "Noyes Lab library"
       ],
       "tier": "rare",
       "status": "open",
@@ -221,7 +224,12 @@
     },
     {
       "name": "Communications Library",
-      "aliases": [],
+      "aliases": [
+        "Comms Library",
+        "Comm Library",
+        "Gregory Hall library",
+        "Greg Hall library"
+      ],
       "tier": "rare",
       "status": "open",
       "area": "Gregory Hall, Room 122",
@@ -299,7 +307,9 @@
       "name": "Oak Street Library",
       "aliases": [
         "Oak Street",
-        "Oak Street Library Facility"
+        "Oak Street Library Facility",
+        "Oak St Library",
+        "Oak St. Library"
       ],
       "tier": "deep_cut",
       "status": "open",

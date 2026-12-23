@@ -160,7 +160,8 @@
     {
       "name": "Paris Super Crepes",
       "aliases": [
-        "Paris Super Crepe"
+        "Paris Super Crepe",
+        "Paris Crepes"
       ],
       "tier": "schooler",
       "status": "open",
@@ -169,7 +170,8 @@
         "https://wanderlog.com/list/geoCategory/449315",
         "https://stacker.com/stories/illinois/champaign/highest-rated-dessert-shops-champaign-area-diners",
         "https://www.chambanamoms.com/2018/06/11/paris-super-crepes-champaign/",
-        "https://www.hercampus.com/school/illinois/need-something-sweet-heres-the-top-places-on-campus/"
+        "https://www.hercampus.com/school/illinois/need-something-sweet-heres-the-top-places-on-campus/",
+        "r/UIUC"
       ]
     },
     {
@@ -704,6 +706,57 @@
         "https://dailyillini.com/buzz-stories/best-of-cu/2026/03/05/2026-best-milkshake/"
       ],
       "status": "open"
+    },
+    {
+      "name": "Carmella's Creme Donuts",
+      "aliases": [
+        "Carmella's",
+        "Carmellas",
+        "Carmela's",
+        "Carmelos",
+        "Carmella's Creme"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "Champaign (1611 W Springfield Ave) - doughnuts; closed Feb 2025",
+      "sources": [
+        "https://www.chambanamoms.com/2018/05/07/dunkin-donuts-to-replace-zas/",
+        "https://www.smilepolitely.com/splog/monthly-digest-summary-of-food-drink-for-august-2025/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Meet Fresh",
+      "aliases": [
+        "MeetFresh"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign (209 E University Ave) - Taiwanese dessert chain: taro balls, grass jelly, shaved ice",
+      "sources": [
+        "https://www.yelp.com/biz/meet-fresh-champaign",
+        "https://wanderlog.com/place/details/4222235/meet-fresh",
+        "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "CBPB Popcorn Shop",
+      "aliases": [
+        "CBPB",
+        "Cool Bliss Popped Bliss",
+        "Cool Bliss Pop Bliss",
+        "CBPB Popcorn"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign (1506 S Neil St) - gourmet popcorn, shaved ice, ice cream, chocolate turtles",
+      "sources": [
+        "https://www.chambanamoms.com/2023/04/30/cbpb-popcorn-shop-thriving-while-making-people-smile/",
+        "https://enjoyillinois.com/explore/listing/cbpb-popcorn-shop/",
+        "https://dailyillini.com/featured/2022/01/20/cu-popcorn-shop-owner-reflects-on-13-years-of-business",
+        "r/UIUC"
+      ]
     }
   ],
   "excluded": {

@@ -243,7 +243,9 @@
    "aliases": [
     "Weiner",
     "Weiner Companies",
-    "Weiner Co"
+    "Weiner Co",
+    "Weiner Group",
+    "The Weiner Group"
    ],
    "tier": "deep_cut",
    "status": "open",
@@ -503,6 +505,192 @@
    "sources": [
     "https://cardinalgroup.com/portfolio",
     "https://www.rentable.co/champaign-il/west-quad"
+   ]
+  },
+  {
+   "name": "Moisson Properties",
+   "aliases": [
+    "Moisson",
+    "Moisson Realty",
+    "Moisson Property Management"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Small locally owned landlord; studios, 1BRs and 2BRs near downtown Champaign (803 W Springfield), popular with grad students",
+   "sources": [
+    "https://moissonproperties.net",
+    "https://www.facebook.com/p/Moisson-Properties-Champaign-100057056516145/",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Neves Group Property Management",
+   "aliases": [
+    "Neves",
+    "Neves Group",
+    "Neves Property Management"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Office 801 W Bradley Ave, Champaign; mostly off-campus houses and apartments, plus near-Engineering units on W Springfield and W Stoughton in Urbana",
+   "sources": [
+    "https://nevesgroup.managebuilding.com/Resident/public/rentals",
+    "https://www.provenexpert.com/neves-group-property-management-inc/",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Smith Apartments",
+   "aliases": [
+    "Smith Apts",
+    "Smith Apartments Champaign"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Family-run campus landlord for 60+ years (201 E Armory, 53 E Chalmers, W Clark and W Stoughton in Urbana); 2017 Tenant Union service award; last leased for Aug 2023, reportedly sold to UGroup",
+   "sources": [
+    "https://dailyillini.com/news-stories/2008/12/08/champaign-realtor-still-loving-his-work-after-50-years",
+    "https://www.apartments.com/smith-apartments-201-east-armory-champaign-il/le54jef/",
+    "https://www.mapquest.com/us/illinois/smith-apartments-304394061",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Trautman Agency",
+   "aliases": [
+    "Trautman",
+    "The Trautman Agency",
+    "Trautman Property Management",
+    "Trautman Realty",
+    "Champaign County Realty"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Trautman family's Champaign agency (also Champaign County Realty, 1712 S Duncan Rd); downtown Champaign rentals (209 and 301 N Neil) and units near Hessel Park",
+   "sources": [
+    "https://champaignrealestate.squarespace.com",
+    "https://champaign-realty.com",
+    "https://www.rentler.com/places-for-rent/il/champaign/209-n-neil-st/10767970",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "The Electrum Group",
+   "aliases": [
+    "Electrum",
+    "Electrum Group"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Small local landlord since 1991; older houses and apartments on and just off campus (309 W University, 613 W Springfield, 620 W Clark); units lease by late October",
+   "sources": [
+    "https://www.electrumgroup.com/",
+    "https://phoenix.aws.mapquest.com/us/illinois/the-electrum-group-376994433",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Prime Property Group",
+   "aliases": [
+    "Prime Property Group Inc",
+    "Prime Properties"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Champaign landlord of houses and townhomes in southwest Champaign (Thornhill, Clayton Blvd, Blackthorn), a short drive from campus",
+   "sources": [
+    "https://www.rentler.com/places-for-rent/il/champaign/1930-blackthorn/12878079",
+    "https://www.rentler.com/places-for-rent/il/champaign/1426-bluegrass-ln/11593413",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Hunsinger Apartments",
+   "aliases": [
+    "Hunsinger",
+    "Hunsinger Enterprises",
+    "Hunsinger Properties"
+   ],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "Family-owned West Urbana landlord (Hunsinger Enterprises); 701 W Elm, 604-606 W Elm and 905 W Springfield, plus houses",
+   "sources": [
+    "https://www.apartments.com/hunsinger-apartments-urbana-il/368phyd/",
+    "https://naicslist.com/company-profile/hunsinger-enterprises-inc-urbana-il-61801",
+    "https://edge.apartmentiq.io/urbana-il/905-w-springfield-ave",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "McClintock Urbana Properties",
+   "aliases": [
+    "McClintock",
+    "McClintock Properties"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Family-owned West Urbana landlord, 30+ years; houses and apartments on W California, S Race, W Oregon and S Broadway",
+   "sources": [
+    "https://mcclintockurbanaproperties.com",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Joe Allan Properties",
+   "aliases": [
+    "Joe Allan"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Champaign landlord (816 N Country Fair Dr); 1-2BR apartments near campus and in Mahomet, plus houses",
+   "sources": [
+    "https://joeallanproperties.com",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Professional Property Management",
+   "aliases": [
+    "PPM",
+    "PPM Rent",
+    "ppmrent",
+    "Professional Property Management of CU"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Office 401 E Springfield Ave, Champaign; apartments and duplexes across Champaign, Urbana and Savoy",
+   "sources": [
+    "https://ppmrent.com",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Urbana Rentals",
+   "aliases": [
+    "Urbana Rental",
+    "urbanarental",
+    "urbanarental.com"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "West Urbana houses and apartments near campus (W California, W Nevada, 907 S Busey)",
+   "sources": [
+    "https://urbanarental.com",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Advantage Properties",
+   "aliases": [
+    "Advantage Properties C-U",
+    "Advantage Properties CU"
+   ],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "Family-owned campus-rental manager (406 N Lincoln Ave, Urbana); 1-3BR apartments and houses within a few blocks of campus",
+   "sources": [
+    "https://phoenix.aws.mapquest.com/us/illinois/advantage-properties-c-u-304691958",
+    "r/UIUC"
    ]
   }
  ],

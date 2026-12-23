@@ -962,6 +962,26 @@
    "sources": [
     "player report, krillion errata sheet, 2026-12-23"
    ]
+  },
+  {
+   "name": "Señores Taco",
+   "aliases": [
+    "Señor Taco",
+    "Senor Taco",
+    "Senores Taco",
+    "Señores Tacos",
+    "Senores Tacos",
+    "Senor Tacos"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Taco truck on Bradley Ave in north Champaign, plus a second truck on Neil St downtown, often parked next to Fernando's",
+   "sources": [
+    "https://s51dev.smilepolitely.com/?p=137410",
+    "https://s51dev.smilepolitely.com/?p=185324",
+    "https://www.ubereats.com/dish/champaign-il/tacos",
+    "r/UIUC"
+   ]
   }
  ],
  "excluded": {

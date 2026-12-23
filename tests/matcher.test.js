@@ -3,7 +3,7 @@ const test = require('node:test')
 const assert = require('node:assert/strict')
 const fs = require('fs')
 const path = require('path')
-const { createMatcher, normalize, editDistance } = require('../matcher.js')
+const { createMatcher, normalize, editDistance, borrowAnswers } = require('../matcher.js')
 
 const load = key => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'prompts', `${key}.json`), 'utf8'))
 
@@ -81,4 +81,22 @@ test('classes: numbers must match exactly, letters can have typos', () => {
   expectMatch(m, 'chm 102', 'CHEM 102')
   expectNoMatch(m, 'cs 125')   // a different number is a different class
   expectNoMatch(m, 'cs 1240')
+})
+
+test('date spots borrow open places from the food and bar lists', () => {
+  const keys = ['date_spots', ...load('date_spots').borrow.from]
+  const ps = keys.map(k => ({ key: k, ...load(k) }))
+  const own = ps[0].answers.length
+  const added = borrowAnswers(ps)
+  assert.ok(added > 100, `borrowed ${added}`)
+  const d = ps[0], m = createMatcher(d.answers, d.match)
+  const hit = t => { const r = m.match(t); return r.status === 'match' ? r.answer : null }
+  // a café that is only on the coffee list now counts, at the borrow tier
+  const borrowed = d.answers.slice(own).find(a => a.borrowed === 'coffee')
+  assert.equal(hit(borrowed.name).tier, 'deep_cut')
+  // the date list's own entry wins over a borrowed copy
+  assert.equal(hit('Mad Goat Coffee').borrowed, undefined)
+  // closed places and the list's own rejections are not borrowed
+  assert.ok(!d.answers.slice(own).some(a => a.status === 'closed'))
+  assert.equal(hit('Circle K'), null)
 })

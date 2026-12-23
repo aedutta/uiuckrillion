@@ -175,14 +175,17 @@
    "name": "Fiesta Cafe",
    "aliases": [
     "Fiesta Café",
-    "Fiesta"
+    "Fiesta",
+    "La Fiesta"
    ],
    "tier": "schooler",
    "status": "open",
    "area": "216 S First St, Champaign, just north of campus; big tacos and 160+ tequilas",
    "sources": [
     "https://www.smilepolitely.com/food-drink/good-margaritas-and-big-tacos-at-fiesta-cafe/",
-    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "r/UIUC"
    ]
   },
   {
@@ -346,14 +349,16 @@
   {
    "name": "Toro Loco",
    "aliases": [
-    "Loco Toro"
+    "Loco Toro",
+    "El Toro Loco"
    ],
    "tier": "deep_cut",
    "status": "open",
    "area": "1601 N Cunningham Ave, Urbana",
    "sources": [
     "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners",
-    "https://wanderlog.com/list/geoCategory/1269184/best-mexican-foods-and-restaurants-in-champaign-urbana"
+    "https://wanderlog.com/list/geoCategory/1269184/best-mexican-foods-and-restaurants-in-champaign-urbana",
+    "r/UIUC"
    ]
   },
   {
@@ -634,6 +639,27 @@
    "area": "Tacos and arepas at 2135 S Neil St, Champaign; opened Aug 2026",
    "sources": [
     "https://www.c-uphd.org/new-restaurants.html?page=4"
+   ]
+  },
+  {
+   "name": "Señores Taco",
+   "aliases": [
+    "Señor Taco",
+    "Senor Taco",
+    "Senores Taco",
+    "Señores Tacos",
+    "Senores Tacos",
+    "Senor Tacos",
+    "Señor Tacos"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Taco truck (tacos, burritos, tortas); started on Bradley Ave between Mattis and Country Fair Dr, later a second truck on Neil St downtown, often next to Fernando's",
+   "sources": [
+    "https://s51dev.smilepolitely.com/?p=137410",
+    "https://s51dev.smilepolitely.com/?p=185324",
+    "https://www.ubereats.com/dish/champaign-il/tacos",
+    "r/UIUC"
    ]
   }
  ],

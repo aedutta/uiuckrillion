@@ -371,7 +371,8 @@
         "Krannert",
         "Krannert Center",
         "KCPA",
-        "Krannert lobby"
+        "Krannert lobby",
+        "Krannert Center lobby"
       ],
       "tier": "schooler",
       "status": "open",
@@ -785,7 +786,8 @@
       "aliases": [
         "Math Library",
         "Mathematics Library",
-        "Altgeld library"
+        "Altgeld library",
+        "Altgeld Hall"
       ],
       "tier": "deep_cut",
       "status": "uncertain",
@@ -999,6 +1001,201 @@
       "sources": [
         "https://dailyillini.com/?p=264171",
         "https://joe.coffee/locations/il/urbana/bakelab-urbana-3b46bd5b-0925-49b6-9b12-b08d24364e3e"
+      ]
+    },
+    {
+      "name": "Armory",
+      "aliases": [
+        "The Armory",
+        "Armory third floor"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "academic building (505 E Armory Ave, Champaign): empty upper-floor classrooms and tables along the sides",
+      "sources": [
+        "https://dailyillini.com/uncategorized/2013/10/23/in-an-academic-rut-try-these-campus-study-spots",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Education Building",
+      "aliases": [
+        "College of Education",
+        "Education Bldg",
+        "O'Leary Learning Center"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "academic building (1310 S Sixth St, Champaign): quiet third-floor common area and empty second-floor rooms; O'Leary Learning Center in the basement",
+      "sources": [
+        "https://education.illinois.edu/about/news-events/news/article/2019/09/17/new-o-leary-learning-center-provides-leading-edge-space-for-faculty-students",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Foellinger Auditorium",
+      "aliases": [
+        "Foellinger",
+        "Foellinger lobby"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "auditorium (709 S Mathews Ave, south end of Main Quad): upstairs lobby",
+      "sources": [
+        "https://foellinger.illinois.edu/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Carl R. Woese Institute for Genomic Biology",
+      "aliases": [
+        "IGB",
+        "Institute for Genomic Biology",
+        "IGB atrium",
+        "Array Cafe",
+        "Woese Institute"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "research building (1206 W Gregory Dr, Urbana): quiet second-floor seating; Array Cafe in the Gatehouse lower level",
+      "sources": [
+        "https://www.igb.illinois.edu/index.php/facilities-services/array-cafe",
+        "https://www.wikipedia.com/wiki/Institute_for_Genomic_Biology",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Holonyak Micro and Nanotechnology Laboratory",
+      "aliases": [
+        "MNTL",
+        "HMNTL",
+        "Micro and Nanotechnology Lab",
+        "Micro and Nanotechnology Laboratory",
+        "Holonyak Lab"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "research building (208 N Wright St, Urbana): uncrowded third floor with a view",
+      "sources": [
+        "https://nano.ece.illinois.edu/2019/06/24/nick-holonyak-jr-mntl-renaming-ceremony/",
+        "https://hmntl.illinois.edu/ssdl",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Temple Hoyne Buell Hall",
+      "aliases": [
+        "Temple Buell Hall",
+        "Temple Buell",
+        "TBH",
+        "Buell Hall atrium"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "architecture building (611 E Lorado Taft Dr, Champaign): atrium",
+      "sources": [
+        "https://arch.illinois.edu/temple-buell-hall/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "NCSA Building",
+      "aliases": [
+        "NCSA",
+        "National Center for Supercomputing Applications"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "research building (1205 W Clark St, Urbana): first-floor seating",
+      "sources": [
+        "https://ncsa.illinois.edu/resources-and-services/facilities/collaborative-spaces-at-ncsa/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Huff Hall",
+      "aliases": [
+        "Huff Hall lounge",
+        "Huff"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Applied Health Sciences building (1206 S Fourth St, Champaign): lounge",
+      "sources": [
+        "https://www.ahs.illinois.edu/?p=18038",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Nugent Hall",
+      "aliases": [
+        "Nugent",
+        "Nugent study halls"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "residence hall (207 E Gregory Dr, Champaign): study rooms on each floor and in the basement",
+      "sources": [
+        "https://housing.illinois.edu/living-communities/halls/nugent",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Digital Computer Laboratory",
+      "aliases": [
+        "DCL",
+        "Digital Computer Lab"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "engineering building (1304 W Springfield Ave, Urbana): basement study area",
+      "sources": [
+        "https://cbtf.illinois.edu/students/labs/dcl",
+        "https://grainger.illinois.edu/about/self-guided-tour/digital-computer-lab",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "EnterpriseWorks",
+      "aliases": [
+        "Enterprise Works",
+        "EnterpriseWorks lobby"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Research Park incubator (60 Hazelwood Dr, Champaign): lobby, when no events are on",
+      "sources": [
+        "https://researchpark.illinois.edu/category/tenant-directory/enterpriseworks-incubator/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Wohlers Hall",
+      "aliases": [
+        "Wohlers"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Gies business building (1206 S Sixth St, Champaign): shaded outdoor tables",
+      "sources": [
+        "https://giesbusiness.illinois.edu/our-story/facilities",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "Murphy's Pub",
+      "aliases": [
+        "Murphy's",
+        "Murphys",
+        "Murphys Pub"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "bar (604 E Green St, Campustown): daytime laptop crowd by the open front windows",
+      "sources": [
+        "https://dailyillini.com/?p=267787",
+        "https://experiencecu.org/things-to-do/food-and-drink?id=524581",
+        "r/UIUC"
       ]
     }
   ],

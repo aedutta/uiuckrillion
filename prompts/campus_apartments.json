@@ -282,7 +282,8 @@
         "The Rive",
         "Rive",
         "212 East",
-        "212 E Green"
+        "212 E Green",
+        "212 E"
       ],
       "tier": "rare",
       "status": "open",
@@ -457,13 +458,19 @@
     {
       "name": "Illini Manor",
       "aliases": [
-        "Illini Manor Apartments"
+        "Illini Manor Apartments",
+        "401 E Chalmers",
+        "401 E Chalmers St",
+        "401 Chalmers"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
-      "area": "Campus area, Champaign (address not found)",
+      "status": "open",
+      "area": "401 E Chalmers St, Champaign (JSM; studios and 1BRs)",
       "sources": [
-        "https://dailyillini.com/?p=165270"
+        "https://dailyillini.com/?p=165270",
+        "https://jsmliving.com/node/129751",
+        "https://apartments.com/illini-manor-champaign-il/7tl5t2y",
+        "r/UIUC"
       ]
     },
     {
@@ -692,6 +699,97 @@
       "sources": [
         "https://jsmliving.com/node/129611",
         "player report"
+      ]
+    },
+    {
+      "name": "307 E Daniel",
+      "aliases": [
+        "307 E Daniel St",
+        "307 Daniel"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "307 E Daniel St, Champaign (Campustown; former Academy Campustown building, now Green Street Realty)",
+      "sources": [
+        "https://www.apartments.com/307-e-daniel-champaign-il/y1bpqyr",
+        "https://amberstudent.com/places/307-e-daniel-champaign-2410037742846",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "505 S Busey",
+      "aliases": [
+        "505 S Busey Ave"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "505 S Busey Ave, Urbana (Wampler; furnished 2BRs east of campus)",
+      "sources": [
+        "https://www.apartments.com/505-s-busey-ave-urbana-il/pq6zbrr",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "303 S Fifth",
+      "aliases": [
+        "303 Fifth",
+        "303 S 5th",
+        "303 S 5th St",
+        "303 S Fifth St"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "303 S Fifth St, Champaign (MHM; near ECEB and County Market)",
+      "sources": [
+        "https://www.apartments.com/303-s-5th-st-champaign-il/j12bf05/",
+        "https://housing.dailyillini.com/housing?page=11",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "204 E Clark",
+      "aliases": [
+        "204 Clark",
+        "204 E Clark St",
+        "Boneyard Lofts"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "204 E Clark St, Champaign (Boneyard Lofts; lofted 2-3BRs)",
+      "sources": [
+        "https://apartments.com/204-e-clark-champaign-il/ne0dwdn",
+        "https://housing.dailyillini.com/housing?page=11",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "56 E Healey",
+      "aliases": [
+        "58 E Healey",
+        "56-58 E Healey",
+        "56 and 58 E Healey"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "56-58 E Healey St, Champaign (Green Street Realty; furnished 1BRs, heat included)",
+      "sources": [
+        "https://www.forrent.com/il/champaign/58-e-healey/kgt65sc",
+        "https://www.apartments.com/56-e-healey-st-champaign-il/hgke1h3/",
+        "r/UIUC"
+      ]
+    },
+    {
+      "name": "412 E Healey",
+      "aliases": [
+        "412 E Healey St"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "412 E Healey St, Champaign (UGroup; furnished 1BRs, built 2021)",
+      "sources": [
+        "https://www.apartments.com/412-e-healey-st-champaign-il/9701605/",
+        "https://housing.dailyillini.com/housing?page=11",
+        "r/UIUC"
       ]
     }
   ],

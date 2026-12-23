@@ -1248,6 +1248,38 @@
    "sources": [
     "https://www.yahoo.com/news/top-morning-july-1-2023-145000187.html"
    ]
+  },
+  {
+   "name": "Cricket",
+   "aliases": [
+    "crickets",
+    "field cricket",
+    "fall field cricket",
+    "house cricket",
+    "Japanese burrowing cricket"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Fall field crickets and Japanese burrowing crickets chirp in campus lawns and buildings in late summer and fall; 90 campus iNaturalist records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=52884",
+    "r/UIUC"
+   ]
+  },
+  {
+   "name": "Carpet beetle",
+   "aliases": [
+    "carpet beetles",
+    "varied carpet beetle",
+    "varied carpet beetles"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Tiny varied carpet beetles turn up indoors in dorms and Campustown apartments each spring; 21 campus iNaturalist records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=120114",
+    "r/UIUC"
+   ]
   }
  ],
  "excluded": {
