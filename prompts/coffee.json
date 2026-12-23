@@ -195,8 +195,8 @@
         "Copi"
       ],
       "tier": "rare",
-      "status": "uncertain",
-      "area": "Downtown Champaign (closed) / Gies BIF (disputed)",
+      "status": "closed",
+      "area": "Downtown Champaign (closed) / Gies BIF (disputed); closed: Coffeehouse, 109 N. Walnut, downtown Champaign, closed late 2024",
       "sources": [
         "https://dailyillini.com/?p=348541",
         "https://wanderlog.com/list/geoCategory/294369",
@@ -285,11 +285,12 @@
         "Pekara Bakery"
       ],
       "tier": "rare",
-      "status": "open",
-      "area": "Champaign (811 W Springfield Ave)",
+      "status": "closed",
+      "area": "Champaign (811 W Springfield Ave); closed: Bakery café; downtown Champaign store closed, then Springfield Ave. store in Sept 2026",
       "sources": [
         "https://mycoffeeexplorer.com/guides/champaign-il",
-        "https://cremaapp.com/coffee/illinois/champaign"
+        "https://cremaapp.com/coffee/illinois/champaign",
+        "https://www.smilepolitely.com/splog/pekaras_downtown_champaign_location_has_permanently_closed/"
       ]
     },
     {

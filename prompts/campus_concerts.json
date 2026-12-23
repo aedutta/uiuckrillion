@@ -1,0 +1,4700 @@
+{
+ "prompt": "Name a musician who's played a show at UIUC",
+ "label": "Played UIUC",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Musicians, bands and orchestras (any genre, any era) that performed on the UIUC campus: State Farm Center / Assembly Hall, Memorial Stadium (including the first Farm Aid, 1985), Foellinger Auditorium, Krannert Center, Huff Gym and the Main Quad (Spring Jam). Opening acts count. Off-campus Champaign-Urbana venues (Canopy Club, Virginia Theatre, The City Center, Fluid Event Center) do not; comedians and tribute bands do not.",
+ "gem": {
+  "name": "Sergei Rachmaninoff",
+  "why": "On Oct 25, 1932, Rachmaninoff gave a piano recital in the University Auditorium, now Foellinger, and played his famous C-sharp minor Prelude as an encore. Star Course, the student concert committee that later brought the Rolling Stones, booked him."
+ },
+ "too_clever": [
+  "Elvis Presley",
+  "The Rolling Stones",
+  "REO Speedwagon",
+  "Ludacris",
+  "Garth Brooks"
+ ],
+ "answers": [
+  {
+   "name": "DaBaby",
+   "aliases": [
+    "Da Baby"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Spring Jam, Main Quad, 2026",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois",
+    "https://www.statefarmcenter.com/events/detail/springjam2026-1"
+   ]
+  },
+  {
+   "name": "Waka Flocka Flame",
+   "aliases": [
+    "Waka Flocka",
+    "Waka",
+    "Waka Flaka"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Spring Jam, Main Quad, 2025",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois"
+   ]
+  },
+  {
+   "name": "NLE Choppa",
+   "aliases": [
+    "NLE",
+    "Choppa",
+    "NLE Chopa"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Spring Jam, 2024 (moved into State Farm Center for rain)",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois",
+    "https://dailyillini.com/?p=336385",
+    "https://statefarmcenter.com/events/detail/springjam2024",
+    "https://www.smilepolitely.com/music/last-minute-change-of-venue-doesnt-dilute-spring-jam/"
+   ]
+  },
+  {
+   "name": "Post Malone",
+   "aliases": [
+    "Posty",
+    "Post Malon"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Spring Jam, Main Quad, 2017",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois",
+    "https://www.setlist.fm/festivals/uiuc-spring-jam-6bd6527e.html"
+   ]
+  },
+  {
+   "name": "Ludacris",
+   "aliases": [
+    "Luda",
+    "Chris Bridges",
+    "Ludacriss"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "State Farm Center, 2022 Homecoming (\"Ludacris is Coming Home\"); also Assembly Hall 2004 and 2006. Born in Champaign",
+   "sources": [
+    "https://fightingillini.com/news/2022/9/13/general-ludacris-returns-home-to-perform-at-state-farm-center",
+    "https://dailyillini.com/life_and_culture-stories/2022/12/07/celebrities-champaign-2022/",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Ludacris"
+   ]
+  },
+  {
+   "name": "Sean Kingston",
+   "aliases": [
+    "Kingston"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Spring Jam, Main Quad, 2023",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois",
+    "https://dailyillini.com/?p=336385"
+   ]
+  },
+  {
+   "name": "Yung Gravy",
+   "aliases": [
+    "Gravy",
+    "Young Gravy"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Spring Jam, 2022 (moved into State Farm Center for rain)",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://dailyillini.com/?p=306234"
+   ]
+  },
+  {
+   "name": "T-Pain",
+   "aliases": [
+    "Tpain"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Spring Jam, Main Quad, 2018; Assembly Hall, 2007 (with T.I.)",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=3"
+   ]
+  },
+  {
+   "name": "Lil Yachty",
+   "aliases": [
+    "Yachty",
+    "Lil Yatchy",
+    "Lil Yachti"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Spring Jam, Main Quad, 2019",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois",
+    "https://dailyillini.com/news/2019/03/28/lil-yachty-to-perform-at-spring-jam-2019/"
+   ]
+  },
+  {
+   "name": "John Summit",
+   "aliases": [
+    "Summit"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "State Farm Center, 2026 (CTRL ESCAPE arena tour)",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Elvis Presley",
+   "aliases": [
+    "Elvis",
+    "Presley"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Assembly Hall, 1976 (17,117 fans, a record crowd)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/State_Farm_Center",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://dailyillini.com/life_and_culture-stories/2009/10/20/long-hours-hard-work-lead-to-big-shows-in-c-u"
+   ]
+  },
+  {
+   "name": "The Rolling Stones",
+   "aliases": [
+    "Stones",
+    "Rolling Stone"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Assembly Hall, 1969 (two shows; B.B. King and Ike & Tina Turner opened)",
+   "sources": [
+    "https://uiaa.org/2021/08/05/memory-lane-ladies-and-gentlemen-the-rolling-stones/",
+    "https://en.wikipedia.org/wiki/State_Farm_Center",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "REO Speedwagon",
+   "aliases": [
+    "REO",
+    "REO Speed Wagon"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Krannert and Assembly Hall, 1971; Assembly Hall many times since. Formed by UI students",
+   "sources": [
+    "https://uiaa.org/2025/09/04/the-nine-lives-of-reo-speedwagon/",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/State_Farm_Center"
+   ]
+  },
+  {
+   "name": "Garth Brooks",
+   "aliases": [
+    "Garth"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Assembly Hall, 1992 and 1997 (three nights); State Farm Center, 2017",
+   "sources": [
+    "https://en.wikipedia.org/wiki/State_Farm_Center",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Doja Cat",
+   "aliases": [
+    "Doja"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Star Course concert, 2019",
+   "sources": [
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/"
+   ]
+  },
+  {
+   "name": "Kendrick Lamar",
+   "aliases": [
+    "Kendrick",
+    "K Dot",
+    "Kendrik Lamar"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Assembly Hall, 2011 (on Drake's bill); State Farm Center, 2013 (good kid, m.A.A.d city tour)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://dailyillini.com/uncategorized/2013/11/05/kendrick-lamar-to-perform-on-campus-for-good-kid-m-a-a-d-city-tour",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Drake",
+   "aliases": [
+    "Drizzy",
+    "Aubrey Graham"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Assembly Hall, 2011",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/setlist/drake/2011/assembly-hall-champaign-il-4be8efda.html"
+   ]
+  },
+  {
+   "name": "Lil Wayne",
+   "aliases": [
+    "Weezy",
+    "Lil Wane"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2004 (Star Course); State Farm Center, 2017",
+   "sources": [
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Taylor Swift",
+   "aliases": [
+    "T Swift",
+    "TSwift",
+    "Swift",
+    "Tay Swift"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Assembly Hall, 2007 (opening for Brad Paisley)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/setlist/taylor-swift/2007/assembly-hall-champaign-il-1bc2c550.html",
+    "https://en.wikipedia.org/wiki/List_of_Taylor_Swift_live_performances"
+   ]
+  },
+  {
+   "name": "Kanye West",
+   "aliases": [
+    "Kanye",
+    "Yeezy"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Assembly Hall, 2005 (with Common)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Jay-Z",
+   "aliases": [
+    "Jayz",
+    "Hov",
+    "Hova"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2009 (with J. Cole, N.E.R.D. and Wale)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://dailyillini.com/life_and_culture-stories/2009/10/20/long-hours-hard-work-lead-to-big-shows-in-c-u"
+   ]
+  },
+  {
+   "name": "J. Cole",
+   "aliases": [
+    "Jcole",
+    "Jermaine Cole"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2009 (opening for Jay-Z) and 2012 (headlining, with Big K.R.I.T.)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=3"
+   ]
+  },
+  {
+   "name": "Eminem",
+   "aliases": [
+    "Slim Shady",
+    "Marshall Mathers"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2000 (Anger Management Tour, with Limp Bizkit)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Kid Cudi",
+   "aliases": [
+    "Cudi",
+    "Kid Cuddi"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2010 and 2013; Victoria's Secret PINK party by Memorial Stadium, 2011",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/memorial-stadium-champaign-il-usa-3d6190b.html",
+    "https://dailyillini.com/uncategorized/2011/10/21/the-real-secret-worth-revealing-who-put-kid-cudi-on-before-girl-talk/",
+    "https://dailyillini.com/uncategorized/2013/03/28/kid-cudi-to-perform-at-assembly-hall-saturday/"
+   ]
+  },
+  {
+   "name": "A$AP Rocky",
+   "aliases": [
+    "ASAP Rocky",
+    "Asap"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2011 (on Drake's bill)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Lupe Fiasco",
+   "aliases": [
+    "Lupe"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2007; Assembly Hall, 2011",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Common",
+   "aliases": [
+    "Common Sense"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2005 (with Kanye West)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Nelly",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2002 and 2005",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Rae Sremmurd",
+   "aliases": [
+    "Rae Sremurd",
+    "Ray Sremmurd"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "State Farm Center, 2015",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "A Boogie wit da Hoodie",
+   "aliases": [
+    "A Boogie",
+    "A Boogie with the Hoodie"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "State Farm Center, 2023",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "The Kid LAROI",
+   "aliases": [
+    "Laroi"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "State Farm Center, 2023",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "B.o.B",
+   "aliases": [
+    "BoB",
+    "Bobby Ray"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Spring Jam, 2015",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois",
+    "https://dailyillini.com/news/2019/03/28/lil-yachty-to-perform-at-spring-jam-2019/"
+   ]
+  },
+  {
+   "name": "Big Time Rush",
+   "aliases": [
+    "BTR"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "State Farm Center, 2026",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Peter McPoland",
+   "aliases": [
+    "McPoland",
+    "Peter Mcpolland"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2024 (Star Course)",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://dailyillini.com/buzz-stories/music/2024/04/21/were-you-there-peter-mcpoland-rocks-foellinger-auditorium"
+   ]
+  },
+  {
+   "name": "Beach Bunny",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2021 (Star Course)",
+   "sources": [
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Peach Pit",
+   "aliases": [
+    "Peachpit"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2019",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Mac DeMarco",
+   "aliases": [
+    "DeMarco"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2014",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Bo Burnham",
+   "aliases": [
+    "Burnham"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2014 (Star Course)",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Jesse McCartney",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2018",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://dailyillini.com/features/2018/10/09/jesse-mccartney-performs-at-university/"
+   ]
+  },
+  {
+   "name": "Jack Johnson",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2001 (opening for Ben Harper)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "John Mayer",
+   "aliases": [
+    "Mayer"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2002 (Star Course)",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://dailyillini.com/life_and_culture-stories/2004/10/20/rso-brings-performers-to-ui"
+   ]
+  },
+  {
+   "name": "Sara Bareilles",
+   "aliases": [
+    "Bareilles",
+    "Sarah Bareilles"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2009",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Weezer",
+   "aliases": [
+    "Weazer"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1994 (Star Course); Assembly Hall, 2005",
+   "sources": [
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Foo Fighters",
+   "aliases": [
+    "Foo",
+    "Foos",
+    "Dave Grohl"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2000 and 2005; State Farm Center, 2017",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://dailyillini.com/features/2017/11/11/foo-fighters-return-champaign-first-time-since-2005/"
+   ]
+  },
+  {
+   "name": "Green Day",
+   "aliases": [
+    "Greenday"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "State Farm Center, 2017",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://en.wikipedia.org/wiki/Revolution_Radio_Tour"
+   ]
+  },
+  {
+   "name": "Red Hot Chili Peppers",
+   "aliases": [
+    "RHCP",
+    "Chili Peppers",
+    "Red Hot Chilli Peppers"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2000 and 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://rhcplivearchive.com/city/champaign-il-235"
+   ]
+  },
+  {
+   "name": "Fall Out Boy",
+   "aliases": [
+    "FOB",
+    "Fallout Boy"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2005 and 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Panic! at the Disco",
+   "aliases": [
+    "PATD",
+    "Panic"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2005 (opening for Fall Out Boy)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Jason Mraz",
+   "aliases": [
+    "Mraz"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2009",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.jambase.com/show/jason-mraz-at-state-farm-center-formerly-assembly-hall-20090502"
+   ]
+  },
+  {
+   "name": "Dave Matthews Band",
+   "aliases": [
+    "DMB",
+    "Dave Matthews"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1996, 1998, 2002 and 2005",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.jambase.com/show/dave-matthews-band-state-farm-center-20021214"
+   ]
+  },
+  {
+   "name": "Phish",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1995, 1996 and 1997",
+   "sources": [
+    "https://phish.net/venue/522",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/State_Farm_Center"
+   ]
+  },
+  {
+   "name": "The Smashing Pumpkins",
+   "aliases": [
+    "Pumpkins"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1996",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "No Doubt",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1996 (with Bush and Goo Goo Dolls)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Pearl Jam",
+   "aliases": [
+    "Eddie Vedder"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2003",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://dailyillini.com/life_and_culture-stories/2009/10/20/long-hours-hard-work-lead-to-big-shows-in-c-u"
+   ]
+  },
+  {
+   "name": "Metallica",
+   "aliases": [
+    "Metalica"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1992",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "U2",
+   "aliases": [
+    "U-2"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1982; Assembly Hall, 1987 (Joshua Tree tour)",
+   "sources": [
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/",
+    "https://en.wikipedia.org/wiki/State_Farm_Center",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Bruce Springsteen",
+   "aliases": [
+    "Springsteen",
+    "The Boss",
+    "Bruce Springstein"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1978 and 1981",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Bob Dylan",
+   "aliases": [
+    "Dylan"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985; Assembly Hall, 1994, 1999, 2010 and 2013",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.jambase.com/show/bob-dylan-at-state-farm-center-formerly-assembly-hall-20101022"
+   ]
+  },
+  {
+   "name": "Johnny Cash",
+   "aliases": [
+    "Cash"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1969, 1974, 1979 and 1997; Farm Aid, 1985",
+   "sources": [
+    "https://en.wikipedia.org/wiki/State_Farm_Center",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Willie Nelson",
+   "aliases": [
+    "Willie"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid, which he co-founded), 1985; Assembly Hall and State Farm Center many times",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Tom Petty and the Heartbreakers",
+   "aliases": [
+    "Tom Petty",
+    "Petty"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1983; Farm Aid, 1985; State Farm Center, 2017",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://www.tompetty.com/news/champaign-photos-and-recap-1729011"
+   ]
+  },
+  {
+   "name": "Billy Joel",
+   "aliases": [
+    "Joel"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985; Assembly Hall, 1994; also Foellinger Auditorium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "Bon Jovi",
+   "aliases": [
+    "Jon Bon Jovi"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985; Assembly Hall, 1989",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Elton John",
+   "aliases": [
+    "Elton"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1972, 1980 and 1999",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Fleetwood Mac",
+   "aliases": [
+    "Fleetwood"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1974, 1979 and 2004",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Prince",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2004 (Musicology tour)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Stevie Wonder",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1974 and 1986",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Whitney Houston",
+   "aliases": [
+    "Whitney"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1987 and 1991",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Destiny's Child",
+   "aliases": [
+    "Destinys Child"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2001",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Janet Jackson",
+   "aliases": [
+    "Janet"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2002",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://dailyillini.com/life_and_culture-stories/2009/10/20/long-hours-hard-work-lead-to-big-shows-in-c-u"
+   ]
+  },
+  {
+   "name": "Aerosmith",
+   "aliases": [
+    "Aero Smith"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1998 and 2001",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://dailyillini.com/life_and_culture-stories/2009/10/20/long-hours-hard-work-lead-to-big-shows-in-c-u"
+   ]
+  },
+  {
+   "name": "Kelly Clarkson",
+   "aliases": [
+    "Clarkson"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2012",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Carrie Underwood",
+   "aliases": [
+    "Underwood"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2008",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Kenny Chesney",
+   "aliases": [
+    "Chesney"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2002-2005; State Farm Center, 2019",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://en.wikipedia.org/wiki/State_Farm_Center"
+   ]
+  },
+  {
+   "name": "Luke Bryan",
+   "aliases": [
+    "Luke Bryant"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2010 and 2012 (with Jason Aldean) and 2011 (opening for Rascal Flatts)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=3"
+   ]
+  },
+  {
+   "name": "Miranda Lambert",
+   "aliases": [
+    "Lambert"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2006 and 2013; State Farm Center, 2019",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Florida Georgia Line",
+   "aliases": [
+    "FGL"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "State Farm Center, 2013 and 2017",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Dan + Shay",
+   "aliases": [
+    "Dan and Shay"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "State Farm Center, 2018 (with Chris Young)",
+   "sources": [
+    "https://dailyillini.com/features/2018/10/28/country-duo-dan-and-shay-perform-at-state-farm-center"
+   ]
+  },
+  {
+   "name": "Pentatonix",
+   "aliases": [
+    "PTX"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "State Farm Center, 2016",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://dailyillini.com/news/2016/08/22/1975-dierks-bentley-pentatonix-take-part-grand-reopening-state-farm-center/"
+   ]
+  },
+  {
+   "name": "The 1975",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "State Farm Center, 2016",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://dailyillini.com/news/2016/08/22/1975-dierks-bentley-pentatonix-take-part-grand-reopening-state-farm-center/"
+   ]
+  },
+  {
+   "name": "Journey",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1980-2005; State Farm Center, 2023 and 2026",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://fightingillini.com/news/2025/11/7/general-state-farm-center-journey-announces-june-20-show-in-champaign"
+   ]
+  },
+  {
+   "name": "Grateful Dead",
+   "aliases": [
+    "The Dead"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 1973 (two nights) and 1981",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.jambase.com/show/grateful-dead-assembly-hall-19730222"
+   ]
+  },
+  {
+   "name": "Wale",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2009 (opening for Jay-Z) and 2012 (Maybach Music Group tour)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://news.pollstar.com/2012/10/03/rick-ross-meek-mill-wale-you/",
+    "https://rap-up.com/2012/09/24/rick-ross-wale-and-meek-mill-announce-mmg-tour/",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "N.E.R.D.",
+   "aliases": [
+    "NERD"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2009 (with Jay-Z)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Tyga",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2007 (with Fall Out Boy)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Ice Cube",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1993",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Public Enemy",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1991 (with Anthrax and Primus)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "MC Hammer",
+   "aliases": [
+    "Hammer",
+    "M.C. Hammer"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1990",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Timeflies",
+   "aliases": [
+    "Time Flies"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Spring Jam, 2015",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois"
+   ]
+  },
+  {
+   "name": "Hoodie Allen",
+   "aliases": [
+    "Hoodie"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2014; Spring Jam, 2016",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "redveil",
+   "aliases": [
+    "Red Veil"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2023 (Star Course)",
+   "sources": [
+    "https://dailyillini.com/buzz-stories/music/2023/10/08/redveil-brings-the-energy-transforms-foellinger-into-a-mosh-pit"
+   ]
+  },
+  {
+   "name": "Talib Kweli",
+   "aliases": [
+    "Kweli"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2025",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Grouplove",
+   "aliases": [
+    "Group Love"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2013",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Janelle Monáe",
+   "aliases": [
+    "Monae"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2011",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Father John Misty",
+   "aliases": [
+    "FJM"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2016",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Ben Harper",
+   "aliases": [
+    "Ben Harper & The Innocent Criminals"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2000 and 2021; Assembly Hall, 2001",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Matisyahu",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2009 (Star Course)",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Ben Folds",
+   "aliases": [
+    "Ben Folds Five",
+    "Folds"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2001-2008; Krannert Center, 2023",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts",
+    "https://dailyillini.com/life_and_culture-stories/2005/02/02/group-brings-stars-to-the-students/"
+   ]
+  },
+  {
+   "name": "Wilco",
+   "aliases": [
+    "Jeff Tweedy",
+    "Tweedy"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2002 and 2005; Tweedy solo at Foellinger and Krannert",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://dailyillini.com/life_and_culture-stories/2005/02/02/group-brings-stars-to-the-students/",
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Andrew Bird",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2007; Foellinger Auditorium, 2009",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Bright Eyes",
+   "aliases": [
+    "Conor Oberst"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2007 and 2011",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "The Decemberists",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "OK Go",
+   "aliases": [
+    "OKGo"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Third Eye Blind",
+   "aliases": [
+    "3 Eye Blind"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1998",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Barenaked Ladies",
+   "aliases": [
+    "BNL",
+    "Bare Naked Ladies"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1996",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Violent Femmes",
+   "aliases": [
+    "Femmes"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1989 and 1997",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "George Clinton",
+   "aliases": [
+    "Parliament-Funkadelic",
+    "P-Funk",
+    "George Clinton and the P-Funk All Stars"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1997",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Hum",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1997 (Champaign's own)",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "American Football",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2016 (the Urbana emo band's hometown show)",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Sonic Youth",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1992",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "The B-52s",
+   "aliases": [
+    "B52s"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1989",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Pixies",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1989",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "Stevie Ray Vaughan",
+   "aliases": [
+    "SRV",
+    "Stevie Ray Vaughan and Double Trouble"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1987",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Ramones",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1981 (Star Course)",
+   "sources": [
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/",
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "Tom Waits",
+   "aliases": [
+    "Waits"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium (year not given in source)",
+   "sources": [
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "Liz Phair",
+   "aliases": [
+    "Phair"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2003",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "They Might Be Giants",
+   "aliases": [
+    "TMBG"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1996; Foellinger Auditorium, 1998",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "Muse",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2000 (opening for the Chili Peppers and Foo Fighters)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Gym Class Heroes",
+   "aliases": [
+    "Gym Class Hero"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Plain White T's",
+   "aliases": [
+    "Plain White Ts",
+    "Plain White Tees"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2006 and 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "The All-American Rejects",
+   "aliases": [
+    "AAR"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2006; State Farm Center, 2018",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Jimmy Eat World",
+   "aliases": [
+    "Jimmy Eats World"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2005 and 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Death Cab for Cutie",
+   "aliases": [
+    "Death Cab"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2005; Assembly Hall, 2008 and 2011",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Thirty Seconds to Mars",
+   "aliases": [
+    "30 Seconds to Mars",
+    "30STM"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2007, 2010 and 2011",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Gnarls Barkley",
+   "aliases": [
+    "Gnarls",
+    "Cee Lo"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2007 (with the Chili Peppers)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "James Blunt",
+   "aliases": [
+    "Blunt"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2006",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "The Fray",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2009",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "O.A.R.",
+   "aliases": [
+    "OAR",
+    "Of a Revolution"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2006, 2008 and 2009",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "311",
+   "aliases": [
+    "Three Eleven"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1997, 2000 and 2005",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.jambase.com/show/311-at-state-farm-center-formerly-assembly-hall-20051105"
+   ]
+  },
+  {
+   "name": "Incubus",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1997, 2002 and 2004",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Goo Goo Dolls",
+   "aliases": [
+    "Goo Goo Doll"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1991; Assembly Hall, 1996, 1999 and 2002",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Hootie & the Blowfish",
+   "aliases": [
+    "Hootie and the Blowfish",
+    "Hootie"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1996",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Matchbox Twenty",
+   "aliases": [
+    "Matchbox 20",
+    "Matchbox"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2000 and 2003",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Nickelback",
+   "aliases": [
+    "Nickleback"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2002 and 2003",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Evanescence",
+   "aliases": [
+    "Evanesence"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2004 and 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Train",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2003",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Limp Bizkit",
+   "aliases": [
+    "Limp Biskit"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2000",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Nine Inch Nails",
+   "aliases": [
+    "NIN",
+    "Trent Reznor"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1994 and 2006",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://ninlive.com/artists/nin/concerts/2006-2-10-assembly-hall"
+   ]
+  },
+  {
+   "name": "Marilyn Manson",
+   "aliases": [
+    "Manson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1994 (opening for Nine Inch Nails)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Depeche Mode",
+   "aliases": [
+    "Depeche"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1993",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "R.E.M.",
+   "aliases": [
+    "REM"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1985; Assembly Hall, 1985, 1987 and 1989",
+   "sources": [
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "Talking Heads",
+   "aliases": [
+    "Talking Head"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1982",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "The Police",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1982 and 1983",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Sting",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2005",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Peter Gabriel",
+   "aliases": [
+    "Gabriel"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1986",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Phil Collins",
+   "aliases": [
+    "Phil Colins"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1997",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Neil Young",
+   "aliases": [
+    "Neil Young & the International Harvesters"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1983; Memorial Stadium (Farm Aid), 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "John Mellencamp",
+   "aliases": [
+    "Mellencamp",
+    "John Cougar Mellencamp",
+    "John Cougar"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1980-2007; Memorial Stadium (Farm Aid), 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "The Beach Boys",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1967, 1977, 1989 and 1999; Farm Aid, 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Def Leppard",
+   "aliases": [
+    "Def Lep"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1988 and 1992",
+   "sources": [
+    "https://en.wikipedia.org/wiki/State_Farm_Center",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Van Halen",
+   "aliases": [
+    "Eddie Van Halen"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1980 and 2004; Eddie Van Halen at Farm Aid, 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Joni Mitchell",
+   "aliases": [
+    "Joni"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1974 (Star Course); Farm Aid, 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "John Denver",
+   "aliases": [
+    "Denver"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Lou Reed",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Roy Orbison",
+   "aliases": [
+    "Orbison"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Loretta Lynn",
+   "aliases": [
+    "Loretta"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1976; Memorial Stadium (Farm Aid), 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Carole King",
+   "aliases": [
+    "Carol King"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Jimmy Buffett",
+   "aliases": [
+    "Buffett",
+    "Jimmy Buffet"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Huey Lewis and the News",
+   "aliases": [
+    "Huey Lewis"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985; Assembly Hall, 1987",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Hall & Oates",
+   "aliases": [
+    "Hall and Oates",
+    "Daryl Hall",
+    "Daryl Hall & John Oates"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1984; Daryl Hall at Farm Aid, 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Foreigner",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1978-1985; Farm Aid, 1985; State Farm Center, 2019 and 2023",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Kenny Rogers",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1972-1999; Farm Aid, 1985; State Farm Center, 2013",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "B.B. King",
+   "aliases": [
+    "BB King"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1969 (opening for the Stones) and 1996; Foellinger, 1987 and 1988; Farm Aid, 1985",
+   "sources": [
+    "https://uiaa.org/2021/08/05/memory-lane-ladies-and-gentlemen-the-rolling-stones/",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Ike & Tina Turner",
+   "aliases": [
+    "Ike and Tina Turner",
+    "Ike and Tina"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1969 (opening for the Rolling Stones)",
+   "sources": [
+    "https://uiaa.org/2021/08/05/memory-lane-ladies-and-gentlemen-the-rolling-stones/"
+   ]
+  },
+  {
+   "name": "Tina Turner",
+   "aliases": [
+    "Tina"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Cher",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2000 and 2002",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Cyndi Lauper",
+   "aliases": [
+    "Lauper",
+    "Cindy Lauper"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2002 (opening for Cher)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Jessica Simpson",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2009 (with Rascal Flatts)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "New Kids on the Block",
+   "aliases": [
+    "NKOTB",
+    "New Kids"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1990 and 2009",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Boyz II Men",
+   "aliases": [
+    "Boys 2 Men",
+    "Boyz 2 Men"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1995",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Shania Twain",
+   "aliases": [
+    "Shania"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1998",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Reba McEntire",
+   "aliases": [
+    "Reba"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1994, 1995 and 2000",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "The Chicks",
+   "aliases": [
+    "Dixie Chicks"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2000",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Tim McGraw & Faith Hill",
+   "aliases": [
+    "Tim McGraw",
+    "Faith Hill",
+    "McGraw"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2000",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Brad Paisley",
+   "aliases": [
+    "Paisley"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2005 and 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Keith Urban",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2004 and 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Rascal Flatts",
+   "aliases": [
+    "Rascal Flats"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2004-2011",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Jason Aldean",
+   "aliases": [
+    "Aldean"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2007, 2010 and 2012 (with Luke Bryan)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=3"
+   ]
+  },
+  {
+   "name": "Zac Brown Band",
+   "aliases": [
+    "Zac Brown",
+    "Zach Brown Band"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2009",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Cody Johnson",
+   "aliases": [
+    "CoJo"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2023 and 2026",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Alan Jackson",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1992-2010; State Farm Center, 2017",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Alison Krauss",
+   "aliases": [
+    "Allison Krauss",
+    "Krauss"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2018 and 2026 (the bluegrass star grew up in Champaign)",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://www.jambase.com/show/alison-krauss-union-station-state-farm-center-20260913",
+    "https://uiaa.org/2012/09/17/the-school-of-rock/",
+    "https://en.wikipedia.org/wiki/Alison_Krauss"
+   ]
+  },
+  {
+   "name": "Neon Trees",
+   "aliases": [
+    "Neon Tree"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2022 (Homecoming)",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://dailyillini.com/life_and_culture-stories/2022/12/07/celebrities-champaign-2022/"
+   ]
+  },
+  {
+   "name": "The Avett Brothers",
+   "aliases": [
+    "Avetts"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2018 and 2023",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Counting Crows",
+   "aliases": [
+    "Counting Crow"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2018",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Toto",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2023 (with Journey)",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Styx",
+   "aliases": [
+    "Stix"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1979-2011; State Farm Center, 2019",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Chicago",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1976, 1977, 1989 and 2012; State Farm Center, 2022 and 2024",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Earth, Wind & Fire",
+   "aliases": [
+    "Earth Wind and Fire",
+    "EWF"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1976 and 1981; State Farm Center, 2022",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Diana Ross",
+   "aliases": [
+    "Diana Ross & The Supremes",
+    "The Supremes",
+    "Supremes"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1969 (with the Supremes); State Farm Center, 2019",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "The Temptations",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1969; State Farm Center, 2025",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Four Tops",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2025",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Gladys Knight",
+   "aliases": [
+    "Gladys"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2026",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Ringo Starr",
+   "aliases": [
+    "Ringo",
+    "Ringo Starr & His All Starr Band"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2019",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Alice Cooper",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2023",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "ZZ Top",
+   "aliases": [
+    "ZZTop"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1980, 1986 and 2011; State Farm Center, 2025",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Lynyrd Skynyrd",
+   "aliases": [
+    "Skynyrd",
+    "Lynard Skynard",
+    "Leonard Skinner"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2011",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.jambase.com/show/lynyrd-skynyrd-at-state-farm-center-formerly-assembly-hall-20111029"
+   ]
+  },
+  {
+   "name": "The Doobie Brothers",
+   "aliases": [
+    "Doobies"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1973 and 1975; State Farm Center, 2018",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Eagles",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1974",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Linda Ronstadt",
+   "aliases": [
+    "Ronstadt"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1980 and 2007",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "James Taylor",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1971, 1993 and 2002",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Crosby, Stills & Nash",
+   "aliases": [
+    "CSN",
+    "Crosby Stills and Nash",
+    "Crosby Stills Nash and Young",
+    "CSNY"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1984; as Crosby, Stills, Nash & Young, 2003 (Crosby & Nash, 1975)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=4"
+   ]
+  },
+  {
+   "name": "Simon & Garfunkel",
+   "aliases": [
+    "Simon and Garfunkel"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1967",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Paul Simon",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1973",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Carpenters",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1971",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Cat Stevens",
+   "aliases": [
+    "Yusuf Islam"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1972",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Don McLean",
+   "aliases": [
+    "McLean"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1972",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Jefferson Airplane",
+   "aliases": [
+    "Jefferson Starship"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1967 and 1972 (as Jefferson Starship, 1975)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Sly & the Family Stone",
+   "aliases": [
+    "Sly and the Family Stone",
+    "Sly Stone"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1971 (REO Speedwagon opened)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://uiaa.org/2025/09/04/the-nine-lives-of-reo-speedwagon/"
+   ]
+  },
+  {
+   "name": "The Byrds",
+   "aliases": [
+    "Roger McGuinn"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1970; McGuinn at Farm Aid, 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Frank Zappa",
+   "aliases": [
+    "Zappa"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1977 and 1981",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Santana",
+   "aliases": [
+    "Carlos Santana"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1978",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Boston",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1978",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Heart",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1978 and 1987",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Kansas",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1979 and 2003",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Rush",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1982",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Yes",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1979-2011",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Ozzy Osbourne",
+   "aliases": [
+    "Ozzy",
+    "Ozzy Osborne"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1982",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "KISS",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2000",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Mötley Crüe",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1999",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Judas Priest",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2005",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Scorpions",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2003",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Cheap Trick",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1980 and 2008 (the Rockford band also played C-U bars)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://uiaa.org/2012/09/17/the-school-of-rock/"
+   ]
+  },
+  {
+   "name": "Joan Jett & the Blackhearts",
+   "aliases": [
+    "Joan Jett"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1982 and 2008; Krannert Center, 2021",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+   ]
+  },
+  {
+   "name": "The Kinks",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1980 and 1984",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Olivia Newton-John",
+   "aliases": [
+    "ONJ"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1976 and 1982",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Neil Diamond",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1983 and 1987",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Barry Manilow",
+   "aliases": [
+    "Manilow"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1980-2000",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Rod Stewart",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1988 and 1999",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Tom Jones",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1977, 1982 and 1989",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Dire Straits",
+   "aliases": [
+    "Dire Strait"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1992",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Steve Miller Band",
+   "aliases": [
+    "Steve Miller"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1992 and 1997; State Farm Center, 2025 (Homecoming week)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.statefarmcenter.com/events/detail/smb",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography"
+   ]
+  },
+  {
+   "name": "Aretha Franklin",
+   "aliases": [
+    "Aretha"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1992",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Dan Fogelberg",
+   "aliases": [
+    "Fogelberg"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 1971 (opening for REO); Assembly Hall, 1981 and 1993",
+   "sources": [
+    "https://uiaa.org/2025/09/04/the-nine-lives-of-reo-speedwagon/",
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Frank Sinatra",
+   "aliases": [
+    "Sinatra",
+    "Ol Blue Eyes"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1990",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.monolithic.org/history/reinforced-concrete-thin-shell-sports-facilities/photos/3"
+   ]
+  },
+  {
+   "name": "Ray Charles",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1991; Krannert Center; Foellinger Auditorium",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/",
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Louis Armstrong",
+   "aliases": [
+    "Satchmo",
+    "Armstrong"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1956 (Star Course); also Huff Gym",
+   "sources": [
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/",
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/",
+    "https://www.ahs.illinois.edu/?p=18038"
+   ]
+  },
+  {
+   "name": "Duke Ellington",
+   "aliases": [
+    "Ellington"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Huff Gym, 1937; Star Course, 1948; Krannert Center, 1972",
+   "sources": [
+    "https://www.ahs.illinois.edu/?p=18038",
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/",
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html",
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf"
+   ]
+  },
+  {
+   "name": "Miles Davis",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Huff Gym (year not given)",
+   "sources": [
+    "https://www.ahs.illinois.edu/?p=18038"
+   ]
+  },
+  {
+   "name": "Herbie Hancock",
+   "aliases": [
+    "Hancock"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2005 and 2025",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html",
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+   ]
+  },
+  {
+   "name": "Buddy Guy",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center (Ellnora), 2007, 2013 and 2019",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html",
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts",
+    "https://dimension.faa.illinois.edu/stories-by-unit/krannert-center/krannert-center-top-10/"
+   ]
+  },
+  {
+   "name": "Gary Clark Jr.",
+   "aliases": [
+    "Gary Clark"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center (Ellnora), 2025",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Thundercat",
+   "aliases": [
+    "Thunder Cat"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2017 (Pygmalion)",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Car Seat Headrest",
+   "aliases": [
+    "Carseat Headrest"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2016 (Pygmalion)",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Julien Baker",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2017 (Pygmalion)",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Lucy Dacus",
+   "aliases": [
+    "Dacus"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2016 (Pygmalion)",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "The National",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2009",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Iron & Wine",
+   "aliases": [
+    "Iron and Wine"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2009",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "The Head and the Heart",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2013 (Pygmalion)",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Yo-Yo Ma",
+   "aliases": [
+    "YoYo Ma"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2006 (patrons' all-time favorite)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts",
+    "https://dimension.faa.illinois.edu/stories-by-unit/krannert-center/krannert-center-top-10/"
+   ]
+  },
+  {
+   "name": "Lang Lang",
+   "aliases": [
+    "Langlang"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2010 and 2023",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+   ]
+  },
+  {
+   "name": "Chicago Symphony Orchestra",
+   "aliases": [
+    "CSO",
+    "Chicago Symphony"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center, 2005 and 2024",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts",
+    "https://dimension.faa.illinois.edu/stories-by-unit/krannert-center/krannert-center-top-10/"
+   ]
+  },
+  {
+   "name": "Girl Talk",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Victoria's Secret PINK party by Memorial Stadium, 2011 (Kid Cudi opened)",
+   "sources": [
+    "https://www.setlist.fm/venue/memorial-stadium-champaign-il-usa-3d6190b.html",
+    "https://dailyillini.com/uncategorized/2011/10/21/the-real-secret-worth-revealing-who-put-kid-cudi-on-before-girl-talk/"
+   ]
+  },
+  {
+   "name": "Travis Porter",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Spring Jam, Main Quad, 2016 (with Hoodie Allen)",
+   "sources": [
+    "https://union.illinois.edu/spring-jam-illinois"
+   ]
+  },
+  {
+   "name": "EarthGang",
+   "aliases": [
+    "Earth Gang"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Star Course concert, 2020",
+   "sources": [
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/"
+   ]
+  },
+  {
+   "name": "Maren Morris",
+   "aliases": [
+    "Maren"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2019 (with Miranda Lambert)",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Dierks Bentley",
+   "aliases": [
+    "Dierks"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2004 and 2013; State Farm Center, 2016 (grand reopening)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html",
+    "https://dailyillini.com/news/2016/08/22/1975-dierks-bentley-pentatonix-take-part-grand-reopening-state-farm-center/"
+   ]
+  },
+  {
+   "name": "Darius Rucker",
+   "aliases": [
+    "Rucker"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2014",
+   "sources": [
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "Sugarland",
+   "aliases": [
+    "Sugar Land"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2005; State Farm Center, 2026",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/state-farm-center-champaign-il-usa-1bd4fdb4.html"
+   ]
+  },
+  {
+   "name": "George Strait",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1989 and 2006",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Alabama",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1984 and 1985; Memorial Stadium (Farm Aid), 1985",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://en.wikipedia.org/wiki/Farm_Aid"
+   ]
+  },
+  {
+   "name": "Bonnie Raitt",
+   "aliases": [
+    "Raitt"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Memorial Stadium (Farm Aid), 1985; Assembly Hall, 1991",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Farm_Aid",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Genesis",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1978",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "INXS",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1991",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Sum 41",
+   "aliases": [
+    "Sum41",
+    "Sum Forty One"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2003",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Taking Back Sunday",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2005",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "CAKE",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2005",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Garbage",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1996 (opening for the Smashing Pumpkins)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Moby",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2000 (with Bush)",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Sheryl Crow",
+   "aliases": [
+    "Cheryl Crow"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1993 (opening for the BoDeans)",
+   "sources": [
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "Harry Belafonte",
+   "aliases": [
+    "Belafonte"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Assembly Hall, 1964",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Peter, Paul and Mary",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Assembly Hall, 1963, the arena's first year",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Stan Getz",
+   "aliases": [
+    "Getz"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Assembly Hall, 1964 (with Astrud Gilberto); Krannert Center, 1987",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "New York Philharmonic",
+   "aliases": [
+    "NY Phil",
+    "NY Philharmonic"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Assembly Hall, 1967",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Count Basie",
+   "aliases": [
+    "Basie",
+    "Count Basie Orchestra"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Huff Gym, 1966; Assembly Hall, 1989 (Count Basie Orchestra)",
+   "sources": [
+    "https://www.ahs.illinois.edu/?p=18038",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Benny Goodman",
+   "aliases": [
+    "Goodman"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Huff Gym (big-band era; year not given)",
+   "sources": [
+    "https://www.ahs.illinois.edu/?p=18038"
+   ]
+  },
+  {
+   "name": "Tommy Dorsey",
+   "aliases": [
+    "Dorsey"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Huff Gym (big-band era; year not given)",
+   "sources": [
+    "https://www.ahs.illinois.edu/?p=18038"
+   ]
+  },
+  {
+   "name": "Cab Calloway",
+   "aliases": [
+    "Calloway"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Huff Gym (year not given)",
+   "sources": [
+    "https://www.ahs.illinois.edu/?p=18038"
+   ]
+  },
+  {
+   "name": "Dave Brubeck",
+   "aliases": [
+    "Brubeck"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1956 (Star Course); Huff Gym",
+   "sources": [
+    "https://www.ahs.illinois.edu/?p=18038",
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf"
+   ]
+  },
+  {
+   "name": "Dizzy Gillespie",
+   "aliases": [
+    "Dizzy"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 1971; Foellinger Auditorium, 1989",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "Quincy Jones",
+   "aliases": [
+    "Quincy"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 1970",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Sun Ra",
+   "aliases": [
+    "Sun Ra Arkestra"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 1990",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Wynton Marsalis",
+   "aliases": [
+    "Wynton"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 1995; Foellinger Auditorium, 2011",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts",
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography",
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Philip Glass",
+   "aliases": [
+    "Phillip Glass"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 2004",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html"
+   ]
+  },
+  {
+   "name": "Kronos Quartet",
+   "aliases": [
+    "Kronos"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, many times since 1989",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html",
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts",
+    "https://dimension.faa.illinois.edu/stories-by-unit/krannert-center/krannert-center-top-10/"
+   ]
+  },
+  {
+   "name": "Ravi Shankar",
+   "aliases": [
+    "Shankar"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 1972; Foellinger Auditorium, 2004",
+   "sources": [
+    "https://www.setlist.fm/venue/krannert-center-for-the-performing-arts-urbana-il-usa-33d7b429.html",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html",
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf",
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Joshua Bell",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 2004, 2010 and 2018",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+   ]
+  },
+  {
+   "name": "Luciano Pavarotti",
+   "aliases": [
+    "Pavarotti"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 1980",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+   ]
+  },
+  {
+   "name": "Renée Fleming",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 2025",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+   ]
+  },
+  {
+   "name": "Vienna Philharmonic",
+   "aliases": [
+    "Wiener Philharmoniker",
+    "Vienna Phil"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 2006",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+   ]
+  },
+  {
+   "name": "London Symphony Orchestra",
+   "aliases": [
+    "LSO",
+    "London Symphony"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 2001",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Krannert_Center_for_the_Performing_Arts"
+   ]
+  },
+  {
+   "name": "Theodore Thomas Orchestra",
+   "aliases": [
+    "Theodore Thomas"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Foellinger Auditorium (then just \"the Auditorium\"), 1907 dedication concert",
+   "sources": [
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "John Philip Sousa",
+   "aliases": [
+    "Sousa",
+    "Sousa Band"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University of Illinois, nine concerts 1908-1930; guest-conducted the Illinois band, 1930",
+   "sources": [
+    "https://www.library.illinois.edu/sousa/?p=568"
+   ]
+  },
+  {
+   "name": "Sergei Rachmaninoff",
+   "aliases": [
+    "Rachmaninoff",
+    "Rachmaninov",
+    "Sergei Rachmaninov",
+    "Rachmaninof"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1932 (Star Course)",
+   "sources": [
+    "https://rachmaninoffdiary.com/node/725",
+    "https://dailyillini.com/life_and_culture-stories/2022/06/06/from-rachmaninoff-to-weezer-star-course-shines-throughout-hundred-year-history/"
+   ]
+  },
+  {
+   "name": "Harry Chapin",
+   "aliases": [
+    "Chapin"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1974 and several times after",
+   "sources": [
+    "https://uiaa.org/2023/10/27/memory-lane-foellinger-auditorium-takes-the-stage/"
+   ]
+  },
+  {
+   "name": "Wiz Khalifa",
+   "aliases": [
+    "Wiz",
+    "Wiz Kalifa"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2011 (Campus Consciousness Tour; Mac Miller opened)",
+   "sources": [
+    "https://www.uhsecho.com/2011/05/wiz-khalifa-concert-at-assembly-hall/",
+    "https://www.plugonemag.com/2011/03/27/tour-dates-for-wiz-khalifas-green-carpet-tour",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "Mac Miller",
+   "aliases": [
+    "Mac Miler"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2011 (opening for Wiz Khalifa)",
+   "sources": [
+    "https://www.uhsecho.com/2011/05/wiz-khalifa-concert-at-assembly-hall/",
+    "https://www.plugonemag.com/2011/03/27/tour-dates-for-wiz-khalifas-green-carpet-tour",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "Machine Gun Kelly",
+   "aliases": [
+    "MGK",
+    "Machine Gun Kelley"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Assembly Hall, 2012 (opening the Maybach Music Group tour)",
+   "sources": [
+    "https://news.pollstar.com/2012/10/03/rick-ross-meek-mill-wale-you/",
+    "https://rap-up.com/2012/09/24/rick-ross-wale-and-meek-mill-announce-mmg-tour/",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2",
+    "https://www.fuse.tv/2012/10/maybach-music-tour-rick-ross-meek-mill-wale"
+   ]
+  },
+  {
+   "name": "Rick Ross",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2012 (Maybach Music Group tour, with Meek Mill and Wale)",
+   "sources": [
+    "https://news.pollstar.com/2012/10/03/rick-ross-meek-mill-wale-you/",
+    "https://rap-up.com/2012/09/24/rick-ross-wale-and-meek-mill-announce-mmg-tour/",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "Meek Mill",
+   "aliases": [
+    "Meek Mills"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2012 (Maybach Music Group tour)",
+   "sources": [
+    "https://news.pollstar.com/2012/10/03/rick-ross-meek-mill-wale-you/",
+    "https://rap-up.com/2012/09/24/rick-ross-wale-and-meek-mill-announce-mmg-tour/",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "T.I.",
+   "aliases": [
+    "TI",
+    "Tip"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2007 (with T-Pain) and 2009",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=3"
+   ]
+  },
+  {
+   "name": "Trey Songz",
+   "aliases": [
+    "Trey Songs"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2012",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "Big K.R.I.T.",
+   "aliases": [
+    "Big KRIT",
+    "KRIT"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2012 (opening for J. Cole)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "Vic Mensa",
+   "aliases": [
+    "Mensa"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2013 (opening for Kendrick Lamar)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "Fitz and the Tantrums",
+   "aliases": [
+    "Fitz & the Tantrums",
+    "Fitz"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2013 (with Capital Cities)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "Capital Cities",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2013 (with Fitz and the Tantrums)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2"
+   ]
+  },
+  {
+   "name": "Young the Giant",
+   "aliases": [
+    "YTG"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2019",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography",
+    "https://pizzafm.org/blog/ytg",
+    "https://www.chambanamoms.com/2019/08/19/flo-rida-alessia-cara-champaigns-state-farm-center/"
+   ]
+  },
+  {
+   "name": "Lindsey Stirling",
+   "aliases": [
+    "Lindsay Stirling",
+    "Stirling"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "State Farm Center, 2026",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography"
+   ]
+  },
+  {
+   "name": "Daughtry",
+   "aliases": [
+    "Chris Daughtry"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2010 and 2012",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=3",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "3 Doors Down",
+   "aliases": [
+    "Three Doors Down"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2012 (with Daughtry)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Trans-Siberian Orchestra",
+   "aliases": [
+    "Trans Siberian Orchestra",
+    "Trans-Siberian"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2012",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=2",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Jordin Sparks",
+   "aliases": [
+    "Jordan Sparks"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2008",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=3",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Ashlee Simpson",
+   "aliases": [
+    "Ashley Simpson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2006",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=4"
+   ]
+  },
+  {
+   "name": "\"Weird Al\" Yankovic",
+   "aliases": [
+    "Weird Al",
+    "Weird Al Yankovic",
+    "Yankovic"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2007",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=4",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Lady A",
+   "aliases": [
+    "Lady Antebellum"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2008 (opening for Martina McBride)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=3",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Martina McBride",
+   "aliases": [
+    "McBride"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1992 (opening for Garth Brooks), 2008 and 2010",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=3",
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=5",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Duran Duran",
+   "aliases": [
+    "Duran"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1993",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=5"
+   ]
+  },
+  {
+   "name": "Alice in Chains",
+   "aliases": [
+    "AIC"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1993",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=5"
+   ]
+  },
+  {
+   "name": "Kenny G",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1987 (with Whitney Houston)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=6"
+   ]
+  },
+  {
+   "name": "Fountains of Wayne",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2003",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=4"
+   ]
+  },
+  {
+   "name": "Ginuwine",
+   "aliases": [
+    "Genuwine"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2002 (with Janet Jackson)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=4",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Billy Ray Cyrus",
+   "aliases": [
+    "Billy Ray"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1993",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "The Go-Go's",
+   "aliases": [
+    "Go-Gos",
+    "GoGos",
+    "Go Gos"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2002",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Kenny Loggins",
+   "aliases": [
+    "Loggins"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1979",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Richard Marx",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1990 (with Poco)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=5",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Survivor",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2001 (with Styx and REO Speedwagon)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=4",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Hank Williams Jr.",
+   "aliases": [
+    "Hank Williams Jr",
+    "Hank Jr",
+    "Bocephus"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1989",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=5",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Brooks & Dunn",
+   "aliases": [
+    "Brooks and Dunn"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1995",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "UB40",
+   "aliases": [
+    "UB 40"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1983",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Lou Bega",
+   "aliases": [
+    "Bega"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 2000 (opening for Cher)",
+   "sources": [
+    "https://www.songkick.com/venues/1542-state-farm-center/gigography?page=5",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Arrested Development",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1994",
+   "sources": [
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Noname",
+   "aliases": [
+    "Noname Gypsy",
+    "No Name"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2017",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography"
+   ]
+  },
+  {
+   "name": "Smino",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2019",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography"
+   ]
+  },
+  {
+   "name": "Nate Ruess",
+   "aliases": [
+    "Ruess"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2015 (the fun. singer, with Saint Motel)",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography"
+   ]
+  },
+  {
+   "name": "Saint Motel",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2015",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography",
+    "https://www.setlist.fm/venue/foellinger-auditorium-urbana-il-usa-23d3c03b.html"
+   ]
+  },
+  {
+   "name": "I Love Makonnen",
+   "aliases": [
+    "Makonnen",
+    "ILoveMakonnen"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2015",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography"
+   ]
+  },
+  {
+   "name": "STRFKR",
+   "aliases": [
+    "Starfucker"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2018",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography"
+   ]
+  },
+  {
+   "name": "Everclear",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 2002",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography"
+   ]
+  },
+  {
+   "name": "Kenny Wayne Shepherd",
+   "aliases": [
+    "Kenny Wayne Shepard"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Assembly Hall, 1996; Foellinger Auditorium, 2000",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Little Feat",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1976; Assembly Hall, 1978",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography?page=2",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html"
+   ]
+  },
+  {
+   "name": "Los Lobos",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Foellinger Auditorium, 1987; Assembly Hall, 2007; Krannert Center (Ellnora), 2015",
+   "sources": [
+    "https://www.songkick.com/venues/15604-foellinger-auditorium-university-of-ilinois/gigography?page=2",
+    "https://www.setlist.fm/venue/assembly-hall-champaign-il-usa-1bd6212c.html",
+    "https://www.songkick.com/venues/11174-krannert-center-for-the-performing-arts/gigography"
+   ]
+  },
+  {
+   "name": "Marian Anderson",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1941 (Star Course)",
+   "sources": [
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf",
+    "https://champaignhistory.com/post/marion-anderson-wows-twin-cities"
+   ]
+  },
+  {
+   "name": "Jascha Heifetz",
+   "aliases": [
+    "Heifetz"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1924 (Star Course)",
+   "sources": [
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf"
+   ]
+  },
+  {
+   "name": "Pablo Casals",
+   "aliases": [
+    "Casals"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1918 (Star Course)",
+   "sources": [
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf"
+   ]
+  },
+  {
+   "name": "Artur Rubinstein",
+   "aliases": [
+    "Arthur Rubinstein",
+    "Rubinstein"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1940 (Star Course)",
+   "sources": [
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf"
+   ]
+  },
+  {
+   "name": "Igor Stravinsky",
+   "aliases": [
+    "Stravinsky"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1949 (Star Course)",
+   "sources": [
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf"
+   ]
+  },
+  {
+   "name": "Paul Whiteman",
+   "aliases": [
+    "Whiteman"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1925 (Star Course)",
+   "sources": [
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf"
+   ]
+  },
+  {
+   "name": "Burl Ives",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1949 (Star Course); later Krannert Center",
+   "sources": [
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf",
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Joan Baez",
+   "aliases": [
+    "Baez"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1962 (Star Course)",
+   "sources": [
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf"
+   ]
+  },
+  {
+   "name": "Royal Philharmonic Orchestra",
+   "aliases": [
+    "Royal Philharmonic",
+    "RPO"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "University Auditorium (now Foellinger), 1950 (Star Course)",
+   "sources": [
+    "https://uihistories.library.illinois.edu/REPOSITORYCACHE/89/ro300887RId69yDu5WjYy51UC91J2AqkSxdjJr7BM680894i0tT9m97j98E47Z3Hri10pwBfWpWEoCopJ3llMjwnpeKb9xLFNqc9lU1UVKV_29923.pdf"
+   ]
+  },
+  {
+   "name": "Itzhak Perlman",
+   "aliases": [
+    "Perlman",
+    "Yitzhak Perlman"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 1992",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf",
+    "https://files.archon.library.illinois.edu/uasfa/1212009.pdf"
+   ]
+  },
+  {
+   "name": "Isaac Stern",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Van Cliburn",
+   "aliases": [
+    "Cliburn"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Vladimir Ashkenazy",
+   "aliases": [
+    "Ashkenazy"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Jessye Norman",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Leontyne Price",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "James Galway",
+   "aliases": [
+    "Galway"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Marvin Hamlisch",
+   "aliases": [
+    "Hamlisch"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Ramsey Lewis",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Tito Puente",
+   "aliases": [
+    "Puente"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center (with His Latin Jazz All Stars)",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Bobby McFerrin",
+   "aliases": [
+    "McFerrin"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Buena Vista Social Club",
+   "aliases": [
+    "Orquesta Buena Vista Social Club",
+    "Buena Vista"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center (Orquesta Buena Vista Social Club)",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Preservation Hall Jazz Band",
+   "aliases": [
+    "Preservation Hall"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Vienna Boys' Choir",
+   "aliases": [
+    "Vienna Boys Choir"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Audra McDonald",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Rosanne Cash",
+   "aliases": [
+    "Roseanne Cash"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "The Blind Boys of Alabama",
+   "aliases": [
+    "Blind Boys"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Big Head Todd and the Monsters",
+   "aliases": [
+    "Big Head Todd"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Krannert Center",
+   "sources": [
+    "https://krannertcenter.com/files/KrannertCenter_IllinoisAlumni_Fall2018_LowResSpreads.pdf"
+   ]
+  },
+  {
+   "name": "Rhiannon Giddens",
+   "aliases": [
+    "Giddens"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Krannert Center, 2026",
+   "sources": [
+    "https://www.songkick.com/venues/11174-krannert-center-for-the-performing-arts/gigography"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "Chance the Rapper",
+    "reason": "Played the Fluid Event Center in downtown Champaign (2013, an AEPi benefit), not a campus venue. https://dailyillini.com/uncategorized/2013/10/28/chance-the-rapper-debuts-tour-takes-command-of-performance-2"
+   },
+   {
+    "name": "Sofia Isella",
+    "reason": "A 2025 Star Course show, but held at The City Center, off campus. https://www.statefarmcenter.com/events/detail/sofia"
+   },
+   {
+    "name": "Peter Frampton",
+    "reason": "Virginia Theatre, downtown Champaign, 2017. https://thevirginia.org/peter-frampton-to-return-to-c-u-for-rescheduled-concert-at-historic-virginia-theatre-friday-april-14-2017/"
+   },
+   {
+    "name": "The O'Jays",
+    "reason": "Virginia Theatre, downtown Champaign, 2018. https://thevirginia.org/famed-rb-singers-the-ojays-to-perform-at-virginia-theatre/"
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Pink Floyd",
+    "reason": "Only the tribute act Floyd Nation (State Farm Center, 2024); no record of Pink Floyd on campus."
+   },
+   {
+    "name": "George Michael",
+    "reason": "Only a tribute show, \"The Life and Music of George Michael\" (State Farm Center, 2024)."
+   },
+   {
+    "name": "The Beatles",
+    "reason": "The Beatles' Illinois concerts were all in Chicago. Ringo Starr did play State Farm Center (2019): type Ringo Starr."
+   },
+   {
+    "name": "Beyonce",
+    "reason": "Only as a member of Destiny's Child (Assembly Hall, 2001): type Destiny's Child."
+   },
+   {
+    "name": "Marching Illini",
+    "reason": "The university's own band; the prompt is about visiting acts."
+   },
+   {
+    "name": "Dave Chappelle",
+    "reason": "Comedian (Assembly Hall, 2004), not a musician."
+   },
+   {
+    "name": "Jim Gaffigan",
+    "reason": "Comedian (State Farm Center, 2019)."
+   },
+   {
+    "name": "Theo Von",
+    "reason": "Comedian (State Farm Center, 2024)."
+   },
+   {
+    "name": "Jeff Dunham",
+    "reason": "Ventriloquist/comedian (Assembly Hall and State Farm Center)."
+   },
+   {
+    "name": "Gabriel Iglesias",
+    "reason": "Comedian (Assembly Hall 2012, State Farm Center 2025)."
+   },
+   {
+    "name": "Eddie Murphy",
+    "reason": "Stand-up comedy at Assembly Hall (1985, 1987)."
+   },
+   {
+    "name": "Steve Martin",
+    "reason": "His 1977 Assembly Hall show was stand-up comedy."
+   },
+   {
+    "name": "Larry the Cable Guy",
+    "reason": "Comedian (Assembly Hall, 2006)."
+   },
+   {
+    "name": "Daniel Tosh",
+    "reason": "Comedian (State Farm Center, 2017)."
+   },
+   {
+    "name": "Dane Cook",
+    "reason": "Comedian (Assembly Hall, 2010)."
+   },
+   {
+    "name": "Blue Man Group",
+    "reason": "Performance-art show, not a concert act."
+   },
+   {
+    "name": "Paul McCartney",
+    "reason": "No campus show found. Ringo Starr is the Beatle who played here (State Farm Center, 2019); Jesse McCartney played Foellinger (2018)."
+   },
+   {
+    "name": "John Williams",
+    "reason": "Krannert lists a \"John Williams\" among its past performers without saying which one (the film composer or the classical guitarist), so it is left out."
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "'Chicago' is the band; 'Chicago Symphony Orchestra' needs 'CSO' or 'Chicago Symphony'.",
+   "'Collins' alone finds Phil Collins (word match); Judy Collins was cut from the list.",
+   "'Young' alone prefix-matches the misspelling alias 'Young Gravy' (Yung Gravy), not Neil Young.",
+   "'Bob' goes to B.o.B (exact alias 'BoB'), not Bob Dylan; 'Dylan' goes to Bob Dylan.",
+   "'Ye' left out for Kanye West: it is one typo from the band Yes.",
+   "'Taylor' is not an alias, but it prefix-matches Taylor Swift; James Taylor is also an answer.",
+   "'Garfunkel' alone finds Simon & Garfunkel (Art Garfunkel's 1994 Foellinger solo show was cut).",
+   "Typo overlaps left in: 'Drizzy' minus r is 'Dizzy' (Dizzy Gillespie); 'Sting' minus S is close to 'Tina' (Tina Turner).",
+   "'Daryl Hall' goes to Hall & Oates.",
+   "'Jeff Tweedy' goes to Wilco (his solo shows are folded in).",
+   "Short band names (Yes, Rush, Bush, Heart, Muse, Live, Hum, Cake, Toto, Styx) sit within one typo of each other or of common words.",
+   "'McCartney' removed from Jesse McCartney so 'Paul McCartney' does not land on him. 'Hoodie' stays on Hoodie Allen (without it, 'hoodie' typo-matched Hootie & the Blowfish); A Boogie wit da Hoodie keeps 'A Boogie'. 'Strait' dropped from George Strait (typo of 'Train').",
+   "Mac Miller has no \"Mac\" alias (Mac DeMarco); Rick Ross has no \"Ross\" alias (Diana Ross); Ramsey Lewis has no \"Lewis\" alias (Huey Lewis); Rosanne Cash has no \"Cash\" alias (Johnny Cash).",
+   "Trans-Siberian Orchestra has no \"TSO\" alias: it is one letter from \"CSO\" (Chicago Symphony). \"Alabama\" stays on the country band; Blind Boys of Alabama needs \"Blind Boys\".",
+   "Typo overlap left in: \"Gladys\" minus G is \"ladys\", which lands on Lady A. Flo Rida has no \"Florida\" alias (Florida Georgia Line)."
+  ],
+  "closed_or_uncertain": [
+   "Lil Jon: the Daily Illini lists him as a past Spring Jam artist but gives no year.",
+   "Tom Waits, Ray Charles (Foellinger), and the Huff Gym big-band acts (Benny Goodman, Tommy Dorsey, Cab Calloway, Dave Brubeck, Miles Davis): the sources give no year.",
+   "Frank Sinatra (Assembly Hall, Nov 2 1990): setlist.fm venue page and a Monolithic.org venue note; no newspaper source found.",
+   "Muse, Taylor Swift, Kendrick Lamar 2011, A$AP Rocky, J. Cole, Panic! at the Disco and other openers are from setlist.fm venue listings only.",
+   "Doja Cat: the Daily Illini Star Course history names her (2019) but no reachable source gives the venue, so the area just says Star Course; the earlier Smile Politely mirror link was dead.",
+   "Drake, Kendrick Lamar and A$AP Rocky at Assembly Hall on Nov 13, 2011: setlist.fm only (Drake's setlist is marked incomplete). This predates the Club Paradise Tour, so that tour name was removed. Kendrick's 2013 State Farm Center show has a Daily Illini source.",
+   "Kid Cudi and Girl Talk 2011: the Daily Illini puts the Victoria's Secret PINK party \"near Memorial Stadium\" on a field, not inside the stadium; the area now says so.",
+   "Flo Rida and Alessia Cara: a Chambana Moms piece (Aug 2019) lists them on the State Farm Center fall 2019 season, but no review or setlist confirms the shows happened, and Cara's tour page has no Champaign date. Status \"uncertain\".",
+   "Gap-fill acts sourced only to the Songkick venue gigography (Lindsey Stirling 2026, Young the Giant 2019, T.I., Trey Songz, Vic Mensa, Fitz and the Tantrums, Capital Cities, Duran Duran, Alice in Chains, Kenny G, Noname, Smino, Nate Ruess, I Love Makonnen, STRFKR, Everclear) are fan-logged listings like setlist.fm.",
+   "Krannert classical and jazz names from the Illinois Alumni \"50 Years of Star Performances\" list give no year.",
+   "Star Course years come from the University Archives 1985 Foellinger rededication program; the PDF's two-column layout makes a few years ambiguous (the raw text order was used, and it agrees with Duke Ellington 1948 and Marian Anderson 1941 from other sources).",
+   "Cut list: about 110 verified acts remain in cc_build/cut.txt (Los Lobos and Saint Motel restored by gap-fill)."
+  ],
+  "untiered": []
+ }
+}

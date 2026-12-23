@@ -123,15 +123,16 @@
         "Manolo's Pizza and Empanadas"
       ],
       "tier": "plankton",
-      "status": "open",
-      "area": "Urbana - campus, 1115 W Oregon St",
+      "status": "closed",
+      "area": "Urbana - campus, 1115 W Oregon St; closed: Pizza and empanadas, Goodwin & Oregon, Urbana, closed Oct 2026",
       "sources": [
         "https://www.manolospizza.com/",
         "https://dailyillini.com/?p=267789",
         "https://stacker.com/stories/illinois/champaign/highest-rated-pizza-restaurants-champaign-area-diners",
         "https://dailyillini.com/buzz-stories/buzz-magazine-archive/2017/11/22/any-way-you-slice-it-buzzs-pizza-picks-for-cu",
         "https://www.hercampus.com/?p=594160",
-        "https://isms.illinois.edu/2019/dining_guide.php"
+        "https://isms.illinois.edu/2019/dining_guide.php",
+        "https://www.smilepolitely.com/splog/so-actually-manolos-last-day-is-today-for-real-this-time/"
       ]
     },
     {
@@ -412,10 +413,11 @@
         "Old Chicago"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
-      "area": "Chain - Champaign, 1910 N Neil St",
+      "status": "closed",
+      "area": "Chain - Champaign, 1910 N Neil St; closed: Pizza and beer chain, 1910 N. Neil, by Market Place; closed by Dec 2022, when Smokey Bones took the building",
       "sources": [
-        "https://reviews.birdeye.com/d/pizza/champaign-il"
+        "https://reviews.birdeye.com/d/pizza/champaign-il",
+        "https://www.chambanamoms.com/2022/12/10/smokey-bones-plans-new-champaign-restaurant-in-familiar-location/"
       ]
     },
     {

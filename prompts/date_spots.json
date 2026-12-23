@@ -546,11 +546,12 @@
         "Canopy Club"
       ],
       "tier": "rare",
-      "status": "open",
-      "area": "Urbana (708 S. Goodwin Ave.) - music venue",
+      "status": "closed",
+      "area": "Urbana (708 S. Goodwin Ave.) - music venue; closed: Music venue and bar, 708 S. Goodwin, Urbana, closed May 2026",
       "sources": [
         "https://prospectusnews.com/10-ideas-for-a-memorable-valentines-weekend",
-        "https://enjoyillinois.com/explore/listing/canopy-club"
+        "https://enjoyillinois.com/explore/listing/canopy-club",
+        "https://dailyillini.com/news-stories/champaign-urbana/local-bussiness/2026/09/07/710-mart-closes-leaves-hole-in-campus-community/"
       ]
     },
     {
@@ -785,10 +786,11 @@
         "Pekara Bakery"
       ],
       "tier": "deep_cut",
-      "status": "open",
-      "area": "Downtown Champaign - bakery/cafe",
+      "status": "closed",
+      "area": "Downtown Champaign - bakery/cafe; closed: Bakery café; downtown Champaign store closed, then Springfield Ave. store in Sept 2026",
       "sources": [
-        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/"
+        "https://www.chambanamoms.com/2023/09/28/best-places-coffee-in-champaign-urbana/",
+        "https://www.smilepolitely.com/splog/pekaras_downtown_champaign_location_has_permanently_closed/"
       ]
     },
     {
@@ -986,11 +988,12 @@
         "Picasso"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
-      "area": "Downtown Champaign - wine bar/restaurant",
+      "status": "closed",
+      "area": "Downtown Champaign - wine bar/restaurant; closed: Wine bar and restaurant, 122 N. Neil; became Hank's Table in 2019",
       "sources": [
         "https://www.smilepolitely.com/splog/hanks_table_to_open_where_v-_picasso_recently_closed/",
-        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/"
+        "https://spoonuniversity.com/school/uiuc/10-romantic-champaign-urbana-restaurants-perfect-for-valentine-day/",
+        "https://www.chambanamoms.com/2019/08/12/restaurant-openings-closings-champaign-urbana/"
       ]
     },
     {

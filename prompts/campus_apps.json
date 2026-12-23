@@ -1,0 +1,1501 @@
+{
+ "prompt": "Name a website or app every Illini has to use",
+ "label": "Campus app",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Websites, apps and online systems UIUC students use for classes, registration, money, housing, health, transit and campus life: official university systems, course tools the campus licenses or built (PrairieLearn, Gradescope, iClicker), and a few UIUC-specific student or faculty-made tools (the GPA-of-every-course site, UIUC Bus). Retired systems still count (status closed). General apps the university does not provide (Instagram, GroupMe, Venmo, ChatGPT) do not count; Google Docs counts because students get them through Google Apps @ Illinois. Rate My Professors and Reddit are rejected: everyone reads them, but they are national sites the university neither provides nor requires.",
+ "gem": {
+  "name": "Compass 2g",
+  "why": "Before Canvas there was Compass 2g, the Blackboard site Illini used from 2012 until it was retired in May 2022. Almost no current undergrad ever logged into it."
+ },
+ "too_clever": [
+  "Banner",
+  "Enterprise",
+  "CBTF",
+  "DARS",
+  "Course Explorer",
+  "GPAs of Every Course (Wade's GPA site)"
+ ],
+ "answers": [
+  {
+   "name": "Canvas",
+   "aliases": [
+    "Canvas@Illinois",
+    "canvas.illinois.edu",
+    "Canvas LMS",
+    "Instructure"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Official learning management system, 2021-present (replaced Compass 2g)",
+   "sources": [
+    "https://citl.illinois.edu/canvas",
+    "https://citl.illinois.edu/about-citl/news/2021/02/23/illinois-preparing-to-roll-out-canvas-learning-management-system-unified-system-will-replace-compass-other-platforms-on-campus"
+   ]
+  },
+  {
+   "name": "PrairieLearn",
+   "aliases": [
+    "PL",
+    "Prairie Learn",
+    "PrairieLearn homework"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Online homework and exam system built at Illinois in 2015 (Matthew West et al.)",
+   "sources": [
+    "https://grainger.illinois.edu/news/stories/29598",
+    "https://mechse.illinois.edu/news/wests-prairielearn-making-waves-change-across-campus"
+   ]
+  },
+  {
+   "name": "Course Explorer",
+   "aliases": [
+    "courses.illinois.edu",
+    "Class Schedule",
+    "Course Explorer Illinois",
+    "CIS",
+    "Notify Me"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Registrar's class schedule and gen-ed search",
+   "sources": [
+    "https://courses.illinois.edu/",
+    "https://answers.illinois.edu/124868",
+    "https://registrar.illinois.edu/?p=143"
+   ]
+  },
+  {
+   "name": "Student Self-Service",
+   "aliases": [
+    "Self-Service",
+    "Self Service",
+    "Banner",
+    "Banner Self-Service",
+    "Enterprise",
+    "Enterprise Self-Service",
+    "apps.uillinois.edu",
+    "Enhanced Registration",
+    "UI2",
+    "UI Integrate",
+    "UI2 Self-Service"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Banner-based registration, grades and records; launched as UI2 Self-Service in 2004",
+   "sources": [
+    "https://registrar.illinois.edu/?p=625",
+    "https://news.illinois.edu/ui2-self-service-registration-system/",
+    "https://answers.uillinois.edu/46697"
+   ]
+  },
+  {
+   "name": "PrairieTest",
+   "aliases": [
+    "CBTF",
+    "Prairie Test",
+    "CBTF scheduler",
+    "Computer-Based Testing Facility",
+    "Computer Based Testing Facility"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Where you book CBTF exam slots",
+   "sources": [
+    "https://cbtf.illinois.edu/students/faq",
+    "https://cbtf.illinois.edu/"
+   ]
+  },
+  {
+   "name": "Illinois email (Outlook)",
+   "aliases": [
+    "Outlook",
+    "Illinois email",
+    "Exchange",
+    "Outlook email",
+    "school email",
+    "illinois.edu email",
+    "Outlook on the web"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Every student's NetID@illinois.edu inbox, on Microsoft Outlook",
+   "sources": [
+    "https://www.techservices.illinois.edu/?p=20874",
+    "https://answers.illinois.edu/47591"
+   ]
+  },
+  {
+   "name": "Microsoft 365",
+   "aliases": [
+    "Office 365",
+    "Microsoft Office",
+    "O365",
+    "M365",
+    "Microsoft Teams",
+    "Teams",
+    "MS Teams",
+    "OneDrive",
+    "Microsoft Word",
+    "Word",
+    "Excel",
+    "PowerPoint"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Campus-licensed: Word, Excel, Teams and OneDrive free while you're a student",
+   "sources": [
+    "https://www.techservices.illinois.edu/?p=20874",
+    "https://webstore.illinois.edu/Shop/category.aspx?zcid=133"
+   ]
+  },
+  {
+   "name": "Zoom",
+   "aliases": [
+    "Illinois Zoom",
+    "illinois.zoom.us",
+    "Zoom meetings"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Campus-licensed: every registered student gets a Zoom Education license",
+   "sources": [
+    "https://answers.illinois.edu/93228",
+    "https://answers.illinois.edu/91800"
+   ]
+  },
+  {
+   "name": "Duo",
+   "aliases": [
+    "Duo Mobile",
+    "Duo Security",
+    "Duo push",
+    "2FA",
+    "two-factor",
+    "two factor authentication",
+    "MFA",
+    "multi-factor authentication",
+    "Microsoft Authenticator",
+    "Authenticator"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "NetID two-factor login; campus is switching to Microsoft Authenticator by early 2027",
+   "sources": [
+    "https://answers.illinois.edu/2fa",
+    "https://cybersecurity.illinois.edu/tag/2fa",
+    "https://answers.illinois.edu/143926",
+    "https://help.uillinois.edu/TDClient/37/uic/Requests/ServiceOffering/60/Multi-Factor-Authentication"
+   ]
+  },
+  {
+   "name": "Gradescope",
+   "aliases": [
+    "Grade scope"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Campus-wide license through Grainger Engineering; scanned exams and homework",
+   "sources": [
+    "https://answers.uillinois.edu/114833"
+   ]
+  },
+  {
+   "name": "iClicker",
+   "aliases": [
+    "i>clicker",
+    "clicker",
+    "iClicker Cloud",
+    "iClicker Student",
+    "iClicker REEF",
+    "REEF Polling"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "In-lecture polling; the clicker every big lecture makes you buy",
+   "sources": [
+    "https://answers.illinois.edu/120820",
+    "https://citl.illinois.edu/iclicker"
+   ]
+  },
+  {
+   "name": "Campuswire",
+   "aliases": [
+    "Campus Wire"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Course Q&A board; Tech Services documents it as a FERPA-compliant Piazza alternative",
+   "sources": [
+    "https://answers.illinois.edu/104844"
+   ]
+  },
+  {
+   "name": "Illinois app",
+   "aliases": [
+    "Illinois mobile app",
+    "the Illinois app",
+    "Illini ID",
+    "mobile i-card",
+    "digital i-card",
+    "Rokwire",
+    "m.illinois.edu"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Official campus app: digital i-card, bus pass, laundry, dining, appointments",
+   "sources": [
+    "https://m.illinois.edu/",
+    "https://answers.illinois.edu/115084",
+    "https://answers.illinois.edu/122014"
+   ]
+  },
+  {
+   "name": "Handshake",
+   "aliases": [
+    "Handshake @ Illinois",
+    "Handshake app",
+    "joinhandshake"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Career Center job and internship platform",
+   "sources": [
+    "https://handshake.illinois.edu/",
+    "https://answers.illinois.edu/80779"
+   ]
+  },
+  {
+   "name": "MyMcKinley",
+   "aliases": [
+    "McKinley portal",
+    "MyMcKinley portal",
+    "McKinley patient portal",
+    "mymckinley.illinois.edu",
+    "McKinley Health Center portal"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "McKinley Health Center patient portal: appointments, messages, check-in",
+   "sources": [
+    "https://mckinley.illinois.edu/get-healthcare/mymckinley"
+   ]
+  },
+  {
+   "name": "ALEKS",
+   "aliases": [
+    "ALEKS PPL",
+    "ALEKS math placement",
+    "math placement exam",
+    "ALEKS placement"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Math placement exam every incoming freshman must take before registering",
+   "sources": [
+    "https://math.illinois.edu/academics/undergraduate-program/aleks-ppl-mathematics-placement-exam"
+   ]
+  },
+  {
+   "name": "DARS",
+   "aliases": [
+    "degree audit",
+    "uAchieve",
+    "DARS audit",
+    "Degree Audit Reporting System",
+    "degree audit report"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Registrar's degree audit (uAchieve)",
+   "sources": [
+    "https://registrar.illinois.edu/academic-records/dars-audit/",
+    "https://giesgroups.illinois.edu/advising/degree-audit-report-(dars)/"
+   ]
+  },
+  {
+   "name": "IllinoisNet",
+   "aliases": [
+    "Illinois Net",
+    "eduroam",
+    "campus wifi",
+    "campus Wi-Fi",
+    "IllinoisNet_Guest",
+    "IllinoisNet wifi",
+    "Illinois wireless",
+    "wifi",
+    "Wi-Fi"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Campus Wi-Fi network you log into with your NetID (eduroam also works)",
+   "sources": [
+    "https://answers.illinois.edu/90275",
+    "https://answers.illinois.edu/page.php?id=90281"
+   ]
+  },
+  {
+   "name": "GPAs of Every Course (Wade's GPA site)",
+   "aliases": [
+    "GPA",
+    "GPA of every course",
+    "GPAs of every course",
+    "Wade GPA",
+    "Wades GPA",
+    "waf GPA",
+    "GPA visualization",
+    "GPA website",
+    "GPA site",
+    "Grade Disparity",
+    "Grade Disparities",
+    "waf.cs.illinois.edu",
+    "Wade Fagen-Ulmschneider",
+    "Wade Fagen"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Prof. Wade Fagen-Ulmschneider's average-GPA map of every Illinois course; everyone checks it before registering",
+   "sources": [
+    "https://waf.cs.illinois.edu/discovery/gpa_of_every_course_at_illinois/",
+    "https://waf.cs.illinois.edu/visualizations/Grade-Disparities-and-Accolades-by-Instructor/"
+   ]
+  },
+  {
+   "name": "Schedule Generator",
+   "aliases": [
+    "Schedule Gen",
+    "Registrar Schedule Generator"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Registrar's tool inside Self-Service that builds conflict-free schedules",
+   "sources": [
+    "https://registrar.illinois.edu/registration/registration-process/how-to-use-schedule-generator/"
+   ]
+  },
+  {
+   "name": "Transit app",
+   "aliases": [
+    "Transit",
+    "MTD app",
+    "CUMTD",
+    "MTD",
+    "mtd.org",
+    "Champaign-Urbana Mass Transit District",
+    "bus app",
+    "MTD bus app"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "MTD's official partner app for live bus times (MTD riders get Transit Royale)",
+   "sources": [
+    "https://mtd.org/inside/mtd-pulse/mtd-partners-with-transit-app-to-upgrade-the-passenger-experience/",
+    "https://mtd.org/maps-and-schedules/apps/"
+   ]
+  },
+  {
+   "name": "Housing Resident Portal",
+   "aliases": [
+    "housing portal",
+    "Resident Portal",
+    "University Housing portal",
+    "Housing Sign-Up",
+    "HSU",
+    "housing.illinois.edu",
+    "housing application"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "University Housing portal for room selection and contracts",
+   "sources": [
+    "https://housing.illinois.edu/apply/returning-resident/HSU/schedule",
+    "https://housing.illinois.edu/apply/returning-resident/HSU/FAQ"
+   ]
+  },
+  {
+   "name": "myIllini",
+   "aliases": [
+    "my Illini",
+    "myIllini portal",
+    "admissions portal"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Admissions portal: application status, self-reported grades, activation code",
+   "sources": [
+    "https://admissions.illinois.edu/myillini",
+    "https://admissions.illinois.edu/first-year-apply-faq/"
+   ]
+  },
+  {
+   "name": "Common App",
+   "aliases": [
+    "Common Application",
+    "CommonApp"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "How every first-year applies to Illinois now",
+   "sources": [
+    "https://admissions.illinois.edu/first-year-apply-faq/",
+    "https://admissions.illinois.edu/myillini-apply"
+   ]
+  },
+  {
+   "name": "UI-Pay",
+   "aliases": [
+    "UI Pay",
+    "UIPay",
+    "paymybill",
+    "paymybill.illinois.edu",
+    "student account",
+    "Bursar",
+    "tuition bill",
+    "eBill"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "The Bursar's online student account: the official tuition bill, paid through Self-Service",
+   "sources": [
+    "https://paymybill.illinois.edu/billing/viewing_my_student_account",
+    "https://answers.illinois.edu/51135",
+    "https://answers.illinois.edu/94435"
+   ]
+  },
+  {
+   "name": "Illini-Alert",
+   "aliases": [
+    "Illini Alert",
+    "IlliniAlert",
+    "emergency alerts",
+    "emergency texts"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Campus emergency text alerts, set up when you claim your NetID",
+   "sources": [
+    "https://eoc.illinois.edu/illini-alert/",
+    "https://answers.uillinois.edu/47800"
+   ]
+  },
+  {
+   "name": "NetID Center",
+   "aliases": [
+    "NetID",
+    "NetID Claim",
+    "identity.uillinois.edu",
+    "netidclaim",
+    "NetID password"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Where you claim your NetID, reset passwords and set up 2FA",
+   "sources": [
+    "https://answers.uillinois.edu/48110",
+    "https://techservices.illinois.edu/services/netid-claim"
+   ]
+  },
+  {
+   "name": "Learn@Illinois Moodle",
+   "aliases": [
+    "Moodle",
+    "Learn@Illinois",
+    "Learn at Illinois",
+    "learn.illinois.edu"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "LAS and Education courses' Moodle; never retired, now reached through Canvas",
+   "sources": [
+    "https://answers.illinois.edu/134906",
+    "https://online.illinois.edu/getting-started/learning-management-systems/"
+   ]
+  },
+  {
+   "name": "Illinois Media Space",
+   "aliases": [
+    "MediaSpace",
+    "Media Space",
+    "Kaltura",
+    "mediaspace.illinois.edu"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Campus video platform (Kaltura) for lecture recordings",
+   "sources": [
+    "https://answers.illinois.edu/54449",
+    "https://techservices.illinois.edu/services/kaltura"
+   ]
+  },
+  {
+   "name": "U of I Box",
+   "aliases": [
+    "Box",
+    "Illinois Box",
+    "box.illinois.edu",
+    "Box.com",
+    "UofI Box"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Campus cloud storage, free for students",
+   "sources": [
+    "https://answers.illinois.edu/93177",
+    "https://techservices.illinois.edu/services/u-i-box/details"
+   ]
+  },
+  {
+   "name": "Piazza",
+   "aliases": [
+    "Piazza forum"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Course Q&A forum; free version sanctioned by Grainger Engineering",
+   "sources": [
+    "https://answers.illinois.edu/123351"
+   ]
+  },
+  {
+   "name": "Sona",
+   "aliases": [
+    "SONA Systems",
+    "Sona credits",
+    "psych subject pool",
+    "research credits",
+    "PSYC 100 research credit"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Psychology subject pool; PSYC 100 students sign up for studies here",
+   "sources": [
+    "https://psychology.illinois.edu/research/sona-studies-and-paid-experiments",
+    "https://psychology.illinois.edu/node/902"
+   ]
+  },
+  {
+   "name": "OneIllinois",
+   "aliases": [
+    "One Illinois",
+    "one.illinois.edu"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Student org and engagement platform, launched Feb 2024 (after Involved@Illinois shut down)",
+   "sources": [
+    "https://massmail.illinois.edu/massmail/1525817222.html",
+    "https://studentengagement.illinois.edu/student-org-development-and-administration/types-registration/"
+   ]
+  },
+  {
+   "name": "Library Search",
+   "aliases": [
+    "library catalog",
+    "Library website",
+    "UIUC library catalog",
+    "Primo",
+    "Primo VE",
+    "library.illinois.edu"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "University Library discovery search, launched July 28, 2026; replaced the old Library Catalog and Easy Search",
+   "sources": [
+    "https://www.library.illinois.edu/news/library-launches-new-search-platform-july-28/",
+    "https://www.library.illinois.edu/geninfo/?p=1715"
+   ]
+  },
+  {
+   "name": "Cisco VPN",
+   "aliases": [
+    "VPN",
+    "campus VPN",
+    "AnyConnect",
+    "Cisco AnyConnect",
+    "Cisco Secure Client",
+    "vpn.illinois.edu"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Campus VPN, used to reach library databases from off campus",
+   "sources": [
+    "https://answers.illinois.edu/47199",
+    "https://answers.illinois.edu/47642"
+   ]
+  },
+  {
+   "name": "Microsoft Copilot",
+   "aliases": [
+    "Copilot",
+    "Copilot Chat",
+    "Microsoft 365 Copilot",
+    "Bing Chat"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Campus-licensed AI chat with data protection, NetID login",
+   "sources": [
+    "https://genai.illinois.edu/ai-apps-copilot-chat/",
+    "https://answers.illinois.edu/133037"
+   ]
+  },
+  {
+   "name": "Illinois Chat",
+   "aliases": [
+    "uiuc.chat",
+    "UIUC Chat",
+    "chat.illinois.edu",
+    "NCSA chatbot"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Campus AI assistant from NCSA (began as uiuc.chat), official since Fall 2025",
+   "sources": [
+    "https://www.ncsa.illinois.edu/research/project-highlights/illinois-chat/",
+    "https://ai.ncsa.illinois.edu/uiuc-chat-now-offered-in-the-illinois-chat-pilot-program/"
+   ]
+  },
+  {
+   "name": "MATLAB",
+   "aliases": [
+    "Matlab",
+    "Simulink",
+    "MathWorks"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Campus-licensed for students, on any device",
+   "sources": [
+    "https://answers.uillinois.edu/142449"
+   ]
+  },
+  {
+   "name": "Illini Cash",
+   "aliases": [
+    "IlliniCash",
+    "Illini Cash account"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Prepaid campus debit on the i-card; discontinued June 30, 2026",
+   "sources": [
+    "https://studentaffairs.illinois.edu/illini-cash-faq",
+    "https://answers.illinois.edu/illinois/115084"
+   ]
+  },
+  {
+   "name": "ICES",
+   "aliases": [
+    "ICES forms",
+    "ICES evaluations",
+    "Instructor and Course Evaluation System",
+    "ICES Online"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Course evaluations for decades; replaced by FLEX in Fall 2025",
+   "sources": [
+    "https://provost.illinois.edu/flex-faq/why-did-the-university-transition-from-the-previous-instructor-and-course-evaluation-system-and-survey-ices/",
+    "https://citl.illinois.edu/services/for-instructors/instructor-and-course-evaluation-system-(ices)/ices-online"
+   ]
+  },
+  {
+   "name": "FLEX",
+   "aliases": [
+    "FLEX survey",
+    "Feedback on the Learning Experience",
+    "Explorance Blue",
+    "course evaluations",
+    "course evals"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "End-of-term course evaluations since Fall 2025 (run on Explorance Blue)",
+   "sources": [
+    "https://provost.illinois.edu/faculty-affairs/unit-executive-officer-resources/holistic-teaching-feedback-and-evaluation/flex/"
+   ]
+  },
+  {
+   "name": "Active Illini",
+   "aliases": [
+    "Campus Rec app",
+    "ARC app",
+    "Campus Rec portal"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Campus Recreation app: court reservations, IM sign-ups, passes",
+   "sources": [
+    "https://campusrec.illinois.edu/membership/active-illini",
+    "https://apps.apple.com/hu/app/active-illini/id1573777040"
+   ]
+  },
+  {
+   "name": "LibCal",
+   "aliases": [
+    "library room reservations",
+    "study room reservation",
+    "library room booking",
+    "Grainger room reservation",
+    "libcal.library.illinois.edu"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Library system for booking study rooms and seats",
+   "sources": [
+    "https://www.library.illinois.edu/enx/room-reservations/",
+    "https://libcal.library.illinois.edu/r/new"
+   ]
+  },
+  {
+   "name": "I-Share",
+   "aliases": [
+    "IShare",
+    "I Share",
+    "CARLI",
+    "I-Share catalog"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Statewide CARLI library catalog for borrowing from other Illinois schools",
+   "sources": [
+    "https://guides.library.illinois.edu/distance_learners/request_ishare_books",
+    "https://www.carli.illinois.edu/products-services/i-share"
+   ]
+  },
+  {
+   "name": "Engineering Workstations (EWS)",
+   "aliases": [
+    "EWS",
+    "EWS Linux",
+    "Engineering Workstations",
+    "FastX",
+    "linux.ews.illinois.edu"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Grainger computer labs and remote Linux machines",
+   "sources": [
+    "https://engrit.illinois.edu/services/instructional-services/engineering-workstations-ews",
+    "https://answers.illinois.edu/81693"
+   ]
+  },
+  {
+   "name": "GitHub Enterprise",
+   "aliases": [
+    "github.illinois.edu",
+    "Illinois GitHub",
+    "GitHub Enterprise Illinois",
+    "github-dev",
+    "GitHub"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "U of I System shared GitHub; CS courses hand out repos here",
+   "sources": [
+    "https://github.illinois.edu",
+    "https://answers.uillinois.edu/129281"
+   ]
+  },
+  {
+   "name": "Queue@Illinois",
+   "aliases": [
+    "Queue",
+    "queue.illinois.edu",
+    "office hours queue",
+    "OH queue",
+    "the queue"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Office-hours queue hosted by CS and EngrIT; CS 225 and CS 374 run office hours on it",
+   "sources": [
+    "https://queue.illinois.edu/",
+    "https://courses.grainger.illinois.edu/cs225/fa2021/resources/virtual-office-hours/",
+    "https://github.com/uiuc-csid/queue"
+   ]
+  },
+  {
+   "name": "ClassTranscribe",
+   "aliases": [
+    "Class Transcribe"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Illinois-built lecture video site with searchable auto-captions",
+   "sources": [
+    "https://publish.illinois.edu/udl-accessibility-group/nugget-3-use-classtranscribe/",
+    "https://peer.asee.org/31926.pdf"
+   ]
+  },
+  {
+   "name": "RELATE",
+   "aliases": [
+    "relate.cs.illinois.edu",
+    "Relate courseware"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Prof. Andreas Kloeckner's open-source course platform, used in CS",
+   "sources": [
+    "https://dailyillini.com/news/2018/04/05/engineering-professor-develops-free-online-course-platform/",
+    "https://github.com/inducer/relate"
+   ]
+  },
+  {
+   "name": "FlipItPhysics",
+   "aliases": [
+    "FlipIt Physics",
+    "Flip It Physics",
+    "smartPhysics",
+    "smart Physics",
+    "physics prelectures"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Physics prelectures and checkpoints; born at Illinois as smartPhysics",
+   "sources": [
+    "https://per.physics.illinois.edu/research/per-group-work/flipit-physics",
+    "https://courses.physics.illinois.edu/phys211/sp2019/required-materials.html"
+   ]
+  },
+  {
+   "name": "ProctorU",
+   "aliases": [
+    "ProctorU Record+",
+    "Proctor U",
+    "Guardian browser"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Online exam proctoring (Record+) for Canvas and Moodle quizzes",
+   "sources": [
+    "https://answers.illinois.edu/157887",
+    "https://citl.illinois.edu/citl-101/online-strategy-development/online-proctoring"
+   ]
+  },
+  {
+   "name": "Echo360",
+   "aliases": [
+    "Echo 360"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "College of Veterinary Medicine's lecture capture system",
+   "sources": [
+    "https://answers.uillinois.edu/99089",
+    "https://echo360.com/blog-uiuc-vet/"
+   ]
+  },
+  {
+   "name": "Qualtrics",
+   "aliases": [
+    "illinois.qualtrics.com"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Campus-licensed survey tool, free for students",
+   "sources": [
+    "https://webstore.illinois.edu/shop/product.aspx?zpid=5940",
+    "https://www.techservices.illinois.edu/?p=10525"
+   ]
+  },
+  {
+   "name": "LinkedIn Learning",
+   "aliases": [
+    "Lynda",
+    "Lynda.com"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Campus-licensed video courses, free with NetID",
+   "sources": [
+    "https://answers.illinois.edu/93813",
+    "https://elearning.webstore.illinois.edu/product/4498"
+   ]
+  },
+  {
+   "name": "Adobe Creative Cloud",
+   "aliases": [
+    "Adobe",
+    "Adobe CC",
+    "Creative Cloud",
+    "Photoshop",
+    "Adobe Acrobat"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Campus license via WebStore; free for students until Dec 2025, now a paid student license",
+   "sources": [
+    "https://answers.illinois.edu/156858",
+    "https://citl.illinois.edu/node/131"
+   ]
+  },
+  {
+   "name": "WebStore",
+   "aliases": [
+    "Web Store",
+    "webstore.illinois.edu",
+    "Illinois WebStore"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Campus software store: free and discounted licenses",
+   "sources": [
+    "https://webstore.illinois.edu/home/about.aspx"
+   ]
+  },
+  {
+   "name": "Coursera for Illinois",
+   "aliases": [
+    "Coursera"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free non-credit Coursera courses for Illinois students",
+   "sources": [
+    "https://online.illinois.edu/online-courses/moocs/private"
+   ]
+  },
+  {
+   "name": "iSTART",
+   "aliases": [
+    "iStart",
+    "ISSS portal",
+    "sunapsis"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ISSS portal every international student uses for visa paperwork",
+   "sources": [
+    "https://isss.illinois.edu/students/student-forms/",
+    "https://isss.illinois.edu/departments/istart-user-guide/"
+   ]
+  },
+  {
+   "name": "UIUC Bus",
+   "aliases": [
+    "UIUC Bus app"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Student-favorite unofficial bus app listed by MTD",
+   "sources": [
+    "https://mtd.org/maps-and-schedules/apps/",
+    "https://apps.apple.com/us/app/uiuc-bus/id1354079485?uo=4"
+   ]
+  },
+  {
+   "name": "My Bus Helper",
+   "aliases": [
+    "MyBusHelper",
+    "My Bus Helper MTD"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Unofficial MTD bus app listed by MTD",
+   "sources": [
+    "https://mtd.org/maps-and-schedules/apps/",
+    "https://apps.apple.com/us/app/my-bus-helper-mtd/id886089578"
+   ]
+  },
+  {
+   "name": "Safer Illinois",
+   "aliases": [
+    "Safer Illinois app",
+    "COVID boarding pass",
+    "building access status",
+    "saliva test app"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "COVID-era app for test results and building access, Aug 2020 to Feb 2022",
+   "sources": [
+    "https://rokwire.illinois.edu/covid-19-app2/",
+    "https://dailyillini.com/news-stories/2021/12/17/ui-transitions-from-safer-illinois-to-illinois-app-for-efficiency"
+   ]
+  },
+  {
+   "name": "Involved@Illinois",
+   "aliases": [
+    "Involved at Illinois",
+    "Involved Illinois"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "RSO platform until its contract ended in August 2023",
+   "sources": [
+    "https://dev.studentengagement.illinois.edu/transition/docs/Email_08.25.23.pdf",
+    "https://dev.studentengagement.illinois.edu/transition/docs/Email_08.29.23.pdf",
+    "https://massmail.illinois.edu/massmail/1525817222.html"
+   ]
+  },
+  {
+   "name": "Easy Search",
+   "aliases": [
+    "EasySearch",
+    "Library Easy Search"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "The Library's one-box search; retired in summer 2026 when Library Search launched",
+   "sources": [
+    "https://www.library.illinois.edu/news/library-launches-new-search-platform-july-28/",
+    "https://www.library.illinois.edu/geninfo/?p=1715"
+   ]
+  },
+  {
+   "name": "Compass 2g",
+   "aliases": [
+    "Compass",
+    "Compass2g",
+    "Compass 2G",
+    "Illinois Compass",
+    "Illinois Compass 2g",
+    "Blackboard",
+    "Blackboard Learn",
+    "WebCT"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Blackboard Learn LMS: piloted 2011, campus-wide from 2012, retired May 2022 for Canvas",
+   "sources": [
+    "https://dailyillini.com/news/2021/09/08/university-continues-transition-from-compass-2g-to-canvas",
+    "https://dailyillini.com/features/2012/02/06/classes-transition-to-compass-2g-2/",
+    "https://online.illinois.edu/getting-started/learning-management-systems/",
+    "https://online.illinois.edu/getting-started/learning-management-systems/illinois-compass-2g"
+   ]
+  },
+  {
+   "name": "Timetable",
+   "aliases": [
+    "Timetable of classes",
+    "the Timetable",
+    "paper timetable"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "The printed class schedule; renamed the Class Schedule and went online-only in 2004",
+   "sources": [
+    "https://news.illinois.edu/class-schedules-now-online/"
+   ]
+  },
+  {
+   "name": "UI-Direct",
+   "aliases": [
+    "UI Direct",
+    "UIDirect"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Mainframe registration system, 1994-2004, before Banner Self-Service",
+   "sources": [
+    "https://news.illinois.edu/ui2-self-service-registration-system/"
+   ]
+  },
+  {
+   "name": "Scheedule",
+   "aliases": [
+    "Scheedule.com"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Student-built schedule planner from a 2006 ACM SIGSoft project; the site is gone",
+   "sources": [
+    "https://dailyillini.com/news-stories/2006/11/01/on-air-schedule-generator-assists-campus-students",
+    "https://dailyillini.com/news/2016/08/29/course-scheduling-websites-vie-university-students-attention-money/"
+   ]
+  },
+  {
+   "name": "Academic Catalog",
+   "aliases": [
+    "catalog.illinois.edu",
+    "course catalog",
+    "Illinois catalog",
+    "Programs of Study",
+    "Programs of Study catalog",
+    "degree requirements",
+    "catalog",
+    "catalogue"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "The official list of every major's requirements and every course; where you check what your degree needs",
+   "sources": [
+    "https://catalog.illinois.edu/",
+    "https://catalog.illinois.edu/undergraduate/"
+   ]
+  },
+  {
+   "name": "Google Apps @ Illinois",
+   "aliases": [
+    "Google Apps",
+    "Google Drive",
+    "Google Docs",
+    "Google Sheets",
+    "Google Workspace",
+    "G Suite",
+    "Illinois Google"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Campus Google account (Drive, Docs, Sheets) that students enroll for through the Cloud Dashboard; no Gmail",
+   "sources": [
+    "https://answers.illinois.edu/60741",
+    "https://answers.uillinois.edu/55050"
+   ]
+  },
+  {
+   "name": "Ed Discussion",
+   "aliases": [
+    "Ed",
+    "edstem",
+    "Ed Stem",
+    "edstem.org",
+    "Ed forum"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Course Q&A forum some CS courses use (CS 361 posts questions on Ed)",
+   "sources": [
+    "https://ws.engr.illinois.edu/custom/getsyllabus.asp?id=3220"
+   ]
+  },
+  {
+   "name": "Fighting Illini app",
+   "aliases": [
+    "Fighting Illini",
+    "Illini athletics app",
+    "athletics app",
+    "Illinois Athletics app"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Official athletics app: scores, live audio and mobile tickets (mobile ticketing added 2021)",
+   "sources": [
+    "https://apps.apple.com/us/app/fighting-illini/id1011820369",
+    "https://fightingillini.com/news/2021/8/18/football-fighting-illini-to-offer-mobile-ticketing-and-light-show-in-athletics-app"
+   ]
+  },
+  {
+   "name": "Mathematica",
+   "aliases": [
+    "Wolfram Mathematica",
+    "Mathematica Online"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free for UIUC students through the campus WebStore (single sign-on)",
+   "sources": [
+    "https://webstore.illinois.edu/shop/product.aspx?zpid=4459",
+    "https://answers.uillinois.edu/illinois/120227"
+   ]
+  },
+  {
+   "name": "LON-CAPA",
+   "aliases": [
+    "LONCAPA",
+    "Lon Capa",
+    "LON CAPA",
+    "lon-capa.uiuc.edu"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Online homework for intro chemistry (CHEM 101, 102, 103)",
+   "sources": [
+    "https://chemistry.illinois.edu/node/74",
+    "https://chemistry.illinois.edu/system/files/2024-01/Course%20Policy%20for%20Chemistry%20102CD-Spring%202024.pdf"
+   ]
+  },
+  {
+   "name": "PaperCut",
+   "aliases": [
+    "Paper Cut",
+    "Web Print",
+    "WebPrint",
+    "campus printing",
+    "library printing",
+    "printing"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Campus and Library printing; Web Print sends jobs from your laptop, billed to your student account",
+   "sources": [
+    "https://answers.uillinois.edu/47596",
+    "https://library.illinois.edu/library-technology/?p=27"
+   ]
+  },
+  {
+   "name": "ParkMobile",
+   "aliases": [
+    "Park Mobile",
+    "PayByPhone",
+    "Pay By Phone",
+    "MobileMeter",
+    "parking app"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Pay-by-app for campus parking meters since 2021 (PayByPhone and MobileMeter also work)",
+   "sources": [
+    "https://parking.illinois.edu/pay-app-info",
+    "https://parkmobile.io/about-us/newsroom/articles/parkmobile-and-university-of-illinois-at-urbana-champaign-partner-for-contactless-parking-on-campus"
+   ]
+  },
+  {
+   "name": "MyAccessCenter",
+   "aliases": [
+    "My Access Center",
+    "DRES portal",
+    "DRES",
+    "MyAccessCenter DRES"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "DRES portal for accommodation letters and booking accommodated exams",
+   "sources": [
+    "https://dres.illinois.edu/myaccesscenter/"
+   ]
+  },
+  {
+   "name": "My Study Abroad",
+   "aliases": [
+    "study abroad portal",
+    "Illinois Abroad",
+    "app.studyabroad.illinois.edu",
+    "study abroad application"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Where you browse and apply to study abroad programs",
+   "sources": [
+    "https://studyabroad.illinois.edu/outgoing-students/outgoing-application-process",
+    "https://app.studyabroad.illinois.edu/"
+   ]
+  },
+  {
+   "name": "my.UIllinois portal",
+   "aliases": [
+    "my.uillinois.edu",
+    "my UIllinois",
+    "myUIllinois",
+    "my.UIllinois"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Old U of I portal; decommissioned July 2025, students sent to the Application Directory instead",
+   "sources": [
+    "https://blogs.illinois.edu/view/9394"
+   ]
+  },
+  {
+   "name": "Illinois Wiki",
+   "aliases": [
+    "wiki.illinois.edu",
+    "Confluence",
+    "Confluence wiki",
+    "Illinois Confluence",
+    "course wiki",
+    "wiki"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Campus Confluence wiki that classes used for notes and course pages; retired June 30, 2024",
+   "sources": [
+    "https://massmail.illinois.edu/massmail/199626678.html",
+    "https://answers.uillinois.edu/133819"
+   ]
+  },
+  {
+   "name": "I-Link",
+   "aliases": [
+    "ILink",
+    "I Link"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Career Center's job and internship database until Handshake replaced it in August 2017",
+   "sources": [
+    "https://education.illinois.edu/about/news-events/news/article/2017/08/10/handshake-@-illinois-replaces-i-link",
+    "https://forum.illinois.edu/news/2017/08/10/handshake-@-illinois-replaces-i-link"
+   ]
+  },
+  {
+   "name": "PLATO",
+   "aliases": [
+    "PLATO system",
+    "Plato computer",
+    "PLATO terminals",
+    "PLATO Notes"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Illinois' computer-based teaching system, begun in 1960 by Don Bitzer; the first PLATO lab was in Loomis",
+   "sources": [
+    "https://physics.illinois.edu/people/history/PLATO",
+    "https://distributedmuseum.illinois.edu/exhibit/plato/",
+    "https://grainger.illinois.edu/news/magazine/plato"
+   ]
+  },
+  {
+   "name": "CyberProf",
+   "aliases": [
+    "Cyber Prof"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Web homework system with instant feedback, built in Physics and Beckman; first used in Physics 101 in spring 1995",
+   "sources": [
+    "https://www.w3.org/Conferences/WWW4/Papers/247/"
+   ]
+  },
+  {
+   "name": "Mallard",
+   "aliases": [
+    "Mallard WebQuizzes"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "1990s Illinois-built web course system with auto-graded WebQuizzes",
+   "sources": [
+    "https://peer.asee.org/mallard-asynchronous-learning-on-the-world-wide-web",
+    "https://archive.cra.org/Activities/snowbird/slides/seidman/tsld013.htm"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "i-card",
+    "reason": "A physical ID card, not a website or app (the Illinois app digital i-card counts)."
+   },
+   {
+    "name": "Daily Illini",
+    "reason": "Campus newspaper website; nobody has to use it."
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Rate My Professors",
+    "reason": "National third-party review site; not provided or required by the university."
+   },
+   {
+    "name": "RMP",
+    "reason": "Rate My Professors: national third-party review site."
+   },
+   {
+    "name": "Reddit",
+    "reason": "r/UIUC is popular but Reddit is not a campus system."
+   },
+   {
+    "name": "GroupMe",
+    "reason": "Everyone uses it for classes and RSOs, but it is a general third-party app."
+   },
+   {
+    "name": "Discord",
+    "reason": "General third-party chat app."
+   },
+   {
+    "name": "Instagram",
+    "reason": "General social app."
+   },
+   {
+    "name": "Snapchat",
+    "reason": "General social app."
+   },
+   {
+    "name": "Venmo",
+    "reason": "General payment app."
+   },
+   {
+    "name": "Uber Eats",
+    "reason": "General delivery app."
+   },
+   {
+    "name": "Gmail",
+    "reason": "Illinois student email is Microsoft Outlook, not Gmail."
+   },
+   {
+    "name": "ChatGPT",
+    "reason": "Not campus-licensed; the campus AI tools are Copilot and Illinois Chat."
+   },
+   {
+    "name": "Quizlet",
+    "reason": "General study app, not provided by the university."
+   },
+   {
+    "name": "Chegg",
+    "reason": "General homework-help site, not provided by the university."
+   },
+   {
+    "name": "Coursicle",
+    "reason": "National course-scheduling app, not UIUC-specific."
+   },
+   {
+    "name": "Proctorio",
+    "reason": "Illinois uses ProctorU Record+, not Proctorio."
+   },
+   {
+    "name": "LaundryView",
+    "reason": "UIUC residence hall laundry status is in the Illinois app, not LaundryView."
+   },
+   {
+    "name": "FAFSA",
+    "reason": "Federal aid form, not a UIUC system."
+   },
+   {
+    "name": "Token Transit",
+    "reason": "MTD's mobile fare app; students ride free with the i-card, so it isn't the bus app they use."
+   },
+   {
+    "name": "Top Hat",
+    "reason": "No Illinois source found; campus polling is iClicker."
+   },
+   {
+    "name": "Wolfram Alpha",
+    "reason": "The campus license is for Mathematica; no Illinois source for a Wolfram Alpha license."
+   },
+   {
+    "name": "Mosaic",
+    "reason": "Built at NCSA in 1993, but a web browser, not a campus system students had to use."
+   },
+   {
+    "name": "Oskee Rewards",
+    "reason": "Athletics student loyalty app from 2017; no current source shows it still runs."
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "'course evaluations'/'course evals' go to FLEX (current), not ICES (closed)",
+   "'bus app'/'MTD' go to Transit app; UIUC Bus and My Bus Helper need their own names",
+   "'Blackboard' and 'WebCT' go to Compass 2g (WebCT Vista ran the older Compass from 2005)",
+   "'Primo' goes to Library Search (Primo also ran the 2020 catalog it replaced)",
+   "'course catalog' goes to Academic Catalog; 'library catalog' goes to Library Search",
+   "'Ed' is a two-letter alias for Ed Discussion",
+   "'printing' goes to PaperCut; 'parking app' goes to ParkMobile",
+   "'wiki' (Illinois Wiki) and 'wifi' (IllinoisNet) are one letter apart; both are exact aliases"
+  ],
+  "closed_or_uncertain": [
+   "Illini Cash (closed)",
+   "ICES (closed)",
+   "Safer Illinois (closed)",
+   "Involved@Illinois (closed)",
+   "Easy Search (closed)",
+   "Compass 2g (closed)",
+   "Timetable (closed)",
+   "UI-Direct (closed)",
+   "Scheedule (closed: scheedule.com is a parked domain)",
+   "Duo (open, but campus is switching to Microsoft Authenticator by early 2027; recheck before shipping)",
+   "Adobe Creative Cloud (open, but free student access ended Dec 31, 2025; now $80/yr)",
+   "my.UIllinois portal (closed July 2025)",
+   "Illinois Wiki (closed June 30, 2024)",
+   "I-Link (closed 2017)",
+   "PLATO (closed)",
+   "CyberProf (closed: 1990s system, no shutdown date found)",
+   "Mallard (closed: 1990s system, no shutdown date found)"
+  ],
+  "untiered": []
+ }
+}

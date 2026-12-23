@@ -273,12 +273,13 @@
         "Pekara"
       ],
       "tier": "rare",
-      "status": "open",
-      "area": "Champaign (811 W Springfield Ave); former 516 E John St location closed - bakery/bistro",
+      "status": "closed",
+      "area": "Champaign (811 W Springfield Ave); former 516 E John St location closed - bakery/bistro; closed: Bakery café; downtown Champaign store closed, then Springfield Ave. store in Sept 2026",
       "sources": [
         "https://wanderlog.com/list/geoCategory/449315",
         "https://wanderlog.com/list/geoCategory/442744/",
-        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-desserts/"
+        "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-desserts/",
+        "https://www.smilepolitely.com/splog/pekaras_downtown_champaign_location_has_permanently_closed/"
       ]
     },
     {
@@ -452,10 +453,11 @@
         "Marble Slab"
       ],
       "tier": "deep_cut",
-      "status": "uncertain",
-      "area": "Savoy - ice cream, chain",
+      "status": "closed",
+      "area": "Savoy - ice cream, chain; closed: Ice cream chain, Savoy; C-U's only store closed Aug 2021",
       "sources": [
-        "https://www.hercampus.com/?p=316188"
+        "https://www.hercampus.com/?p=316188",
+        "https://www.chambanamoms.com/2021/06/06/marble-slab-ice-cream-savoy-closing-august/"
       ]
     },
     {
@@ -593,11 +595,12 @@
         "Hunny Bunny"
       ],
       "tier": "krillion",
-      "status": "open",
-      "area": "Champaign (S Neil St, next to CU Flower House) - custom cakes/cookies/cupcakes",
+      "status": "closed",
+      "area": "Champaign (S Neil St, next to CU Flower House) - custom cakes/cookies/cupcakes; closed: Bakery, closed Jan 2026 after eight years",
       "sources": [
         "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-cookies/",
-        "https://chambanamoms.com/2023/01/08/champaign-urbanas-where-find-best-cupcakes"
+        "https://chambanamoms.com/2023/01/08/champaign-urbanas-where-find-best-cupcakes",
+        "https://www.smilepolitely.com/splog/monthly-digest-summary-of-food-drink-for-january-2026/"
       ]
     },
     {
