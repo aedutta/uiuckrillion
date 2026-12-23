@@ -6,7 +6,7 @@
  "scope": "Chinese restaurants of any regional style (Sichuan, Cantonese BBQ, dim sum, hot pot, malatang, noodle shops, Taiwanese, Chinese-American takeout and buffets, chains like Panda Express) in Champaign, Urbana and Savoy. Places open now count, and so do ones that closed in roughly the last ten years (marked closed); older ones like House of Chin and the Illini Union's Rice Garden (closed 2014) do not. Boba-only shops, Japanese/Korean/Thai/Vietnamese spots and pan-Asian fusion places do not count; Cravings and Golden Wok count because Chinese is most of the menu.",
  "gem": {
   "name": "Hot Wok Express",
-  "why": "C-U had a drive-thru Chinese restaurant: Hot Wok Express on University Ave. in Urbana, where reviewers say the drive-thru line backed up out of the parking lot. It later became Chongqing House and has since closed."
+  "why": "C-U had a drive-thru Chinese restaurant: Hot Wok Express on University Ave. in Urbana. Near the end, Chong Qing House left Green Street and moved in, and the combined restaurant has since closed."
  },
  "too_clever": [
   "Golden Harbor",
@@ -25,11 +25,13 @@
    ],
    "tier": "plankton",
    "status": "open",
-   "area": "Chain; Green & Wright (627 S. Wright St.) in Campustown, plus University Ave. in Urbana and N. Prospect",
+   "area": "Chain; Green & Wright (627 S. Wright St.) in Campustown, plus 106 E. University Ave. in Urbana and 2521 N. Prospect Ave.",
    "sources": [
     "https://www.ubereats.com/store/panda-express-627-s-wright-sts/q65C7s8CTASNIW5sy5h_Ew",
-    "https://dailyillini.com/?p=323921",
-    "https://www.ezcater.com/catering/panda-express-champaign"
+    "https://jsmliving.com/node/250046",
+    "https://www.digisousa.com/pages/our-stores",
+    "https://www.ubereats.com/store/panda-express-106-e-university-ave/wY5B2EPMTdGqVxzuaW0w3A",
+    "https://www.ubereats.com/store/panda-express-2521-n-prospect-ave/vZV9dh70QAyEwi8kjiBXqA"
    ]
   },
   {
@@ -223,7 +225,7 @@
    ],
    "tier": "rare",
    "status": "closed",
-   "area": "Cheap, fast Chinese with lunch boxes at Fourth & Green (402 E. Green St.); open in mid-2023, now closed",
+   "area": "Cheap, fast Chinese with lunch boxes at Fourth & Green (402 E. Green St.); closed summer 2023, and Chong Qing House, then Dim Sum House, took the space",
    "sources": [
     "https://wanderlog.com/list/geoCategory/308456/",
     "https://dailyillini.com/?p=323921",
@@ -388,10 +390,11 @@
    ],
    "tier": "rare",
    "status": "open",
-   "area": "Sichuan, 608 E. University Ave. #105 (the old Lao Sze Chuan space)",
+   "area": "Sichuan (dry chili chicken), 608 E. University Ave. #105, in the old Lao Sze Chuan space; health dept. lists it as a 2026 opening",
    "sources": [
-    "https://www.ubereats.com/dish/philo-il/fried-rice",
-    "https://www.ubereats.com/dish/champaign-il/chicken-curry"
+    "https://c-uphd.org/new-restaurants/champaign-new-opening/chili-bistro.html",
+    "https://www.smilepolitely.com/food-drink/taste-the-heat-at-chili-bistro/",
+    "https://www.ubereats.com/dish/philo-il/fried-rice"
    ]
   },
   {
@@ -628,25 +631,13 @@
     "Empire"
    ],
    "tier": "deep_cut",
-   "status": "uncertain",
-   "area": "Cheap Chinese, 410 E. Green St. (in the 2019 ISMS dining guide; not on the 2025 or 2026 visitor maps)",
-   "sources": [
-    "https://isms.illinois.edu/2019/dining_guide.php"
-   ]
-  },
-  {
-   "name": "Chong Qing House",
-   "aliases": [
-    "Chongqing House",
-    "Chong Qing",
-    "Chongqing"
-   ],
-   "tier": "deep_cut",
    "status": "closed",
-   "area": "Sichuan, Green St., Campustown",
+   "area": "Cheap Chinese takeout, 410 E. Green St. (in the 2018-19 ISMS dining guides); gone from the 2025 and 2026 visitor maps, which list C-U La La Noodle and Bangkok Thai at 410 E. Green",
    "sources": [
-    "https://www.smilepolitely.com/splog/chong-qing-house-has-closed-on-green-street/",
-    "https://www.smilepolitely.com/splog/chong-qing-house-is-now-open-in-campustown/"
+    "https://isms.illinois.edu/2019/dining_guide.php",
+    "https://places.singleplatform.com/empire-chinese-restaurant/menu",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
    ]
   },
   {
@@ -657,11 +648,13 @@
     "Home of Gourmet Chinese"
    ],
    "tier": "deep_cut",
-   "status": "uncertain",
-   "area": "Chinese and Thai, 604 E. Daniel St.",
+   "status": "closed",
+   "area": "Chinese and Thai, 604 E. Daniel St., next to KAM's, known for its lemongrass beef; not on the 2025 or 2026 visitor maps (Espresso Royale is listed at 604 E. Daniel)",
    "sources": [
+    "https://dailyillini.com/uncategorized/2013/10/14/popular-lemongrass-beef-dish-receives-rave-reviews",
     "https://isms.illinois.edu/2019/dining_guide.php",
-    "https://places.singleplatform.com/home-of-gourmet-chinese-and-thai-restaurant/menu"
+    "https://places.singleplatform.com/home-of-gourmet-chinese-and-thai-restaurant/menu",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
    ]
   },
   {
@@ -669,14 +662,19 @@
    "aliases": [
     "Hot Wok",
     "Hot Wok Express Urbana",
-    "Hot Wok drive thru"
+    "Hot Wok drive thru",
+    "Chong Qing House",
+    "Chongqing House",
+    "Chong Qing",
+    "Chongqing"
    ],
    "tier": "krillion",
    "status": "closed",
-   "area": "Drive-thru Chinese, 1102 W. University Ave., Urbana; later renamed Chongqing House, now closed",
+   "area": "Drive-thru Chinese, 1102 W. University Ave., Urbana. Chong Qing House, which opened at Fourth & Green in 2023, moved inside it and the two ran as one restaurant; now closed",
    "sources": [
-    "https://wanderlog.com/place/details/3252739/",
-    "https://wanderlog.com/list/geoCategory/308456/",
+    "https://wanderlog.com/place/details/3252739/chongqing-house-hot-wok-express",
+    "https://www.smilepolitely.com/splog/chong-qing-house-is-now-open-in-campustown/",
+    "https://www.smilepolitely.com/splog/chong-qing-house-has-closed-on-green-street/",
     "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign"
    ]
   },
@@ -701,11 +699,12 @@
     "Sichuan China"
    ],
    "tier": "krillion",
-   "status": "uncertain",
-   "area": "Chinese, 401 S. First St. (First & Springfield), the address DD Fish uses now",
+   "status": "closed",
+   "area": "Sichuan, 401 S. First St. (First & Springfield); closed. The health dept. logged a new place, \"DD Dish\", at the address in June 2025, and DD Fish is there now",
    "sources": [
     "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
-    "https://s51dev.smilepolitely.com/?p=64826"
+    "https://s51dev.smilepolitely.com/?p=64826",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
    ]
   },
   {
@@ -716,11 +715,13 @@
     "Nanjing"
    ],
    "tier": "krillion",
-   "status": "uncertain",
-   "area": "Chinese, 508 E. Green St., opened 2017; on the 2025 visitor map but not the 2026 one (Royal BBQ shares the address)",
+   "status": "closed",
+   "area": "Nanjing-style noodle soups and stews, 508 E. Green St., opened 2017; on the 2025 visitor map but gone from the July 2026 one",
    "sources": [
     "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/",
-    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf"
+    "https://s51dev.smilepolitely.com/?p=63604",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
    ]
   }
  ],
@@ -812,12 +813,10 @@
  },
  "review": {
   "alias_collisions": [
-   "Hot Wok Express was later renamed Chongqing House at 1102 W. University; \"Chongqing House\" is an alias of the separate Green St. Chong Qing House answer. If the team decides these were one business, merge them.",
    "\"Malatang\" alone is ambiguous between MOVOC, Zhangliang and Yang Guo Fu, so it is not an alias of any of them.",
    "\"Kung Fu\" alone is ambiguous between Kung Fu BBQ and Kung Fu Taste; \"Kung Fu Tea\" is rejected (boba).",
    "\"Szechuan\" sits in Lao Szechuan, Szechuan Taste (Kung Fu Taste) and Szechuan China; only full forms are aliases.",
    "Golden Harbor / Golden Wok / Golden Wheat share \"Golden\"; \"Golden\" alone is not an alias.",
-   "\"Chongqing House\" is how Wanderlog lists the closed Hot Wok Express building, but the alias points to the separate Green St. Chong Qing House answer. Both are closed and deep; merge them if the team confirms they were one business.",
    "\"HOG\" (Home of Gourmet) is a real student nickname but also the word in Wood N' Hog BBQ, which is not on this list."
   ],
   "closed_or_uncertain": [
@@ -827,19 +826,17 @@
    "Szechuan Taste (closed): Sichuan with a cheap lunch special, from Kung Fu Tea's owner, 707 S. Sixth St.; on the 2025 visitor map, and the suite is SGD Tofu on the 2026 map",
    "Golden Wheat (closed): House-made noodles and braised beef noodle soup, 611 E. Green St.; listed temporarily closed, and Yang Guo Fu Malatang has the address since 2025",
    "Bo Bo China (closed): Chinese, 404 E. Green St.; Northern Cuisine took the space in 2021",
-   "Empire Chinese Restaurant (uncertain): Cheap Chinese, 410 E. Green St. (in the 2019 ISMS dining guide; not on the 2025 or 2026 visitor maps)",
-   "Chong Qing House (closed): Sichuan, Green St., Campustown",
-   "Home of Gourmet (uncertain): Chinese and Thai, 604 E. Daniel St.",
-   "Hot Wok Express (closed): Drive-thru Chinese, 1102 W. University Ave., Urbana; later renamed Chongqing House, now closed",
    "Spicy Tang (closed): Sichuan, 607 S. Sixth St.; closed (its listing now announces GG Bowl)",
-   "Szechuan China (uncertain): Chinese, 401 S. First St. (First & Springfield), the address DD Fish uses now",
-   "NanJing Bistro (uncertain): Chinese, 508 E. Green St., opened 2017; on the 2025 visitor map but not the 2026 one (Royal BBQ shares the address)",
    "Removed: Rice Bowl (625 E. Green). Its only source, a Medium post, cannot be loaded, and both 2025 and 2026 visitor maps put Teamoji at 625 E. Green.",
    "Moved to out_of_scope: Rice Garden (Illini Union, closed May 2014), outside the ~10-year window. The gem is now Hot Wok Express.",
-   "Panda Express on Wright: the health dept logged a new place, Digiso, at 627 S. Wright St. in August 2026. That may be another suite, but check that this Panda is still open.",
-   "Chili Bistro: only sources are Uber Eats listings at 608 E. University #105, plus two r/UIUC recommendations; it is not on the 2026 visitor map. Status taken as open.",
-   "Home of Gourmet: a 2019 dining guide is the newest non-Reddit source; one r/UIUC comment asks why it \"never reopened\".",
-   "Not added, cuisine unconfirmed: Sudama Xiaochi (39 E. Green, 2026 map; the name means Chinese snacks), GG Bowl (607 S. Sixth, Uber Eats calls it Asian fusion; it replaced Spicy Tang), Mama's Kitchen (605 S. Wright and 134 E. University, 2026 map)."
+   "Empire Chinese Restaurant (closed): newest source is the 2019 ISMS guide; it is gone from the 2025 and 2026 visitor maps, which list C-U La La Noodle and Bangkok Thai at 410 E. Green. No closing notice found.",
+   "Home of Gourmet (closed): no listing after 2019, gone from both visitor maps, and an r/UIUC comment asks why it \"never reopened\". No closing notice found.",
+   "Szechuan China (closed): the health dept. logged \"DD Dish\" (DD Fish) at 401 S. First St. in June 2025.",
+   "NanJing Bistro (closed): on the Aug 2025 visitor map, gone from the July 2026 one. No closing notice found.",
+   "Hot Wok Express (closed): merged with Chong Qing House, which opened at 402 E. Green in 2023 and then moved inside Hot Wok Express (Wanderlog lists \"Chongqing House (Hot Wok Express)\", permanently closed).",
+   "Panda Express on Wright (open): Digiso, logged by the health dept. at 627 S. Wright in Aug 2026, is a K-beauty shop in Suite B01, not a Panda replacement. A Sept 2025 spotlight and delivery listings still show Panda there.",
+   "Chili Bistro (open): health-dept. opening listing (2026) plus a Smile Politely review and 2026 r/UIUC recommendations.",
+   "Not added: Sudama Xiaochi (39 E. Green, 2026 map only; cuisine and menu unconfirmed), GG Bowl (607 S. Sixth, Uber Eats calls it Asian fusion), Mama's Kitchen (605 S. Wright / 134 E. University; Uber Eats files it under wraps, not Chinese)."
   ],
   "untiered": []
  }

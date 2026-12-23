@@ -110,7 +110,8 @@
    "status": "open",
    "area": "Engineering-side apartments (303 S Fifth, 606 E White, 314 E Clark), 25+ years",
    "sources": [
-    "https://www.mhmproperties.com/"
+    "https://www.mhmproperties.com/",
+    "https://www.apartments.com/303-s-5th-st-champaign-il/j12bf05/"
    ]
   },
   {
@@ -169,10 +170,12 @@
    ],
    "tier": "rare",
    "status": "closed",
-   "area": "Longtime Campustown landlord (303 E Green); sold its 50+ student buildings to Fairlawn/Smile in 2022",
+   "area": "Longtime Campustown landlord (303 E Green); sold 50+ buildings, ~1,100 units, to Fairlawn Capital (Smile) for $150M in April 2022",
    "sources": [
     "https://www.multihousingnews.com/fairlawn-capital-pays-150m-for-illinois-student-housing-portfolio/",
-    "https://dailyillini.com/life_and_culture-stories/2011/10/03/so-just-what-kind-of-apartments-are-out-there"
+    "https://dailyillini.com/life_and_culture-stories/2011/10/03/so-just-what-kind-of-apartments-are-out-there",
+    "https://www.businesswire.com/news/home/20220419006122/en/Marcus-Millichap-Brokers-%24150-Million-Student-Housing-Portfolio-Sale-Largest-Ever-in-Illinois-Champaign-Urbana-Market",
+    "https://globest.com/2022/04/20/student-housing-portfolio-trades-for-150m"
    ]
   },
   {
@@ -292,11 +295,12 @@
     "The Academy"
    ],
    "tier": "deep_cut",
-   "status": "uncertain",
-   "area": "Ran 1008 S Fourth and 307 E Daniel; 307 E Daniel has since gone to Green Street Realty",
+   "status": "closed",
+   "area": "GMH's four-building brand (1008 S Fourth, 307 E Daniel, 908 S First, 501 S Sixth); Green Street Realty bought the portfolio in 2026",
    "sources": [
-    "https://www.apartments.com/1008-s-4th-champaign-il/kwhk1y8",
-    "https://www.zillow.com/b/academy-campustown-champaign-il-CkCg4C/"
+    "https://www.loopnet.ca/company/green-street-realty/87nn073l/",
+    "https://www.businesswire.com/news/home/20201028005761/en/GMH-Capital-Partners-and-AGC-Equity-Partners-Acquire-The-Dean-Champaign-in-Champaign-Illinois",
+    "https://www.apartments.com/1008-s-4th-champaign-il/kwhk1y8"
    ]
   },
   {
@@ -309,7 +313,9 @@
    "status": "open",
    "area": "National owner behind 309 Green, Tower at Third and Suites at Third",
    "sources": [
-    "https://americancampus.com/Student-Apartments/IL/Champaign"
+    "https://americancampus.com/Student-Apartments/IL/Champaign",
+    "https://housing.dailyillini.com/housing/client/american-campus-communities",
+    "https://www.americancampus.com/student-apartments/il/champaign/tower-at-3rd"
    ]
   },
   {
@@ -334,7 +340,9 @@
    "status": "open",
    "area": "Family-owned; townhouses at Elm & Busey (Urbana) and 615 W Kirby",
    "sources": [
-    "https://www.lincolnshireprop.com/Rental-Properties/Near-Campus"
+    "https://www.lincolnshireprop.com/Rental-Properties/Near-Campus",
+    "https://www.lincolnshireprop.com/About-Us",
+    "https://startpage.mapquest.com/us/illinois/lincolnshire-properties-376752036"
    ]
   },
   {
@@ -358,24 +366,57 @@
     "Asset Campus"
    ],
    "tier": "krillion",
-   "status": "uncertain",
-   "area": "Managed Octave (210 S Fourth) when it opened in 2019",
+   "status": "open",
+   "area": "Manages Octave (210 S Fourth), opened 2019; still named on its 2025-26 listing",
    "sources": [
     "https://www.prweb.com/releases/gilbane_development_companys_octave_student_apartment_community_opens_to_residents/prweb16560615.htm",
-    "https://dailyillini.com/?p=218747"
+    "https://dailyillini.com/?p=218747",
+    "https://amberstudent.com/places/octave-champaign-2307299884826"
    ]
   },
   {
-   "name": "Hunsinger Apartments",
+   "name": "Gordon Property Management",
    "aliases": [
-    "Hunsinger"
+    "Gordon",
+    "GPM",
+    "Gordon Properties",
+    "Gordon Management"
    ],
    "tier": "krillion",
    "status": "open",
-   "area": "Urbana apartment company (office on N Linview Ave)",
+   "area": "Small local landlord (24 E Green St); duplexes on W Main in Urbana near Engineering, houses on W Green and E Church",
    "sources": [
-    "https://www.apartments.com/hunsinger-apartments-urbana-il/368phyd/",
-    "https://startpage.mapquest.com/us/illinois/hunsinger-apartments-7886316"
+    "https://housing.dailyillini.com/housing/client/gordon-property-management",
+    "https://gordonpropertymanagementllc.managebuilding.com/Resident/public/rentals/133927",
+    "https://apartments.com/504-e-church-st-champaign-il/vfwlrtg"
+   ]
+  },
+  {
+   "name": "CCF Properties",
+   "aliases": [
+    "CCF"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Runs 705 W Elm in Urbana, a historic two-bedroom building walking distance from campus",
+   "sources": [
+    "https://housing.dailyillini.com/housing/property/705-w-elm-ccf-properties",
+    "https://www.zillow.com/apartments/urbana-il/705-west-elm-street/5XqGVm"
+   ]
+  },
+  {
+   "name": "Pfeffer Properties",
+   "aliases": [
+    "Pfeffer",
+    "Pfeffer Apartments",
+    "Pfeffer Apts"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Ted Pfeffer's furnished 2-4 bedroom apartments at 203 S Third, 30+ years; leasing for August 2026",
+   "sources": [
+    "https://www.apartments.com/pfeffer-apartments-now-leasing-august-2026-champaign-il/7h106hw",
+    "https://forrent.com/il/champaign/pfeffer-apartments-available-august-2025/kh101h8"
    ]
   },
   {
@@ -391,7 +432,8 @@
    "status": "open",
    "area": "The U of I itself: Ashton Woods, Orchard Downs and Goodwin-Green apartments",
    "sources": [
-    "https://housing.illinois.edu/Living-Communities/Apartments"
+    "https://housing.illinois.edu/Living-Communities/Apartments",
+    "https://housing.illinois.edu/Ashton-Woods"
    ]
   },
   {
@@ -417,9 +459,11 @@
    ],
    "tier": "krillion",
    "status": "open",
-   "area": "Bought The Dean Campustown (672 beds) in 2020 and runs it",
+   "area": "Bought The Dean Campustown (672 beds) in 2020; its site says \"Owned and managed by GMH Communities\"",
    "sources": [
-    "https://www.businesswire.com/news/home/20201028005761/en/GMH-Capital-Partners-and-AGC-Equity-Partners-Acquire-The-Dean-Champaign-in-Champaign-Illinois"
+    "https://www.businesswire.com/news/home/20201028005761/en/GMH-Capital-Partners-and-AGC-Equity-Partners-Acquire-The-Dean-Champaign-in-Champaign-Illinois",
+    "https://www.thedean.com/campustown/about",
+    "https://rejournals.com/gmh-capital-partners-acquires-672-bed-student-housing-project-near-u-of-i/"
    ]
   },
   {
@@ -429,7 +473,8 @@
    "status": "open",
    "area": "Atlanta company that owns and manages Latitude (608 E University)",
    "sources": [
-    "https://cu-citizenaccess.org/2024/01/residents-complain-about-housing-conditions-at-latitude-apartments-out-of-town-owners-exacerbate-issues/"
+    "https://cu-citizenaccess.org/2024/01/residents-complain-about-housing-conditions-at-latitude-apartments-out-of-town-owners-exacerbate-issues/",
+    "https://sunny.com/il/champaign/student-housing-latitude"
    ]
   },
   {
@@ -591,14 +636,17 @@
   "alias_collisions": [
    "JSM vs JSJ: one letter apart; 3-letter guesses get no typo room, so each needs an exact hit",
    "\"University\" alone is ambiguous between UGroup (University Group) and University Housing",
-   "The Academy Campustown is also a building answer on campus_apartments (same aliases)"
+   "The Academy Campustown is also a building answer on campus_apartments (same aliases)",
+   "\"Gordon\" could also be typed for Gordon Ramsay jokes; harmless here. GPM vs CPM: one letter apart, 3-letter aliases need exact hits"
   ],
   "closed_or_uncertain": [
    "Campus Property Management: closed (buildings went to Smile/Fairlawn in 2022)",
    "Campustown Rentals: closed (site forwards to Green Street Realty)",
-   "The Academy Campustown: uncertain (a Reddit comment says its 307 E Daniel went to Green Street Realty)",
-   "Asset Living: uncertain (Octave sources are from 2019)",
-   "Removed: Royal Properties (unverifiable), Klatt Properties (domain for sale, listed closed)"
+   "Removed: Royal Properties (unverifiable), Klatt Properties (domain for sale, listed closed)",
+   "The Academy Campustown: closed (GMH brand; LoopNet says Green Street Realty bought the portfolio, 171 units/398 beds, by May 2026; an r/UIUC comment agrees for 307 E Daniel)",
+   "Asset Living: kept open on a 2025-26 Amber Student listing of Octave plus 2019-20 sources; Octave's own site blocked fetches, so the current manager is not confirmed first-hand",
+   "Removed: Hunsinger Apartments (MapQuest lists it closed; only an old apartments.com page with a 2014 review; no r/UIUC mentions)",
+   "Not added: Moisson (one r/UIUC comment calls it a good small Champaign landlord; no web listing found), PPM (one r/UIUC comment, unit near Hessel Park; no matching Champaign company found, Hessel-area buildings are Community Property Management or Trautman)"
   ],
   "untiered": []
  }

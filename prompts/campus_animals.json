@@ -91,7 +91,8 @@
    "sources": [
     "https://ansc.illinois.edu/about/facilities/lincoln-avenue-dairy",
     "https://ansc.illinois.edu/about/facilities/beef-and-sheep-research-field-laboratory",
-    "https://abc7chicago.com/post/cow-runs-loose-university-illinois-campus-urbana-champaign-school-officials-say/19000482/"
+    "https://abc7chicago.com/post/cow-runs-loose-university-illinois-campus-urbana-champaign-school-officials-say/19000482/",
+    "https://icap.sustainability.illinois.edu/node/333"
    ]
   },
   {
@@ -239,11 +240,11 @@
    ],
    "tier": "rare",
    "status": "open",
-   "area": "U of I Horse Farm on St. Mary's Road, where the Vet Med and Animal Sciences herds were combined",
+   "area": "U of I Horse Farm on St. Mary's Road, where the Vet Med and Animal Sciences herds were combined; horses logged there on iNaturalist in 2025 and 2026",
    "sources": [
     "https://aces.illinois.edu/node/2865",
     "https://horsefarm.illinois.edu/contact/",
-    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=47790"
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=209233"
    ]
   },
   {
@@ -258,7 +259,7 @@
     "bumblebees",
     "carpenter bee"
    ],
-   "tier": "rare",
+   "tier": "schooler",
    "status": "open",
    "area": "Bee Campus USA since 2018 (first in the Big Ten); Beekeeping Club hives at the Student Sustainable Farm",
    "sources": [
@@ -375,14 +376,16 @@
     "owls",
     "great horned owl",
     "screech owl",
-    "eastern screech owl"
+    "eastern screech owl",
+    "barred owl"
    ],
    "tier": "rare",
    "status": "open",
-   "area": "Great horned and screech owls in campus trees and the Arboretum",
+   "area": "Great horned and screech owls in campus trees and the Arboretum, barred owls a few blocks east; the Wildlife Medical Clinic keeps an ambassador screech owl",
    "sources": [
     "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=20044",
-    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=19765"
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=19765",
+    "https://vetmed.illinois.edu/hospital/wildlife-medical-clinic/outreach/ambassador-animals/"
    ]
   },
   {
@@ -464,7 +467,7 @@
     "red winged blackbird",
     "redwing"
    ],
-   "tier": "rare",
+   "tier": "deep_cut",
    "status": "open",
    "area": "Sings from campus wetlands in spring; dive-bombs anything near its nest",
    "sources": [
@@ -496,9 +499,10 @@
    ],
    "tier": "rare",
    "status": "open",
-   "area": "Swine Research Center and piglet labs run by Animal Sciences",
+   "area": "Swine Research Center, a 200-sow farm 3.5 miles south of the Quad, plus the Animal Sciences piglet labs",
    "sources": [
-    "https://ansc.illinois.edu/about/facilities"
+    "https://ansc.illinois.edu/about/facilities",
+    "https://ansc.illinois.edu/about/facilities/swine-research-center"
    ]
   },
   {
@@ -509,9 +513,10 @@
    ],
    "tier": "rare",
    "status": "open",
-   "area": "About 100 sheep at the Beef and Sheep Research Field Laboratory",
+   "area": "About 100 sheep at the Beef and Sheep Research Field Laboratory, 4900 S. Race St. on the South Farms",
    "sources": [
-    "https://ansc.illinois.edu/about/facilities/beef-and-sheep-research-field-laboratory"
+    "https://ansc.illinois.edu/about/facilities/beef-and-sheep-research-field-laboratory",
+    "https://icap.sustainability.illinois.edu/node/333"
    ]
   },
   {
@@ -525,7 +530,7 @@
    ],
    "tier": "rare",
    "status": "open",
-   "area": "U of I Poultry Research Farm, S. Race St.",
+   "area": "U of I Poultry Research Farm, 4513 S. Race St., with laying hens and a hatchery",
    "sources": [
     "https://ansc.illinois.edu/about/facilities/poultry-research-farm"
    ]
@@ -539,7 +544,7 @@
     "therapy cat",
     "therapy cats"
    ],
-   "tier": "rare",
+   "tier": "schooler",
    "status": "open",
    "area": "Therapy cats Wyatt and Herbie joined the finals-week therapy dogs at the UGL and Funk ACES; outdoor cats around Urbana",
    "sources": [
@@ -585,7 +590,8 @@
    "area": "Bullfrogs and toads at the Arboretum ponds",
    "sources": [
     "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=20979",
-    "https://arboretum.illinois.edu/the-ponds/"
+    "https://arboretum.illinois.edu/the-ponds/",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=64968"
    ]
   },
   {
@@ -696,7 +702,8 @@
    "area": "Huge cicada killers dig in campus lawns in July (50+ records); yellowjackets at trash cans",
    "sources": [
     "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=61356",
-    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=51954"
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=51954",
+    "https://extension.illinois.edu/blogs/good-growing/2026-07-24-cicada-killers-summers-misunderstood-giants"
    ]
   },
   {
@@ -706,7 +713,7 @@
    ],
    "tier": "rare",
    "status": "open",
-   "area": "Tiger moths and cloverworm moths at building lights; 2,400+ campus moth and butterfly records",
+   "area": "Tiger moths and cloverworm moths at building lights; 2,500+ campus moth and butterfly records",
    "sources": [
     "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=47157"
    ]
@@ -793,7 +800,7 @@
    ],
    "tier": "rare",
    "status": "open",
-   "area": "House and deer mice",
+   "area": "House mice (confirmed 2018 and 2021) and deer mice (2023-2024) on campus",
    "sources": [
     "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=44705",
     "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=44396"
@@ -809,8 +816,8 @@
     "lab rats"
    ],
    "tier": "rare",
-   "status": "open",
-   "area": "Brown rats, occasional",
+   "status": "uncertain",
+   "area": "Brown rats, occasional; only one (unconfirmed, 2022) campus iNaturalist record",
    "sources": [
     "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=44576"
    ]
@@ -860,7 +867,8 @@
    "status": "closed",
    "area": "Piebald gray squirrel and unofficial campus mascot; killed by a car on Springfield Ave in Oct. 2022, then shown stuffed at the Natural History Building",
    "sources": [
-    "https://en.wikipedia.org/wiki/Pinto_Bean_(squirrel)"
+    "https://en.wikipedia.org/wiki/Pinto_Bean_(squirrel)",
+    "https://blogs.illinois.edu/view/7447/1676247549"
    ]
   },
   {
@@ -943,9 +951,11 @@
    ],
    "tier": "deep_cut",
    "status": "open",
-   "area": "Rare flyover; logged over Armory Ave in March 2026",
+   "area": "River, the Wildlife Medical Clinic's resident eagle, lives in an outdoor enclosure behind Vet Med; wild ones fly over now and then (Armory Ave, March 2026)",
    "sources": [
-    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=5305"
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=5305",
+    "https://vetmed.illinois.edu/vetmed-wildlife-blog/river-bald-eagle/",
+    "https://dailyillini.com/?p=136508"
    ]
   },
   {
@@ -1068,15 +1078,20 @@
     "minnow",
     "minnows",
     "creek chub",
-    "bluegill"
+    "bluegill",
+    "sunfish",
+    "carp",
+    "koi carp"
    ],
    "tier": "deep_cut",
    "status": "open",
-   "area": "Koi and sunfish in the Arboretum ponds; creek chubs in the Boneyard",
+   "area": "Koi in the Japan House (Arboretum) pond, sunfish there and in the Boneyard basin, creek chubs in the Boneyard",
    "sources": [
     "https://arboretum.illinois.edu/the-ponds/",
     "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=58662",
-    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=58612"
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=58612",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=187316",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=49592"
    ]
   },
   {
@@ -1103,10 +1118,11 @@
     "black crowned night heron"
    ],
    "tier": "krillion",
-   "status": "open",
-   "area": "Seen at the Boneyard basin at Second and Clark, Campustown",
+   "status": "uncertain",
+   "area": "Ten records at the Boneyard basin at Second and Clark in summer 2022; none logged since (state-endangered in Illinois)",
    "sources": [
-    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=4981"
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=4981",
+    "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/blackcrownednightheron.pdf"
    ]
   },
   {
@@ -1117,7 +1133,7 @@
    ],
    "tier": "krillion",
    "status": "open",
-   "area": "Logged at the South Farms by the Moorman Swine Center, and along Urbana creeks",
+   "area": "Logged on south campus near First St (2023) and along Windsor Rd at the South Farms (2025)",
    "sources": [
     "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=1264432"
    ]
@@ -1144,9 +1160,10 @@
    ],
    "tier": "krillion",
    "status": "open",
-   "area": "Spiky assassin bug, the most-logged insect on campus iNaturalist",
+   "area": "Spiky assassin bug, one of the most-logged insects on campus (245 iNaturalist records)",
    "sources": [
-    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=48957"
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=48957",
+    "https://extension.illinois.edu/blogs/good-growing/2022-10-07-wheel-bugs-good-bugs-painful-bite"
    ]
   },
   {
@@ -1181,7 +1198,7 @@
     "centipedes",
     "house centipedes"
    ],
-   "tier": "rare",
+   "tier": "deep_cut",
    "status": "open",
    "area": "The leggy indoor centipede of older dorms and Campustown apartments",
    "sources": [
@@ -1215,6 +1232,21 @@
    "area": "Red-and-black bugs that cluster on sunny building walls in fall",
    "sources": [
     "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=53227"
+   ]
+  },
+  {
+   "name": "White squirrel",
+   "aliases": [
+    "white squirrels",
+    "albino squirrel",
+    "albino squirrels",
+    "leucistic squirrel"
+   ],
+   "tier": "krillion",
+   "status": "uncertain",
+   "area": "A white squirrel lived by Washington St and Busey Ave, a block east of campus, in summer 2023",
+   "sources": [
+    "https://www.yahoo.com/news/top-morning-july-1-2023-145000187.html"
    ]
   }
  ],
@@ -1256,19 +1288,15 @@
    },
    {
     "name": "Black squirrel",
-    "reason": "No documented black squirrels on the Urbana campus; the campus grays are all the usual color (Pinto Bean was piebald)."
-   },
-   {
-    "name": "Albino squirrel",
-    "reason": "Campus has no albino squirrel; Pinto Bean was piebald, not albino."
+    "reason": "No black squirrels found: no iNaturalist record or news report of one anywhere in Champaign-Urbana. Campus squirrels are grays and a few fox squirrels."
    },
    {
     "name": "Otter",
-    "reason": "No confirmed otter on the Boneyard; the swimmers people see there are muskrats."
+    "reason": "No otter has been recorded on campus or anywhere in central C-U on iNaturalist (river otters live elsewhere in Champaign County). The swimmers in the Boneyard are muskrats."
    },
    {
     "name": "Beaver",
-    "reason": "No campus records; the nearest beavers are on the Saline Branch at Crystal Lake Park and in Meadowbrook Park. The Boneyard swimmers are muskrats."
+    "reason": "Not on campus: beavers live a mile north at Crystal Lake Park and in Meadowbrook Park, but none have been recorded on the campus itself. The Boneyard swimmers are muskrats."
    },
    {
     "name": "Wild turkey",
@@ -1280,7 +1308,7 @@
    },
    {
     "name": "Goat",
-    "reason": "No campus goats found (no grazing program; not in Animal Sciences facility list)."
+    "reason": "No goats on campus: Animal Sciences keeps cattle, sheep, pigs, poultry and horses, but no goats, and iNaturalist has no goats in C-U. The nearest goats are at Prairie Fruits Farm."
    },
    {
     "name": "Alpaca",
@@ -1309,6 +1337,10 @@
    {
     "name": "Beetles",
     "reason": "Too general: name a kind of beetle (Japanese beetle, lady beetle)."
+   },
+   {
+    "name": "Red squirrel",
+    "reason": "American red squirrels do not live in Champaign-Urbana (no records). The reddish, orange-bellied squirrel on campus is a fox squirrel."
    }
   ]
  },
@@ -1317,7 +1349,7 @@
    "crow/cow and crows/cows are one letter apart; both are exact aliases, so a dropped r lands on Cow",
    "ants vs bats/cats/rats: a first-two-letter swap (abts, acts, arts) fuzzes to Ant",
    "cow (Cow) vs runaway cow / escaped cow (The runaway cow) vs nellie (Illini Nellie): plain cow scores plankton",
-   "squirrel vs fox squirrel vs pinto bean squirrel; red squirrel fuzzes to Squirrel",
+   "squirrel vs fox squirrel vs pinto bean squirrel; red squirrel is rejected (fox squirrel hint); white/albino squirrel is its own answer",
    "hawk (Red-tailed) vs coopers hawk; duck (Mallard) vs wood duck; heron (Great blue) vs night heron; dove (Mourning dove) vs rock dove (Pigeon)",
    "cicada (Cicada) vs cicada killer (Wasp): exact aliases keep them apart",
    "mantis -> antis (dropped m) fuzzes to Ant; rare typo, left as is"
@@ -1325,7 +1357,10 @@
   "closed_or_uncertain": [
    "Pinto Bean (died Oct. 2022; taxidermy on display)",
    "Illini Nellie (died 1940; grave at the Lincoln Avenue Dairy)",
-   "Armadillo: one dead-on-road record on south campus (Aug. 2023); live ones are still rare this far north"
+   "Armadillo: one dead-on-road record on south campus (Aug. 2023); live ones are still rare this far north",
+   "White squirrel: one news report (July 2023, a white squirrel at Washington and Busey); no photo record since, may be gone",
+   "Black-crowned night heron: ten Second Street Basin records, all July-Aug 2022; none since",
+   "Rat: only one unconfirmed iNaturalist record (2022); kept because players will type it"
   ],
   "untiered": []
  }
