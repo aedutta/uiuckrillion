@@ -3,7 +3,7 @@
  "label": "Gone for good",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",
- "scope": "Bars, restaurants, cafés, bakeries and late-night food spots in Champaign, Urbana and Savoy that have closed for good, from any era. A place that reopened or still runs under the same name somewhere in C-U is not gone (it goes to rejected). Chains count once they've left C-U entirely, even if they exist elsewhere; a renamed place counts under its old name. Stores, theaters and venues that weren't bars are out of scope.",
+ "scope": "Bars, restaurants, cafés, bakeries and late-night food spots in Champaign, Urbana and Savoy that have closed for good, from any era. A place that reopened or still runs a restaurant under the same name somewhere in C-U is not gone (it goes to rejected); one whose restaurant closed and lives on only as a food truck or stall counts. Chains count once they've left C-U entirely, even if they exist elsewhere; a renamed place counts under its old name. Stores, theaters and venues that weren't bars are out of scope.",
  "gem": {
   "name": "Mabel's",
   "why": "The two-story music club at 613 E. Green ran from 1978 to 2001 with live bands almost every night. Nirvana played it on its first national tour, and so did Jane's Addiction, Iggy Pop and Joan Jett."
@@ -2371,6 +2371,25 @@
     "https://www.chambanamoms.com/2023/09/23/crumbl-cookies-coming-to-champaign-urbana/",
     "https://wanderlog.com/list/geoCategory/449315"
    ]
+  },
+  {
+   "name": "Watson's Shack & Rail",
+   "aliases": [
+    "Watson's",
+    "Watsons",
+    "Watsons Shack and Rail",
+    "Watson's Shack and Rail",
+    "Watson's Shack & Grill",
+    "Watson's Chicken",
+    "Watsons Chicken"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "Fried chicken restaurant, 211 N. Neil St., downtown Champaign; the restaurant closed, and Watson's lives on only as a food truck",
+   "sources": [
+    "player report, krillion errata sheet, 2026-12-23",
+    "r/UIUC food threads (21 mentions)"
+   ]
   }
  ],
  "excluded": {
@@ -2460,10 +2479,6 @@
    {
     "name": "Espresso Royale",
     "reason": "The Sixth & Daniel café was torn down in 2019, but the C-U cafés stayed open under local owners."
-   },
-   {
-    "name": "Watson's Shack & Rail",
-    "reason": "The downtown restaurant closed in 2026, but its food truck and The Yard stall still run under the name."
    },
    {
     "name": "Qdoba",
