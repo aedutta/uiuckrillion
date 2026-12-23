@@ -1,0 +1,732 @@
+{
+ "prompt": "Name a Mexican restaurant or taco spot in Champaign-Urbana",
+ "label": "Mexican food",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Mexican and Tex-Mex restaurants, taquerias, taco trucks and burrito places in Champaign, Urbana and Savoy, chains included (Chipotle, Qdoba, Taco Bell, Moe's). Places closed in roughly the last ten years count and are marked closed. A chain or multi-location local brand counts once. Mexican bakeries, ice cream shops and grocery stores don't count, except the taqueria counter inside El Progreso; neither do spots outside C-U (Mahomet, Rantoul, Bloomington).",
+ "gem": {
+  "name": "La Bamba",
+  "why": "Six years before the first Chipotle, brothers Ramiro and Antonio Aguas opened La Bamba near the UIUC campus in 1987, selling 'burritos as big as your head.' It grew into a Champaign-based chain with stores in four states."
+ },
+ "too_clever": [
+  "Huaraches Moroleon",
+  "Fernando's",
+  "Burrito King",
+  "Mo's Burritos",
+  "Fiesta Cafe"
+ ],
+ "answers": [
+  {
+   "name": "Chipotle Mexican Grill",
+   "aliases": [
+    "Chipotle",
+    "Chipolte",
+    "Green Street Chipotle",
+    "Chipotle on Green"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Chain; Campustown at 528 E Green St, plus 2037 S Neil St and 903 W Anthony Dr in Champaign",
+   "sources": [
+    "https://locations.chipotle.com/il/champaign",
+    "https://locations.chipotle.com/il/champaign/528-e-green-st"
+   ]
+  },
+  {
+   "name": "Taco Bell",
+   "aliases": [
+    "Tacobell",
+    "Taco Bell on Green",
+    "Green Street Taco Bell"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Chain; Campustown store at 512 E Green St, others on S Neil St, E Anthony Dr and W Springfield Ave",
+   "sources": [
+    "https://locations.tacobell.com/il/champaign.html",
+    "https://locations.tacobell.com/il/champaign/512-e--green-street.html"
+   ]
+  },
+  {
+   "name": "Maize Mexican Grill",
+   "aliases": [
+    "Maize",
+    "Maize Mexican",
+    "Maize at the Station",
+    "Maize on Neil",
+    "Maize on Green",
+    "Maize Union"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Local, owner Armando Sandoval; Illini Union food court, Maize at the Station downtown (since 2017), Maize on Neil (drive-thru) and a food truck. The original First & Green spot closed in 2024 when its building came down. Most-named Mexican spot on r/UIUC",
+   "sources": [
+    "https://union.illinois.edu/food",
+    "https://www.chambanamoms.com/2025/10/01/maize-to-open-second-location-in-champaign/",
+    "https://www.smilepolitely.com/splog/the-new-maize-on-neil-is-open/"
+   ]
+  },
+  {
+   "name": "Qdoba",
+   "aliases": [
+    "Qdoba Mexican Eats",
+    "Qdoba Mexican Grill",
+    "Quedoba",
+    "Qudoba"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Chain; Campustown at 711 S Wright St, back since Nov 2024. Earlier on Green St (closed 2013) and in the Illini Union",
+   "sources": [
+    "https://locations.qdoba.com/us/il/champaign",
+    "https://dailyillini.com/news/2014/09/15/qdoba-to-return-to-campus-in-illini-union-food-court/",
+    "https://cu-citizenaccess.org/2024/01/illini-union-recovering-from-losing-most-of-its-restaurants/"
+   ]
+  },
+  {
+   "name": "Burrito King",
+   "aliases": [
+    "Burrito King Mexican Grill",
+    "Burrito King Green Street",
+    "Tortica's Grill",
+    "Torticas"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "408 E Green St, Campustown; open till about 3 a.m., plus a fleet of trucks",
+   "sources": [
+    "https://www.toasttab.com/local/order/burrito-king",
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://localwiki.org/cu/Burrito_King",
+    "https://www.foodlatenight.com/illinois/champaign"
+   ]
+  },
+  {
+   "name": "Huaraches Moroleon",
+   "aliases": [
+    "Huaraches",
+    "Huaraches Moroleón",
+    "Huraches Moroleon",
+    "Huraches",
+    "Moroleon",
+    "Huaraches Morelon",
+    "Huarache Moroleon"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "805 Philo Rd, Urbana; opened Dec 2012 by David Perez and named for its best-selling dish and his hometown, Moroleón. r/UIUC's go-to 'authentic' answer",
+   "sources": [
+    "https://dailyillini.com/?p=305161",
+    "https://localwiki.org/cu/Huaraches_Morole%C3%B3n",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+   ]
+  },
+  {
+   "name": "Fernando's",
+   "aliases": [
+    "Fernandos",
+    "Fernando's Tacos",
+    "Fernando's Tacos & More",
+    "Fernando's food truck",
+    "Fernandos truck"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Started as a taco truck around 2017 (often by the Union on Wright St or downtown Champaign); first restaurant 2019 at Wright & Daniel, now on Town Center Blvd (Champaign) and at The Yard on Broadway (Urbana)",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-mexican-food/",
+    "https://dailyillini.com/news/2019/04/03/food-truck-opens-new-restaurant/",
+    "https://www.chambanamoms.com/2025/06/09/the-yard-on-broadway-urbana/"
+   ]
+  },
+  {
+   "name": "Moe's Southwest Grill",
+   "aliases": [
+    "Moe's",
+    "Moes",
+    "Moes Southwest",
+    "Moe's Southwest"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Chain; 2041 S Neil St, Champaign",
+   "sources": [
+    "https://locations.moes.com/il/champaign"
+   ]
+  },
+  {
+   "name": "Tacool Tacos",
+   "aliases": [
+    "Tacool",
+    "Tacool Taco",
+    "Ta-cool"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "516 E John St (6th & John), Campustown; cheap tacos and tortas, closed 2023 (J6 Kitchen took the space)",
+   "sources": [
+    "https://www.smilepolitely.com/splog/tacool_serves_mexican_cuisine_in_campustown/",
+    "https://www.smilepolitely.com/splog/j6-kitchen-replaces-tacool-tacos-in-campustown/",
+    "https://www.yelp.com/biz/tacool-tacos-champaign"
+   ]
+  },
+  {
+   "name": "Fiesta Cafe",
+   "aliases": [
+    "Fiesta Café",
+    "Fiesta"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "216 S First St, Champaign, just north of campus; big tacos and 160+ tequilas",
+   "sources": [
+    "https://www.smilepolitely.com/food-drink/good-margaritas-and-big-tacos-at-fiesta-cafe/",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+   ]
+  },
+  {
+   "name": "Mo's Burritos",
+   "aliases": [
+    "Mo's",
+    "Mos",
+    "Mos Burritos",
+    "Mo's Burrito Truck",
+    "Mos Burrito Truck"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Family-run; a truck at Prospect & Bradley (1104 N Prospect Ave) and a restaurant at 705 N Neil St, Champaign. Not the same as Moe's Southwest Grill",
+   "sources": [
+    "https://www.smilepolitely.com/food-drink/quick-and-affordable-mexican-food-at-mos-burritos-food-truck/",
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-mexican-food/",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+   ]
+  },
+  {
+   "name": "Taco Shack",
+   "aliases": [],
+   "tier": "rare",
+   "status": "uncertain",
+   "area": "611 E Green St, Campustown; Pho Cafe's owners switched the spot to tacos in 2021. Last seen on a CUPHD listing in Oct 2024",
+   "sources": [
+    "https://www.c-uphd.org/new-restaurants/champaign-new-opening/taco-shack.html",
+    "https://dailyillini.com/buzz/2021/02/03/taco-shack-offers-convenient-fast-food/"
+   ]
+  },
+  {
+   "name": "El Toro",
+   "aliases": [
+    "El Toro Bravo",
+    "El Toro at the Fields",
+    "El Toro Mexican Restaurant"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Local family of Champaign restaurants: El Toro on S Neil St, El Toro at the Fields and El Toro Bravo on W Springfield Ave (all ranked on Yelp in 2025)",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners",
+    "https://wanderlog.com/list/geoCategory/1269184/best-mexican-foods-and-restaurants-in-champaign-urbana",
+    "https://order.toasttab.com/online/el-toro-bravo-champaign-2561-west-springfield-avenue"
+   ]
+  },
+  {
+   "name": "Dos Reales",
+   "aliases": [
+    "Dos Reales Mexican Restaurant"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "1407 N Prospect Ave, Champaign; huge plates and margaritas",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners",
+    "https://wanderlog.com/list/geoCategory/1269184/best-mexican-foods-and-restaurants-in-champaign-urbana"
+   ]
+  },
+  {
+   "name": "La Mixteca",
+   "aliases": [
+    "La Mixteca Restaurant",
+    "Mixteca",
+    "La Mexiteca"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "510 N Cunningham Ave, Urbana; tortillas made in house, known for birria. Same owners as Panaderia San Miguel",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-mexican-food/",
+    "https://reviews.birdeye.com/la-mixteca-159475248552816",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+   ]
+  },
+  {
+   "name": "Seoul Taco",
+   "aliases": [
+    "Seoul Tacos"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Korean-Mexican chain from St. Louis at 608 S Sixth St, Campustown; opened March 2016 (BOGO burritos), since closed",
+   "sources": [
+    "https://dailyillini.com/features/2016/03/28/seoul-taco-brings-new-korean-mexican-flavor-to-campus",
+    "https://www.smilepolitely.com/splog/seoul_taco_in_campustown_has_closed/"
+   ]
+  },
+  {
+   "name": "The Burrito Lab",
+   "aliases": [
+    "Burrito Lab",
+    "Buritto Lab"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "209 E University Ave, Champaign; last day June 12, 2026",
+   "sources": [
+    "https://www.wandtv.com/news/illinois/champaign-mexican-restaurant-to-close-its-doors-in-june/article_ca9cfcf4-9bd9-47c6-a1a7-94d943abdc05.html",
+    "https://www.smilepolitely.com/food-drink/champaign-urbanas-2026-food-story-abridged/"
+   ]
+  },
+  {
+   "name": "Casa Del Mar",
+   "aliases": [
+    "Casa del Mar Mexican"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "2870 S Philo Rd, Urbana; seafood-leaning Mexican, sister to Las Palmas",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-mexican-food/",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+   ]
+  },
+  {
+   "name": "La Paloma",
+   "aliases": [
+    "La Paloma Food Truck",
+    "La Paloma truck",
+    "Paloma"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Food truck known for tortas, parked on Green St at Third, by the Campustown post office",
+   "sources": [
+    "https://experiencecu.org/experiences/food-and-drink?id=594467",
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/"
+   ]
+  },
+  {
+   "name": "Tres Nopales",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "114 S Race St, downtown Urbana; known for its molcajete. Changed owners in 2026",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-mexican-food/",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners",
+    "https://tresnopales.menufy.com/",
+    "https://www.c-uphd.org/new-restaurants.html?page=9"
+   ]
+  },
+  {
+   "name": "Las Palmas Mexican Grill",
+   "aliases": [
+    "Las Palmas"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "608 W Town Center Blvd, Champaign; same owners as Casa Del Mar",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-mexican-food/",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+   ]
+  },
+  {
+   "name": "Toro Loco",
+   "aliases": [
+    "Loco Toro"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "1601 N Cunningham Ave, Urbana",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners",
+    "https://wanderlog.com/list/geoCategory/1269184/best-mexican-foods-and-restaurants-in-champaign-urbana"
+   ]
+  },
+  {
+   "name": "Encanto",
+   "aliases": [
+    "Encanto Restaurant and Bar",
+    "Encanto Restaurant & Bar"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "115 W Main St, downtown Urbana (old Crane Alley space); Mexican and Peruvian, opened 2023",
+   "sources": [
+    "https://experiencecu.org/things-to-do/food-and-drink?id=640448",
+    "https://www.wcia.com/news/local-news/urbana-community-celebrates-encanto-restaurant-grand-opening/",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+   ]
+  },
+  {
+   "name": "Hacienda Agave",
+   "aliases": [
+    "Hacienda Agave Mexican Grill"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "202 W Anthony Dr, north Champaign; upscale Mexican and cocktails",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-mexican-food/",
+    "https://wanderlog.com/place/details/10699764/hacienda-agave"
+   ]
+  },
+  {
+   "name": "Cactus Grill",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "1405 S Neil St (Stadium Plaza), Champaign; fast-casual burritos and cheap daily specials",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-mexican-food/",
+    "https://menupages.com/cactus-grill/1405-s-neil-st-champaign",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+   ]
+  },
+  {
+   "name": "Juanito's Tacos",
+   "aliases": [
+    "Juanitos",
+    "Juanito's",
+    "Juanitos Tacos",
+    "Juanito's taco truck"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Taco truck in a pink-and-purple mini school bus; has parked on Mathews Ave near Springfield, by the engineering campus. Street tacos by the four-pack",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://gargoyle.uni.illinois.edu/2270/gourmet-gargoyle/juanitos-tacos-food-truck-review/"
+   ]
+  },
+  {
+   "name": "Los Hidalguense",
+   "aliases": [
+    "Los Hidalguenses",
+    "Hidalguense",
+    "Los Hidalguese"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Taco truck at 1040 W Bloomington Rd, Champaign (Bargain Bins / Hunter's Haven lot); Taco Tuesdays and quesabirria Thursdays",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://wanderlog.com/place/details/11676488"
+   ]
+  },
+  {
+   "name": "Tacos Locos at El Progreso",
+   "aliases": [
+    "Tacos Locos",
+    "El Progreso",
+    "El Progreso Tacos Locos"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Taqueria at the El Progreso Mexican grocery on W Bloomington Rd, Champaign; r/UIUC calls it a hidden gem",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbanas-favorite-mexican-food/",
+    "https://order.online/store/-939222/"
+   ]
+  },
+  {
+   "name": "El Rancho Grande II",
+   "aliases": [
+    "El Rancho Grande",
+    "Rancho Grande"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "505 Commerce Dr, Savoy; opened 2019",
+   "sources": [
+    "https://www.chambanamoms.com/2019/10/21/el-rancho-grande-mexican-restaurant-opens-in-savoy/",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners"
+   ]
+  },
+  {
+   "name": "La Bahía Grill",
+   "aliases": [
+    "La Bahia",
+    "La Bahia Grill"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Nayarit-style Mexican seafood, 132 W Church St, downtown Champaign; opened Dec 2021, closed June 2025",
+   "sources": [
+    "https://www.chambanamoms.com/2025/06/26/restaurants-champaign-urbana-openings-closings/",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners",
+    "https://www.chambanamoms.com/2022/04/12/openings-closings-restaurants/"
+   ]
+  },
+  {
+   "name": "Wedge Tequila Bar & Grill",
+   "aliases": [
+    "Wedge",
+    "Wedge Tequila"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "415 N Neil St, downtown Champaign; closed March 2018",
+   "sources": [
+    "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/"
+   ]
+  },
+  {
+   "name": "La Bamba",
+   "aliases": [
+    "La Bamba Mexican Restaurant",
+    "LaBamba",
+    "La Bamba Burritos"
+   ],
+   "tier": "krillion",
+   "status": "uncertain",
+   "area": "Tex-Mex burrito chain founded near campus in 1987 ('burritos as big as your head'), based in Champaign. The campus store is long gone; the last C-U store listed is 1905 Glenn Park Dr in north Champaign",
+   "sources": [
+    "https://en.wikipedia.org/wiki/La_Bamba_Mexican_Restaurant",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-mexican-restaurants-champaign-area-diners",
+    "https://www.foodlatenight.com/illinois/champaign"
+   ]
+  },
+  {
+   "name": "Guerrero Azteca",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Taco truck covering Champaign and Ford counties; tacos 'Mexican or American style'. A second truck was licensed in Aug 2026",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://www.c-uphd.org/new-restaurants.html?page=4"
+   ]
+  },
+  {
+   "name": "Taqueria El Goso",
+   "aliases": [
+    "El Goso"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Orange taco truck from the family behind El Patio, usually at 2202 W John St, Champaign",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/",
+    "https://www.smilepolitely.com/splog/taqueria-el-goso-food-truck-opening-soon-in-champaign-urbana/"
+   ]
+  },
+  {
+   "name": "Cocina Latina",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Mexico City-style street food truck, seen downtown Champaign and at Riggs",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/champaign-urbana-food-trucks/"
+   ]
+  },
+  {
+   "name": "Los Paisas",
+   "aliases": [
+    "Los Paisas Food Truck"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Taco truck at 703 N Cunningham Ave, Urbana",
+   "sources": [
+    "https://order.online/store/-24800598/",
+    "https://www.ubereats.com/store/los-paisas-food-truck/6JNBTvPSVbej6Jb-O0RfUg"
+   ]
+  },
+  {
+   "name": "El Patio",
+   "aliases": [
+    "El Patio Mexican Restaurant"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "2506 Village Green Pl, Champaign; closed Jan 2022 after six years",
+   "sources": [
+    "https://www.chambanamoms.com/2022/04/12/openings-closings-restaurants/"
+   ]
+  },
+  {
+   "name": "The Black Bull",
+   "aliases": [
+    "Black Bull"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Mexican-American, The Crossing, Champaign; closed July 2023",
+   "sources": [
+    "https://www.smilepolitely.com/splog/the-black-bull-restaurant-has-closed-its-doors/"
+   ]
+  },
+  {
+   "name": "Taco John's",
+   "aliases": [
+    "Taco Johns"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Chain; 902 Meijer Dr, Champaign, opened Feb 2017 and closed after about six years",
+   "sources": [
+    "https://www.smilepolitely.com/splog/taco-johns-in-champaign-is-closed/",
+    "https://www.restaurantnews.com/?p=123910"
+   ]
+  },
+  {
+   "name": "Taco Siete",
+   "aliases": [
+    "Taco 7",
+    "Taco Seven"
+   ],
+   "tier": "krillion",
+   "status": "uncertain",
+   "area": "516 E John St, Campustown; the taco spot that followed Tacool, listed as closed",
+   "sources": [
+    "https://www.checkle.com/biz/tacool-champaign"
+   ]
+  },
+  {
+   "name": "Tacos and Arepas House",
+   "aliases": [
+    "Tacos & Arepas House",
+    "Tacos and Arepas"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Tacos and arepas at 2135 S Neil St, Champaign; opened Aug 2026",
+   "sources": [
+    "https://www.c-uphd.org/new-restaurants.html?page=4"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "El Oasis",
+    "reason": "Mexican ice cream and snack shop in Urbana (510 N Cunningham), not a restaurant or taco spot"
+   },
+   {
+    "name": "La Michoacana",
+    "reason": "Mexican ice cream / paleta shop and truck, not a restaurant"
+   },
+   {
+    "name": "Rick's Bakery",
+    "reason": "Urbana bakery; sells tamales and burritos at lunch but is a bakery"
+   },
+   {
+    "name": "San Miguel Panaderia",
+    "reason": "Mexican bakery in Urbana, not a restaurant"
+   },
+   {
+    "name": "Signature Grill",
+    "reason": "Green St fusion bowl spot (Indian, Mediterranean and Mexican), not a Mexican restaurant"
+   },
+   {
+    "name": "El Paraiso",
+    "reason": "Urbana restaurant listed as Latin American, not Mexican"
+   },
+   {
+    "name": "El Desmadre",
+    "reason": "Campustown Mexican restaurant that closed in 2006, outside the ~10-year window"
+   },
+   {
+    "name": "Los Comales",
+    "reason": "Planned taqueria on Springfield Ave from the Burrito Lab family, not open yet (targeting 2027)"
+   },
+   {
+    "name": "Breaking Taco",
+    "reason": "In Mahomet, outside Champaign-Urbana-Savoy"
+   },
+   {
+    "name": "Hacienda Rebollo",
+    "reason": "In Mahomet, outside Champaign-Urbana-Savoy"
+   },
+   {
+    "name": "Canelo's Tacos",
+    "reason": "Food truck mostly in Rantoul and Thomasboro"
+   },
+   {
+    "name": "Ancho & Agave",
+    "reason": "In Bloomington, not C-U"
+   },
+   {
+    "name": "Pablo's Tortilleria y Abarrotes",
+    "reason": "Tortilla shop and grocery on Marketview Dr, Champaign (opened 2026), not a restaurant"
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Velvet Taco",
+    "reason": "No Champaign-Urbana location"
+   },
+   {
+    "name": "Chuy's",
+    "reason": "No Champaign-Urbana location"
+   },
+   {
+    "name": "Del Taco",
+    "reason": "No Champaign-Urbana location"
+   },
+   {
+    "name": "Chili's",
+    "reason": "American casual-dining chain, not a Mexican restaurant"
+   },
+   {
+    "name": "Yatai",
+    "reason": "Sushi burritos and ramen, not Mexican"
+   },
+   {
+    "name": "Cafecito Cubano",
+    "reason": "Cuban food truck, not Mexican"
+   },
+   {
+    "name": "Crane Alley",
+    "reason": "Former Urbana bar; Encanto now has its space"
+   },
+   {
+    "name": "J6 Kitchen",
+    "reason": "Took over Tacool's space but is not a Mexican restaurant"
+   },
+   {
+    "name": "Seven Saints",
+    "reason": "Downtown Champaign bar and grill with tacos on the menu (on ChambanaMoms' taco list), not a Mexican restaurant"
+   },
+   {
+    "name": "Big Grove Tavern",
+    "reason": "Downtown Champaign American restaurant with tacos on the menu, not a Mexican restaurant"
+   },
+   {
+    "name": "Farren's Pub & Eatery",
+    "reason": "Downtown Champaign pub with tacos on the menu, not a Mexican restaurant"
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "Mo's / Mos (Mo's Burritos) vs Moe's / Moes (Moe's Southwest Grill): kept apart. Both are too short for fuzzy matching, so only exact spellings land. The late_night_food list aliases Moe's to Mo's Burritos; shareAliases skips it here because it collides",
+   "Tacool Tacos vs Taco Siete: same address (516 E John St), different businesses",
+   "El Toro vs Toro Loco: separate answers (Toro Loco is a different Urbana restaurant)",
+   "La Bamba vs La Bahia: two letters apart; typo test checks them",
+   "Paloma (La Paloma) added as a short form; no other answer uses it"
+  ],
+  "closed_or_uncertain": [
+   "Taco Shack: uncertain; last confirmation is an Oct 2024 CUPHD listing",
+   "Taco Siete: only one directory (checkle) names it, as Tacool's successor at 516 E John St, marked closed; r/UIUC calls it 'Taco 7'. The checker could not reopen that page (bot wall)",
+   "La Bamba: uncertain; on Stacker's Feb 2025 Yelp list and a late-night directory at 1905 Glenn Park Dr, but the chain's website domain now redirects to unrelated sites",
+   "El Toro: three Champaign stores were on Yelp in Feb 2025; the builder saw the S Neil St one listed closed, which the checker could not confirm",
+   "Taco John's: closing year inferred (opened Feb 2017, 'more than six years'), roughly 2023",
+   "The Burrito Lab: closing (June 12, 2026) rests on WAND and Smile Politely links the checker could not reopen (404/403); the gone_cu_spots list cites the same",
+   "Maize on Green closed 2024, but Maize stays open (Union, Station, Neil St)",
+   "Tacos and Arepas House: only source is the CUPHD new-openings list (Aug 2026)"
+  ],
+  "untiered": []
+ }
+}

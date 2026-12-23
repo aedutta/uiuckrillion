@@ -1,0 +1,1332 @@
+{
+ "prompt": "Name an animal you might see on campus",
+ "label": "Campus animal",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Animals someone could really see on or right around the UIUC campus: wildlife (iNaturalist records from Green St to the Arboretum), animals at the university farms and Vet Med (cows, horses, pigs, sheep, chickens), therapy dogs and cats, and famous individual campus animals. Each answer is a kind of animal or a named individual. Generic words (bird, bug) and mascots or symbols are turned down.",
+ "gem": {
+  "name": "Illini Nellie",
+  "why": "A Brown Swiss cow who set milk records 12 years running in the 1930s. When she died in 1940 she became one of only two Illini officially buried on campus. Her grave and marker are at the Lincoln Avenue Dairy; the other grave is regent John Milton Gregory's, by Altgeld Hall."
+ },
+ "too_clever": [
+  "Canada goose",
+  "Red-tailed hawk",
+  "The runaway cow (2026)"
+ ],
+ "answers": [
+  {
+   "name": "Squirrel",
+   "aliases": [
+    "squirrels",
+    "gray squirrel",
+    "grey squirrel",
+    "eastern gray squirrel",
+    "quad squirrel",
+    "quad squirrels"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Eastern gray squirrels, brought to campus on purpose in 1901; 548 campus iNaturalist records",
+   "sources": [
+    "https://las.illinois.edu/news/2023-09-06/squirrel-experiment",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=46017"
+   ]
+  },
+  {
+   "name": "Rabbit",
+   "aliases": [
+    "rabbits",
+    "bunny",
+    "bunnies",
+    "cottontail",
+    "eastern cottontail",
+    "cottontail rabbit"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Eastern cottontails on every lawn; red-fox prey in a campus camera-trap study",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=43111",
+    "https://www.eaglehill.us/urna-pdfs-regular/urna-066-Allen.pdf"
+   ]
+  },
+  {
+   "name": "Canada goose",
+   "aliases": [
+    "goose",
+    "geese",
+    "canada geese",
+    "canadian goose",
+    "canadian geese",
+    "gosling",
+    "goslings"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Nests by campus ponds and the Boneyard; hisses at students March-May",
+   "sources": [
+    "https://dailyillini.com/news-stories/university-news/campus-life/2025/05/03/nuisance-or-neighbor-campus-geese",
+    "https://dailyillini.com/life_and_culture-stories/education-campus-life/2025/12/05/campus-habitats-support-massive-bird-migration",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=7089"
+   ]
+  },
+  {
+   "name": "Cow",
+   "aliases": [
+    "cows",
+    "cattle",
+    "dairy cow",
+    "dairy cows",
+    "beef cattle",
+    "calf",
+    "calves",
+    "steer",
+    "holstein",
+    "bull",
+    "bulls"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "About 100 Holsteins at the Lincoln Avenue Dairy, beef cattle at the Beef and Sheep Field Lab; one ran loose to the Quad in 2026",
+   "sources": [
+    "https://ansc.illinois.edu/about/facilities/lincoln-avenue-dairy",
+    "https://ansc.illinois.edu/about/facilities/beef-and-sheep-research-field-laboratory",
+    "https://abc7chicago.com/post/cow-runs-loose-university-illinois-campus-urbana-champaign-school-officials-say/19000482/"
+   ]
+  },
+  {
+   "name": "Duck",
+   "aliases": [
+    "ducks",
+    "mallard",
+    "mallards",
+    "mallard duck",
+    "duckling",
+    "ducklings"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Mallards on the Boneyard, campus ponds and Arboretum",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=6930"
+   ]
+  },
+  {
+   "name": "Dog",
+   "aliases": [
+    "dogs",
+    "therapy dog",
+    "therapy dogs",
+    "puppy",
+    "puppies",
+    "doggo"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Therapy dogs (CU Canine Connection) at the UGL, Grainger and Funk ACES during finals, plus every dog walked across the Quad",
+   "sources": [
+    "https://publish.illinois.edu/undergradlibrary/tag/therapy-dogs/",
+    "https://publish.illinois.edu/undergradlibrary/2014/05/05/3821/"
+   ]
+  },
+  {
+   "name": "Red-tailed hawk",
+   "aliases": [
+    "hawk",
+    "hawks",
+    "red tail hawk",
+    "redtail",
+    "red-tail"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "The big hawk on campus light poles and trees; 145 campus iNaturalist records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=5212",
+    "https://vetmed.illinois.edu/wildlife"
+   ]
+  },
+  {
+   "name": "Raccoon",
+   "aliases": [
+    "raccoons",
+    "racoon",
+    "racoons",
+    "trash panda"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Night-time regular; one of the most common Wildlife Medical Clinic patients",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=41663",
+    "https://vetmed.illinois.edu/wildlife"
+   ]
+  },
+  {
+   "name": "Chipmunk",
+   "aliases": [
+    "chipmunks",
+    "eastern chipmunk"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Darts around building foundations and the Arboretum",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=46217"
+   ]
+  },
+  {
+   "name": "Pigeon",
+   "aliases": [
+    "pigeons",
+    "rock pigeon",
+    "rock dove"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Rock pigeons on campus building ledges",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=3017"
+   ]
+  },
+  {
+   "name": "Robin",
+   "aliases": [
+    "robins",
+    "american robin"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "On every lawn from March on",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=12727"
+   ]
+  },
+  {
+   "name": "Cardinal",
+   "aliases": [
+    "cardinals",
+    "northern cardinal",
+    "red cardinal"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Illinois' state bird, year-round on campus",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=9083"
+   ]
+  },
+  {
+   "name": "Crow",
+   "aliases": [
+    "crows",
+    "american crow"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Year-round; 100+ campus iNaturalist records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=8021"
+   ]
+  },
+  {
+   "name": "Horse",
+   "aliases": [
+    "horses",
+    "pony",
+    "foal",
+    "horse farm"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "U of I Horse Farm on St. Mary's Road, where the Vet Med and Animal Sciences herds were combined",
+   "sources": [
+    "https://aces.illinois.edu/node/2865",
+    "https://horsefarm.illinois.edu/contact/",
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=47790"
+   ]
+  },
+  {
+   "name": "Bee",
+   "aliases": [
+    "bees",
+    "honey bee",
+    "honeybee",
+    "honey bees",
+    "bumble bee",
+    "bumblebee",
+    "bumblebees",
+    "carpenter bee"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Bee Campus USA since 2018 (first in the Big Ten); Beekeeping Club hives at the Student Sustainable Farm",
+   "sources": [
+    "https://fs.illinois.edu/bees-and-pollinators/",
+    "https://isee.illinois.edu/part-of-pollin-nation-beekeeper-clubs-charges-benefit-farm-environment/",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=118970",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=47219"
+   ]
+  },
+  {
+   "name": "Mosquito",
+   "aliases": [
+    "mosquitoes",
+    "mosquitos",
+    "skeeter"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Boneyard and Arboretum ponds in late summer",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=52134"
+   ]
+  },
+  {
+   "name": "Groundhog",
+   "aliases": [
+    "groundhogs",
+    "woodchuck",
+    "woodchucks"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Burrows under campus shrubs and the Arboretum; 70+ campus iNaturalist records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=46095"
+   ]
+  },
+  {
+   "name": "Opossum",
+   "aliases": [
+    "possum",
+    "possums",
+    "opossums",
+    "virginia opossum"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Night-time wanderer; a common Wildlife Medical Clinic patient",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=42652",
+    "https://vetmed.illinois.edu/wildlife"
+   ]
+  },
+  {
+   "name": "Skunk",
+   "aliases": [
+    "skunks",
+    "striped skunk"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Smelled more than seen, on S. Goodwin and S. First",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=41880"
+   ]
+  },
+  {
+   "name": "Red fox",
+   "aliases": [
+    "fox",
+    "foxes",
+    "red foxes"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "A pair raised kits under an unused campus barn in spring 2022 (camera-trap study)",
+   "sources": [
+    "https://www.eaglehill.us/urna-pdfs-regular/urna-066-Allen.pdf",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=42069"
+   ]
+  },
+  {
+   "name": "Deer",
+   "aliases": [
+    "white-tailed deer",
+    "whitetail deer",
+    "whitetail",
+    "fawn"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Mostly south campus: Arboretum and farm fields",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=42223"
+   ]
+  },
+  {
+   "name": "Bat",
+   "aliases": [
+    "bats",
+    "big brown bat"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Big brown and eastern red bats at dusk; the Champaign-Urbana Bat Survey tracks them around town",
+   "sources": [
+    "https://wildlife.nres.illinois.edu/cubs/",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=40268"
+   ]
+  },
+  {
+   "name": "Owl",
+   "aliases": [
+    "owls",
+    "great horned owl",
+    "screech owl",
+    "eastern screech owl"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Great horned and screech owls in campus trees and the Arboretum",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=20044",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=19765"
+   ]
+  },
+  {
+   "name": "Great blue heron",
+   "aliases": [
+    "heron",
+    "herons",
+    "blue heron"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Fishes the Boneyard and Arboretum ponds",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=4956"
+   ]
+  },
+  {
+   "name": "Woodpecker",
+   "aliases": [
+    "woodpeckers",
+    "downy woodpecker",
+    "red-bellied woodpecker"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Downy and red-bellied woodpeckers in Quad trees",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=792988"
+   ]
+  },
+  {
+   "name": "Blue jay",
+   "aliases": [
+    "blue jays",
+    "bluejay",
+    "jay"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Loud year-round resident",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=8229"
+   ]
+  },
+  {
+   "name": "Mourning dove",
+   "aliases": [
+    "dove",
+    "doves",
+    "mourning doves",
+    "morning dove"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Cooing on rooftops and wires",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=3454"
+   ]
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [
+    "sparrows",
+    "house sparrow",
+    "house sparrows"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "House sparrows, plus migrant sparrows in fall",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=13858"
+   ]
+  },
+  {
+   "name": "Red-winged blackbird",
+   "aliases": [
+    "blackbird",
+    "blackbirds",
+    "red winged blackbird",
+    "redwing"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Sings from campus wetlands in spring; dive-bombs anything near its nest",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=9744"
+   ]
+  },
+  {
+   "name": "Hummingbird",
+   "aliases": [
+    "hummingbirds",
+    "ruby-throated hummingbird"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Ruby-throats in campus gardens, May-September",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=6432"
+   ]
+  },
+  {
+   "name": "Pig",
+   "aliases": [
+    "pigs",
+    "swine",
+    "piglet",
+    "piglets",
+    "hog",
+    "hogs"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Swine Research Center and piglet labs run by Animal Sciences",
+   "sources": [
+    "https://ansc.illinois.edu/about/facilities"
+   ]
+  },
+  {
+   "name": "Sheep",
+   "aliases": [
+    "lamb",
+    "lambs"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "About 100 sheep at the Beef and Sheep Research Field Laboratory",
+   "sources": [
+    "https://ansc.illinois.edu/about/facilities/beef-and-sheep-research-field-laboratory"
+   ]
+  },
+  {
+   "name": "Chicken",
+   "aliases": [
+    "chickens",
+    "hen",
+    "hens",
+    "rooster",
+    "poultry"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "U of I Poultry Research Farm, S. Race St.",
+   "sources": [
+    "https://ansc.illinois.edu/about/facilities/poultry-research-farm"
+   ]
+  },
+  {
+   "name": "Cat",
+   "aliases": [
+    "cats",
+    "kitten",
+    "kitty",
+    "therapy cat",
+    "therapy cats"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Therapy cats Wyatt and Herbie joined the finals-week therapy dogs at the UGL and Funk ACES; outdoor cats around Urbana",
+   "sources": [
+    "https://publish.illinois.edu/undergradlibrary/tag/therapy-cats/",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=118552"
+   ]
+  },
+  {
+   "name": "Turtle",
+   "aliases": [
+    "turtles",
+    "pond slider",
+    "red-eared slider",
+    "painted turtle",
+    "snapping turtle",
+    "snapper",
+    "softshell",
+    "spiny softshell",
+    "musk turtle",
+    "map turtle",
+    "false map turtle"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "At least eight species in the Arboretum ponds; the INHS PaCE lab trapped six kinds in 2023",
+   "sources": [
+    "https://pace.inhs.illinois.edu/?p=1068",
+    "https://arboretum.illinois.edu/the-ponds/",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=39532"
+   ]
+  },
+  {
+   "name": "Frog",
+   "aliases": [
+    "frogs",
+    "toad",
+    "toads",
+    "bullfrog",
+    "american toad"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Bullfrogs and toads at the Arboretum ponds",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=20979",
+    "https://arboretum.illinois.edu/the-ponds/"
+   ]
+  },
+  {
+   "name": "Garter snake",
+   "aliases": [
+    "snake",
+    "snakes",
+    "garden snake",
+    "plains garter snake",
+    "garter snakes"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Plains garter snakes, a prairie remnant population on the Boneyard banks that herpetology classes study",
+   "sources": [
+    "https://kaitmkarl.github.io/posts/2025/05/blog-post-1",
+    "https://will.illinois.edu/environmentalalmanac/program/a-love-of-life-even-snakes",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=28378"
+   ]
+  },
+  {
+   "name": "Cicada",
+   "aliases": [
+    "cicadas"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Annual cicadas buzz in campus trees in August",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=50186",
+    "https://extension.illinois.edu/insects/cicadas"
+   ]
+  },
+  {
+   "name": "Firefly",
+   "aliases": [
+    "fireflies",
+    "lightning bug",
+    "lightning bugs"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Quad and Arboretum lawns on June nights",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=47731"
+   ]
+  },
+  {
+   "name": "Monarch butterfly",
+   "aliases": [
+    "monarch",
+    "monarchs",
+    "butterfly",
+    "butterflies"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Migrates through the campus pollinator plantings in late summer; 137 campus iNaturalist records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=48662",
+    "https://fs.illinois.edu/bees-and-pollinators/"
+   ]
+  },
+  {
+   "name": "Dragonfly",
+   "aliases": [
+    "dragonflies",
+    "damselfly",
+    "damselflies"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Over the Boneyard and Arboretum ponds",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=47927"
+   ]
+  },
+  {
+   "name": "Ladybug",
+   "aliases": [
+    "ladybugs",
+    "lady beetle",
+    "asian lady beetle",
+    "ladybird"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Asian lady beetles swarm buildings in fall",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=48484"
+   ]
+  },
+  {
+   "name": "Wasp",
+   "aliases": [
+    "wasps",
+    "yellowjacket",
+    "yellow jacket",
+    "yellowjackets",
+    "hornet",
+    "hornets",
+    "cicada killer",
+    "cicada killers",
+    "cicada killer wasp"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Huge cicada killers dig in campus lawns in July (50+ records); yellowjackets at trash cans",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=61356",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=51954"
+   ]
+  },
+  {
+   "name": "Moth",
+   "aliases": [
+    "moths"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Tiger moths and cloverworm moths at building lights; 2,400+ campus moth and butterfly records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=47157"
+   ]
+  },
+  {
+   "name": "Fly",
+   "aliases": [
+    "flies",
+    "flys",
+    "housefly",
+    "house fly",
+    "house flies"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Houseflies and greenbottles; 1,700+ campus fly records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=47822",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=120156"
+   ]
+  },
+  {
+   "name": "Ant",
+   "aliases": [
+    "ants"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Sidewalk cracks everywhere",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=47336"
+   ]
+  },
+  {
+   "name": "Spider",
+   "aliases": [
+    "spiders"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "1,000+ campus iNaturalist records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=47118"
+   ]
+  },
+  {
+   "name": "Cockroach",
+   "aliases": [
+    "cockroaches",
+    "roach",
+    "roaches",
+    "american cockroach"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "American cockroaches around older campus buildings",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=82231"
+   ]
+  },
+  {
+   "name": "Earthworm",
+   "aliases": [
+    "earthworms",
+    "worm",
+    "worms"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "On the sidewalks after a heavy rain",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=69758"
+   ]
+  },
+  {
+   "name": "Mouse",
+   "aliases": [
+    "mice",
+    "house mouse",
+    "field mouse",
+    "deer mouse",
+    "lab mouse",
+    "lab mice"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "House and deer mice",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=44705",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=44396"
+   ]
+  },
+  {
+   "name": "Rat",
+   "aliases": [
+    "rats",
+    "brown rat",
+    "norway rat",
+    "lab rat",
+    "lab rats"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Brown rats, occasional",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=44576"
+   ]
+  },
+  {
+   "name": "The runaway cow (2026)",
+   "aliases": [
+    "runaway cow",
+    "escaped cow",
+    "loose cow",
+    "cow on the loose",
+    "quad cow",
+    "the escaped cow",
+    "vet med cow"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Got loose at the Vet Med Large Animal Clinic on Apr. 29, 2026, ran through Mount Hope Cemetery and was caught by Foellinger",
+   "sources": [
+    "https://abc7chicago.com/post/cow-runs-loose-university-illinois-campus-urbana-champaign-school-officials-say/19000482/",
+    "https://www.cbsnews.com/chicago/news/cow-university-of-illinois/",
+    "https://ipmnewsroom.org/bovine-brouhaha-at-the-u-of-i-campus-cow-caper-ends-calmly/"
+   ]
+  },
+  {
+   "name": "Fox squirrel",
+   "aliases": [
+    "fox squirrels",
+    "eastern fox squirrel"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "The bigger, orange-bellied squirrel; campus iNaturalist logs about 4 for every 548 grays",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=46020"
+   ]
+  },
+  {
+   "name": "Pinto Bean",
+   "aliases": [
+    "pinto bean squirrel",
+    "pinto",
+    "piebald squirrel",
+    "pinto bean the squirrel"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Piebald gray squirrel and unofficial campus mascot; killed by a car on Springfield Ave in Oct. 2022, then shown stuffed at the Natural History Building",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pinto_Bean_(squirrel)"
+   ]
+  },
+  {
+   "name": "Cooper's hawk",
+   "aliases": [
+    "coopers hawk",
+    "cooper hawk",
+    "coopers hawks"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Smaller hawk that hunts doves and songbirds on campus",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=1579017"
+   ]
+  },
+  {
+   "name": "Peregrine falcon",
+   "aliases": [
+    "falcon",
+    "falcons",
+    "peregrine",
+    "peregrines"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "For years a peregrine wintered on Campustown high-rises (Illini Tower, Sherman Hall); still logged on Green St and Third St",
+   "sources": [
+    "https://will.illinois.edu/environmentalalmanac/program/federal-policy-the-foundation-for-a-wildlife-success",
+    "https://environmentalalmanac.blogspot.com/2010/01/eagle-scout-project-aims-to-attract.html",
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=4647"
+   ]
+  },
+  {
+   "name": "Muskrat",
+   "aliases": [
+    "muskrats"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Has colonized the naturalized stretch of the Boneyard on campus",
+   "sources": [
+    "https://will.illinois.edu/environmentalalmanac/program/muskrat-love",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=45763"
+   ]
+  },
+  {
+   "name": "Coyote",
+   "aliases": [
+    "coyotes"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Logged on the South Farms fields along Windsor Rd and S. Lincoln Ave, and once at the Arboretum",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=42051"
+   ]
+  },
+  {
+   "name": "Turkey vulture",
+   "aliases": [
+    "vulture",
+    "vultures",
+    "buzzard",
+    "buzzards"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Soars over campus April-October",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=4756"
+   ]
+  },
+  {
+   "name": "Bald eagle",
+   "aliases": [
+    "eagle",
+    "eagles",
+    "bald eagles"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Rare flyover; logged over Armory Ave in March 2026",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=5305"
+   ]
+  },
+  {
+   "name": "Starling",
+   "aliases": [
+    "starlings",
+    "european starling"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Noisy flocks on campus lawns",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=14850"
+   ]
+  },
+  {
+   "name": "Finch",
+   "aliases": [
+    "finches",
+    "goldfinch",
+    "goldfinches",
+    "american goldfinch",
+    "house finch",
+    "house finches"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "House finches and American goldfinches, 240+ campus iNaturalist records between them",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=145310",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=199840"
+   ]
+  },
+  {
+   "name": "Wood duck",
+   "aliases": [
+    "wood ducks"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Showy duck of the Arboretum ponds and Boneyard",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=7107"
+   ]
+  },
+  {
+   "name": "Warbler",
+   "aliases": [
+    "warblers"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Migrant warblers rest in Quad and Arboretum trees each spring and fall; more than 20 species logged on campus",
+   "sources": [
+    "https://dailyillini.com/life_and_culture-stories/education-campus-life/2025/12/05/campus-habitats-support-massive-bird-migration",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=145233"
+   ]
+  },
+  {
+   "name": "Chimney swift",
+   "aliases": [
+    "chimney swifts",
+    "swift",
+    "swifts"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Twittering cigar-shaped birds over campus, summer",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=6571"
+   ]
+  },
+  {
+   "name": "Praying mantis",
+   "aliases": [
+    "mantis",
+    "mantises",
+    "mantids",
+    "carolina mantis"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Carolina mantises on campus plantings in fall",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=119989"
+   ]
+  },
+  {
+   "name": "Japanese beetle",
+   "aliases": [
+    "japanese beetles"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Shiny green beetles chewing leaves in July",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=67760"
+   ]
+  },
+  {
+   "name": "Stink bug",
+   "aliases": [
+    "stink bugs",
+    "stinkbug",
+    "brown marmorated stink bug"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Crawls indoors in fall",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=81923"
+   ]
+  },
+  {
+   "name": "Fish",
+   "aliases": [
+    "koi",
+    "koi fish",
+    "goldfish",
+    "minnow",
+    "minnows",
+    "creek chub",
+    "bluegill"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Koi and sunfish in the Arboretum ponds; creek chubs in the Boneyard",
+   "sources": [
+    "https://arboretum.illinois.edu/the-ponds/",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=58662",
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=58612"
+   ]
+  },
+  {
+   "name": "Illini Nellie",
+   "aliases": [
+    "nellie",
+    "nellie the cow",
+    "illini nellie the cow"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Record-setting Brown Swiss cow (1927-1940), buried at the Lincoln Avenue Dairy; her descendants carried her name on in the U of I dairy herd",
+   "sources": [
+    "https://uiaa.org/2023/09/12/illini-411-whys-there-a-cow-buried-on-campus/",
+    "https://uiaa.org/2013/06/13/the-land-of-milk-and-nellie/",
+    "https://dailyillini.com/?p=34786"
+   ]
+  },
+  {
+   "name": "Black-crowned night heron",
+   "aliases": [
+    "night heron",
+    "night herons",
+    "black crowned night heron"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Seen at the Boneyard basin at Second and Clark, Campustown",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=4981"
+   ]
+  },
+  {
+   "name": "Mink",
+   "aliases": [
+    "minks",
+    "american mink"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Logged at the South Farms by the Moorman Swine Center, and along Urbana creeks",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=1264432"
+   ]
+  },
+  {
+   "name": "Sandhill crane",
+   "aliases": [
+    "sandhill cranes",
+    "crane",
+    "cranes"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Migrating flocks pass over campus in March and November",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.125&nelng=-88.200&swlat=40.075&swlng=-88.250&taxon_id=508048"
+   ]
+  },
+  {
+   "name": "Wheel bug",
+   "aliases": [
+    "wheel bugs",
+    "assassin bug"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Spiky assassin bug, the most-logged insect on campus iNaturalist",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=48957"
+   ]
+  },
+  {
+   "name": "Killdeer",
+   "aliases": [
+    "killdeers"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Loud plover of campus fields and open lots",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=4793"
+   ]
+  },
+  {
+   "name": "Grasshopper",
+   "aliases": [
+    "grasshoppers",
+    "differential grasshopper"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Big differential grasshoppers in campus plantings, late summer; 340+ campus records",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=67688"
+   ]
+  },
+  {
+   "name": "House centipede",
+   "aliases": [
+    "centipede",
+    "centipedes",
+    "house centipedes"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "The leggy indoor centipede of older dorms and Campustown apartments",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=49552"
+   ]
+  },
+  {
+   "name": "Common grackle",
+   "aliases": [
+    "grackle",
+    "grackles",
+    "common grackles"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Glossy, yellow-eyed blackbird strutting on campus lawns",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=9602"
+   ]
+  },
+  {
+   "name": "Boxelder bug",
+   "aliases": [
+    "boxelder bugs",
+    "box elder bug",
+    "box elder bugs",
+    "box-elder bug"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Red-and-black bugs that cluster on sunny building walls in fall",
+   "sources": [
+    "https://www.inaturalist.org/observations?nelat=40.118&nelng=-88.215&swlat=40.090&swlng=-88.240&taxon_id=53227"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "Koi at Allerton",
+    "reason": "Allerton Park is a university property in Monticello, 25 miles away, not campus."
+   },
+   {
+    "name": "UIC peregrine falcons",
+    "reason": "The University Hall falcon cam is at UIC in Chicago; the Urbana peregrines are counted separately."
+   },
+   {
+    "name": "Armadillo",
+    "reason": "The only campus-area record is a roadkill one on S. Lincoln Ave in 2023; no live sighting on campus yet."
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Chief Illiniwek",
+    "reason": "A retired symbol, not an animal."
+   },
+   {
+    "name": "Illini mascot",
+    "reason": "Not an animal."
+   },
+   {
+    "name": "Bird",
+    "reason": "Too general: name a kind of bird."
+   },
+   {
+    "name": "Bug",
+    "reason": "Too general: name a kind of insect."
+   },
+   {
+    "name": "Insect",
+    "reason": "Too general: name a kind of insect."
+   },
+   {
+    "name": "Black squirrel",
+    "reason": "No documented black squirrels on the Urbana campus; the campus grays are all the usual color (Pinto Bean was piebald)."
+   },
+   {
+    "name": "Albino squirrel",
+    "reason": "Campus has no albino squirrel; Pinto Bean was piebald, not albino."
+   },
+   {
+    "name": "Otter",
+    "reason": "No confirmed otter on the Boneyard; the swimmers people see there are muskrats."
+   },
+   {
+    "name": "Beaver",
+    "reason": "No campus records; the nearest beavers are on the Saline Branch at Crystal Lake Park and in Meadowbrook Park. The Boneyard swimmers are muskrats."
+   },
+   {
+    "name": "Wild turkey",
+    "reason": "No iNaturalist records on or around campus."
+   },
+   {
+    "name": "Turkey",
+    "reason": "No wild turkeys recorded on or around campus (the turkey vulture is a different bird)."
+   },
+   {
+    "name": "Goat",
+    "reason": "No campus goats found (no grazing program; not in Animal Sciences facility list)."
+   },
+   {
+    "name": "Alpaca",
+    "reason": "Only at off-campus farms."
+   },
+   {
+    "name": "Lion",
+    "reason": "Zoo animal."
+   },
+   {
+    "name": "Bear",
+    "reason": "No bears in Champaign County."
+   },
+   {
+    "name": "Seagull",
+    "reason": "Very rare on campus (two gull records)."
+   },
+   {
+    "name": "Songbird",
+    "reason": "Too general: name a kind of bird."
+   },
+   {
+    "name": "Beetle",
+    "reason": "Too general: name a kind of beetle (Japanese beetle, lady beetle)."
+   },
+   {
+    "name": "Beetles",
+    "reason": "Too general: name a kind of beetle (Japanese beetle, lady beetle)."
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "crow/cow and crows/cows are one letter apart; both are exact aliases, so a dropped r lands on Cow",
+   "ants vs bats/cats/rats: a first-two-letter swap (abts, acts, arts) fuzzes to Ant",
+   "cow (Cow) vs runaway cow / escaped cow (The runaway cow) vs nellie (Illini Nellie): plain cow scores plankton",
+   "squirrel vs fox squirrel vs pinto bean squirrel; red squirrel fuzzes to Squirrel",
+   "hawk (Red-tailed) vs coopers hawk; duck (Mallard) vs wood duck; heron (Great blue) vs night heron; dove (Mourning dove) vs rock dove (Pigeon)",
+   "cicada (Cicada) vs cicada killer (Wasp): exact aliases keep them apart",
+   "mantis -> antis (dropped m) fuzzes to Ant; rare typo, left as is"
+  ],
+  "closed_or_uncertain": [
+   "Pinto Bean (died Oct. 2022; taxidermy on display)",
+   "Illini Nellie (died 1940; grave at the Lincoln Avenue Dairy)",
+   "Armadillo: one dead-on-road record on south campus (Aug. 2023); live ones are still rare this far north"
+  ],
+  "untiered": []
+ }
+}

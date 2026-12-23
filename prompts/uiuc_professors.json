@@ -1,0 +1,4035 @@
+{
+ "prompt": "Name a UIUC professor every Illini has heard of",
+ "label": "Famous prof",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Current and past UIUC faculty and lecturers, named by their public academic role only. The backbone is the instructors who taught the most undergraduates since 2020 (big intro and required courses, from the UIUC GPA dataset), each checked on an illinois.edu department directory, plus teaching legends from before 2020 and famous faculty from history (Nobel laureates, inventors, people campus buildings are named after). TAs, coaches, administrators who never held a faculty role, and alumni who never taught here do not count.",
+ "gem": {
+  "name": "Isabel Bevier",
+  "why": "Every Illini has walked past Bevier Hall or grabbed food at Bevier Cafe, but few know Bevier was a professor: she built Illinois' household science (home economics) program starting in 1900, and the building is named for her."
+ },
+ "too_clever": [
+  "John Bardeen",
+  "Nick Holonyak Jr.",
+  "Wade Fagen-Ulmschneider",
+  "Jeff Erickson"
+ ],
+ "answers": [
+  {
+   "name": "Karle Flanagan",
+   "aliases": [
+    "Karle",
+    "Prof Karle",
+    "Professor Karle",
+    "Flanagan",
+    "Prof Flanagan",
+    "Professor Flanagan",
+    "Dr. Flanagan"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "STAT 100, STAT 107; Statistics",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/kflan",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Bhagya Gunasekera",
+   "aliases": [
+    "Mutha Gunasekera",
+    "Gunasekara",
+    "Gunesekera",
+    "Gunasekera",
+    "Prof Gunasekera",
+    "Professor Gunasekera",
+    "Dr. Gunasekera"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "CHEM 102, CHEM 103; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/mmg",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Geoffrey Challen",
+   "aliases": [
+    "Geoff Challen",
+    "Challen",
+    "Prof Challen",
+    "Professor Challen",
+    "Dr. Challen"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "CS 124, CS 125; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/challen",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Wade Fagen-Ulmschneider",
+   "aliases": [
+    "Wade",
+    "Prof Wade",
+    "Wade Fagen",
+    "Fagen",
+    "Fagen-Ulmschneider",
+    "Fagen Ulmschneider",
+    "Ulmschneider",
+    "Wade Fagen Ulmschneider",
+    "Fagan",
+    "Prof Fagen-Ulmschneider",
+    "Professor Fagen-Ulmschneider",
+    "Dr. Fagen-Ulmschneider"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "CS 225, CS 107/STAT 107; Computer Science (also made the UIUC GPA visualizations)",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/waf",
+    "https://waf.cs.illinois.edu/visualizations/Grade-Disparities-and-Accolades-by-Instructor/"
+   ]
+  },
+  {
+   "name": "John Leveritt",
+   "aliases": [
+    "John M. Leveritt III",
+    "Leveritt",
+    "Prof Leveritt",
+    "Professor Leveritt",
+    "Dr. Leveritt"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CHEM 103, CHEM 101; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/leveritt",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Kelly Marville",
+   "aliases": [
+    "Marville",
+    "Prof Marville",
+    "Professor Marville",
+    "Dr. Marville"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CHEM 105, CHEM 102; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/marville",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Tina Huang",
+   "aliases": [
+    "Huang",
+    "Prof Huang",
+    "Professor Huang",
+    "Dr. Huang"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CHEM 103, CHEM 102; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/thhuang",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jordan Axelson",
+   "aliases": [
+    "Axelsen",
+    "Axelson",
+    "Prof Axelson",
+    "Professor Axelson",
+    "Dr. Axelson"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CHEM 232; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/axelson2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Carl Evans",
+   "aliases": [
+    "Graham Evans",
+    "G. Carl Evans",
+    "Graham Carl Evans",
+    "Evans",
+    "Prof Evans",
+    "Professor Evans",
+    "Dr. Evans"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CS 225, CS 173; Computer Science",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/gcevans",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Michael Nowak",
+   "aliases": [
+    "Mike Nowak",
+    "Nowak",
+    "Prof Nowak",
+    "Professor Nowak",
+    "Dr. Nowak"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CS 128; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/mnowak1",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jose Vazquez",
+   "aliases": [
+    "Vasquez",
+    "Vazquez",
+    "Prof Vazquez",
+    "Professor Vazquez",
+    "Dr. Vazquez"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "ECON 103, ECON 102; Economics",
+   "sources": [
+    "https://economics.illinois.edu/profile/vazquezj",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Tim Stelzer",
+   "aliases": [
+    "Timothy Stelzer",
+    "Stelzer",
+    "Prof Stelzer",
+    "Professor Stelzer",
+    "Dr. Stelzer"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "PHYS 211, PHYS 212; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/tstelzer",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Brad Solomon",
+   "aliases": [
+    "Bradley Solomon",
+    "Solomon",
+    "Prof Solomon",
+    "Professor Solomon",
+    "Dr. Solomon"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CS 225; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/bradsol",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Lawrence Angrave",
+   "aliases": [
+    "Laurence Angrave",
+    "Angrave",
+    "Prof Angrave",
+    "Professor Angrave",
+    "Dr. Angrave"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CS 341, CS 241; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/angrave",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jeff Erickson",
+   "aliases": [
+    "Jeffrey Erickson",
+    "Jeffe",
+    "Erikson",
+    "Erickson",
+    "Prof Erickson",
+    "Professor Erickson",
+    "Dr. Erickson"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CS 374, CS 473; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/jeffe",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Craig Lemoine",
+   "aliases": [
+    "Lemoine",
+    "Prof Lemoine",
+    "Professor Lemoine",
+    "Dr. Lemoine"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "ACE 240; Agricultural & Consumer Economics (Financial Planning Program)",
+   "sources": [
+    "https://aces.illinois.edu/node/2748"
+   ]
+  },
+  {
+   "name": "John Bardeen",
+   "aliases": [
+    "Bardeen",
+    "Prof Bardeen",
+    "Professor Bardeen",
+    "Dr. Bardeen"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "Physics & ECE, 1951-1991; Nobel Prize in Physics 1956 and 1972",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Bardeen",
+    "https://physics.illinois.edu/people/nobel-laureates"
+   ]
+  },
+  {
+   "name": "Nick Holonyak Jr.",
+   "aliases": [
+    "Nick Holonyak",
+    "Holonyak",
+    "Nick Holonyak Jr",
+    "Holonyack",
+    "Prof Holonyak",
+    "Professor Holonyak",
+    "Dr. Holonyak"
+   ],
+   "tier": "schooler",
+   "status": "closed",
+   "area": "ECE, from 1963; made the first visible-light LED (1962)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nick_Holonyak"
+   ]
+  },
+  {
+   "name": "Toni Gist",
+   "aliases": [
+    "Dr. Gist",
+    "Toni Marie Gist",
+    "Gist",
+    "Prof Gist",
+    "Professor Gist"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "FSHN 120; Food Science & Human Nutrition",
+   "sources": [
+    "https://publish.illinois.edu/nutrition-fshn120/?p=2",
+    "https://will.illinois.edu/prairiefire/story/free-food-giveaway-professor"
+   ]
+  },
+  {
+   "name": "Thomas Hummel",
+   "aliases": [
+    "Tom Hummel",
+    "Hummel",
+    "Hummell",
+    "Prof Hummel",
+    "Professor Hummel",
+    "Dr. Hummel"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "CHEM 102, CHEM 104; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/clc/courses/chemistry-102-hummel/contact-information",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Lisa Travis",
+   "aliases": [
+    "Travis",
+    "Prof Travis",
+    "Professor Travis",
+    "Dr. Travis"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "PSYC 100; Psychology (senior lecturer)",
+   "sources": [
+    "https://psychology.illinois.edu/directory/faculty-table",
+    "https://courses.illinois.edu/schedule/2018/fall/PSYC/100",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jer-Chin Chuang",
+   "aliases": [
+    "Chuang",
+    "Prof Chuang",
+    "Professor Chuang",
+    "Dr. Chuang"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MATH 257, MATH 415; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/jchuang",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Amanda Winans",
+   "aliases": [
+    "Winans",
+    "Prof Winans",
+    "Professor Winans",
+    "Dr. Winans"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "ASTR 100, ASTR 121; Astronomy",
+   "sources": [
+    "https://astro.illinois.edu/directory/profile/ajwinans",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Christian Ray",
+   "aliases": [
+    "Prof Ray",
+    "Professor Ray",
+    "Dr. Ray"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CHEM 104; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/crray",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Aldo Manfroi",
+   "aliases": [
+    "Manfroi",
+    "Prof Manfroi",
+    "Professor Manfroi",
+    "Dr. Manfroi"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MATH 285; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/amanfroi",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Abdu Alawini",
+   "aliases": [
+    "Abdussalam Alawini",
+    "Alawini",
+    "Prof Alawini",
+    "Professor Alawini",
+    "Dr. Alawini"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CS 411; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/alawini",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jose Andino Martinez",
+   "aliases": [
+    "Jose Andino",
+    "Andino",
+    "Prof Andino",
+    "Professor Andino",
+    "Dr. Andino"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CHEM 104; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/andinoma",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Vimal Rao",
+   "aliases": [
+    "V.N. Vimal Rao",
+    "VN Vimal Rao",
+    "Prof Rao",
+    "Professor Rao",
+    "Dr. Rao"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "STAT 100; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/raovnv",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Isaac DiIanni",
+   "aliases": [
+    "Dilanni",
+    "Di Ianni",
+    "DiIanni",
+    "Prof DiIanni",
+    "Professor DiIanni",
+    "Dr. DiIanni"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "ECON 102; Economics",
+   "sources": [
+    "https://economics.illinois.edu/profile/idiianni",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Cris Hughes",
+   "aliases": [
+    "Hughes",
+    "Prof Hughes",
+    "Professor Hughes",
+    "Dr. Hughes"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "ANTH 246; Anthropology",
+   "sources": [
+    "https://anthro.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Marco Morales Aguirre",
+   "aliases": [
+    "Marco Morales",
+    "Morales",
+    "Prof Morales",
+    "Professor Morales",
+    "Dr. Morales"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CS 441; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/moralesa",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Albert Yu",
+   "aliases": [],
+   "tier": "rare",
+   "status": "open",
+   "area": "STAT 400; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/ayu12",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "David Unger",
+   "aliases": [
+    "Unger",
+    "Prof Unger",
+    "Professor Unger",
+    "Dr. Unger"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "STAT 400, STAT 420; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/dunger",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Manijeh Bahreini Esfahani",
+   "aliases": [
+    "Manijeh Bahreini",
+    "Bahreini",
+    "Prof Bahreini",
+    "Professor Bahreini",
+    "Dr. Bahreini"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MATH 231; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/bahreini",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Mariana Silva",
+   "aliases": [
+    "Prof Silva",
+    "Professor Silva",
+    "Dr. Silva"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CS 357; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/mfsilva",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Laura Placzek",
+   "aliases": [
+    "Placzek",
+    "Prof Placzek",
+    "Professor Placzek",
+    "Dr. Placzek"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MATH 115, MATH 234; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/lplaczek",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Zuofu Cheng",
+   "aliases": [
+    "Cheng",
+    "Prof Cheng",
+    "Professor Cheng",
+    "Dr. Cheng"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "ECE 385; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/zcheng1",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Theresa Dobbs",
+   "aliases": [
+    "Dobbs",
+    "Prof Dobbs",
+    "Professor Dobbs",
+    "Dr. Dobbs"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MATH 234, MATH 112; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/tdobbs2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Kelly Findley",
+   "aliases": [
+    "Findley",
+    "Prof Findley",
+    "Professor Findley",
+    "Dr. Findley"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "STAT 212; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/kfindley",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Mattox Beckman",
+   "aliases": [
+    "Mattox",
+    "Beckman",
+    "Prof Beckman",
+    "Professor Beckman",
+    "Dr. Beckman"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CS 421, CS 101; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/mattox",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Bryan Buckley",
+   "aliases": [
+    "Buckley",
+    "Prof Buckley",
+    "Professor Buckley",
+    "Dr. Buckley"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "ECON 102, ECON 302; Economics",
+   "sources": [
+    "https://economics.illinois.edu/profile/bbuckley",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Armanda Formigao Gameiro",
+   "aliases": [
+    "Armanda Gameiro",
+    "Formigao",
+    "Prof Formigao",
+    "Professor Formigao",
+    "Dr. Formigao"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CHEM 233; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/armanda",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Margaret Fleck",
+   "aliases": [
+    "Fleck",
+    "Prof Fleck",
+    "Professor Fleck",
+    "Dr. Fleck"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CS 440, CS 173; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/mfleck",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jenny Srikant",
+   "aliases": [
+    "Srikant",
+    "Prof Srikant",
+    "Professor Srikant",
+    "Dr. Srikant"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MATH 220, MATH 257; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/jsrikan2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jacob Covey",
+   "aliases": [
+    "Covey",
+    "Prof Covey",
+    "Professor Covey",
+    "Dr. Covey"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "PHYS 213, PHYS 214; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/jcovey",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Sarka Petrickova",
+   "aliases": [
+    "Petrickova",
+    "Prof Petrickova",
+    "Professor Petrickova",
+    "Dr. Petrickova"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MATH 220, MATH 241; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/petrckv2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Craig Zilles",
+   "aliases": [
+    "Zilles",
+    "Prof Zilles",
+    "Professor Zilles",
+    "Dr. Zilles"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "CS 105; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/zilles",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jared Bronski",
+   "aliases": [
+    "Bronski",
+    "Prof Bronski",
+    "Professor Bronski",
+    "Dr. Bronski"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MATH 285, MATH 231; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/bronski",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Anthony Leggett",
+   "aliases": [
+    "Anthony J. Leggett",
+    "Tony Leggett",
+    "Leggett",
+    "Prof Leggett",
+    "Professor Leggett",
+    "Dr. Leggett"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Physics, from 1983; Nobel Prize in Physics 2003",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anthony_Leggett",
+    "https://physics.illinois.edu/people/nobel-laureates"
+   ]
+  },
+  {
+   "name": "Carl Woese",
+   "aliases": [
+    "Woese",
+    "Carl R. Woese",
+    "Prof Woese",
+    "Professor Woese",
+    "Dr. Woese"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Microbiology, from 1964; discovered the Archaea (1977)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carl_Woese"
+   ]
+  },
+  {
+   "name": "Mats Selen",
+   "aliases": [
+    "Selen",
+    "Mats",
+    "Prof Selen",
+    "Professor Selen",
+    "Dr. Selen"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "PHYS 211; Physics (emeritus); started the Physics Van (1994)",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/mats",
+    "https://istem.illinois.edu/news/mats.selen.html"
+   ]
+  },
+  {
+   "name": "Paul Lauterbur",
+   "aliases": [
+    "Paul C. Lauterbur",
+    "Lauterbur",
+    "Lauterber",
+    "Prof Lauterbur",
+    "Professor Lauterbur",
+    "Dr. Lauterbur"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Chemistry, from 1985; Nobel Prize in Medicine 2003 (MRI)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paul_Lauterbur"
+   ]
+  },
+  {
+   "name": "Benjamin Clegg",
+   "aliases": [
+    "Ben Clegg",
+    "Clegg",
+    "Prof Clegg",
+    "Professor Clegg",
+    "Dr. Clegg"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "IB 150; Integrative Biology",
+   "sources": [
+    "https://sib.illinois.edu/directory/profile/bclegg",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "J.W. Morrissette",
+   "aliases": [
+    "JW Morrissette",
+    "Jason Morrissette",
+    "Morrissette",
+    "Morrisette",
+    "Prof Morrissette",
+    "Professor Morrissette"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "THEA 101 (Intro to Theatre Arts); Theatre",
+   "sources": [
+    "https://theatre.illinois.edu/people/profiles/j-w-morrissette/",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Chester Brown",
+   "aliases": [
+    "Chester M. Brown",
+    "Prof Brown",
+    "Professor Brown",
+    "Dr. Brown"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "MCB 244, MCB 246 (Anatomy & Physiology); now Carle Illinois College of Medicine",
+   "sources": [
+    "https://medicine.illinois.edu/about/directory/faculty/profile/cmbrown3",
+    "https://app.mcb.illinois.edu/courses/syllabi/MCB_244_syllabus.pdf",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Mark Wolters",
+   "aliases": [
+    "Wolters",
+    "Prof Wolters",
+    "Professor Wolters",
+    "Dr. Wolters"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "BADM 320 (Principles of Marketing); Gies Business Administration",
+   "sources": [
+    "https://giesbusiness.illinois.edu/profile/mark-wolters",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Sterling Raskie",
+   "aliases": [
+    "Raskie",
+    "Prof Raskie",
+    "Professor Raskie",
+    "Dr. Raskie"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "FIN 221 (Corporate Finance); Gies Finance",
+   "sources": [
+    "https://giesbusiness.illinois.edu/profile/sterling-raskie",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Mitch Fisher",
+   "aliases": [
+    "Mitchell Fisher"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "ACCY 201; Gies Accountancy",
+   "sources": [
+    "https://giesbusiness.illinois.edu/profile/mitch-fisher",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Julia Shapland",
+   "aliases": [
+    "Julie Shapland",
+    "Shapland",
+    "Prof Shapland",
+    "Professor Shapland",
+    "Dr. Shapland"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "ACCY 202; Gies Accountancy",
+   "sources": [
+    "https://giesbusiness.illinois.edu/profile/julia-shapland",
+    "https://dailyillini.com/features/2019/10/23/julie-shapland-accounting/",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Dan Steward",
+   "aliases": [
+    "Daniel Steward",
+    "Steward",
+    "Prof Steward",
+    "Professor Steward",
+    "Dr. Steward"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "SOC 100; Sociology",
+   "sources": [
+    "https://sociology.illinois.edu/directory/profile/djs",
+    "https://djs.web.illinois.edu/work/teach/soc100_online/",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jessie Choate",
+   "aliases": [
+    "Jessica Choate",
+    "Choate",
+    "Prof Choate",
+    "Professor Choate",
+    "Dr. Choate"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "ATMS 120 (Severe & Hazardous Weather); Climate, Meteorology & Atmospheric Sciences",
+   "sources": [
+    "https://climas.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Paul Kwiat",
+   "aliases": [
+    "Kwiat",
+    "Prof Kwiat",
+    "Professor Kwiat",
+    "Dr. Kwiat"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 212; Physics",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/kwiat",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Cinda Heeren",
+   "aliases": [
+    "Heeren",
+    "Cinda",
+    "Prof Heeren",
+    "Professor Heeren",
+    "Dr. Heeren"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 225 (lead instructor through 2017), now adjunct; Computer Science",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/c-heeren",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Eric Snodgrass",
+   "aliases": [
+    "Snodgrass",
+    "Snodgras",
+    "Prof Snodgrass",
+    "Professor Snodgrass",
+    "Dr. Snodgrass"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "ATMS 120 (Severe & Hazardous Weather) until he left in January 2019; Atmospheric Sciences",
+   "sources": [
+    "https://dailyillini.com/news-stories/2018/11/29/atmospheric-sciences-course/",
+    "https://atmosonline.illinois.edu/category/industry-professionals/",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Martin Burke",
+   "aliases": [
+    "Marty Burke",
+    "Martin D. Burke",
+    "Burke",
+    "Prof Burke",
+    "Professor Burke",
+    "Dr. Burke"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chemistry; led the SHIELD COVID-19 saliva test",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/mdburke",
+    "https://en.wikipedia.org/wiki/Martin_D._Burke"
+   ]
+  },
+  {
+   "name": "Lucas Wagner",
+   "aliases": [
+    "Wagner",
+    "Prof Wagner",
+    "Professor Wagner",
+    "Dr. Wagner"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 213, PHYS 214; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/lkwagner",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Eric Larson",
+   "aliases": [
+    "Larson",
+    "Prof Larson",
+    "Professor Larson",
+    "Dr. Larson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "BADM 210; Business Administration",
+   "sources": [
+    "https://sib.illinois.edu/directory/profile/erlarson",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Geoffrey Herman",
+   "aliases": [
+    "Geoff Herman",
+    "Herman",
+    "Prof Herman",
+    "Professor Herman",
+    "Dr. Herman"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 233; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/glherman",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Dionne Clifton",
+   "aliases": [
+    "Clifton",
+    "Prof Clifton",
+    "Professor Clifton",
+    "Dr. Clifton"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ADV 370, ADV 320; Advertising",
+   "sources": [
+    "https://media.illinois.edu/advertising/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Alexey Stepanov",
+   "aliases": [
+    "Stepanov",
+    "Prof Stepanov",
+    "Professor Stepanov",
+    "Dr. Stepanov"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "STAT 410; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/stepanov",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "April Hoffmeister",
+   "aliases": [
+    "Hoffmeister",
+    "Prof Hoffmeister",
+    "Professor Hoffmeister",
+    "Dr. Hoffmeister"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MATH 115, MATH 220; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/amhoff",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "John C. Hart",
+   "aliases": [
+    "Prof Hart",
+    "Professor Hart",
+    "Dr. Hart"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 416; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/jch",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Elise McCarren",
+   "aliases": [
+    "McCarren",
+    "Prof McCarren",
+    "Professor McCarren",
+    "Dr. McCarren"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CHEM 101; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/emccarr2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Eric Kuo",
+   "aliases": [
+    "Prof Kuo",
+    "Professor Kuo",
+    "Dr. Kuo"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 100, PHYS 211; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/ekuo",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Hongye Liu",
+   "aliases": [
+    "Liu",
+    "Prof Liu",
+    "Professor Liu",
+    "Dr. Liu"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 361; Computer Science",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/hl314",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Bryan Dunne",
+   "aliases": [
+    "Dunne",
+    "Prof Dunne",
+    "Professor Dunne",
+    "Dr. Dunne"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ASTR 122, ASTR 330; Astronomy",
+   "sources": [
+    "https://astro.illinois.edu/directory/profile/bdunne",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Mike Woodley",
+   "aliases": [
+    "Michael Woodley",
+    "Woodley",
+    "Prof Woodley",
+    "Professor Woodley",
+    "Dr. Woodley"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 222, CS 126; Computer Science",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/mwoodley",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Katie Ansell",
+   "aliases": [
+    "Katherine Ansell",
+    "Ansell",
+    "Prof Ansell",
+    "Professor Ansell",
+    "Dr. Ansell"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 101, PHYS 102; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/ansellk",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Brian Quick",
+   "aliases": [
+    "Prof Quick",
+    "Professor Quick",
+    "Dr. Quick"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CMN 102; Communication",
+   "sources": [
+    "https://communication.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Eric Shaffer",
+   "aliases": [
+    "Shaffer",
+    "Prof Shaffer",
+    "Professor Shaffer",
+    "Dr. Shaffer"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 415; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/shaffer1",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Kim Whittlesey",
+   "aliases": [
+    "Whittlesey",
+    "Prof Whittlesey",
+    "Professor Whittlesey",
+    "Dr. Whittlesey"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MATH 221, MATH 220; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/kwhittle",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Barry Bradlyn",
+   "aliases": [
+    "Bradlyn",
+    "Prof Bradlyn",
+    "Professor Bradlyn",
+    "Dr. Bradlyn"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 213, PHYS 214; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/bbradlyn",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Daniel Berwick-Evans",
+   "aliases": [
+    "Berwick-Evans",
+    "Berwick Evans",
+    "Prof Berwick-Evans",
+    "Professor Berwick-Evans",
+    "Dr. Berwick-Evans"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MATH 299, MATH 231; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/danbe",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Mark Hasegawa-Johnson",
+   "aliases": [
+    "Hasegawa-Johnson",
+    "Hasegawa Johnson",
+    "Hasegawa",
+    "Prof Hasegawa-Johnson",
+    "Professor Hasegawa-Johnson",
+    "Dr. Hasegawa-Johnson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 440; Computer Science",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/jhasegaw",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Ujjal Bhowmik",
+   "aliases": [
+    "Ujjal Kumar Bhowmik",
+    "Bhowmik",
+    "Prof Bhowmik",
+    "Professor Bhowmik",
+    "Dr. Bhowmik"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 120, ECE 220; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/ubhowmik",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Mary Ellen Ramey",
+   "aliases": [
+    "Mary Ramey",
+    "Ramey",
+    "Prof Ramey",
+    "Professor Ramey",
+    "Dr. Ramey"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CMN 368, CMN 336; Communication",
+   "sources": [
+    "https://communication.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Ryan Cunningham",
+   "aliases": [
+    "Cunningham",
+    "Prof Cunningham",
+    "Professor Cunningham",
+    "Dr. Cunningham"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 211, CS 210; Computer Science",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/rcunnin2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Brenda Wilson",
+   "aliases": [
+    "Prof Wilson",
+    "Professor Wilson",
+    "Dr. Wilson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MCB 100, MCB 436; Molecular & Cellular Biology",
+   "sources": [
+    "https://mcb.illinois.edu/directory/profile/wilson7",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Reza Farivar",
+   "aliases": [
+    "Farivar",
+    "Prof Farivar",
+    "Professor Farivar",
+    "Dr. Farivar"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 498; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/farivar2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Christine Shenouda",
+   "aliases": [
+    "Shenouda",
+    "Prof Shenouda",
+    "Professor Shenouda",
+    "Dr. Shenouda"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PSYC 100, PSYC 201; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/cshenoud",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Petra Jelinek",
+   "aliases": [
+    "Jelinek",
+    "Prof Jelinek",
+    "Professor Jelinek",
+    "Dr. Jelinek"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ANTH 246, ANTH 143; Anthropology",
+   "sources": [
+    "https://anthro.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Tom Golecki",
+   "aliases": [
+    "Thomas Golecki",
+    "Golecki",
+    "Prof Golecki",
+    "Professor Golecki",
+    "Dr. Golecki"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "TAM 212, ME 270; Mechanical Science & Engineering",
+   "sources": [
+    "https://mechse.illinois.edu/people/profile/tfg",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Simona Buetti",
+   "aliases": [
+    "Simona Lleras Buetti",
+    "Buetti",
+    "Prof Buetti",
+    "Professor Buetti",
+    "Dr. Buetti"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PSYC 230; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/buetti",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Gilbert Holder",
+   "aliases": [
+    "Prof Holder",
+    "Professor Holder",
+    "Dr. Holder"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 102; Physics",
+   "sources": [
+    "https://astro.illinois.edu/directory/profile/gholder",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Umberto Ravaioli",
+   "aliases": [
+    "Ravaioli",
+    "Prof Ravaioli",
+    "Professor Ravaioli",
+    "Dr. Ravaioli"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 205, ECE 110; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/ravaioli",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Julie Deeke",
+   "aliases": [
+    "Deeke",
+    "Prof Deeke",
+    "Professor Deeke",
+    "Dr. Deeke"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "STAT 207, STAT 420; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/jdeeke",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Kellie Halloran",
+   "aliases": [
+    "Halloran",
+    "Prof Halloran",
+    "Professor Halloran",
+    "Dr. Halloran"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ME 170, TAM 211; Mechanical Science & Engineering",
+   "sources": [
+    "https://mechse.illinois.edu/people/profile/kellie2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Gabriele La Nave",
+   "aliases": [
+    "La Nave",
+    "Prof La Nave",
+    "Professor La Nave",
+    "Dr. La Nave"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MATH 299, MATH 231; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/lanave",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Chandrasekhar Radhakrishnan",
+   "aliases": [
+    "Radhakrishnan",
+    "Prof Radhakrishnan",
+    "Professor Radhakrishnan",
+    "Dr. Radhakrishnan"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 205, ECE 342; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/cradhak",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Lin-Feng Chen",
+   "aliases": [
+    "Linfeng Chen"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MCB 450; Molecular & Cellular Biology",
+   "sources": [
+    "https://mcb.illinois.edu/directory/profile/lfchen",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Antonios Tsokaros",
+   "aliases": [
+    "Tsokaros",
+    "Prof Tsokaros",
+    "Professor Tsokaros",
+    "Dr. Tsokaros"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 211, PHYS 212; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/tsokaros",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Ripan Malhi",
+   "aliases": [
+    "Malhi",
+    "Prof Malhi",
+    "Professor Malhi",
+    "Dr. Malhi"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ANTH 246; Anthropology",
+   "sources": [
+    "https://sib.illinois.edu/directory/profile/malhi",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Benjamin Miller",
+   "aliases": [
+    "Ben Miller",
+    "Prof Miller",
+    "Professor Miller",
+    "Dr. Miller"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PS 270, PS 370; Political Science",
+   "sources": [
+    "https://pol.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Derek Hoiem",
+   "aliases": [
+    "Hoiem",
+    "Prof Hoiem",
+    "Professor Hoiem",
+    "Dr. Hoiem"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 441, CS 445; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/dhoiem",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Helaine Silverman",
+   "aliases": [
+    "Silverman",
+    "Prof Silverman",
+    "Professor Silverman",
+    "Dr. Silverman"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "ANTH 180, ANTH 209; Anthropology",
+   "sources": [
+    "https://anthro.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Margaret Ng",
+   "aliases": [
+    "Yee Man Ng",
+    "Yee Man Margaret Ng"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "JOUR 200; Journalism",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/ymn",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Indranil Gupta",
+   "aliases": [
+    "Indy Gupta",
+    "Gupta",
+    "Prof Gupta",
+    "Professor Gupta",
+    "Dr. Gupta"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 425; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/indy",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Max Fowler",
+   "aliases": [
+    "Maxwell Fowler",
+    "Fowler",
+    "Prof Fowler",
+    "Professor Fowler",
+    "Dr. Fowler"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 101, CS 105; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/mfowler5",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Volodymyr Kindratenko",
+   "aliases": [
+    "Kindratenko",
+    "Prof Kindratenko",
+    "Professor Kindratenko",
+    "Dr. Kindratenko"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 408; Electrical & Computer Engineering",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/kindrtnk",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Nicholas Grossman",
+   "aliases": [
+    "Nick Grossman",
+    "Grossman",
+    "Prof Grossman",
+    "Professor Grossman",
+    "Dr. Grossman"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PS 300, PS 280; Political Science",
+   "sources": [
+    "https://pol.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Leon Liebenberg",
+   "aliases": [
+    "Liebenberg",
+    "Prof Liebenberg",
+    "Professor Liebenberg",
+    "Dr. Liebenberg"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ME 200, TAM 335; Mechanical Science & Engineering",
+   "sources": [
+    "https://npre.illinois.edu/people/profile/leonl",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "David Dalpiaz",
+   "aliases": [
+    "Dalpiaz",
+    "Prof Dalpiaz",
+    "Professor Dalpiaz",
+    "Dr. Dalpiaz"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "STAT 385, CS 307; Statistics",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/dalpiaz2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Blake Johnson",
+   "aliases": [
+    "Prof Johnson",
+    "Professor Johnson",
+    "Dr. Johnson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ME 470; Mechanical Science & Engineering",
+   "sources": [
+    "https://mechse.illinois.edu/people/profile/bejohnso",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Matthew Goodman",
+   "aliases": [
+    "Goodman",
+    "Prof Goodman",
+    "Professor Goodman",
+    "Dr. Goodman"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MSE 280; Materials Science & Engineering",
+   "sources": [
+    "https://matse.illinois.edu/people/profile/mgoodman",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Colleen Lewis",
+   "aliases": [
+    "Lewis",
+    "Prof Lewis",
+    "Professor Lewis",
+    "Dr. Lewis"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 105; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/colleenl",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Konstantinos Kourtikakis",
+   "aliases": [
+    "Kourtikakis",
+    "Prof Kourtikakis",
+    "Professor Kourtikakis",
+    "Dr. Kourtikakis"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PS 100, PS 282; Political Science",
+   "sources": [
+    "https://pol.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Magdi Ragheb",
+   "aliases": [
+    "Ragheb",
+    "Prof Ragheb",
+    "Professor Ragheb",
+    "Dr. Ragheb"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "NPRE 402, NPRE 475; Nuclear, Plasma & Radiological Engineering",
+   "sources": [
+    "https://npre.illinois.edu/people/profile/mragheb",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Christopher Kinson",
+   "aliases": [
+    "Kinson",
+    "Prof Kinson",
+    "Professor Kinson",
+    "Dr. Kinson"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "STAT 440, STAT 385; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/kinson2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Yuting Chen",
+   "aliases": [
+    "Yuting Wu Chen"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 220; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/ywchen",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Judith Pintar",
+   "aliases": [
+    "Pintar",
+    "Prof Pintar",
+    "Professor Pintar",
+    "Dr. Pintar"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "IS 101; Information Sciences",
+   "sources": [
+    "https://ischool.illinois.edu/people/judith-pintar",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jeremiah Heller",
+   "aliases": [
+    "Heller",
+    "Prof Heller",
+    "Professor Heller",
+    "Dr. Heller"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MATH 241; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/jbheller",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Rosemary Guzman",
+   "aliases": [
+    "Guzman",
+    "Prof Guzman",
+    "Professor Guzman",
+    "Dr. Guzman"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MATH 231, MATH 225; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/rguzma1",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jonathon Schuh",
+   "aliases": [
+    "Schuh",
+    "Prof Schuh",
+    "Professor Schuh",
+    "Dr. Schuh"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 110, ECE 210; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/schuh4",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Nickvash Kani",
+   "aliases": [
+    "Kani",
+    "Prof Kani",
+    "Professor Kani",
+    "Dr. Kani"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 374; Computer Science",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/kani",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "ChengXiang Zhai",
+   "aliases": [
+    "Cheng Zhai",
+    "Zhai",
+    "Prof Zhai",
+    "Professor Zhai",
+    "Dr. Zhai"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 410; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/czhai",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Fahad Mahmood",
+   "aliases": [
+    "Mahmood",
+    "Prof Mahmood",
+    "Professor Mahmood",
+    "Dr. Mahmood"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "PHYS 212, PHYS 213; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/fahad",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Ellen Fireman",
+   "aliases": [
+    "Fireman",
+    "Prof Fireman",
+    "Professor Fireman",
+    "Dr. Fireman"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "STAT 200 (through 2022); Statistics (retired)",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/fireman",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Steve Lumetta",
+   "aliases": [
+    "Steven Lumetta",
+    "Lumetta",
+    "Prof Lumetta",
+    "Professor Lumetta",
+    "Dr. Lumetta"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 391, ECE 220; Electrical & Computer Engineering",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/lumetta",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Daniel Simons",
+   "aliases": [
+    "Dan Simons",
+    "Simons",
+    "Prof Simons",
+    "Professor Simons",
+    "Dr. Simons"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Psychology; the \"invisible gorilla\" attention study (Ig Nobel 2004)",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/dsimons",
+    "https://en.wikipedia.org/wiki/Daniel_Simons"
+   ]
+  },
+  {
+   "name": "Donald Bitzer",
+   "aliases": [
+    "Don Bitzer",
+    "Bitzer",
+    "Prof Bitzer",
+    "Professor Bitzer",
+    "Dr. Bitzer"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Electrical Engineering; \"father of PLATO\", co-inventor of the plasma display",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Donald_Bitzer",
+    "https://physics.illinois.edu/people/history"
+   ]
+  },
+  {
+   "name": "Ed Diener",
+   "aliases": [
+    "Diener",
+    "Edward Diener",
+    "Prof Diener",
+    "Professor Diener",
+    "Dr. Diener"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Psychology for 34 years; happiness research",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ed_Diener"
+   ]
+  },
+  {
+   "name": "Eric Calderwood",
+   "aliases": [
+    "Calderwood",
+    "Prof Calderwood",
+    "Professor Calderwood",
+    "Dr. Calderwood"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CWL 114; Comparative & World Literature",
+   "sources": [
+    "https://spanport.illinois.edu/directory/profile/ecalderw",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Eugene Davenport",
+   "aliases": [
+    "Davenport",
+    "Prof Davenport",
+    "Professor Davenport",
+    "Dr. Davenport"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Dean of the College of Agriculture, from 1895; Davenport Hall bears his name",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eugene_Davenport"
+   ]
+  },
+  {
+   "name": "F. Wheeler Loomis",
+   "aliases": [
+    "Wheeler Loomis",
+    "Francis Wheeler Loomis",
+    "Loomis",
+    "Prof Loomis",
+    "Professor Loomis",
+    "Dr. Loomis"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Physics department head, 1929-1957; Loomis Lab is named for him",
+   "sources": [
+    "https://en.wikipedia.org/wiki/F._Wheeler_Loomis"
+   ]
+  },
+  {
+   "name": "George E. Morrow",
+   "aliases": [
+    "George Morrow",
+    "Morrow",
+    "Prof Morrow",
+    "Professor Morrow",
+    "Dr. Morrow"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "College of Agriculture, from 1877; started the Morrow Plots",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_E._Morrow"
+   ]
+  },
+  {
+   "name": "Kenneth Appel",
+   "aliases": [
+    "Ken Appel",
+    "Appel",
+    "Prof Appel",
+    "Professor Appel",
+    "Dr. Appel"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Mathematics, from 1961; proved the four color theorem with Haken (1976)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kenneth_Appel"
+   ]
+  },
+  {
+   "name": "Kimiko Gunji",
+   "aliases": [
+    "Gunji",
+    "Prof Gunji",
+    "Professor Gunji",
+    "Dr. Gunji"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Japanese arts & culture (Art & Design) since 1979, now emerita; led Japan House after Shozo Sato",
+   "sources": [
+    "https://faa.illinois.edu/alumni-friends/faa-legacy-awards/kimiko-gunji/",
+    "https://japanhouse.illinois.edu/support/kimiko-gunji-legacy-fund"
+   ]
+  },
+  {
+   "name": "Leonard Pitt",
+   "aliases": [
+    "Lenny Pitt",
+    "Pitt",
+    "Prof Pitt",
+    "Professor Pitt",
+    "Dr. Pitt"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "CS 100, CS 173; Computer Science (emeritus)",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/pitt",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "May Berenbaum",
+   "aliases": [
+    "Berenbaum",
+    "Prof Berenbaum",
+    "Professor Berenbaum",
+    "Dr. Berenbaum"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Entomology, since 1980; founded the Insect Fear Film Festival",
+   "sources": [
+    "https://sib.illinois.edu/directory/profile/maybe",
+    "https://en.wikipedia.org/wiki/May_Berenbaum"
+   ]
+  },
+  {
+   "name": "Nancy Amato",
+   "aliases": [
+    "Amato",
+    "Nancy M. Amato",
+    "Prof Amato",
+    "Professor Amato",
+    "Dr. Amato"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Director of the Siebel School of Computing and Data Science",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/namato",
+    "https://en.wikipedia.org/wiki/Nancy_M._Amato"
+   ]
+  },
+  {
+   "name": "Paul Selvin",
+   "aliases": [
+    "Selvin",
+    "Prof Selvin",
+    "Professor Selvin",
+    "Dr. Selvin"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Physics (biophysics)",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/selvin"
+   ]
+  },
+  {
+   "name": "Roger Adams",
+   "aliases": [
+    "Prof Adams",
+    "Professor Adams",
+    "Dr. Adams"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Chemistry department head, 1926-1954; Roger Adams Lab bears his name",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roger_Adams"
+   ]
+  },
+  {
+   "name": "Sanjay Patel",
+   "aliases": [
+    "Patel",
+    "Prof Patel",
+    "Professor Patel",
+    "Dr. Patel"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ECE 190, ECE 408; Electrical & Computer Engineering",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/sjp",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Sariel Har-Peled",
+   "aliases": [
+    "Har-Peled",
+    "Har Peled",
+    "Sariel",
+    "Prof Har-Peled",
+    "Professor Har-Peled",
+    "Dr. Har-Peled"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 374, CS 473; Computer Science",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/sariel",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Shozo Sato",
+   "aliases": [
+    "Sato",
+    "Prof Sato",
+    "Professor Sato",
+    "Dr. Sato"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Art & Design (emeritus); Japan House began with his 1964 courses",
+   "sources": [
+    "https://japanhouse.illinois.edu/about/history",
+    "https://en.wikipedia.org/wiki/Sh%C5%8Dz%C5%8D_Sat%C5%8D"
+   ]
+  },
+  {
+   "name": "Stephen Wolfram",
+   "aliases": [
+    "Wolfram",
+    "Prof Wolfram",
+    "Professor Wolfram",
+    "Dr. Wolfram"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Center for Complex Systems Research, from 1986; started Mathematica in Champaign",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stephen_Wolfram"
+   ]
+  },
+  {
+   "name": "Timothy Nugent",
+   "aliases": [
+    "Tim Nugent",
+    "Nugent",
+    "Prof Nugent",
+    "Professor Nugent",
+    "Dr. Nugent"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Rehabilitation Education; founded DRES and pushed the first curb cuts",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Timothy_Nugent"
+   ]
+  },
+  {
+   "name": "Vikram Adve",
+   "aliases": [
+    "Adve",
+    "Prof Adve",
+    "Professor Adve",
+    "Dr. Adve"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 426; Computer Science (co-designed LLVM)",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/all-faculty/vadve",
+    "https://en.wikipedia.org/wiki/Vikram_Adve"
+   ]
+  },
+  {
+   "name": "Wen-mei Hwu",
+   "aliases": [
+    "Hwu",
+    "Wen-mei W. Hwu",
+    "Wenmei Hwu",
+    "Prof Hwu",
+    "Professor Hwu",
+    "Dr. Hwu"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "ECE 408 (GPU programming); Electrical & Computer Engineering (emeritus)",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/w-hwu",
+    "https://en.wikipedia.org/wiki/Wen-mei_Hwu"
+   ]
+  },
+  {
+   "name": "William A. Noyes",
+   "aliases": [
+    "William Noyes",
+    "W. A. Noyes",
+    "Noyes",
+    "Prof Noyes",
+    "Professor Noyes",
+    "Dr. Noyes"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Chemistry department head, 1907-1926; Noyes Lab is named for him",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_A._Noyes"
+   ]
+  },
+  {
+   "name": "Wolfgang Haken",
+   "aliases": [
+    "Haken",
+    "Prof Haken",
+    "Professor Haken",
+    "Dr. Haken"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Mathematics, 1962-1998; proved the four color theorem with Appel (1976)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wolfgang_Haken"
+   ]
+  },
+  {
+   "name": "Steven Zumdahl",
+   "aliases": [
+    "Steve Zumdahl",
+    "Steven S. Zumdahl",
+    "Zumdahl",
+    "Zumdal",
+    "Prof Zumdahl",
+    "Professor Zumdahl",
+    "Dr. Zumdahl"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Chemistry (emeritus); the Zumdahl general chemistry textbooks",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/faculty-by-type",
+    "https://chemistry.illinois.edu/node/959"
+   ]
+  },
+  {
+   "name": "Don DeCoste",
+   "aliases": [
+    "Donald DeCoste",
+    "DeCoste",
+    "De Coste",
+    "Prof DeCoste",
+    "Professor DeCoste",
+    "Dr. DeCoste"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CHEM 105, CHEM 103; Chemistry (co-wrote textbooks with Zumdahl)",
+   "sources": [
+    "https://chemistry.illinois.edu/node/1289",
+    "https://chemistry.illinois.edu/node/959",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Judith White",
+   "aliases": [
+    "Prof White",
+    "Professor White",
+    "Dr. White"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "BADM 310 (Management & Organizational Behavior); Gies Business Administration",
+   "sources": [
+    "https://giesbusiness.illinois.edu/profile/judith-white",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Elsa Gunter",
+   "aliases": [
+    "Gunter",
+    "Gunther",
+    "Prof Gunter",
+    "Professor Gunter",
+    "Dr. Gunter"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 421; Computer Science",
+   "sources": [
+    "https://siebelschool.illinois.edu/about/people/staff/egunter",
+    "https://courses.grainger.illinois.edu/cs421/",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Ben Cosman",
+   "aliases": [
+    "Benjamin Cosman",
+    "Cosman",
+    "Prof Cosman",
+    "Professor Cosman",
+    "Dr. Cosman"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CS 173; Computer Science",
+   "sources": [
+    "https://www.cs.illinois.edu/about/people/faculty/bcosman",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jeff Frame",
+   "aliases": [
+    "Jeffrey Frame",
+    "Frame",
+    "Prof Frame",
+    "Professor Frame",
+    "Dr. Frame"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ATMS 100; Climate, Meteorology & Atmospheric Sciences",
+   "sources": [
+    "https://climas.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Brian Woodard",
+   "aliases": [
+    "Brian S. Woodard",
+    "Woodard",
+    "Prof Woodard",
+    "Professor Woodard",
+    "Dr. Woodard"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "ENG 100, AE 100; Aerospace Engineering",
+   "sources": [
+    "https://aerospace.illinois.edu/directory/profile/bswoodrd",
+    "https://aerospace.illinois.edu/news/61022",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Christy Bazan",
+   "aliases": [
+    "Bazan",
+    "Prof Bazan",
+    "Professor Bazan"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CHLH 243; Kinesiology & Community Health",
+   "sources": [
+    "https://www.ahs.illinois.edu/bazan",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jacob Fredericks",
+   "aliases": [
+    "Jake Fredericks",
+    "Fredericks",
+    "Prof Fredericks",
+    "Professor Fredericks",
+    "Dr. Fredericks"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "RST 242; Recreation, Sport & Tourism",
+   "sources": [
+    "https://www.ahs.illinois.edu/2024/02/",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jonathon Smith",
+   "aliases": [
+    "Jonathan Smith",
+    "Prof Smith",
+    "Professor Smith",
+    "Dr. Smith"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "MUS 133 (Intro to World Music), MUS 132; Music",
+   "sources": [
+    "https://music.illinois.edu/people/profiles/jonathon-smith/",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Larry Smarr",
+   "aliases": [
+    "Smarr",
+    "Prof Smarr",
+    "Professor Smarr",
+    "Dr. Smarr"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Physics & Astronomy, from 1979; first director of NCSA",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Larry_Smarr",
+    "https://physics.illinois.edu/people/history"
+   ]
+  },
+  {
+   "name": "Steven LaValle",
+   "aliases": [
+    "LaValle",
+    "Steve LaValle",
+    "La Valle",
+    "Prof LaValle",
+    "Professor LaValle",
+    "Dr. LaValle"
+   ],
+   "tier": "krillion",
+   "status": "uncertain",
+   "area": "Computer Science (robotics); early Oculus VR head scientist",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Steven_M._LaValle",
+    "https://siebelschool.illinois.edu/about/people/all-faculty/lavalle"
+   ]
+  },
+  {
+   "name": "Matthew West",
+   "aliases": [
+    "Prof West",
+    "Professor West",
+    "Dr. West"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "TAM 212; Mechanical Science & Engineering",
+   "sources": [
+    "https://mechse.illinois.edu/people/profile/mwest",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Ruby Tahboub",
+   "aliases": [
+    "Tahboub",
+    "Prof Tahboub",
+    "Professor Tahboub",
+    "Dr. Tahboub"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CS 412, CS 101; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/rubyt",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jennifer Fraterrigo",
+   "aliases": [
+    "Fraterrigo",
+    "Prof Fraterrigo",
+    "Professor Fraterrigo",
+    "Dr. Fraterrigo"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "NRES 105; Natural Resources & Environmental Sciences",
+   "sources": [
+    "https://sib.illinois.edu/directory/profile/jmf",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Svetlana Lazebnik",
+   "aliases": [
+    "Lana Lazebnik",
+    "Lazebnik",
+    "Prof Lazebnik",
+    "Professor Lazebnik",
+    "Dr. Lazebnik"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CS 444; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/slazebni",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Rudy Fratti",
+   "aliases": [
+    "Rutilio Fratti",
+    "Fratti",
+    "Prof Fratti",
+    "Professor Fratti",
+    "Dr. Fratti"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "MCB 450; Molecular & Cellular Biology",
+   "sources": [
+    "https://mcb.illinois.edu/directory/profile/rfratti",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Adam Dolezal",
+   "aliases": [
+    "Dolezal",
+    "Prof Dolezal",
+    "Professor Dolezal",
+    "Dr. Dolezal"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "IB 202, IB 432; Integrative Biology",
+   "sources": [
+    "https://sib.illinois.edu/directory/profile/adolezal",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Lisa Guntzviller",
+   "aliases": [
+    "Guntzviller",
+    "Prof Guntzviller",
+    "Professor Guntzviller",
+    "Dr. Guntzviller"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CMN 230; Communication",
+   "sources": [
+    "https://communication.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Kevin Chang",
+   "aliases": [
+    "Kevin Chenchuan Chang",
+    "Chang",
+    "Prof Chang",
+    "Professor Chang",
+    "Dr. Chang"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CS 411; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/kcchang",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Kirill Levchenko",
+   "aliases": [
+    "Levchenko",
+    "Prof Levchenko",
+    "Professor Levchenko",
+    "Dr. Levchenko"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ECE 391, ECE 120; Electrical & Computer Engineering",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/klevchen",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Carrie Wilson-Brown",
+   "aliases": [
+    "Carrie Wilson",
+    "Wilson-Brown",
+    "Prof Wilson-Brown",
+    "Professor Wilson-Brown",
+    "Dr. Wilson-Brown"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ADV 301, ADV 393; Advertising",
+   "sources": [
+    "https://media.illinois.edu/advertising/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Sanda Dolcos",
+   "aliases": [
+    "Dolcos",
+    "Prof Dolcos",
+    "Professor Dolcos",
+    "Dr. Dolcos"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PSYC 204; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/sdolcos",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Lili Sahakyan",
+   "aliases": [
+    "Sahakyan",
+    "Prof Sahakyan",
+    "Professor Sahakyan",
+    "Dr. Sahakyan"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PSYC 224; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/lsahaky",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Shachar Meron",
+   "aliases": [
+    "Meron",
+    "Prof Meron",
+    "Professor Meron",
+    "Dr. Meron"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ADV 390, ADV 250; Advertising",
+   "sources": [
+    "https://media.illinois.edu/advertising/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Christopher Schmitz",
+   "aliases": [
+    "Schmitz",
+    "Prof Schmitz",
+    "Professor Schmitz",
+    "Dr. Schmitz"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ECE 110, ECE 210; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/cdschmit",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jason Chambers",
+   "aliases": [
+    "Chambers",
+    "Prof Chambers",
+    "Professor Chambers",
+    "Dr. Chambers"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ADV 175; Advertising",
+   "sources": [
+    "https://media.illinois.edu/advertising/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Juan Alvarez",
+   "aliases": [
+    "Alvarez",
+    "Prof Alvarez",
+    "Professor Alvarez",
+    "Dr. Alvarez"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ECE 210, ECE 313; Electrical & Computer Engineering",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/alvarez",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Erik Nelson",
+   "aliases": [
+    "Prof Nelson",
+    "Professor Nelson",
+    "Dr. Nelson"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "MCB 402, MCB 466; Molecular & Cellular Biology",
+   "sources": [
+    "https://mcb.illinois.edu/directory/profile/enels",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Kimberly Rios",
+   "aliases": [
+    "Rios",
+    "Prof Rios",
+    "Professor Rios",
+    "Dr. Rios"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PSYC 201; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/kmrios",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Ke Tang",
+   "aliases": [
+    "Prof Tang",
+    "Professor Tang",
+    "Dr. Tang"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "TAM 335, ME 400; Mechanical Science & Engineering",
+   "sources": [
+    "https://mechse.illinois.edu/people/profile/ketang",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Matthew Caesar",
+   "aliases": [
+    "Matt Caesar",
+    "Caesar",
+    "Prof Caesar",
+    "Professor Caesar",
+    "Dr. Caesar"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CS 437; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/caesar",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Yuanyuan Sun",
+   "aliases": [
+    "Prof Sun",
+    "Professor Sun",
+    "Dr. Sun"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ECON 448, ECON 447; Economics",
+   "sources": [
+    "https://economics.illinois.edu/profile/syuanyu2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Marni Boppart",
+   "aliases": [
+    "Boppart",
+    "Prof Boppart",
+    "Professor Boppart",
+    "Dr. Boppart"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "KIN 150, HK 150; Health & Kinesiology",
+   "sources": [
+    "https://mcb.illinois.edu/directory/profile/mboppart",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Julia Hockenmaier",
+   "aliases": [
+    "Hockenmaier",
+    "Prof Hockenmaier",
+    "Professor Hockenmaier",
+    "Dr. Hockenmaier"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CS 447; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/juliahmr",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Bharathi Aravamudan",
+   "aliases": [
+    "Aravamudan",
+    "Prof Aravamudan",
+    "Professor Aravamudan",
+    "Dr. Aravamudan"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "MCB 244; Molecular & Cellular Biology",
+   "sources": [
+    "https://mcb.illinois.edu/directory/profile/ba23",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Janice Juraska",
+   "aliases": [
+    "Juraska",
+    "Prof Juraska",
+    "Professor Juraska",
+    "Dr. Juraska"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "PSYC 210; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/jjuraska",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Alejandro Lleras",
+   "aliases": [
+    "Lleras",
+    "Prof Lleras",
+    "Professor Lleras",
+    "Dr. Lleras"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PSYC 230; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/alleras",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Lelys Bravo de Guenni",
+   "aliases": [
+    "Lelys Bravo"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "STAT 425, STAT 448; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/lbravo",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Ernest-John Ignacio",
+   "aliases": [
+    "Ignacio",
+    "Prof Ignacio",
+    "Professor Ignacio",
+    "Dr. Ignacio"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CEE 420; Civil & Environmental Engineering",
+   "sources": [
+    "https://cee.illinois.edu/directory/profile/eignaci2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jacqueline Hitchon",
+   "aliases": [
+    "Hitchon",
+    "Prof Hitchon",
+    "Professor Hitchon",
+    "Dr. Hitchon"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ADV 250, ADV 310; Advertising",
+   "sources": [
+    "https://media.illinois.edu/advertising/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Vesna Stojanoska",
+   "aliases": [
+    "Stojanoska",
+    "Prof Stojanoska",
+    "Professor Stojanoska",
+    "Dr. Stojanoska"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "MATH 241; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/vesna",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Smitha Pillai",
+   "aliases": [
+    "Pillai",
+    "Prof Pillai",
+    "Professor Pillai",
+    "Dr. Pillai"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CHEM 332; Chemistry",
+   "sources": [
+    "https://chemistry.illinois.edu/directory/profile/stpillai",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Eduardo Ledesma",
+   "aliases": [
+    "Ledesma",
+    "Prof Ledesma",
+    "Professor Ledesma",
+    "Dr. Ledesma"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "SPAN 248; Spanish & Portuguese",
+   "sources": [
+    "https://spanport.illinois.edu/directory/profile/eledes1",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Angela Kou",
+   "aliases": [
+    "Prof Kou",
+    "Professor Kou",
+    "Dr. Kou"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PHYS 212; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/akou",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Andrew Suarez",
+   "aliases": [
+    "Suarez",
+    "Prof Suarez",
+    "Professor Suarez",
+    "Dr. Suarez"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "IB 329; Integrative Biology",
+   "sources": [
+    "https://sib.illinois.edu/directory/profile/suarez2",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Tori Ellison",
+   "aliases": [
+    "Victoria Ellison",
+    "Ellison",
+    "Prof Ellison",
+    "Professor Ellison",
+    "Dr. Ellison"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "STAT 207, STAT 437; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/vellison",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Sergei Ivanov",
+   "aliases": [
+    "Ivanov",
+    "Prof Ivanov",
+    "Professor Ivanov",
+    "Dr. Ivanov"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "MATH 241, MATH 213; Mathematics",
+   "sources": [
+    "https://math.illinois.edu/directory/profile/ivanov",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Thomas Kwapil",
+   "aliases": [
+    "Kwapil",
+    "Prof Kwapil",
+    "Professor Kwapil",
+    "Dr. Kwapil"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PSYC 238; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/trkwapil",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Jeffery Roesler",
+   "aliases": [
+    "Jeff Roesler",
+    "Roesler",
+    "Prof Roesler",
+    "Professor Roesler",
+    "Dr. Roesler"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CEE 190; Civil & Environmental Engineering",
+   "sources": [
+    "https://cee.illinois.edu/directory/profile/jroesler",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Benjamin Hooberman",
+   "aliases": [
+    "Hooberman",
+    "Prof Hooberman",
+    "Professor Hooberman",
+    "Dr. Hooberman"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PHYS 225, PHYS 212; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/benhoob",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Grace Giorgio",
+   "aliases": [
+    "Giorgio",
+    "Prof Giorgio",
+    "Professor Giorgio",
+    "Dr. Giorgio"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CMN 375, CMN 432; Communication",
+   "sources": [
+    "https://communication.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Chandra Chekuri",
+   "aliases": [
+    "Chekuri",
+    "Prof Chekuri",
+    "Professor Chekuri",
+    "Dr. Chekuri"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CS 374; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/chekuri",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Luther Tychonievich",
+   "aliases": [
+    "Tychonievich",
+    "Prof Tychonievich",
+    "Professor Tychonievich",
+    "Dr. Tychonievich"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CS 418, CS 340; Computer Science",
+   "sources": [
+    "https://cs.illinois.edu/about/people/all-faculty/luthert",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Tanner Trickle",
+   "aliases": [
+    "Trickle",
+    "Prof Trickle",
+    "Professor Trickle",
+    "Dr. Trickle"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PHYS 213, PHYS 214; Physics",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/ttrickle",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Colleen Schultz",
+   "aliases": [
+    "Schultz",
+    "Prof Schultz",
+    "Professor Schultz",
+    "Dr. Schultz"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ECON 484, ECON 202; Economics",
+   "sources": [
+    "https://economics.illinois.edu/profile/colleen",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Joshua Gulley",
+   "aliases": [
+    "Gulley",
+    "Prof Gulley",
+    "Professor Gulley",
+    "Dr. Gulley"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PSYC 313, PSYC 413; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/jgulley",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Felix Leditzky",
+   "aliases": [
+    "Leditzky",
+    "Prof Leditzky",
+    "Professor Leditzky",
+    "Dr. Leditzky"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "MATH 257; Mathematics",
+   "sources": [
+    "https://ece.illinois.edu/about/directory/faculty/leditzky",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Hyoeun Lee",
+   "aliases": [
+    "Prof Lee",
+    "Professor Lee",
+    "Dr. Lee"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "STAT 429, STAT 432; Statistics",
+   "sources": [
+    "https://stat.illinois.edu/directory/profile/hyoeun",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Justin Rhodes",
+   "aliases": [
+    "Rhodes",
+    "Prof Rhodes",
+    "Professor Rhodes",
+    "Dr. Rhodes"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PSYC 302, PSYC 433; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/jrhodes",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Avital Livny",
+   "aliases": [
+    "Livny",
+    "Prof Livny",
+    "Professor Livny",
+    "Dr. Livny"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PS 241, PS 152; Political Science",
+   "sources": [
+    "https://pol.illinois.edu/directory/faculty",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Cynthia Fisher",
+   "aliases": [
+    "Cynthia L. Fisher",
+    "Cindy Fisher"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "PSYC 216; Psychology",
+   "sources": [
+    "https://psychology.illinois.edu/directory/profile/clfishe",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Arthur N. Talbot",
+   "aliases": [
+    "Arthur Talbot",
+    "Talbot",
+    "Prof Talbot",
+    "Professor Talbot",
+    "Dr. Talbot"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Engineering, 1885-1926 (municipal and sanitary engineering)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arthur_Newell_Talbot"
+   ]
+  },
+  {
+   "name": "Charles Slichter",
+   "aliases": [
+    "Charlie Slichter",
+    "Slichter",
+    "Prof Slichter",
+    "Professor Slichter",
+    "Dr. Slichter"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Physics & Chemistry, 1949-2006; nuclear magnetic resonance",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Pence_Slichter"
+   ]
+  },
+  {
+   "name": "Donald Kerst",
+   "aliases": [
+    "Kerst",
+    "Donald W. Kerst",
+    "Prof Kerst",
+    "Professor Kerst",
+    "Dr. Kerst"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Physics, from 1938; built the first betatron (1940)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Donald_William_Kerst",
+    "https://physics.illinois.edu/people/history"
+   ]
+  },
+  {
+   "name": "Elias Corey",
+   "aliases": [
+    "E. J. Corey",
+    "Elias James Corey",
+    "EJ Corey",
+    "Corey",
+    "Prof Corey",
+    "Professor Corey",
+    "Dr. Corey"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Chemistry, 1951-1959; Nobel Prize in Chemistry 1990",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Elias_James_Corey"
+   ]
+  },
+  {
+   "name": "Franco Modigliani",
+   "aliases": [
+    "Modigliani",
+    "Prof Modigliani",
+    "Professor Modigliani",
+    "Dr. Modigliani"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Economics, 1948-1952; Nobel Prize in Economics 1985",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franco_Modigliani"
+   ]
+  },
+  {
+   "name": "Gene Robinson",
+   "aliases": [
+    "Gene E. Robinson",
+    "Prof Robinson",
+    "Professor Robinson",
+    "Dr. Robinson"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Entomology; led the honey bee genome project",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gene_E._Robinson"
+   ]
+  },
+  {
+   "name": "Gordon Baym",
+   "aliases": [
+    "Baym",
+    "Prof Baym",
+    "Professor Baym",
+    "Dr. Baym"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Physics, since 1963",
+   "sources": [
+    "https://physics.illinois.edu/people/directory/profile/gbaym",
+    "https://en.wikipedia.org/wiki/Gordon_Baym"
+   ]
+  },
+  {
+   "name": "Hardy Cross",
+   "aliases": [
+    "Prof Cross",
+    "Professor Cross",
+    "Dr. Cross"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Structural Engineering, from 1921; moment distribution method",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hardy_Cross"
+   ]
+  },
+  {
+   "name": "Heinz von Foerster",
+   "aliases": [
+    "von Foerster",
+    "Von Forster",
+    "Prof von Foerster",
+    "Professor von Foerster",
+    "Dr. von Foerster"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Electrical Engineering & Biophysics, from 1949; ran the Biological Computer Laboratory",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Heinz_von_Foerster"
+   ]
+  },
+  {
+   "name": "Isabel Bevier",
+   "aliases": [
+    "Bevier",
+    "Isabelle Bevier",
+    "Prof Bevier",
+    "Professor Bevier",
+    "Dr. Bevier"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Household Science (home economics), from 1900; Bevier Hall is named for her",
+   "sources": [
+    "https://hdfs.illinois.edu/about/history",
+    "https://fshn.illinois.edu/about/history",
+    "https://en.wikipedia.org/wiki/Isabel_Bevier"
+   ]
+  },
+  {
+   "name": "Joseph Doob",
+   "aliases": [
+    "Joseph L. Doob",
+    "J. L. Doob",
+    "Doob",
+    "Prof Doob",
+    "Professor Doob",
+    "Dr. Doob"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Mathematics, 1935-1978; probability theory",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_L._Doob"
+   ]
+  },
+  {
+   "name": "Joseph Tykociner",
+   "aliases": [
+    "Tykociner",
+    "Joseph Tykocinski-Tykociner",
+    "Prof Tykociner",
+    "Professor Tykociner",
+    "Dr. Tykociner"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Electrical Engineering; first research professor of engineering (1921), sound-on-film",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joseph_Tykoci%C5%84ski-Tykociner"
+   ]
+  },
+  {
+   "name": "Lejaren Hiller",
+   "aliases": [
+    "Hiller",
+    "Prof Hiller",
+    "Professor Hiller",
+    "Dr. Hiller"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Music; Illiac Suite (1957), founded the Experimental Music Studios",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lejaren_Hiller"
+   ]
+  },
+  {
+   "name": "Nancy Sottos",
+   "aliases": [
+    "Sottos",
+    "Prof Sottos",
+    "Professor Sottos",
+    "Dr. Sottos"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Materials Science & Engineering; self-healing materials",
+   "sources": [
+    "https://matse.illinois.edu/people/profile/n-sottos",
+    "https://en.wikipedia.org/wiki/Nancy_Sottos"
+   ]
+  },
+  {
+   "name": "Nathan Newmark",
+   "aliases": [
+    "Nathan M. Newmark",
+    "Newmark",
+    "Prof Newmark",
+    "Professor Newmark",
+    "Dr. Newmark"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Civil Engineering; Newmark-beta method (1959)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nathan_M._Newmark"
+   ]
+  },
+  {
+   "name": "Rudolph Marcus",
+   "aliases": [
+    "Rudolph A. Marcus",
+    "Rudy Marcus",
+    "Marcus",
+    "Prof Marcus",
+    "Professor Marcus",
+    "Dr. Marcus"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Chemistry, 1964-1978; Nobel Prize in Chemistry 1992",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rudolph_A._Marcus"
+   ]
+  },
+  {
+   "name": "Salvador Luria",
+   "aliases": [
+    "Luria",
+    "Prof Luria",
+    "Professor Luria",
+    "Dr. Luria"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Bacteriology, 1950-1959; Nobel Prize in Medicine 1969",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salvador_Luria"
+   ]
+  },
+  {
+   "name": "Thomas J. Burrill",
+   "aliases": [
+    "Thomas Burrill",
+    "Burrill",
+    "Prof Burrill",
+    "Professor Burrill",
+    "Dr. Burrill"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Botany and horticulture, from 1868; later university vice president",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Jonathan_Burrill"
+   ]
+  },
+  {
+   "name": "Nolan Vallier",
+   "aliases": [
+    "Vallier",
+    "Prof Vallier",
+    "Professor Vallier",
+    "Dr. Vallier"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "MUS 132 (Popular Music), MUS 130; Music",
+   "sources": [
+    "https://music.illinois.edu/people/profiles/nolan-vallier/",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Brett Kaufman",
+   "aliases": [
+    "Kaufman",
+    "Prof Kaufman",
+    "Professor Kaufman",
+    "Dr. Kaufman"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CLCV 131, CLCV 133 (archaeology); Classics",
+   "sources": [
+    "https://experts.illinois.edu/en/persons/brett-sanford-kaufman/",
+    "https://classics.illinois.edu/system/files/inline-files/Classics_Spring2019_newsletter.pdf",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "Sian Butcher",
+   "aliases": [
+    "Siân Butcher",
+    "Butcher",
+    "Prof Butcher",
+    "Professor Butcher",
+    "Dr. Butcher"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "GEOG 101; Geography & GIScience",
+   "sources": [
+    "https://ggis.illinois.edu/directory/profile/sbutcher",
+    "https://github.com/wadefagen/datasets/tree/main/gpa"
+   ]
+  },
+  {
+   "name": "David Kinley",
+   "aliases": [
+    "Kinley",
+    "Prof Kinley",
+    "Professor Kinley",
+    "Dr. Kinley"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Economics, from 1893; founded the economics department, then university president (1920-1930); David Kinley Hall bears his name",
+   "sources": [
+    "https://economics.illinois.edu/spotlight/historic-faculty/kinley-david"
+   ]
+  },
+  {
+   "name": "William L. Everitt",
+   "aliases": [
+    "William Everitt",
+    "Everitt",
+    "Prof Everitt",
+    "Professor Everitt",
+    "Dr. Everitt"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Electrical Engineering head 1945-1949, Dean of Engineering 1949-1968; Everitt Lab is named for him",
+   "sources": [
+    "https://ece.illinois.edu/about/history/everitt",
+    "https://grainger.illinois.edu/about/self-guided-tour/everitt-lab"
+   ]
+  },
+  {
+   "name": "Stephen A. Forbes",
+   "aliases": [
+    "Stephen Forbes",
+    "Forbes",
+    "Prof Forbes",
+    "Professor Forbes",
+    "Dr. Forbes"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Zoology & entomology, 1884-1921; first chief of the Illinois Natural History Survey",
+   "sources": [
+    "https://www.nasonline.org/wp-content/uploads/2024/06/forbes-stephen.pdf",
+    "https://en.wikipedia.org/wiki/Stephen_Alfred_Forbes"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "Lorado Taft",
+    "reason": "Sculptor of the Alma Mater statue; he lectured at Illinois but sources here don't show a regular faculty appointment"
+   },
+   {
+    "name": "Bret Bielema",
+    "reason": "Football coach, not faculty"
+   },
+   {
+    "name": "Brad Underwood",
+    "reason": "Basketball coach, not faculty"
+   },
+   {
+    "name": "Lovie Smith",
+    "reason": "Former football coach, not faculty"
+   },
+   {
+    "name": "Robert Jones",
+    "reason": "Chancellor; campus administrators are out of scope"
+   },
+   {
+    "name": "Timothy Killeen",
+    "reason": "University of Illinois System president; administrators are out of scope"
+   },
+   {
+    "name": "Neal Davis",
+    "reason": "Taught CS 101 until 2022, but no current illinois.edu page could be checked; left out"
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Marc Andreessen",
+    "reason": "Alum who built Mosaic as a student programmer at NCSA, never a professor"
+   },
+   {
+    "name": "Chris Lattner",
+    "reason": "Grad student who built LLVM with Prof. Vikram Adve, not faculty"
+   },
+   {
+    "name": "Jack Kilby",
+    "reason": "Nobel laureate who studied at Illinois (BS 1947) but never taught here"
+   },
+   {
+    "name": "Rosalyn Yalow",
+    "reason": "Nobel laureate and Illinois PhD alum, not faculty"
+   },
+   {
+    "name": "Max Levchin",
+    "reason": "Alum (PayPal co-founder), not faculty"
+   },
+   {
+    "name": "Jawed Karim",
+    "reason": "Alum (YouTube co-founder), not faculty"
+   },
+   {
+    "name": "Nick Offerman",
+    "reason": "Alum (theatre), not faculty"
+   },
+   {
+    "name": "Larry Ellison",
+    "reason": "Attended Illinois briefly, never faculty"
+   },
+   {
+    "name": "Arnold Beckman",
+    "reason": "Beckman Institute namesake; Illinois alum and donor, never on the faculty"
+   },
+   {
+    "name": "Thomas Siebel",
+    "reason": "Siebel Center namesake; alum and donor, not faculty"
+   },
+   {
+    "name": "W. W. Grainger",
+    "reason": "Grainger Library/College namesake; alum and donor, not faculty"
+   },
+   {
+    "name": "Roger Ebert",
+    "reason": "Alum who wrote for the Daily Illini, never faculty"
+   },
+   {
+    "name": "Helene Foellinger",
+    "reason": "Foellinger Auditorium namesake; alum and donor, not faculty"
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "Chen: Lin-Feng Chen and Yuting Chen share a last name, so neither gets a last-name alias",
+   "Evans: 'Evans' goes to Carl Evans (CS 225); Daniel Berwick-Evans keeps 'Berwick-Evans'",
+   "Lleras: 'Lleras' goes to Alejandro Lleras; Simona Buetti keeps 'Buetti' and 'Simona Lleras Buetti'",
+   "Wilson: 'Wilson' goes to Brenda Wilson; Carrie Wilson-Brown keeps 'Carrie Wilson'",
+   "Johnson: 'Johnson' goes to Blake Johnson; Mark Hasegawa-Johnson keeps 'Hasegawa'",
+   "Adve: only Vikram Adve is listed (Sarita Adve, also CS, left out to avoid a shared last name)",
+   "Fisher: Mitch Fisher (ACCY 201) and Cynthia Fisher (PSYC) share a last name, so neither gets 'Fisher' or 'Prof Fisher'",
+   "Brown: 'Prof Brown' goes to Chester Brown; Carrie Wilson-Brown keeps 'Wilson-Brown'",
+   "Note: with the 'professor/prof/dr' filler, 'Prof X' also makes the bare last name X match, so 'Prof' forms are only given where the last name is unique in the list",
+   "Typo near-misses between real names: 'everitt' (Leveritt minus a letter) lands on William L. Everitt; Chuang/Huang/Chang and Kuo/Kou as before"
+  ],
+  "closed_or_uncertain": [
+   "John Bardeen: closed (Physics & ECE, 1951-1991; Nobel Prize in Physics 1956 and 1972)",
+   "Nick Holonyak Jr.: closed (ECE, from 1963; made the first visible-light LED (1962))",
+   "Anthony Leggett: closed (Physics, from 1983; Nobel Prize in Physics 2003)",
+   "Carl Woese: closed (Microbiology, from 1964; discovered the Archaea (1977))",
+   "Paul Lauterbur: closed (Chemistry, from 1985; Nobel Prize in Medicine 2003 (MRI))",
+   "Helaine Silverman: closed (ANTH 180, ANTH 209; Anthropology)",
+   "Ellen Fireman: closed (STAT 200; Statistics)",
+   "Donald Bitzer: closed (Electrical Engineering; \"father of PLATO\", co-inventor of the plasma display)",
+   "Ed Diener: closed (Psychology for 34 years; happiness research)",
+   "Eugene Davenport: closed (Dean of the College of Agriculture, from 1895; Davenport Hall bears his name)",
+   "F. Wheeler Loomis: closed (Physics department head, 1929-1957; Loomis Lab is named for him)",
+   "George E. Morrow: closed (College of Agriculture, from 1877; started the Morrow Plots)",
+   "Kenneth Appel: closed (Mathematics, from 1961; proved the four color theorem with Haken (1976))",
+   "Larry Smarr: closed (Physics & Astronomy, from 1979; first director of NCSA)",
+   "Leonard Pitt: closed (CS 100, CS 173; Computer Science (emeritus))",
+   "Roger Adams: closed (Chemistry department head, 1926-1954; Roger Adams Lab bears his name)",
+   "Shozo Sato: closed (Art & Design (emeritus); Japan House began with his 1964 courses)",
+   "Stephen Wolfram: closed (Center for Complex Systems Research, from 1986; started Mathematica in Champaign)",
+   "Timothy Nugent: closed (Rehabilitation Education; founded DRES and pushed the first curb cuts)",
+   "Wen-mei Hwu: closed (ECE 408 (GPU programming); Electrical & Computer Engineering (emeritus))",
+   "William A. Noyes: closed (Chemistry department head, 1907-1926; Noyes Lab is named for him)",
+   "Wolfgang Haken: closed (Mathematics, 1962-1998; proved the four color theorem with Appel (1976))",
+   "Janice Juraska: closed (PSYC 210; Psychology)",
+   "Arthur N. Talbot: closed (Engineering, 1885-1926 (municipal and sanitary engineering))",
+   "Charles Slichter: closed (Physics & Chemistry, 1949-2006; nuclear magnetic resonance)",
+   "Donald Kerst: closed (Physics, from 1938; built the first betatron (1940))",
+   "Elias Corey: closed (Chemistry, 1951-1959; Nobel Prize in Chemistry 1990)",
+   "Franco Modigliani: closed (Economics, 1948-1952; Nobel Prize in Economics 1985)",
+   "Hardy Cross: closed (Structural Engineering, from 1921; moment distribution method)",
+   "Heinz von Foerster: closed (Electrical Engineering & Biophysics, from 1949; ran the Biological Computer Laboratory)",
+   "Isabel Bevier: closed (Household Science (home economics), from 1900; Bevier Hall is named for her)",
+   "Joseph Doob: closed (Mathematics, 1935-1978; probability theory)",
+   "Joseph Tykociner: closed (Electrical Engineering; first research professor of engineering (1921), sound-on-film)",
+   "Lejaren Hiller: closed (Music; Illiac Suite (1957), founded the Experimental Music Studios)",
+   "Nathan Newmark: closed (Civil Engineering; Newmark-beta method (1959))",
+   "Rudolph Marcus: closed (Chemistry, 1964-1978; Nobel Prize in Chemistry 1992)",
+   "Salvador Luria: closed (Bacteriology, 1950-1959; Nobel Prize in Medicine 1969)",
+   "Thomas J. Burrill: closed (Botany and horticulture, from 1868; later university vice president)",
+   "Eric Snodgrass: closed (left for Nutrien in January 2019 per the Daily Illini; ATMS 120 legend)",
+   "Mats Selen: closed (Physics, emeritus; founded the Physics Van)",
+   "Steven LaValle: uncertain (still listed as Professor on the Siebel School page, but has worked abroad since about 2018; not re-verified)",
+   "Steven Zumdahl: closed (Professor Emeritus of Chemistry)",
+   "David Kinley: closed (Economics, from 1893; president 1920-1930)",
+   "William L. Everitt: closed (died 1986)",
+   "Stephen A. Forbes: closed (died 1930)"
+  ],
+  "untiered": []
+ },
+ "match": {
+  "filler": [
+   "professor",
+   "prof",
+   "dr",
+   "doctor"
+  ]
+ }
+}

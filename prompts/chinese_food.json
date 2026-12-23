@@ -1,0 +1,846 @@
+{
+ "prompt": "Name a Chinese restaurant in Champaign-Urbana",
+ "label": "Chinese food",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Chinese restaurants of any regional style (Sichuan, Cantonese BBQ, dim sum, hot pot, malatang, noodle shops, Taiwanese, Chinese-American takeout and buffets, chains like Panda Express) in Champaign, Urbana and Savoy. Places open now count, and so do ones that closed in roughly the last ten years (marked closed); older ones like House of Chin and the Illini Union's Rice Garden (closed 2014) do not. Boba-only shops, Japanese/Korean/Thai/Vietnamese spots and pan-Asian fusion places do not count; Cravings and Golden Wok count because Chinese is most of the menu.",
+ "gem": {
+  "name": "Hot Wok Express",
+  "why": "C-U had a drive-thru Chinese restaurant: Hot Wok Express on University Ave. in Urbana, where reviewers say the drive-thru line backed up out of the parking lot. It later became Chongqing House and has since closed."
+ },
+ "too_clever": [
+  "Golden Harbor",
+  "Evo Cafe",
+  "Chopstix",
+  "Northern Cuisine",
+  "Mid Summer Lounge",
+  "Shiquan Wonton"
+ ],
+ "answers": [
+  {
+   "name": "Panda Express",
+   "aliases": [
+    "Panda",
+    "Panda Express Green St"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Chain; Green & Wright (627 S. Wright St.) in Campustown, plus University Ave. in Urbana and N. Prospect",
+   "sources": [
+    "https://www.ubereats.com/store/panda-express-627-s-wright-sts/q65C7s8CTASNIW5sy5h_Ew",
+    "https://dailyillini.com/?p=323921",
+    "https://www.ezcater.com/catering/panda-express-champaign"
+   ]
+  },
+  {
+   "name": "Cravings",
+   "aliases": [
+    "Cravings Chinese",
+    "Craving",
+    "Cravings Restaurant"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Cheap Chinese and pan-Asian plates, 603 S. Wright St. (Wright & Green); the most-named spot on r/UIUC",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://wanderlog.com/list/geoCategory/308456/"
+   ]
+  },
+  {
+   "name": "Golden Harbor",
+   "aliases": [
+    "Golden Harbour",
+    "Golden Harbor Authentic Chinese Cuisine",
+    "Golden Harbor Chinese"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Taiwanese and Chinese, family style with a huge menu, 505 S. Neil St., Champaign; #1 Chinese on Yelp in town",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://localwiki.org/cu/Golden_harbor"
+   ]
+  },
+  {
+   "name": "Evo Cafe",
+   "aliases": [
+    "Evo",
+    "Evo's",
+    "Evo Cafe Champaign",
+    "E-V-O",
+    "Evo Café"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Cheap Chinese lunch combos plus bubble tea, 711 S. Sixth St., Campustown",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://isms.illinois.edu/2019/dining_guide.php"
+   ]
+  },
+  {
+   "name": "Chopstix",
+   "aliases": [
+    "Chopsticks",
+    "Chop Stix"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Chinese-American takeout open till 3 a.m., the post-KAMS stop, 202 E. Green St.",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://dailyillini.com/?p=323921",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign"
+   ]
+  },
+  {
+   "name": "Mid Summer Lounge",
+   "aliases": [
+    "Midsummer Lounge",
+    "Mid-Summer Lounge",
+    "Midsummer",
+    "Mid Summer",
+    "Midsummer's"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Noodle soups, dumplings and wontons, 623 E. Green St.",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://dailyillini.com/features/2017/04/18/mid-summer-lounge-helps-bring-authentic-chinese-food-champaign"
+   ]
+  },
+  {
+   "name": "Northern Cuisine",
+   "aliases": [
+    "Northern Chinese Cuisine",
+    "Northern Cuisine Restaurant",
+    "Northern"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Northeastern Chinese sit-down, 404 E. Green St. (took over Bo Bo China, 2021)",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://www.smilepolitely.com/splog/northern-cuisine-restaurant-opening-soon-on-green-street/"
+   ]
+  },
+  {
+   "name": "Shiquan Wonton",
+   "aliases": [
+    "Shiquan",
+    "Shi Quan",
+    "Shiquan Wontons"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Sichuan wontons, mapo tofu and spicy beef, 210-212 E. Green St. (by KAMS)",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://dailyillini.com/?p=323921",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign"
+   ]
+  },
+  {
+   "name": "C-U La La Noodle",
+   "aliases": [
+    "CU La La Noodle",
+    "La La Noodle",
+    "CU Lala",
+    "CU Lala Noodle",
+    "C-U La La",
+    "Lala Noodle"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Noodle soups and lunch specials, 410 E. Green St.",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://dailyillini.com/?p=323921"
+   ]
+  },
+  {
+   "name": "Kung Fu BBQ",
+   "aliases": [
+    "Kungfu BBQ",
+    "Kung Fu Barbecue"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Chinese BBQ and hot pot (Shanghainese menu), 510 E. John St. (John & Sixth)",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://wanderlog.com/place/details/11584064/kung-fu-bbq"
+   ]
+  },
+  {
+   "name": "Dim Sum House",
+   "aliases": [
+    "Dim Sum House UIUC",
+    "Dimsum House"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Dim sum and Chinese small plates, 402 E. Green St. (Fourth & Green)",
+   "sources": [
+    "https://www.dimsumhouseuiuc.com/",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://www.chambanamoms.com/eat-drink/favorite-chinese-food-champaign-urbana/"
+   ]
+  },
+  {
+   "name": "Lao Sze Chuan",
+   "aliases": [
+    "Lao Szechuan",
+    "Lao Sichuan",
+    "Lao Sze Chuan Champaign",
+    "Lao Sze Chaun",
+    "LSC"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Sichuan, an outpost of Chef Tony Hu's Chicago Chinatown restaurant, 608 E. University Ave. (opened summer 2017); now closed, Chili Bistro is in the suite",
+   "sources": [
+    "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/",
+    "https://wanderlog.com/list/geoCategory/308456/",
+    "https://opentable.com/r/lao-sze-chuan-champaign"
+   ]
+  },
+  {
+   "name": "Lai Lai Wok",
+   "aliases": [
+    "Lailai Wok",
+    "Lai-Lai Wok",
+    "Lai Lai"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Cheap, fast Chinese with lunch boxes at Fourth & Green (402 E. Green St.); open in mid-2023, now closed",
+   "sources": [
+    "https://wanderlog.com/list/geoCategory/308456/",
+    "https://dailyillini.com/?p=323921",
+    "https://isms.illinois.edu/2019/dining_guide.php"
+   ]
+  },
+  {
+   "name": "Mandarin Wok",
+   "aliases": [
+    "Mandarin Wok Green St"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Chinese, known for noodle soups, 403 E. Green St.",
+   "sources": [
+    "https://www.smilepolitely.com/splog/mandarin-wok-on-green-is-closed/",
+    "https://isms.illinois.edu/2019/dining_guide.php"
+   ]
+  },
+  {
+   "name": "Golden Wok",
+   "aliases": [
+    "Golden Wok Champaign"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Thai and Chinese takeout, 405 E. University Ave. (University & Fourth), Champaign",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://isms.illinois.edu/2019/dining_guide.php",
+    "https://wanderlog.com/place/details/3006876/golden-wok"
+   ]
+  },
+  {
+   "name": "Cao's Hot Pot",
+   "aliases": [
+    "Caos Hot Pot",
+    "Cao's",
+    "Caos",
+    "Cao Hot Pot"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Sichuan hot pot, 608 S. Sixth St.; started inside Fresh International Market",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://www.smilepolitely.com/splog/hot-pot-is-waiting-for-you-at-caos-hot-pot-in-campustown/"
+   ]
+  },
+  {
+   "name": "Aroma Garden",
+   "aliases": [
+    "Aroma Garden Urbana"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Sit-down Chinese, 202 E. University Ave. (University & Cunningham), Urbana, in the old Rainbow Garden Urbana space",
+   "sources": [
+    "https://experiencecu.org/experiences/food-and-drink?id=656430",
+    "https://startpage.mapquest.com/us/illinois/aroma-garden-276042062"
+   ]
+  },
+  {
+   "name": "Szechuan Taste",
+   "aliases": [
+    "Kung Fu Taste",
+    "Kungfu Taste",
+    "Sichuan Taste",
+    "Szechwan Taste"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Sichuan with a cheap lunch special, from Kung Fu Tea's owner, 707 S. Sixth St.; on the 2025 visitor map, and the suite is SGD Tofu on the 2026 map",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://startpage.mapquest.com/us/illinois/szechuan-taste-504233949"
+   ]
+  },
+  {
+   "name": "Golden Wheat",
+   "aliases": [
+    "Lao Biao",
+    "Laobiao",
+    "Golden Wheat Noodle"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "House-made noodles and braised beef noodle soup, 611 E. Green St.; listed temporarily closed, and Yang Guo Fu Malatang has the address since 2025",
+   "sources": [
+    "https://www.smilepolitely.com/splog/golden_wheat_is_a_new_chinese_restaurant_in_campustown/",
+    "https://wanderlog.com/place/details/887883/golden-wheatlao-biao-%E8%80%81%E8%A1%A8",
+    "https://www.yahoo.com/news/articles/red-yellow-alerts-posted-champaign-230445413.html",
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+   ]
+  },
+  {
+   "name": "Peking Garden",
+   "aliases": [
+    "Peking Garden Restaurant"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Family-run takeout, 206 N. Randolph St., downtown Champaign",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://www.chambanamoms.com/eat-drink/favorite-chinese-food-champaign-urbana/"
+   ]
+  },
+  {
+   "name": "Rainbow Garden",
+   "aliases": [
+    "Rainbow Garden Champaign"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Sit-down Chinese, 1402 S. Neil St., Champaign (the Urbana branch closed)",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://localwiki.org/cu/Rainbow_Garden",
+    "https://wanderlog.com/list/geoCategory/308456/"
+   ]
+  },
+  {
+   "name": "MOVOC China Malatang",
+   "aliases": [
+    "MOVOC",
+    "Movoc Malatang",
+    "Mo Voc"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Pick-your-own malatang, 401 E. Green St.",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf"
+   ]
+  },
+  {
+   "name": "Zhangliang Malatang",
+   "aliases": [
+    "Zhang Liang Malatang",
+    "Zhangliang",
+    "Zhang Liang",
+    "Zhangliang Malatang Champaign"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Malatang chain (dry pot and soup bowls), 607 S. Sixth St.",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://www.c-uphd.org/new-restaurants.html?page=3",
+    "https://jsmliving.com/node/250173"
+   ]
+  },
+  {
+   "name": "Chili Bistro",
+   "aliases": [
+    "Chili Bistro Chinese Restaurant",
+    "Chilli Bistro"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Sichuan, 608 E. University Ave. #105 (the old Lao Sze Chuan space)",
+   "sources": [
+    "https://www.ubereats.com/dish/philo-il/fried-rice",
+    "https://www.ubereats.com/dish/champaign-il/chicken-curry"
+   ]
+  },
+  {
+   "name": "DD Fish",
+   "aliases": [
+    "Didi Fish",
+    "DD Grilled Fish",
+    "D D Fish"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Sichuan grilled fish, open late, 401 S. First St. (First & Springfield)",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://www.didifishil.com/",
+    "https://www.yelp.com/biz/dd-fish-champaign"
+   ]
+  },
+  {
+   "name": "I Wok",
+   "aliases": [
+    "iWok",
+    "I Wok Savoy",
+    "I Wok Chinese Restaurant"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Neighborhood Chinese, 113 Calvin St., Savoy; #2 on Yelp among C-U Chinese spots (Stacker, 2025)",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://www.chambanamoms.com/eat-drink/favorite-chinese-food-champaign-urbana/"
+   ]
+  },
+  {
+   "name": "Yang Guo Fu Malatang",
+   "aliases": [
+    "YGF Malatang",
+    "YGF",
+    "YFG Malatang",
+    "Yangguofu Malatang",
+    "Yangguofu",
+    "YFG"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Malatang chain, 611 E. Green St.",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://www.yahoo.com/news/articles/red-yellow-alerts-posted-champaign-230445413.html"
+   ]
+  },
+  {
+   "name": "Mala Parlor Hot Pot",
+   "aliases": [
+    "Mala Parlor",
+    "Mala Parlour"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Hot pot (mushroom and tomato broths), 112 E. Green St.",
+   "sources": [
+    "https://spinach.guide/venues/mala-parlor-hot-pot-7156/"
+   ]
+  },
+  {
+   "name": "Asian Taste",
+   "aliases": [
+    "Asian Taste Restaurant"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Small Chinese spot known for huangmen ji claypot braised chicken and mapo tofu, 502 E. John St.",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://startpage.mapquest.com/us/illinois/asian-taste-restaurant-435237415"
+   ]
+  },
+  {
+   "name": "Royal BBQ",
+   "aliases": [
+    "Royal Barbecue",
+    "Royal BBQ Champaign"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Hong Kong-style roast meats over rice, E. Green St. (508 on the 2026 visitor map; the health dept logged a remodel at 503 E. Green in April 2026)",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf",
+    "https://www.c-uphd.org/new-restaurants.html?page=8"
+   ]
+  },
+  {
+   "name": "Ten Seconds Rice Noodle",
+   "aliases": [
+    "Ten Seconds",
+    "Ten Second Rice Noodle",
+    "Ten Seconds Yunnan Rice Noodle",
+    "10 Seconds Rice Noodle",
+    "Ten Second"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Yunnan rice-noodle chain, 607 S. Wright St.",
+   "sources": [
+    "https://www.experiencecu.org/media-library/documents/Resources/2026_Illustrated_Map_July.pdf",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf"
+   ]
+  },
+  {
+   "name": "Super Wok",
+   "aliases": [
+    "Superwok"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chinese-American takeout, Old Farm Shops, 1737 W. Kirby Ave., Champaign",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/favorite-chinese-food-champaign-urbana/",
+    "https://www.trycaviar.com/en-GB/store/super-wok-champaign-246098"
+   ]
+  },
+  {
+   "name": "First Wok",
+   "aliases": [
+    "First Wok Urbana"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "No-frills takeout, Philo Rd., Urbana",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://wanderlog.com/list/geoCategory/308456/"
+   ]
+  },
+  {
+   "name": "Sunny China Buffet",
+   "aliases": [
+    "Sunny China",
+    "Sunny Buffet"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Buffet, 1703 S. Philo Rd., Urbana",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://wanderlog.com/list/geoCategory/308456/"
+   ]
+  },
+  {
+   "name": "Chinatown Buffet",
+   "aliases": [
+    "China Town Buffet"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Buffet with sushi, 713 W. Marketview Dr., north Champaign",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://wanderlog.com/list/geoCategory/308456/"
+   ]
+  },
+  {
+   "name": "Green Jade",
+   "aliases": [
+    "Green Jade Chinese"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Takeout with a walk-up window, 1109 W. Windsor Rd., Champaign",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://www.chambanamoms.com/eat-drink/favorite-chinese-food-champaign-urbana/"
+   ]
+  },
+  {
+   "name": "Ming Garden",
+   "aliases": [
+    "Ming Garden Champaign"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Takeout and delivery, 1804 Sangamon Dr., Champaign",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://www.chambanamoms.com/eat-drink/favorite-chinese-food-champaign-urbana/"
+   ]
+  },
+  {
+   "name": "China Garden",
+   "aliases": [
+    "China Garden Urbana"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Carryout, 114 N. Vine St., Urbana (by Schnucks)",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://www.chambanamoms.com/eat-drink/favorite-chinese-food-champaign-urbana/"
+   ]
+  },
+  {
+   "name": "China King",
+   "aliases": [
+    "China King Champaign"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Takeout, South Neil St., Champaign",
+   "sources": [
+    "https://www.chambanamoms.com/eat-drink/favorite-chinese-food-champaign-urbana/"
+   ]
+  },
+  {
+   "name": "Bo Bo China",
+   "aliases": [
+    "Bobo China",
+    "Bo-Bo China"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Chinese, 404 E. Green St.; Northern Cuisine took the space in 2021",
+   "sources": [
+    "https://isms.illinois.edu/2019/dining_guide.php",
+    "https://www.smilepolitely.com/splog/northern-cuisine-restaurant-opening-soon-on-green-street/"
+   ]
+  },
+  {
+   "name": "Empire Chinese Restaurant",
+   "aliases": [
+    "Empire Chinese",
+    "Empire"
+   ],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "Cheap Chinese, 410 E. Green St. (in the 2019 ISMS dining guide; not on the 2025 or 2026 visitor maps)",
+   "sources": [
+    "https://isms.illinois.edu/2019/dining_guide.php"
+   ]
+  },
+  {
+   "name": "Chong Qing House",
+   "aliases": [
+    "Chongqing House",
+    "Chong Qing",
+    "Chongqing"
+   ],
+   "tier": "deep_cut",
+   "status": "closed",
+   "area": "Sichuan, Green St., Campustown",
+   "sources": [
+    "https://www.smilepolitely.com/splog/chong-qing-house-has-closed-on-green-street/",
+    "https://www.smilepolitely.com/splog/chong-qing-house-is-now-open-in-campustown/"
+   ]
+  },
+  {
+   "name": "Home of Gourmet",
+   "aliases": [
+    "Home of Gourmet Chinese and Thai",
+    "HOG",
+    "Home of Gourmet Chinese"
+   ],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "Chinese and Thai, 604 E. Daniel St.",
+   "sources": [
+    "https://isms.illinois.edu/2019/dining_guide.php",
+    "https://places.singleplatform.com/home-of-gourmet-chinese-and-thai-restaurant/menu"
+   ]
+  },
+  {
+   "name": "Hot Wok Express",
+   "aliases": [
+    "Hot Wok",
+    "Hot Wok Express Urbana",
+    "Hot Wok drive thru"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Drive-thru Chinese, 1102 W. University Ave., Urbana; later renamed Chongqing House, now closed",
+   "sources": [
+    "https://wanderlog.com/place/details/3252739/",
+    "https://wanderlog.com/list/geoCategory/308456/",
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign"
+   ]
+  },
+  {
+   "name": "Spicy Tang",
+   "aliases": [
+    "Spicy Tang Champaign"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Sichuan, 607 S. Sixth St.; closed (its listing now announces GG Bowl)",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://wanderlog.com/list/geoCategory/308456/",
+    "https://wanderlog.com/place/details/16210413/"
+   ]
+  },
+  {
+   "name": "Szechuan China",
+   "aliases": [
+    "Szechuan China Champaign",
+    "Sichuan China"
+   ],
+   "tier": "krillion",
+   "status": "uncertain",
+   "area": "Chinese, 401 S. First St. (First & Springfield), the address DD Fish uses now",
+   "sources": [
+    "https://stacker.com/stories/illinois/champaign/highest-rated-chinese-restaurants-champaign",
+    "https://s51dev.smilepolitely.com/?p=64826"
+   ]
+  },
+  {
+   "name": "NanJing Bistro",
+   "aliases": [
+    "Nanjing Bistro",
+    "Nan Jing Bistro",
+    "Nanjing"
+   ],
+   "tier": "krillion",
+   "status": "uncertain",
+   "area": "Chinese, 508 E. Green St., opened 2017; on the 2025 visitor map but not the 2026 one (Royal BBQ shares the address)",
+   "sources": [
+    "https://dailyillini.com/news/2018/05/07/restaurant-turnover-in-champaign-urbana-area/",
+    "https://www.experiencecu.org/media-library/documents/Resources/2025_Illustrated_Map_August.pdf"
+   ]
+  }
+ ],
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "House of Chin",
+    "reason": "Chinese restaurant on Green St. from 1964 to 1994: closed long before the ~10-year window (it is on the gone-for-good list)."
+   },
+   {
+    "name": "China King (St. Joseph)",
+    "reason": "Students recommend the one in St. Joseph, outside C-U. Typing \"China King\" still counts as the Champaign China King on S. Neil St."
+   },
+   {
+    "name": "Fresh International Market",
+    "reason": "Asian grocery store, not a restaurant (Cao's Hot Pot started inside it)."
+   },
+   {
+    "name": "Hot Pot Lab",
+    "reason": "Earlier hot pot place at 112 E. Green St. (Mala Parlor's address); could not confirm dates or whether it is the same business."
+   },
+   {
+    "name": "Rice Garden",
+    "reason": "Chinese counter in the Illini Union food court that closed in May 2014 (Daily Illini), outside the ~10-year window. It is on the gone-for-good list."
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Kung Fu Tea",
+    "reason": "Bubble tea shop (on the boba list). Its owner's restaurant next door, Kung Fu Taste, counts."
+   },
+   {
+    "name": "Kofusion",
+    "reason": "Downtown Asian-fusion and sushi restaurant, not Chinese."
+   },
+   {
+    "name": "Bangkok Thai & Pho 911",
+    "reason": "Thai and Vietnamese, not Chinese."
+   },
+   {
+    "name": "Noodles & Company",
+    "reason": "American noodle and pasta chain, not Chinese."
+   },
+   {
+    "name": "Sticky Rice",
+    "reason": "Lao and Thai."
+   },
+   {
+    "name": "Oozu Ramen",
+    "reason": "Japanese ramen."
+   },
+   {
+    "name": "Masijta Grill",
+    "reason": "Korean BBQ (has hot pot, but it is a Korean restaurant)."
+   },
+   {
+    "name": "Pho Noodle Station",
+    "reason": "Vietnamese pho."
+   },
+   {
+    "name": "Xinh Xinh Cafe",
+    "reason": "Vietnamese."
+   },
+   {
+    "name": "Yummy Future",
+    "reason": "Robot-made drinks shop, not a Chinese restaurant."
+   },
+   {
+    "name": "Tsaocaa",
+    "reason": "Bubble tea shop (on the boba list)."
+   },
+   {
+    "name": "Hot pot",
+    "reason": "A dish, not a restaurant. Name the place: Cao's Hot Pot, Kung Fu BBQ or Mala Parlor Hot Pot."
+   },
+   {
+    "name": "Thara Thai",
+    "reason": "Thai restaurant (some Chinese dishes, but Thai first)."
+   },
+   {
+    "name": "HuHot Mongolian Grill",
+    "reason": "Mongolian stir-fry chain on Meijer Dr., not a Chinese restaurant."
+   },
+   {
+    "name": "SGD Tofu",
+    "reason": "Korean tofu house and BBQ (it took over the Szechuan Taste suite at 707 S. Sixth St.)."
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "Hot Wok Express was later renamed Chongqing House at 1102 W. University; \"Chongqing House\" is an alias of the separate Green St. Chong Qing House answer. If the team decides these were one business, merge them.",
+   "\"Malatang\" alone is ambiguous between MOVOC, Zhangliang and Yang Guo Fu, so it is not an alias of any of them.",
+   "\"Kung Fu\" alone is ambiguous between Kung Fu BBQ and Kung Fu Taste; \"Kung Fu Tea\" is rejected (boba).",
+   "\"Szechuan\" sits in Lao Szechuan, Szechuan Taste (Kung Fu Taste) and Szechuan China; only full forms are aliases.",
+   "Golden Harbor / Golden Wok / Golden Wheat share \"Golden\"; \"Golden\" alone is not an alias.",
+   "\"Chongqing House\" is how Wanderlog lists the closed Hot Wok Express building, but the alias points to the separate Green St. Chong Qing House answer. Both are closed and deep; merge them if the team confirms they were one business.",
+   "\"HOG\" (Home of Gourmet) is a real student nickname but also the word in Wood N' Hog BBQ, which is not on this list."
+  ],
+  "closed_or_uncertain": [
+   "Lao Sze Chuan (closed): Sichuan, an outpost of Chef Tony Hu's Chicago Chinatown restaurant, 608 E. University Ave. (opened summer 2017); now closed, Chili Bistro is in the suite",
+   "Lai Lai Wok (closed): Cheap, fast Chinese with lunch boxes at Fourth & Green (402 E. Green St.); open in mid-2023, now closed",
+   "Mandarin Wok (closed): Chinese, known for noodle soups, 403 E. Green St.",
+   "Szechuan Taste (closed): Sichuan with a cheap lunch special, from Kung Fu Tea's owner, 707 S. Sixth St.; on the 2025 visitor map, and the suite is SGD Tofu on the 2026 map",
+   "Golden Wheat (closed): House-made noodles and braised beef noodle soup, 611 E. Green St.; listed temporarily closed, and Yang Guo Fu Malatang has the address since 2025",
+   "Bo Bo China (closed): Chinese, 404 E. Green St.; Northern Cuisine took the space in 2021",
+   "Empire Chinese Restaurant (uncertain): Cheap Chinese, 410 E. Green St. (in the 2019 ISMS dining guide; not on the 2025 or 2026 visitor maps)",
+   "Chong Qing House (closed): Sichuan, Green St., Campustown",
+   "Home of Gourmet (uncertain): Chinese and Thai, 604 E. Daniel St.",
+   "Hot Wok Express (closed): Drive-thru Chinese, 1102 W. University Ave., Urbana; later renamed Chongqing House, now closed",
+   "Spicy Tang (closed): Sichuan, 607 S. Sixth St.; closed (its listing now announces GG Bowl)",
+   "Szechuan China (uncertain): Chinese, 401 S. First St. (First & Springfield), the address DD Fish uses now",
+   "NanJing Bistro (uncertain): Chinese, 508 E. Green St., opened 2017; on the 2025 visitor map but not the 2026 one (Royal BBQ shares the address)",
+   "Removed: Rice Bowl (625 E. Green). Its only source, a Medium post, cannot be loaded, and both 2025 and 2026 visitor maps put Teamoji at 625 E. Green.",
+   "Moved to out_of_scope: Rice Garden (Illini Union, closed May 2014), outside the ~10-year window. The gem is now Hot Wok Express.",
+   "Panda Express on Wright: the health dept logged a new place, Digiso, at 627 S. Wright St. in August 2026. That may be another suite, but check that this Panda is still open.",
+   "Chili Bistro: only sources are Uber Eats listings at 608 E. University #105, plus two r/UIUC recommendations; it is not on the 2026 visitor map. Status taken as open.",
+   "Home of Gourmet: a 2019 dining guide is the newest non-Reddit source; one r/UIUC comment asks why it \"never reopened\".",
+   "Not added, cuisine unconfirmed: Sudama Xiaochi (39 E. Green, 2026 map; the name means Chinese snacks), GG Bowl (607 S. Sixth, Uber Eats calls it Asian fusion; it replaced Spicy Tang), Mama's Kitchen (605 S. Wright and 134 E. University, 2026 map)."
+  ],
+  "untiered": []
+ }
+}

@@ -89,11 +89,14 @@
     illini_chants: 'Retired now, but it counts.', icard_freebies: 'No longer free, but it counts.',
     alum_founded: 'Defunct now, but it counts.', illini_coaches: '',
     greek_life: 'Not on campus now, but it counts.', campus_apps: 'Retired now, but it counts.', gone_cu_spots: '',
+    uiuc_professors: 'Not teaching here now, but it counts.', campus_animals: '',
   }
   const GROUPS = [
-    ['late_night_food', 'green_st_food', 'pizza', 'boba', 'brunch', 'dessert', 'coffee', 'dining', 'bars'],
-    ['alums', 'nobel', 'illini_legends', 'pro_athletes'],
-    ['buildings', 'building_nicknames', 'landmarks', 'main_quad', 'libraries', 'outdoor_spots', 'res_halls', 'campus_apartments', 'campus_streets'],
+    ['late_night_food', 'green_st_food', 'pizza', 'boba', 'brunch', 'dessert', 'coffee', 'dining', 'bars',
+      'chinese_food', 'mexican_food', 'food_trucks', 'gone_cu_spots'],
+    ['alums', 'nobel', 'illini_legends', 'pro_athletes', 'uiuc_professors', 'illini_coaches'],
+    ['buildings', 'building_nicknames', 'landmarks', 'main_quad', 'libraries', 'outdoor_spots', 'res_halls', 'campus_apartments', 'campus_streets',
+      'apartment_companies'],
   ]
 
   let all = [], bank = [], rounds = [], results = [], misses = []

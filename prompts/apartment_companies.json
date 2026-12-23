@@ -1,0 +1,605 @@
+{
+ "prompt": "Name a company you'd rent a campus apartment from",
+ "label": "Campus landlord",
+ "status": "draft - needs team review",
+ "built": "research agent 2026-12-23",
+ "scope": "Landlords and property management companies that rent apartments to UIUC students in Campustown and around Champaign-Urbana, local or national. The company, not the building: building names belong to the campus apartments prompt. University Housing counts (it rents Ashton Woods, Orchard Downs and Goodwin-Green apartments). Companies that sold out of the market count as closed. Developers, listing sites and tenant-help offices do not count.",
+ "gem": {
+  "name": "University Housing",
+  "why": "The school itself is a campus landlord: second-years and up can lease a two-bedroom at Ashton Woods straight from University Housing. Everyone knows it for dorms, so it is a fair surprise."
+ },
+ "too_clever": [
+  "Roland Realty",
+  "MHM Properties",
+  "JSJ Property Management"
+ ],
+ "answers": [
+  {
+   "name": "JSM",
+   "aliases": [
+    "JSM Living",
+    "JSM Apartments",
+    "JSM Apts",
+    "JSM Management"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Family-owned Campustown landlord, 50+ years; leasing office 616 E Green St",
+   "sources": [
+    "https://www.jsmliving.com/",
+    "https://dailyillini.com/life_and_culture-stories/2011/10/03/so-just-what-kind-of-apartments-are-out-there"
+   ]
+  },
+  {
+   "name": "Green Street Realty",
+   "aliases": [
+    "GSR",
+    "Green St Realty",
+    "Green Street",
+    "Green St Reality",
+    "Green Street Reality"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Chris Saunders' company, 3,000+ units; runs Round Balconies, Campus Edge and ICON",
+   "sources": [
+    "https://www.greenstrealty.com/",
+    "https://cu-citizenaccess.org/2024/12/green-street-realty-receives-over-50-housing-complaints-in-past-four-years-in-champaign/",
+    "https://www.iconchampaign.com/"
+   ]
+  },
+  {
+   "name": "UGroup",
+   "aliases": [
+    "University Group",
+    "The University Group",
+    "U Group",
+    "U-Group",
+    "UGroup CU"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "The University Group, 3,000+ apartments across Campustown",
+   "sources": [
+    "https://ugroupcu.com/",
+    "https://dailyillini.com/news-stories/2025/08/18/student-legal-talks-u-group-construction-delay-withheld-security-deposits-advice-for-students"
+   ]
+  },
+  {
+   "name": "Smile Student Living",
+   "aliases": [
+    "Smile",
+    "Smile Living",
+    "Smile Fairlawn",
+    "Smile Fairlawn Student Living",
+    "Fairlawn",
+    "Fairlawn Student Living",
+    "Fairlawn Capital"
+   ],
+   "tier": "plankton",
+   "status": "open",
+   "area": "Fairlawn's student brand, 1,600+ apartments; took over Campus Property Management's buildings in 2022",
+   "sources": [
+    "https://www.smilestudentliving.com/",
+    "https://www.multihousingnews.com/fairlawn-capital-pays-150m-for-illinois-student-housing-portfolio/",
+    "https://cu-citizenaccess.org/2024/12/green-street-realty-receives-over-50-housing-complaints-in-past-four-years-in-champaign/"
+   ]
+  },
+  {
+   "name": "Roland Realty",
+   "aliases": [
+    "Roland",
+    "Roland Reality"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Apartments and houses near campus, office 901 S First St; voted Best Apartment Company, Best of CU 2025",
+   "sources": [
+    "https://www.roland-realty.com/",
+    "https://dailyillini.com/special-sections/housing-guide/2024/10/10/students-take-action-against-withheld-security-deposits/"
+   ]
+  },
+  {
+   "name": "MHM Properties",
+   "aliases": [
+    "MHM",
+    "MHM Properties and Management",
+    "MHM Management"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Engineering-side apartments (303 S Fifth, 606 E White, 314 E Clark), 25+ years",
+   "sources": [
+    "https://www.mhmproperties.com/"
+   ]
+  },
+  {
+   "name": "JSJ Property Management",
+   "aliases": [
+    "JSJ",
+    "JSJ Management",
+    "JSJ Properties"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Office 302 W Springfield; 301 University, Lofts on State, The Foundry, 707 Springfield",
+   "sources": [
+    "https://www.jsjmanagement.com/",
+    "https://dailyillini.com/special-sections/housing-guide/2024/10/10/students-take-action-against-withheld-security-deposits/"
+   ]
+  },
+  {
+   "name": "Bankier Apartments",
+   "aliases": [
+    "Bankier",
+    "Bankier Apts"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Longtime Campustown landlord, office 406 E Green St",
+   "sources": [
+    "https://www.bankierapartments.com/",
+    "https://www.apartments.com/519-e-green-st-by-bankier-apartments-champaign-il/910ywt6/",
+    "https://dailyillini.com/life_and_culture-stories/2011/10/03/so-just-what-kind-of-apartments-are-out-there"
+   ]
+  },
+  {
+   "name": "Ramshaw Real Estate",
+   "aliases": [
+    "Ramshaw",
+    "Ramshaw Properties"
+   ],
+   "tier": "schooler",
+   "status": "open",
+   "area": "Started 1983 with 40 apartments; campus and Urbana units, manages Capstone Quarters",
+   "sources": [
+    "https://www.ramshaw.com/",
+    "https://dailyillini.com/life_and_culture-stories/2011/10/03/so-just-what-kind-of-apartments-are-out-there",
+    "https://www.capstonequarters.com/"
+   ]
+  },
+  {
+   "name": "Campus Property Management",
+   "aliases": [
+    "CPM",
+    "CPM Apartments",
+    "CPM Apts",
+    "Campus Property",
+    "CPM Management"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Longtime Campustown landlord (303 E Green); sold its 50+ student buildings to Fairlawn/Smile in 2022",
+   "sources": [
+    "https://www.multihousingnews.com/fairlawn-capital-pays-150m-for-illinois-student-housing-portfolio/",
+    "https://dailyillini.com/life_and_culture-stories/2011/10/03/so-just-what-kind-of-apartments-are-out-there"
+   ]
+  },
+  {
+   "name": "Campustown Rentals",
+   "aliases": [
+    "Campustown Rental",
+    "Campus Town Rentals"
+   ],
+   "tier": "rare",
+   "status": "closed",
+   "area": "Campustown landlord; its website now forwards to Green Street Realty",
+   "sources": [
+    "https://www.campustownrentals.com/",
+    "https://amberstudent.com/places/campustown-rentals-champaign-2304204472445"
+   ]
+  },
+  {
+   "name": "Wampler Apartments",
+   "aliases": [
+    "Wampler",
+    "Wampler Property Management"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Locally owned, office 412 W Clark; 505 S Busey and other C-U buildings",
+   "sources": [
+    "https://www.wamplerapartments.com/",
+    "https://clutch.co/profile/wampler-property-management",
+    "https://www.apartments.com/505-s-busey-ave-urbana-il/s7dy7w4/"
+   ]
+  },
+  {
+   "name": "Bailey Apartments",
+   "aliases": [
+    "Bailey",
+    "Bailey Student Apartments"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Family-run since 1969; furnished apartments on W Springfield and S Lincoln in Urbana, near Engineering",
+   "sources": [
+    "https://www.baileyapartments.com/",
+    "https://www.apartments.com/bailey-student-apartments-urbana-il/dq87hfk/",
+    "https://www.apartmentfinder.com/Illinois/Urbana-Apartments/Bailey-Apartments-5bng93m"
+   ]
+  },
+  {
+   "name": "Yugo",
+   "aliases": [
+    "Yugo Champaign",
+    "Yugo Urbana",
+    "Yugo Student Living"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Global student-housing operator; runs Burnham 310 and South 3rd Lofts",
+   "sources": [
+    "https://www.burnham310.com/",
+    "https://yugochampaignsouth3rdlofts.prospectportal.com/champaign/yugo-champaign-south-3rd-lofts/amenities/",
+    "https://www.apartments.com/south-3rd-lofts-champaign-il/v90x0te"
+   ]
+  },
+  {
+   "name": "The Weiner Companies",
+   "aliases": [
+    "Weiner",
+    "Weiner Companies",
+    "Weiner Co"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Downtown Urbana firm (211 E Green), 40+ years; older West Urbana apartments",
+   "sources": [
+    "https://www.weinercompanies.com/",
+    "https://www.provenexpert.com/the-weiner-companies-ltd/",
+    "https://www.rentable.co/urbana-il/1904-oliver-st"
+   ]
+  },
+  {
+   "name": "Royse + Brinkmeyer",
+   "aliases": [
+    "Royse & Brinkmeyer",
+    "Royse and Brinkmeyer",
+    "Royse",
+    "Brinkmeyer",
+    "R+B"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Family-owned, office 211 W Springfield; The Inman, 520 Neil and The Pilot in downtown Champaign",
+   "sources": [
+    "https://www.roysebrinkmeyer.com/",
+    "https://www.apartments.com/clark-street-apartments-by-royse-brinkmeyer-champaign-il/8rmry73/",
+    "https://www.apartments.com/the-inman-by-royse-brinkmeyer-champaign-il/r1klpj0/"
+   ]
+  },
+  {
+   "name": "Tri County Management Group",
+   "aliases": [
+    "Tri County",
+    "TriCounty",
+    "Tri-County",
+    "Tri County Management"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Peoria Heights-based manager with apartments near UIUC and EIU; studios on Locust St",
+   "sources": [
+    "https://tricountymg.com/",
+    "https://phoenix.aws.mapquest.com/us/illinois/tricounty-management-il-help-423097648"
+   ]
+  },
+  {
+   "name": "The Academy Campustown",
+   "aliases": [
+    "Academy Campustown",
+    "The Academy"
+   ],
+   "tier": "deep_cut",
+   "status": "uncertain",
+   "area": "Ran 1008 S Fourth and 307 E Daniel; 307 E Daniel has since gone to Green Street Realty",
+   "sources": [
+    "https://www.apartments.com/1008-s-4th-champaign-il/kwhk1y8",
+    "https://www.zillow.com/b/academy-campustown-champaign-il-CkCg4C/"
+   ]
+  },
+  {
+   "name": "American Campus Communities",
+   "aliases": [
+    "ACC",
+    "American Campus"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "National owner behind 309 Green, Tower at Third and Suites at Third",
+   "sources": [
+    "https://americancampus.com/Student-Apartments/IL/Champaign"
+   ]
+  },
+  {
+   "name": "Core Spaces",
+   "aliases": [
+    "Core"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chicago company that owns and runs the Hub on Campus towers",
+   "sources": [
+    "https://www.connectcre.com/stories/core-spaces-plans-3500-student-housing-beds-near-university-of-illinois-urbana-champaign/",
+    "https://www.zillow.com/b/hub-on-campus-champaign-champaign-il-CkCkyt"
+   ]
+  },
+  {
+   "name": "Lincolnshire Properties",
+   "aliases": [
+    "Lincolnshire"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Family-owned; townhouses at Elm & Busey (Urbana) and 615 W Kirby",
+   "sources": [
+    "https://www.lincolnshireprop.com/Rental-Properties/Near-Campus"
+   ]
+  },
+  {
+   "name": "Aspen Square Management",
+   "aliases": [
+    "Aspen Square",
+    "Aspen"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Runs The Linc and ONYX student apartments",
+   "sources": [
+    "https://www.aspensquare.com/blog/the-best-off-campus-housing-near-uiuc",
+    "https://aspensquare.com/apartments/illinois/urbana/the-linc"
+   ]
+  },
+  {
+   "name": "Asset Living",
+   "aliases": [
+    "Asset Campus Housing",
+    "Asset Campus"
+   ],
+   "tier": "krillion",
+   "status": "uncertain",
+   "area": "Managed Octave (210 S Fourth) when it opened in 2019",
+   "sources": [
+    "https://www.prweb.com/releases/gilbane_development_companys_octave_student_apartment_community_opens_to_residents/prweb16560615.htm",
+    "https://dailyillini.com/?p=218747"
+   ]
+  },
+  {
+   "name": "Hunsinger Apartments",
+   "aliases": [
+    "Hunsinger"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Urbana apartment company (office on N Linview Ave)",
+   "sources": [
+    "https://www.apartments.com/hunsinger-apartments-urbana-il/368phyd/",
+    "https://startpage.mapquest.com/us/illinois/hunsinger-apartments-7886316"
+   ]
+  },
+  {
+   "name": "University Housing",
+   "aliases": [
+    "UIUC Housing",
+    "U of I Housing",
+    "University of Illinois Housing",
+    "Illinois University Housing",
+    "UI Housing"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "The U of I itself: Ashton Woods, Orchard Downs and Goodwin-Green apartments",
+   "sources": [
+    "https://housing.illinois.edu/Living-Communities/Apartments"
+   ]
+  },
+  {
+   "name": "Article Student Living",
+   "aliases": [
+    "Article",
+    "Article Student"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "National operator behind HERE Champaign (308 E Green)",
+   "sources": [
+    "https://www.herechampaign.com/",
+    "https://articlestudentliving.com/"
+   ]
+  },
+  {
+   "name": "GMH",
+   "aliases": [
+    "GMH Capital Partners",
+    "GMH Communities",
+    "GMH Associates"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Bought The Dean Campustown (672 beds) in 2020 and runs it",
+   "sources": [
+    "https://www.businesswire.com/news/home/20201028005761/en/GMH-Capital-Partners-and-AGC-Equity-Partners-Acquire-The-Dean-Champaign-in-Champaign-Illinois"
+   ]
+  },
+  {
+   "name": "Student Quarters",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Atlanta company that owns and manages Latitude (608 E University)",
+   "sources": [
+    "https://cu-citizenaccess.org/2024/01/residents-complain-about-housing-conditions-at-latitude-apartments-out-of-town-owners-exacerbate-issues/"
+   ]
+  },
+  {
+   "name": "Next Chapter Properties",
+   "aliases": [
+    "Next Chapter"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Champaign/Glenview owner of 75 Armory and 901 Western",
+   "sources": [
+    "https://cu-citizenaccess.org/2024/01/residents-complain-about-housing-conditions-at-latitude-apartments-out-of-town-owners-exacerbate-issues/",
+    "https://www.apartments.com/next-chapter-75-armory-champaign-il/bfjny9b/",
+    "https://www.nextchapterproperties.com/"
+   ]
+  },
+  {
+   "name": "Cardinal Group",
+   "aliases": [
+    "Cardinal Group Management",
+    "Cardinal"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "National manager of Seven07 and West Quad",
+   "sources": [
+    "https://cardinalgroup.com/portfolio",
+    "https://www.rentable.co/champaign-il/west-quad"
+   ]
+  }
+ ],
+ "match": {
+  "filler": [
+   "realty",
+   "reality",
+   "properties",
+   "property",
+   "management",
+   "apartments",
+   "apts",
+   "companies",
+   "real",
+   "estate",
+   "llc",
+   "inc"
+  ]
+ },
+ "excluded": {
+  "out_of_scope": [
+   {
+    "name": "Hendrick House",
+    "reason": "A private certified residence hall with a meal plan, not an apartment company."
+   },
+   {
+    "name": "Illini Tower",
+    "reason": "A privately owned residence hall (and a building, not a company)."
+   },
+   {
+    "name": "Gilbane Development Company",
+    "reason": "Built Octave but does not rent it; the manager was Asset Living."
+   },
+   {
+    "name": "Opus Group",
+    "reason": "Developer of Seven07, not the landlord."
+   },
+   {
+    "name": "Campus Advantage",
+    "reason": "National manager (merged into Yugo 2025), but no Champaign property could be confirmed."
+   },
+   {
+    "name": "Landmark Properties",
+    "reason": "No Champaign property found; The Dean is run by GMH."
+   },
+   {
+    "name": "Royal Properties",
+    "reason": "Named as the Legacy202 manager only by a listing site; Legacy202's own site names no manager, so it could not be confirmed."
+   },
+   {
+    "name": "Klatt Properties",
+    "reason": "Its website domain is for sale and MapQuest lists it as closed; no current listings could be confirmed."
+   }
+  ],
+  "rejected": [
+   {
+    "name": "Tenant Union",
+    "reason": "Not a landlord: the old Tenant Union helped renters and merged into Off-Campus Community Living (OCCL)."
+   },
+   {
+    "name": "Champaign-Urbana Tenant Union",
+    "reason": "A tenant advocacy group, not a landlord."
+   },
+   {
+    "name": "OCCL",
+    "reason": "Off-Campus Community Living is a university office that helps renters; it does not rent apartments."
+   },
+   {
+    "name": "Student Legal Services",
+    "reason": "Helps students fight landlords; not a landlord."
+   },
+   {
+    "name": "Apartments.com",
+    "reason": "A listing site, not a landlord."
+   },
+   {
+    "name": "Zillow",
+    "reason": "A listing site, not a landlord."
+   },
+   {
+    "name": "Amber Student",
+    "reason": "A listing site, not a landlord."
+   },
+   {
+    "name": "Green Street Towers",
+    "reason": "A building, not the company (Green Street Realty is the company)."
+   },
+   {
+    "name": "Campus Circle",
+    "reason": "A building, not the company."
+   },
+   {
+    "name": "Campus Edge",
+    "reason": "A building, not the company (Green Street Realty runs it)."
+   },
+   {
+    "name": "Campus Center",
+    "reason": "A building, not the company (JSM runs it)."
+   },
+   {
+    "name": "Hub on Campus",
+    "reason": "A building brand, not the company (Core Spaces owns it)."
+   },
+   {
+    "name": "Yugo South 3rd Lofts",
+    "reason": "A building, not the company (Yugo is the company)."
+   },
+   {
+    "name": "University Commons",
+    "reason": "A building, not the company."
+   },
+   {
+    "name": "Octave",
+    "reason": "A building, not the company."
+   },
+   {
+    "name": "Skyline Tower",
+    "reason": "A building, not the company (Bankier Apartments runs it)."
+   },
+   {
+    "name": "HERE Champaign",
+    "reason": "A building, not the company (Article Student Living runs it)."
+   },
+   {
+    "name": "Capstone Quarters",
+    "reason": "A building, not the company (Ramshaw Real Estate manages it)."
+   }
+  ]
+ },
+ "review": {
+  "alias_collisions": [
+   "JSM vs JSJ: one letter apart; 3-letter guesses get no typo room, so each needs an exact hit",
+   "\"University\" alone is ambiguous between UGroup (University Group) and University Housing",
+   "The Academy Campustown is also a building answer on campus_apartments (same aliases)"
+  ],
+  "closed_or_uncertain": [
+   "Campus Property Management: closed (buildings went to Smile/Fairlawn in 2022)",
+   "Campustown Rentals: closed (site forwards to Green Street Realty)",
+   "The Academy Campustown: uncertain (a Reddit comment says its 307 E Daniel went to Green Street Realty)",
+   "Asset Living: uncertain (Octave sources are from 2019)",
+   "Removed: Royal Properties (unverifiable), Klatt Properties (domain for sale, listed closed)"
+  ],
+  "untiered": []
+ }
+}
