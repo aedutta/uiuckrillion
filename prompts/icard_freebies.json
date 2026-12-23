@@ -1,9 +1,9 @@
 {
- "prompt": "Name something free with your i-card",
+ "prompt": "Name something free with your i-card or NetID",
  "label": "i-card freebie",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",
- "scope": "Things a current UIUC student gets at no charge at the point of use just by being a student (i-card or NetID). Services paid for by mandatory student fees (transportation, service, health service fees) count, and the area says so. Campus museums and Illini games that are free to everyone count too. Discounts, add-on memberships and generic .edu deals from companies do not.",
+ "scope": "Things a current UIUC student gets at no charge at the point of use just by being a student (i-card or NetID). Online perks you log into with your NetID count, like software and the library's paid databases and subscriptions; it doesn't have to be something you swipe for. Services paid for by mandatory student fees (transportation, service, health service fees) count, and the area says so. Campus museums and Illini games that are free to everyone count too. Discounts, add-on memberships and generic .edu deals from companies do not.",
  "gem": {
   "name": "Kaplan test prep",
   "why": "A state appropriation pays for Kaplan All Access: current Illinois students can take 40+ Kaplan prep courses (MCAT, LSAT, GRE, GMAT, DAT...) at no cost, courses that normally run hundreds of dollars or more. Almost nobody knows it exists."
@@ -370,6 +370,59 @@
    "area": "Books and scanned articles from outside I-Share; the library says it is free",
    "sources": [
     "https://www.library.illinois.edu/libinfo/?p=971"
+   ]
+  },
+  {
+   "name": "Library board and video games",
+   "aliases": [
+    "board games",
+    "board game",
+    "grainger board games",
+    "grainger games",
+    "board game rental",
+    "board game checkout",
+    "games collection",
+    "library games",
+    "video games",
+    "video game rental",
+    "library video games",
+    "ugl video games",
+    "grainger plays"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "The University Library lends 150+ board games (kept at Grainger) and 1,000+ video games with your i-card",
+   "sources": [
+    "https://guides.library.illinois.edu/gamescollection",
+    "https://faq.library.illinois.edu/engineering/faq/436131"
+   ]
+  },
+  {
+   "name": "Library databases and journals",
+   "aliases": [
+    "ieee xplore",
+    "ieee",
+    "ieee explore",
+    "library databases",
+    "research databases",
+    "databases",
+    "academic journals",
+    "journals",
+    "scholarly articles",
+    "research papers",
+    "e-journals",
+    "jstor",
+    "acm digital library",
+    "web of science",
+    "scopus",
+    "proquest"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "The library pays for IEEE Xplore, JSTOR and hundreds more; log in off campus with your NetID",
+   "sources": [
+    "https://www.library.illinois.edu/geninfo/?p=76",
+    "https://www.library.illinois.edu/geninfo/?p=4692"
    ]
   },
   {
