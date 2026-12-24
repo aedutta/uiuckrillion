@@ -100,3 +100,17 @@ test('date spots borrow open places from the food and bar lists', () => {
   assert.ok(!d.answers.slice(own).some(a => a.status === 'closed'))
   assert.equal(hit('Circle K'), null)
 })
+
+test('campus concerts recognize billed names and aliases without collisions', () => {
+  const { answers } = load('campus_concerts')
+  const m = createMatcher(answers)
+  for (const a of answers) {
+    for (const alias of [a.name, ...a.aliases]) expectMatch(m, alias, a.name)
+  }
+  for (const input of ['destroy lonely', 'DestroyLonely', 'Lone']) expectMatch(m, input, 'Destroy Lonely')
+  const typo = m.match('Destroy Lonley')
+  assert.equal(typo.method, 'fuzzy')
+  assert.equal(typo.answer.name, 'Destroy Lonely')
+  for (const name of ['Armani White', 'Ava Max', 'A Tribe Called Quest', 'Nayu']) expectMatch(m, name, name)
+  for (const name of ['Pink Floyd', 'The Beatles', 'Theo Von']) expectNoMatch(m, name)
+})
