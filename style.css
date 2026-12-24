@@ -171,6 +171,8 @@ input:disabled { opacity: .55; }
 #world .line span { position: absolute; right: 8px; bottom: 3px; font: 17px Jersey, monospace; color: var(--ink); letter-spacing: .04em; text-transform: uppercase; background: #fff7dfcc; padding: 0 5px; border-radius: 4px; }
 #world .marker { left: 10px; max-width: 38%; text-align: left; transform: translateY(50%); font: italic 12px/1.25 VT323, Arial, sans-serif; color: #142447c4; padding-left: 10px; border-left: 2px solid #14244755; }
 #world .band.stars ~ .marker { color: #fff; }
+#world .marker, #world .line span { transition: opacity .25s; }
+#world .marker.off, #world .line span.off { opacity: 0; }   /* half out of the window: see fitLabels */
 #world .plant { left: 50%; width: 76px; height: 0; transform: translateX(-50%); overflow: hidden; }
 #world .stalk { position: absolute; left: 50%; bottom: 0; top: 0; width: 8px; margin-left: -4px; border-radius: 4px 4px 0 0; background: linear-gradient(90deg, #3c8a2c, #6cc24a 55%, #3c8a2c); }
 #world .leaf { position: absolute; width: 34px; height: 11px; background: #4fae37; border-radius: 0 100% 0 100%; box-shadow: inset 0 -2px #3c8a2c; }
@@ -402,7 +404,7 @@ body[data-panel="summary"] .status { display: none; }
 .harvest-round::after { content: '▾'; color: var(--muted); }
 .harvest-round[aria-expanded="true"]::after { content: '▴'; }
 /* Narrow phones: the tier and points go under the answer, so the question and answer get the whole row
-   instead of a sliver beside "Knee-High · 30". */
+   instead of a sliver beside "Knee High · 30". */
 @media (max-width: 480px) {
   .harvest-round { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 10px; row-gap: 1px; }
   .harvest-round .hr-icon { grid-row: 1 / 3; }
@@ -660,7 +662,7 @@ svg.px { stroke: none; stroke-width: 0; width: 1.15em; height: 1.15em; vertical-
 }
 
 /* The ear evolves as the stalk climbs into each tier's band (game.js grow, data-stage).
-   Popcorn: cream bud. Knee-High: green ear. Sky-High: the yellow ear above. Bell Tower: big shiny gold.
+   Popcorn: cream bud. Knee High: green ear. Sky High: the yellow ear above. Bell Tower: big shiny gold.
    Cornillion: the glowing orange ear (.tip.gold). */
 #world .tip[data-stage="plankton"] .ear { width: 11px; height: 15px; background: radial-gradient(#e0cc94 1.5px, transparent 2px) 0 0 / 5px 5px, #fff3d6; box-shadow: inset -2px -2px #e6d3a0, 0 0 0 2px #3a241433; }
 #world .tip[data-stage="plankton"] .ear::before, #world .tip[data-stage="plankton"] .ear::after { width: 6px; height: 11px; }

@@ -1,4 +1,4 @@
-// Plans the daily fields: which 5 prompts each day gets, saved to prompts/schedule.json.
+// Plans the daily fields: which 7 prompts each day gets, saved to prompts/schedule.json.
 //
 // The game plays a day's scheduled prompts, so adding or removing prompts never changes a day players have
 // already seen. Days through tomorrow (Central time) are locked and kept as they are; every later day is
@@ -20,7 +20,8 @@ const path = require('path')
 
 const ROOT = path.join(__dirname, '..')
 const FILE = path.join(ROOT, 'prompts', 'schedule.json')
-const ROUNDS = 5
+const gameSrc = fs.readFileSync(path.join(ROOT, 'game.js'), 'utf8')
+const ROUNDS = Number((gameSrc.match(/const ROUNDS = (\d+)/) || [])[1]) || 7   // the game's own round count
 const AHEAD = Number(process.argv[2]) || 120
 const PER_GROUP = 1
 const PER_CATEGORY = 1
@@ -34,7 +35,6 @@ const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'prompts', 'manifest
 const config = fs.readFileSync(path.join(ROOT, 'config.js'), 'utf8')
 const launchIso = (config.match(/launch:\s*'(\d{4}-\d{2}-\d{2})'/) || [])[1]
 const LAUNCH = launchIso ? dayOf(launchIso) : TODAY
-const gameSrc = fs.readFileSync(path.join(ROOT, 'game.js'), 'utf8')
 const groupsSrc = (gameSrc.match(/const GROUPS = (\[[\s\S]*?\n {2}\])/) || [])[1]
 const GROUPS = groupsSrc ? Function(`return ${groupsSrc}`)() : []
 const groupOf = key => GROUPS.findIndex(g => g.includes(key))
@@ -51,9 +51,10 @@ const cycle = Math.max(1, Math.floor(manifest.length / ROUNDS))   // days to pla
 const MIN_GAP = Math.max(1, cycle - 2)                            // no repeat sooner than this
 const OVERDUE = cycle * 2                                         // waited this long: goes in first
 
-function planDay(day) {
+// keep: prompts the day already has (a locked day being topped up after the round count went up).
+function planDay(day, keep = []) {
   const age = k => (k in last ? day - last[k] : Infinity)
-  const picks = []
+  const picks = keep.slice()
   const fits = k => !picks.includes(k) &&
     (groupOf(k) < 0 || picks.filter(p => groupOf(p) === groupOf(k)).length < PER_GROUP) &&
     (!CATEGORY[k] || picks.filter(p => CATEGORY[p] === CATEGORY[k]).length < PER_CATEGORY)
@@ -65,14 +66,18 @@ function planDay(day) {
   take(manifest.filter(k => age(k) >= MIN_GAP).map(k => [Math.pow(Math.random(), 1 / (age(k) ** 2)), k]).sort((a, b) => b[0] - a[0]).map(x => x[1]))
   // Not enough rested prompts in the missing categories: allow a sooner repeat before mixing categories.
   take(manifest.filter(k => age(k) > 0).sort((a, b) => age(b) - age(a)))
-  // Small bank or tight groups: relax the rules rather than play fewer than 5.
+  // Small bank or tight groups: relax the rules rather than play fewer than ROUNDS.
   for (const k of manifest.slice().sort((a, b) => age(b) - age(a))) if (picks.length < ROUNDS && !picks.includes(k)) picks.push(k)
   return picks
 }
 
 let planned = 0
 for (let day = LAUNCH; day <= TODAY + AHEAD; day++) {
-  if (days[isoOf(day)]) continue
+  const have = days[isoOf(day)]
+  // A locked day that hasn't started yet (tomorrow) but is short of ROUNDS keeps its prompts and gets more
+  // added. Today's Field is never touched: people may be playing it.
+  if (have && have.length < ROUNDS && day > TODAY) { days[isoOf(day)] = planDay(day, have); for (const k of days[isoOf(day)]) last[k] = Math.max(last[k] ?? -Infinity, day); continue }
+  if (have) continue
   const picks = planDay(day)
   days[isoOf(day)] = picks
   for (const k of picks) last[k] = day

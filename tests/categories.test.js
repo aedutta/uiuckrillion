@@ -33,3 +33,16 @@ test('every prompt in the manifest has a file with a category', () => {
     assert.ok(promptFiles.includes(`${k}.json`), `manifest lists ${k} but prompts/${k}.json is missing`)
   }
 })
+
+test('questions sit in the categories the team agreed on (Dec 24 moves)', () => {
+  const want = {
+    greek_life: 'greek_life',            // its own category, and the only question in it
+    outdoor_spots: 'cu_town_life',       // C-U parks and hangouts are town life, not the rest of Illinois
+    date_spots: 'cu_town_life',
+    campus_streets: 'campus_places',     // Campustown streets are campus geography
+    gone_cu_spots: 'uiuc_history',       // "what used to be here"
+  }
+  for (const [key, cat] of Object.entries(want)) assert.equal(read(`${key}.json`).category, cat, key)
+  const manifest = read('manifest.json').prompts
+  assert.deepEqual(manifest.filter(k => read(`${k}.json`).category === 'greek_life'), ['greek_life'])
+})

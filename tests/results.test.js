@@ -79,7 +79,7 @@ test('the mock crowd is the same for a day, different across days, and shaped li
   assert.strictEqual(a.players, 240)
   assert.strictEqual(a.scores.length, 240)
   assert.strictEqual(a.top.length, 50)
-  assert.ok(a.scores.every(s => s >= 0 && s <= 500 && s % 5 === 0))
+  assert.ok(a.scores.every(s => s >= 0 && s <= 700 && s % 5 === 0))
   assert.ok(a.scores.every((s, k) => k === 0 || a.scores[k - 1] >= s))   // highest first, like the sheet
 })
 
@@ -101,4 +101,15 @@ test('the page loads the shared modules before game.js', () => {
   for (const f of ['matcher.js', 'names.js', 'results.js', 'layout.js', 'icons.js']) {
     assert.ok(at(f) > 0 && at(f) < at('game.js'), `${f} before game.js`)
   }
+})
+
+test('a day is 7 questions everywhere: game, max score, rules, backend and schedule', () => {
+  const read = f => fs.readFileSync(path.join(__dirname, '..', f), 'utf8')
+  const rounds = Number(read('game.js').match(/const ROUNDS = (\d+)/)[1])
+  assert.strictEqual(rounds, 7)
+  assert.strictEqual(R.MAX_PTS, rounds * 100)
+  assert.strictEqual(Number(read('scripts/feedback_apps_script.gs').match(/const MAX_GAME_PTS = (\d+)/)[1]), rounds * 100)
+  assert.match(read('index.html'), new RegExp(`<b>${rounds} questions, 25 seconds each\\.</b>`))
+  assert.match(read('scripts/schedule.js'), /const ROUNDS = Number\(\(gameSrc\.match\(/, 'the planner reads the round count from game.js')
+  for (const [iso, keys] of Object.entries(JSON.parse(read('prompts/schedule.json')).days)) assert.strictEqual(keys.length, rounds, iso)
 })

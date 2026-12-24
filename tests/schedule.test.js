@@ -13,8 +13,8 @@ const launchIso = (fs.readFileSync(path.join(__dirname, '..', 'config.js'), 'utf
 const START = Math.max(TODAY, launchIso ? dayOf(launchIso) : TODAY)   // before launch, count from launch day
 const upcoming = Object.entries(days).filter(([iso]) => dayOf(iso) > TODAY)
 
-test('every day has 5 different prompts', () => {
-  for (const [iso, keys] of Object.entries(days)) assert.equal(new Set(keys).size, 5, iso)
+test('every day has 7 different prompts', () => {
+  for (const [iso, keys] of Object.entries(days)) assert.equal(new Set(keys).size, 7, iso)
 })
 
 test('upcoming days never repeat a category or a group (rerun scripts/schedule.js)', () => {
@@ -47,4 +47,9 @@ test('upcoming days only use prompts in the manifest (rerun after removing one)'
 test('every prompt is scheduled within the next 30 days (rerun after adding one)', () => {
   const soon = new Set(upcoming.filter(([iso]) => dayOf(iso) <= START + 30).flatMap(([, keys]) => keys))
   assert.deepEqual(manifest.filter(k => !soon.has(k)), [])
+})
+
+test('Field #1 (launch day) keeps its first five questions, topped up to seven', () => {
+  assert.deepEqual(days['2026-12-25'].slice(0, 5), ['green_st_food', 'res_halls', 'traditions', 'campus_concerts', 'varsity_sports'])
+  assert.equal(days['2026-12-25'].length, 7)
 })

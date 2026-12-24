@@ -1,7 +1,7 @@
 // Results-screen math, kept free of the page so it can be tested in Node (tests/results.test.js):
 // the "Better than X%" line, the smooth score curve, The Harvest's answer lists, and the localhost mock crowd.
 ;(function (root) {
-  const MAX_PTS = 500   // 5 rounds x 100
+  const MAX_PTS = 700   // 7 rounds x 100
   // Rarest first: the order of The Harvest's tier chips and of each answer list.
   const TIER_ORDER = ['krillion', 'deep_cut', 'rare', 'schooler', 'plankton']
 
@@ -48,8 +48,8 @@
   }
 
   // Localhost ?mock=1: a made-up crowd for the leaderboard and score curve, shaped like the real reply
-  // (?view=leaders&day=). The same day always gets the same crowd. Each mock player plays 5 rounds:
-  // miss 15%, Popcorn 30%, Knee-High 25%, Sky-High 18%, Bell Tower 10%, Cornillion 2%.
+  // (?view=leaders&day=). The same day always gets the same crowd. Each mock player plays 7 rounds:
+  // miss 15%, Popcorn 30%, Knee High 25%, Sky High 18%, Bell Tower 10%, Cornillion 2%.
   const MOCK_ODDS = [[0.15, 0], [0.45, 10], [0.70, 30], [0.88, 60], [0.98, 85], [1, 100]]
   const MOCK_NAMES = ['Grainger Ghost', 'Quad Squirrel', 'Murphy’s Regular', 'Altgeld Bells', 'Anonymous Squirrel',
     'Green St Walker', 'Union Napper', 'Ike Diner', 'Siebel Night Owl', 'Alma Fan']
@@ -58,13 +58,42 @@
     const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32)
     const round = () => { const x = rnd(); return MOCK_ODDS.find(o => x < o[0])[1] }
     const players = Array.from({ length: count }, (_, k) => ({
-      id: `mock${k}`, name: MOCK_NAMES[k % MOCK_NAMES.length], pts: [0, 0, 0, 0, 0].reduce(a => a + round(), 0), grid: '',
+      id: `mock${k}`, name: MOCK_NAMES[k % MOCK_NAMES.length], pts: Array.from({ length: 7 }, round).reduce((a, b) => a + b, 0), grid: '',
     }))
     players.sort((a, b) => b.pts - a.pts)
     return { updated: new Date().toISOString(), day, players: players.length, top: players.slice(0, 50), scores: players.map(p => p.pts) }
   }
 
-  const api = { MAX_PTS, TIER_ORDER, betterThan, scoreCurve, bankEntries, tierCounts, searchWords, filterBank, mockLeaders }
+  // ---------- the game day: it turns over at midnight Central time, for every player wherever they are ----------
+  const CENTRAL = 'America/Chicago'
+  // The Central date at an instant, as YYYY-MM-DD.
+  function centralDay(at = new Date()) {
+    return new Intl.DateTimeFormat('en-CA', { timeZone: CENTRAL, year: 'numeric', month: '2-digit', day: '2-digit' }).format(at)
+  }
+  // Milliseconds from an instant to the next midnight Central (daylight saving included: the hour that's
+  // skipped or repeated in spring and fall is counted right, because it measures to the real next midnight).
+  function msToMidnight(at = new Date()) {
+    const today = centralDay(at)
+    let lo = at.getTime(), hi = lo + 26 * 3600e3        // the next midnight is within 26 hours
+    while (hi - lo > 500) {                              // the first instant whose Central date isn't today
+      const mid = (lo + hi) / 2
+      if (centralDay(new Date(mid)) === today) lo = mid
+      else hi = mid
+    }
+    return Math.round(hi - at.getTime())
+  }
+  // What an open page does once the Central date has moved past the Field it shows. Mid-round: let the
+  // round and game finish. A dialog open: wait until it closes (don't lose what was typed). Results on screen:
+  // offer the new Field (don't yank away the score being looked at). Anywhere else: load the new Field now.
+  function midnightAction({ changed, playing, onResults, dialogOpen }) {
+    if (!changed) return 'none'
+    if (onResults) return 'offer'
+    if (playing || dialogOpen) return 'wait'
+    return 'reload'
+  }
+
+  const api = { MAX_PTS, TIER_ORDER, betterThan, scoreCurve, bankEntries, tierCounts, searchWords, filterBank, mockLeaders,
+    centralDay, msToMidnight, midnightAction }
   if (typeof module === 'object' && module.exports) module.exports = api
   else root.KrillionResults = api
 })(typeof window !== 'undefined' ? window : globalThis)

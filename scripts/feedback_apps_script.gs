@@ -54,7 +54,7 @@ function doPost(e) {
   const typedName = String(item.name || '')
   if (item.name) item.name = String(item.name).replace(/[^A-Za-z0-9 _.\-]/g, '').trim().slice(0, 20)
   if (item.name && (nameBlocked(item.name) || nameBlocked(typedName))) item.name = ''
-  // A game is 5 rounds of at most 100 points; anything else was not sent by the game.
+  // A game is 7 rounds of at most 100 points; anything else was not sent by the game.
   if (item.type === 'game') {
     const pts = Number(item.pts)
     if (!Number.isInteger(pts) || pts < 0 || pts > MAX_GAME_PTS) return reply('bad score')
@@ -166,7 +166,7 @@ function nameBlocked(text) {
   return false
 }
 // --- shared with scripts/feedback_apps_script.gs: end ---
-const MAX_GAME_PTS = 500   // 5 rounds x 100
+const MAX_GAME_PTS = 700   // 7 rounds x 100
 // Daily leaderboards: only games this sheet received from launch (midnight Central, December 25, 2026) count,
 // and only games of the day's field played on that day (mode "daily"; the game sends a game row only for the
 // first play of each day's field). Playtest games stay in the sheet but don't rank. Crowd stats (stats) still

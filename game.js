@@ -1,4 +1,4 @@
-// Playtest game loop: loads prompts/manifest.json, plays up to 5 prompts, scores by tier.
+// Playtest game loop: loads prompts/manifest.json, plays up to 7 prompts, scores by tier.
 // After each answer a cornstalk grows: rarer answers grow taller, past real campus landmarks.
 // Uses KrillionMatcher (matcher.js), NameFilter (names.js), GameSound (sound.js) and GAME_CONFIG (config.js).
 (function () {
@@ -12,15 +12,15 @@
   const SECONDS = 25
   const READY_MS = 1800
   const GROW_MS = 2600
-  const ROUNDS = 5
+  const ROUNDS = 7
 
   // Tier keys stay the same as the data files; names and heights are ours.
   // `ft` is how tall a stalk of that tier grows: one height per tier, so every answer in a tier looks and
   // scores the same. Heights only place the stalk among the sky bands and landmarks; they are never shown.
   const TIERS = {
     plankton: { label: 'Popcorn', pts: 10, emoji: '🍿', icon: 'popcorn', ft: 1.4, note: 'Popular pick. Half of campus said this.' },
-    schooler: { label: 'Knee-High', pts: 30, emoji: '🌿', icon: 'knee', ft: 3.5, note: 'Solid. Plenty of people got here.' },
-    rare: { label: 'Sky-High', pts: 60, emoji: '🌾', icon: 'stalk', ft: 22, note: 'Taller than the Alma. Not many people think of this one.' },
+    schooler: { label: 'Knee High', pts: 30, emoji: '🌿', icon: 'knee', ft: 3.5, note: 'Solid. Plenty of people got here.' },
+    rare: { label: 'Sky High', pts: 60, emoji: '🌾', icon: 'stalk', ft: 22, note: 'Taller than the Alma. Not many people think of this one.' },
     deep_cut: { label: 'Bell Tower', pts: 85, emoji: '🔔', icon: 'bell', ft: 100, note: 'Real insider knowledge.' },
     krillion: { label: 'Cornillion', pts: 100, emoji: '🌽', icon: 'corn', ft: 300, note: 'The best answer on the board.' },
   }
@@ -139,8 +139,7 @@
   const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
   // The game day turns over at midnight Central time. On localhost, ?day=YYYY-MM-DD pretends it is that day.
   const fakeDay = CFG.local && new URLSearchParams(location.search).get('day')
-  const TODAY = fakeDay && /^\d{4}-\d{2}-\d{2}$/.test(fakeDay) ? fakeDay
-    : new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
+  const TODAY = fakeDay && /^\d{4}-\d{2}-\d{2}$/.test(fakeDay) ? fakeDay : Results.centralDay()
   const DAY = dayOf(TODAY)
   // Daily mode starts on launch day; before it the game stays in random mode, so it can deploy any time.
   const LAUNCH = dayOf(CFG.launch || TODAY)
@@ -249,12 +248,29 @@
     plant = $('plant'); tip = $('tip'); tag = $('tag')
   }
 
+  // Once the camera stops, a landmark caption or tier label left half out of the top of the window looks cut
+  // off (a Sky High stalk stops with "tallest corn plant on record" on the edge), so those fade out. T is the
+  // world's translateY; an element at bottom:B sits B - T px above the window's bottom edge.
+  function fitLabels(T) {
+    const H = el.grow.clientHeight || 430
+    const cut = (lo, hi) => hi > H - 2 && lo < H
+    for (const m of el.world.querySelectorAll('.marker')) {
+      const mid = parseFloat(m.style.bottom) - T, half = m.offsetHeight / 2
+      m.classList.toggle('off', cut(mid - half, mid + half))
+    }
+    for (const l of el.world.querySelectorAll('.line span')) {
+      const lo = parseFloat(l.parentNode.style.bottom) - T + 3
+      l.classList.toggle('off', cut(lo, lo + l.offsetHeight))
+    }
+  }
+
   // Put the stalk at height h (px) and move the camera to keep its tip in view.
   function setHeight(h) {
     const H = el.grow.clientHeight || 430
     plant.style.height = `${h}px`
     tip.style.bottom = `${SOIL + h}px`
     el.world.style.transform = `translateY(${SOIL + h - H * 0.6}px)`
+    if (!h) fitLabels(SOIL - H * 0.6)   // a new round: show every label again
   }
 
   async function load() {
@@ -594,7 +610,7 @@
     }, wait)
   }
 
-  // A pixel tag that pops beside the ear when it evolves ("Sky-High!"), or "So close!" on a near miss.
+  // A pixel tag that pops beside the ear when it evolves ("Sky High!"), or "So close!" on a near miss.
   const LEGEND_MS = 900
   function callout(kind) {
     tip.querySelectorAll('.call').forEach(x => x.remove())
@@ -647,7 +663,9 @@
     const H = el.grow.clientHeight || 430
     const lift = Math.max(0, Math.min(H - 80, el.reveal.offsetHeight + 30) - H * 0.6)
     el.world.style.transition = 'transform .35s ease-out'
-    el.world.style.transform = `translateY(${SOIL + (t ? s(ft) : 0) - H * 0.6 - lift}px)`
+    const rest = SOIL + (t ? s(ft) : 0) - H * 0.6 - lift
+    el.world.style.transform = `translateY(${rest}px)`
+    fitLabels(rest)
     setTimeout(() => { el.world.style.transition = '' }, 400)
     el.next.focus()
   }
@@ -920,14 +938,24 @@
   // Under the results. Before launch: Play again. Today's Field: a countdown to the next one (a day can't be
   // replayed). A past day's results: a link back to today.
   let countdown = null
-  const centralDay = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
-  function msToMidnight() {
-    const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', hourCycle: 'h23', hour: 'numeric', minute: 'numeric', second: 'numeric' }).formatToParts(new Date())
-    const v = t => +parts.find(x => x.type === t).value
-    return (86400 - v('hour') * 3600 - v('minute') * 60 - v('second')) * 1000
+  const { centralDay, msToMidnight } = Results   // results.js: the day turns over at midnight Central
+  const dayMoved = () => !fakeDay && centralDay() !== TODAY
+  // The new Field is out: a link to it in place of the countdown (or Play again, before launch).
+  function offerNewField() {
+    clearInterval(countdown)
+    el.again.hidden = true
+    el.nextField.hidden = false
+    el.nextField.textContent = ''
+    const b = document.createElement('button')
+    b.type = 'button'
+    b.className = 'link'
+    b.textContent = 'Play the new Field'
+    b.addEventListener('click', () => location.reload())
+    el.nextField.append(b)
   }
   function paintNext() {
     clearInterval(countdown)
+    if (mode !== 'single' && dayMoved()) return offerNewField()
     const random = !DAILY || mode === 'single'
     el.again.hidden = !random
     el.nextField.hidden = random
@@ -943,18 +971,7 @@
       return
     }
     const tick = () => {
-      // The real date moved past the Field on screen (left open overnight): the new one is ready.
-      if (!fakeDay && centralDay() !== TODAY) {
-        clearInterval(countdown)
-        el.nextField.textContent = ''
-        const b = document.createElement('button')
-        b.type = 'button'
-        b.className = 'link'
-        b.textContent = 'Play the new Field'
-        b.addEventListener('click', () => location.reload())
-        el.nextField.append(b)
-        return
-      }
+      if (dayMoved()) return offerNewField()   // left open past midnight: the new Field is ready
       const mins = Math.max(1, Math.ceil(msToMidnight() / 6e4))
       el.nextField.textContent = `New Field in ${mins >= 60 ? `${Math.floor(mins / 60)}h ` : ''}${mins % 60}m`
     }
@@ -1322,6 +1339,28 @@
   })
   document.querySelectorAll('[data-dialog]').forEach(b =>
     b.addEventListener('click', () => document.getElementById(b.dataset.dialog).showModal()))
+
+  // Midnight Central: the next Field opens for everyone at once. A page left open (or a phone tab woken up the
+  // next morning) moves over by itself when the player isn't in the middle of something; see
+  // Results.midnightAction. Checked at midnight, every 10 s (timers sleep in background tabs), and whenever the
+  // tab comes back or a dialog closes. Not with ?day= (a pretend date) or ?prompt= (one prompt).
+  function checkMidnight() {
+    if (mode === 'single') return
+    const action = Results.midnightAction({
+      changed: dayMoved(),
+      playing: document.body.classList.contains('playing'),
+      onResults: (document.body.dataset.panel || '').split(' ').includes('summary'),
+      dialogOpen: !!document.querySelector('dialog[open]'),
+    })
+    if (action === 'reload') location.reload()
+    else if (action === 'offer') offerNewField()
+  }
+  if (!fakeDay) {
+    setTimeout(checkMidnight, msToMidnight() + 1000)
+    setInterval(checkMidnight, 10000)
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) checkMidnight() })
+    document.querySelectorAll('dialog').forEach(d => d.addEventListener('close', checkMidnight))
+  }
 
   load().catch(err => {
     el.count.textContent = 'Couldn’t load prompts. Run a local server (see README).'

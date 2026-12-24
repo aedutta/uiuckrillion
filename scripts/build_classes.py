@@ -32,7 +32,7 @@ LEVELS = range(100, 600)
 
 # Tier cut points by enrollment rank (1 = biggest course).
 TIER_RANKS = [("plankton", 12), ("schooler", 60), ("rare", 250), ("deep_cut", 900)]  # rest: krillion
-# Grad courses (500+) are ranked among themselves and top out at Sky-High: the online MBA courses have
+# Grad courses (500+) are ranked among themselves and top out at Sky High: the online MBA courses have
 # thousands of students, but few players will name them.
 GRAD_TIER_RANKS = [("rare", 40), ("deep_cut", 250)]  # rest: krillion
 

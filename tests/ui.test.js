@@ -187,3 +187,34 @@ test('on narrow phones the tier moves under the answer', () => {
   assert.match(m, /\.harvest-round \{ display: grid;/)
   assert.match(m, /\.harvest-round b \{ grid-column: 2; grid-row: 2;/)
 })
+
+test('tier icons have a closed outline at the top (no corn tassel chopped off by the icon edge)', () => {
+  const { ART } = require('../icons.js')
+  for (const name of ['popcorn', 'knee', 'stalk', 'bell', 'corn']) {
+    const rows = ART[name]
+    assert.strictEqual(rows.length, 12, name)
+    rows.forEach((row, y) => {
+      assert.strictEqual(row.length, 12, `${name} row ${y}`)
+      for (let x = 0; x < 12; x++) {
+        if (row[x] === '.' || row[x] === 'k') continue
+        // A coloured pixel needs something above it: outline or more colour, never the empty edge.
+        assert.ok(y > 0 && rows[y - 1][x] !== '.', `${name}: colour at ${x},${y} is open at the top`)
+      }
+    })
+  }
+})
+
+test('tier names have no hyphens: Sky High, Knee High', () => {
+  for (const f of ['game.js', 'index.html', 'test.html', 'results.js', 'README.md']) {
+    assert.doesNotMatch(read(f), /Sky-High|Knee-High/, f)
+  }
+  assert.match(js, /schooler: \{ label: 'Knee High'/)
+  assert.match(js, /rare: \{ label: 'Sky High'/)
+})
+
+test('landmark captions and tier labels left half out of the grow window fade out', () => {
+  assert.match(js, /function fitLabels\(T\)/)
+  assert.match(js, /el\.world\.style\.transform = `translateY\(\$\{rest\}px\)`\n\s*fitLabels\(rest\)/, 'checked where the camera stops')
+  assert.match(js, /if \(!h\) fitLabels\(/, 'every label comes back at the start of a round')
+  assert.match(css, /#world \.marker\.off, #world \.line span\.off \{ opacity: 0; \}/)
+})
