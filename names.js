@@ -32,6 +32,10 @@
     'hitler', 'kkk', 'kukluxklan', 'klansman', 'siegheil', 'whitepower', 'whitepride', 'whitesupremac', 'killyourself',
     'suicide', 'terrorist', 'xxx',
   ]
+  // A team member's name, at their request, so nobody can put it on the board: blocked inside any word
+  // (xManan69, mananlikecock, m4n4n, M a n a n) and across a split with a short piece (Man An, Ma Nan),
+  // but not across two full words (Roman Anderson, Herman Ansari).
+  const NAME_PEOPLE = ['manan']
   // Blocked as a whole word (plus s/es/z), or run together with an insult prefix/suffix (bigdick, cumlover).
   const NAME_WORDS = [
     'fuk', 'fuq', 'fkn', 'fking', 'shit', 'crap', 'piss', 'pissed', 'ass', 'arse', 'prick', 'wank', 'bugger', 'slag', 'hoe',
@@ -66,6 +70,7 @@
   const NAME_JOINED_RE = new RegExp('^(?:' + NAME_PREFIXES.join('|') + ')?' + NAME_WORD_GROUP + '(?:' + NAME_SUFFIXES.join('|') + ')?$')
   const NAME_COCK_END_RE = new RegExp(namePattern('cock') + 's?$')
   const NAME_LEAD_RE = new RegExp('(?:' + NAME_LEADS.join('|') + ')(?:' + NAME_BODY.map(namePattern).join('|') + ')(?:s|es|z)?$')
+  const NAME_PEOPLE_RE = new RegExp(NAME_PEOPLE.map(namePattern).join('|'))
   const nameCockEnd = t => NAME_COCK_END_RE.test(t) && !NAME_COCK_ENDINGS.some(ok => t.endsWith(ok) || t.endsWith(ok + 's'))
   function nameBlocked(text) {
     const raw = String(text || '')
@@ -97,6 +102,8 @@
       if (NAME_ANY_RE.test(all) || NAME_JOINED_RE.test(all) || NAME_LEAD_RE.test(all) || nameCockEnd(all)) return true
       if (words.some(w => NAME_ANY_RE.test(w) || NAME_WORD_RE.test(w) || NAME_JOINED_RE.test(w) || nameCockEnd(w) || NAME_LEAD_RE.test(w))) return true
       if (words.some((w, k) => k > 0 && NAME_LEAD_RE.test(words[k - 1] + w))) return true   // "likes" + "cock"
+      if (words.some(w => NAME_PEOPLE_RE.test(w))) return true
+      if (words.some((w, k) => k > 0 && Math.min(w.length, words[k - 1].length) <= 3 && NAME_PEOPLE_RE.test(words[k - 1] + w))) return true
     }
     return false
   }

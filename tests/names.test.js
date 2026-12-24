@@ -14,7 +14,9 @@ const BAD = [
   // sexual
   'dick', 'Dick', 'd!ck', 'BigDick', 'bigdick69', 'Big D1ck', 'B I G D I C K', 'lilDick', 'DickLicker', 'dick head',
   'cock', 'c0ck', 'cOcK', 'suckmycock', 'cocksucker', 'mananlikecock', 'MananLikeCock', 'manan_likes_cock',
-  'manan likes cock lol', 'manancock', 'loves cocks', 'iliketits', 'lovesdick', 'i like dick', 'ridesdick', 'cum', 'cumlover', 'sex', 's3x', 'Sexy Sam', 'sexgod',
+  'manan likes cock lol', 'manancock', 'loves cocks', 'iliketits', 'lovesdick', 'i like dick', 'ridesdick',
+  // a team member's name, at their request
+  'Manan', 'MANAN', 'm4n4n', 'M a n a n', 'm.a.n.a.n', 'xManan69', 'iLoveManan', 'Maaanan', 'Man An', 'Ma Nan', 'I hate manan', 'cum', 'cumlover', 'sex', 's3x', 'Sexy Sam', 'sexgod',
   'ilovesex', 'i love sex', 'pussy', 'pu55y', 'porn', 'PornHub', 'tits', 'titty', 'boobs', 'b00bs', 'anal', 'an4l',
   'penis', 'pen1s', 'Mr Penis', 'vagina', 'dildo', 'jizz', 'blowjob', 'whore', 'slut', 'sluttt', 'hoe', 'hoes', 'thot',
   'milf', 'hentai', 'onlyfans', 'skank', 'horny', 'IAmHorny', 'nude', 'naked', 'semen', 'ballsack', 'buttplug', 'xxx',
@@ -35,7 +37,7 @@ const OK = [
   'Akshit', 'Ishita', 'Shital', 'Kshitij', 'Shiitake', 'Mishit', 'Fukuda', 'Fukushima', 'Fuqua', 'Scunthorpe',
   'Analyst', 'Annalise', 'Therapist', 'Grape Ape', 'Drape', 'Scraping', 'Essex', 'Sussex', 'Sexton', 'Cumming',
   'Scum', 'Titus', 'Titan', 'Petit', 'Shoe', 'Pedro', 'Montenegro', 'Raccoon', 'Spicy', 'Pakistan', 'Nazir', 'Heilman',
-  'Niger', 'Nigeria', 'Manan', 'Hannah', 'Shivani', 'Kumar',
+  'Niger', 'Nigeria', 'Hannah', 'Shivani', 'Kumar', 'Roman Anderson', 'Herman Ansari', 'RomanAndrews', 'Manny', 'Annan',
   // -cock names and words, and lookalikes of "likes ..." that are fine
   'Babcock', 'Woodcock', 'Glasscock', 'Adcock', 'Grainger Hancock', 'Alice Peacock', 'shuttlecock', 'Gamecocks',
   'cocktail', 'Cocky', 'Cockrell', 'Like Titan', 'Eats Titanic', 'Lovedickson', 'I Like Cumin', 'Loves Basketballs',
