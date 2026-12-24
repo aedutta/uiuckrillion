@@ -147,9 +147,13 @@
   // Day numbers are days since 1970 (UTC dates). Game #1 is launch day; archive games replay a past day.
   const dayOf = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5)
   const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
-  // The game day turns over at midnight Central time. On localhost, ?day=YYYY-MM-DD pretends it is that day.
+  // The game day turns over at 9 am Central time (results.js); on launch day Field #1 is open from midnight.
+  // On localhost, ?day=YYYY-MM-DD pretends it is that day.
+  const LAUNCH_ISO = CFG.daily === true ? CFG.launch || '' : ''
+  const centralDay = () => Results.centralDay(new Date(), LAUNCH_ISO)
+  const msToMidnight = () => Results.msToMidnight(new Date(), LAUNCH_ISO)   // to the next turnover, 9 am Central
   const fakeDay = CFG.local && new URLSearchParams(location.search).get('day')
-  const TODAY = fakeDay && /^\d{4}-\d{2}-\d{2}$/.test(fakeDay) ? fakeDay : Results.centralDay()
+  const TODAY = fakeDay && /^\d{4}-\d{2}-\d{2}$/.test(fakeDay) ? fakeDay : centralDay()
   const DAY = dayOf(TODAY)
   // Daily mode starts on launch day; earlier visits preview the opening field without using a ranked attempt.
   const LAUNCH = dayOf(CFG.launch || TODAY)
@@ -334,7 +338,7 @@
     const n = Math.min(ROUNDS, bank.length)
     $('rule-count').textContent = n + (n === 1 ? ' question' : ' questions') + ', 25 seconds each.'
     // Headline plus a smaller line under it, so the big pixel text stays on one line.
-    const [head, subText] = done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New Field at midnight!']
+    const [head, subText] = done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New Field at 9 am Central!']
       : mode === 'single' ? [`1 prompt · ${SECONDS} seconds`, '']
       : mode === 'archive' ? [`Field #${gameNo(playDay)}`, `${fmtDay(playDay)} · ${n} prompts · ${SECONDS}s each`]
       : DAILY ? [`Field #${gameNo(DAY)}`, `${n} prompts · ${SECONDS} seconds each`]
@@ -357,7 +361,7 @@
     if (!store.get('name') && !store.get('nameAsked')) return askName(begin)
     Sound.unlock()
     if (mode === 'daily') playDay = DAY
-    if (!fakeDay && CFG.daily && Results.centralDay() !== TODAY) return location.reload()
+    if (!fakeDay && CFG.daily && centralDay() !== TODAY) return location.reload()
     rounds = PREVIEW && mode !== 'single' ? dailySet(bank, LAUNCH)
       : mode === 'daily' || mode === 'archive' ? dailySet(bank, playDay) : drawPrompts(bank, ROUNDS)
     results = []; misses = []; i = 0; totalPts = 0
@@ -975,7 +979,6 @@
   // Under the results. Before launch: Play again. Today's Field: a countdown to the next one (a day can't be
   // replayed). A past day's results: a link back to today.
   let countdown = null
-  const { centralDay, msToMidnight } = Results   // results.js: the day turns over at midnight Central
   const dayMoved = () => !fakeDay && centralDay() !== TODAY
   // The new Field is out: a link to it in place of the countdown (or Play again, before launch).
   function offerNewField() {
@@ -1008,7 +1011,7 @@
       return
     }
     const tick = () => {
-      if (dayMoved()) return offerNewField()   // left open past midnight: the new Field is ready
+      if (dayMoved()) return offerNewField()   // left open past 9 am: the new Field is ready
       const mins = Math.max(1, Math.ceil(msToMidnight() / 6e4))
       el.nextField.textContent = `New Field in ${mins >= 60 ? `${Math.floor(mins / 60)}h ` : ''}${mins % 60}m`
     }
@@ -1383,9 +1386,9 @@
   document.querySelectorAll('[data-dialog]').forEach(b =>
     b.addEventListener('click', () => document.getElementById(b.dataset.dialog).showModal()))
 
-  // Midnight Central: the next Field opens for everyone at once. A page left open (or a phone tab woken up the
+  // 9 am Central: the next Field opens for everyone at once. A page left open (or a phone tab woken up the
   // next morning) moves over by itself when the player isn't in the middle of something; see
-  // Results.midnightAction. Checked at midnight, every 10 s (timers sleep in background tabs), and whenever the
+  // Results.midnightAction. Checked at the turnover, every 10 s (timers sleep in background tabs), and whenever the
   // tab comes back or a dialog closes. Not with ?day= (a pretend date) or ?prompt= (one prompt).
   function checkMidnight() {
     if (mode === 'single') return

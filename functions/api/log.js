@@ -7,7 +7,7 @@
 // The endpoint is public: everything is checked, trimmed and capped. Bad items get 400; nothing is echoed back.
 // After an item is saved and answered, it is passed on to the Google Sheet (the Apps Script in SHEET_URL) in the
 // background, so the sheet stays a full copy for the team without the player ever waiting on Google.
-import { setup, centralDay, addDays, isDay, isPlayer, str, int, cleanName, MAX_GAME_PTS } from '../../server/db.js'
+import { setup, centralDay, centralDate, addDays, isDay, isPlayer, str, int, cleanName, MAX_GAME_PTS } from '../../server/db.js'
 
 const MODES = { daily: true, archive: true, practice: true }
 const REPORTS = { missing_answer: true, wrong_match: true, prompt_idea: true, rating: true }
@@ -45,9 +45,10 @@ async function save(db, item) {
     if (!Number.isInteger(pts) || pts < 0 || pts > MAX_GAME_PTS || !MODES[mode] || !isDay(day)) {
       return new Response('bad game', { status: 400 })
     }
-    // A daily game ranks only on its own day (yesterday too, for games finished just after midnight).
+    // A daily game ranks only on its own day (the game day turns over at 9 am Central): today, yesterday too for
+    // games finished just after 9 am, and the Central calendar date, for launch day, when Field #1 opens at midnight.
     const today = centralDay()
-    const ranked = mode === 'daily' && (day === today || day === addDays(today, -1))
+    const ranked = mode === 'daily' && (day === today || day === addDays(today, -1) || day === centralDate())
     const name = cleanName(item.name)
     const res = await db.prepare(
       'INSERT OR IGNORE INTO games (player, day, mode, pts, grid, name, build, received) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)')

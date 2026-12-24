@@ -64,20 +64,32 @@
     return { updated: new Date().toISOString(), day, players: players.length, top: players.slice(0, 50), scores: players.map(p => p.pts) }
   }
 
-  // ---------- the game day: it turns over at midnight Central time, for every player wherever they are ----------
+  // ---------- the game day: it turns over at 9 am Central time, for every player wherever they are ----------
+  // Day D's Field runs from 9 am Central on D to 9 am the next day, so a late night still counts as that day.
+  // (The names say "midnight" from when the day turned at 12 am; they mean the turnover.)
   const CENTRAL = 'America/Chicago'
-  // The Central date at an instant, as YYYY-MM-DD.
-  function centralDay(at = new Date()) {
-    return new Intl.DateTimeFormat('en-CA', { timeZone: CENTRAL, year: 'numeric', month: '2-digit', day: '2-digit' }).format(at)
+  const TURNOVER_HOUR = 9
+  const central = new Intl.DateTimeFormat('en-CA', { timeZone: CENTRAL, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' })
+  // The game day at an instant, as YYYY-MM-DD: the Central date, or the day before until 9 am on the Central clock
+  // (wall-clock hours, so the turnover stays at 9 am on daylight-saving days too). `launch` (YYYY-MM-DD): on
+  // launch day the first Field is open from midnight, not only from 9 am.
+  function centralDay(at = new Date(), launch = '') {
+    const p = {}
+    for (const x of central.formatToParts(at)) p[x.type] = x.value
+    const date = `${p.year}-${p.month}-${p.day}`
+    if (Number(p.hour) >= TURNOVER_HOUR || date === launch) return date
+    const d = new Date(`${date}T12:00:00Z`)
+    d.setUTCDate(d.getUTCDate() - 1)
+    return d.toISOString().slice(0, 10)
   }
-  // Milliseconds from an instant to the next midnight Central (daylight saving included: the hour that's
-  // skipped or repeated in spring and fall is counted right, because it measures to the real next midnight).
-  function msToMidnight(at = new Date()) {
-    const today = centralDay(at)
-    let lo = at.getTime(), hi = lo + 26 * 3600e3        // the next midnight is within 26 hours
-    while (hi - lo > 500) {                              // the first instant whose Central date isn't today
+  // Milliseconds from an instant to the next turnover, 9 am Central (daylight saving included: it measures to
+  // the real next change of game day). Pass the same `launch` as centralDay.
+  function msToMidnight(at = new Date(), launch = '') {
+    const today = centralDay(at, launch)
+    let lo = at.getTime(), hi = lo + 34 * 3600e3        // the next turnover is within 34 hours (launch day: 33)
+    while (hi - lo > 500) {                              // the first instant whose game day isn't today
       const mid = (lo + hi) / 2
-      if (centralDay(new Date(mid)) === today) lo = mid
+      if (centralDay(new Date(mid), launch) === today) lo = mid
       else hi = mid
     }
     return Math.round(hi - at.getTime())

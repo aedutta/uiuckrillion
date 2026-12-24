@@ -30,9 +30,23 @@ export function setup(db) {
   return ready
 }
 
-// Today's date in Central time, the game's day (YYYY-MM-DD).
+// The game day (YYYY-MM-DD), as in results.js: the Central date, or the day before until 9 am Central.
+const TURNOVER_HOUR = 9
+const central = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' })
+function centralParts(date) {
+  const p = {}
+  for (const x of central.formatToParts(date)) p[x.type] = x.value
+  return p
+}
+// The calendar date in Central time.
+export function centralDate(date = new Date()) {
+  const p = centralParts(date)
+  return `${p.year}-${p.month}-${p.day}`
+}
 export function centralDay(date = new Date()) {
-  return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(date)
+  const p = centralParts(date)
+  const d = `${p.year}-${p.month}-${p.day}`
+  return Number(p.hour) >= TURNOVER_HOUR ? d : addDays(d, -1)
 }
 export function addDays(iso, n) {
   const d = new Date(iso + 'T12:00:00Z')
