@@ -78,7 +78,7 @@ test('the mock crowd is the same for a day, different across days, and shaped li
   assert.notDeepStrictEqual(a.scores, c.scores)
   assert.strictEqual(a.players, 240)
   assert.strictEqual(a.scores.length, 240)
-  assert.strictEqual(a.top.length, 50)
+  assert.strictEqual(a.top.length, 240)   // the board lists everyone who played (b3f093f), like the real reply
   assert.ok(a.scores.every(s => s >= 0 && s <= 500 && s % 5 === 0))
   assert.ok(a.scores.every((s, k) => k === 0 || a.scores[k - 1] >= s))   // highest first, like the sheet
 })

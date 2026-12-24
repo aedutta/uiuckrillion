@@ -218,3 +218,10 @@ test('landmark captions and tier labels left half out of the grow window fade ou
   assert.match(js, /if \(!h\) fitLabels\(/, 'every label comes back at the start of a round')
   assert.match(css, /#world \.marker\.off, #world \.line span\.off \{ opacity: 0; \}/)
 })
+
+test("on wide screens today's top-5 card lines up with the top-right buttons", () => {
+  // The buttons end at the header's side padding; the fixed card must use the same right edge, at every width.
+  const pad = css.match(/\nheader \{\s*padding: \S+ (\S+);/)[1]
+  const card = css.match(/body:not\(\.playing\) #start \.top-today \{[^}]*position: fixed;[^}]*\}/)[0]
+  assert.strictEqual(card.match(/; right: ([^;]+);/)[1], pad)
+})
