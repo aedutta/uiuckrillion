@@ -29,7 +29,10 @@ html.dark {
   --good: #7bd35f; --danger: #ff6b6b; --gold-card: #3b2514;
   --t-plankton: #7bd35f; --t-schooler: #6fcf86; --t-rare: #e6c25a; --t-deep: #8cc0ea;
 }
-html.dark body::before { background-image: url("assets/quad-night.png?v=softlight"); }  /* scripts/make_night_art.py */
+html.dark body::before {   /* scripts/make_night_art.py */
+  --art: url("assets/quad-night.png?v=softlight"); --dots: radial-gradient(#ffffffa6 1px, transparent 1.6px);
+  --sky: #04061a, #090d24; background-color: #090d24;
+}
 html.dark .field { background: linear-gradient(transparent calc(100% - 30px), #3f7f30 calc(100% - 30px), #3f7f30 calc(100% - 24px), #4f331c calc(100% - 24px)), linear-gradient(#141f45, #5c76ad 85%); }
 html.dark button:not(.primary):not(.link) { color: var(--text); }
 body {
@@ -41,12 +44,28 @@ body {
   isolation: isolate;
   min-height: 100svh;
 }
+/* The Quad art is pinned to the window (fixed), so a long page scrolls over it instead of stretching it.
+   It always keeps its own shape (480x288) and never stretches; it is sized as --w wide:
+   - a window wider than the art: full width, a little sky and lawn cropped (anchored at 55%, below)
+   - a window a bit taller than the art: full height, the sides cropped, at most a twelfth of the art on
+     each side, which keeps Altgeld and the Auditorium dome in view
+   - taller still: the scene stays that size at the bottom and its sky (--sky, plus stars or snow in --dots)
+     carries on above it.
+   Each step meets the next at the same size, so resizing the window never makes the scene jump. */
 body::before {
   content: "";
-  position: absolute;
+  position: fixed;
   inset: 0;
   z-index: -1;
-  background: url("assets/quad.png?v=daylampsoff") center / 100% 100% no-repeat;
+  --art: url("assets/quad.png?v=daylampsoff");
+  --dots: none;
+  --sky: #2f4b90, #5984ce;
+  --w: max(100vw, min(166.667vh, 120vw));
+  background-image: var(--art), var(--dots), linear-gradient(var(--sky));
+  background-size: var(--w) auto, 37px 43px, 100% calc(100% - .6 * var(--w) + 2px);
+  background-position: center bottom, 0 0, top;
+  background-repeat: no-repeat, repeat, no-repeat;
+  background-color: #5984ce;
   image-rendering: pixelated;
 }
 header, nav, button, .status, .steps, .status b {
@@ -58,6 +77,9 @@ header {
   justify-content: space-between;
 }
 nav { gap: 12px; }
+/* While a round is being played (question, growing, reveal) the top-right buttons are hidden so nothing pulls
+   away from the question; they come back on the results. Hidden, not removed, so the header doesn't jump. */
+body.playing:not([data-panel~="summary"]) nav { visibility: hidden; }
 button {
   cursor: pointer;
   justify-content: center;
@@ -220,8 +242,8 @@ html.dark .seg button[aria-checked="true"] { color: #fff; }
 #sound .mute { display: none; }
 
 /* Christmas edition: html.xmas (Dec 1 – Jan 6, see index.html). Art from scripts/make_snow_art.py */
-html.xmas body::before { background-image: url("assets/quad-snow.png?v=daylampsoff"); }
-html.xmas.dark body::before { background-image: url("assets/quad-night-snow.png?v=softlight"); }
+html.xmas body::before { --art: url("assets/quad-snow.png?v=daylampsoff"); --dots: radial-gradient(#ffffff8c 1px, transparent 1.6px); }
+html.xmas.dark body::before { --art: url("assets/quad-night-snow.png?v=softlight"); --dots: radial-gradient(#ffffffa6 1px, transparent 1.6px); }
 html.xmas header, html.xmas main { position: relative; z-index: 1; }
 html.xmas header { z-index: 20; }   /* above main, so the ☰ menu opens over the page */
 .snowfall { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
@@ -356,6 +378,9 @@ body[data-panel="summary"] .status { display: none; }
 #summary .curve-pct { margin: 4px 0 0; font: 22px Jersey, monospace; letter-spacing: .02em; }
 .curve-pct b { color: var(--accent-text); font-weight: normal; }
 #summary .curve-note { margin: 4px 0; color: var(--muted); }
+/* One line at any width: the text is 21.3em wide, so the font shrinks (from 16px) to fit the card. */
+#curve { container-type: inline-size; }
+#summary .curve-later { white-space: nowrap; font-size: min(16px, 100cqi / 21.6); }
 
 /* The Harvest: your rounds; one opens to its whole answer list */
 .harvest { margin: 16px 0 10px; text-align: left; }
@@ -368,10 +393,20 @@ body[data-panel="summary"] .status { display: none; }
 .harvest-round[aria-expanded="true"] { background: color-mix(in srgb, var(--orange) 16%, transparent); }
 .harvest-round .hr-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .harvest-round small { font-size: 13px; color: var(--muted); }
-.harvest-round .hr-text > span { font-size: 17px; overflow-wrap: anywhere; }
+/* A long answer stops in … before the tier and points on the right, never wrapping under or over them. */
+.harvest-round .hr-text > span { font-size: 17px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .harvest-round b { white-space: nowrap; font-weight: bold; }
 .harvest-round::after { content: '▾'; color: var(--muted); }
 .harvest-round[aria-expanded="true"]::after { content: '▴'; }
+/* Narrow phones: the tier and points go under the answer, so the question and answer get the whole row
+   instead of a sliver beside "Knee-High · 30". */
+@media (max-width: 480px) {
+  .harvest-round { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 10px; row-gap: 1px; }
+  .harvest-round .hr-icon { grid-row: 1 / 3; }
+  .harvest-round .hr-text { grid-column: 2; grid-row: 1; }
+  .harvest-round b { grid-column: 2; grid-row: 2; justify-self: start; font-size: 14px; }
+  .harvest-round::after { grid-column: 3; grid-row: 1 / 3; }
+}
 .bank { padding: 8px 2px 12px; }
 .bank-tiers { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
 .bank-tiers button { padding: 5px 9px; gap: 5px; border-width: 2px; box-shadow: 0 2px var(--ink); font-size: 14px; }
@@ -384,8 +419,10 @@ body[data-panel="summary"] .status { display: none; }
 .bank-list li { display: flex; align-items: center; gap: 8px; padding: 5px 8px; border-bottom: 1px dashed var(--rule); font-size: 15px; }
 .bank-list li:last-child { border-bottom: 0; }
 .bank-list li.you { background: color-mix(in srgb, var(--orange) 18%, transparent); font-weight: bold; }
-.bank-list .bank-name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
-.bank-list .bank-name em { font-size: 12px; color: var(--muted); }
+.bank-list .bank-name { flex: 1; min-width: 0; display: flex; align-items: center; gap: 5px; }
+.bank-list .bank-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bank-list .bank-name em { flex: none; font-size: 12px; color: var(--muted); }
+.bank-list .bank-you { flex: none; }
 .bank-list .bank-you { padding: 0 5px; border-radius: 4px; background: var(--orange); color: #fff; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
 .bank-list b { white-space: nowrap; }
 .bank-icon svg.px { width: 16px; display: block; }
@@ -456,7 +493,6 @@ li b { float: right; }
   img { left: 4%; bottom: 4%; }
 }
 @media (max-width: 760px) {
-  body::before { background-size: auto 100%; background-position: 72% center; }
   .tagline { text-wrap: balance; }
   header { padding: 16px 12px; }
   nav { gap: 7px; }
@@ -485,19 +521,12 @@ li b { float: right; }
   .tagline { font-size: 18px; margin-bottom: 16px; }
 }
 
-/* Phones: the quad art is landscape, so a cover crop hides both buildings. Show the whole
-   scene full-width at the bottom (Altgeld left, Foellinger right) and extend its sky upward. */
+/* Wider than the art: the scene overflows top and bottom; keep the buildings, not just the lawn. */
+@media (min-aspect-ratio: 5/3) { body::before { background-position: center 55%, 0 0, top; } }
+
+/* Phones: the whole scene full-width at the bottom (Altgeld left, the Auditorium right), sky above it. */
 @media (max-width: 760px) {
-  body::before {
-    background-image: url("assets/quad.png?v=daylampsoff"), radial-gradient(#ffffff8c 1px, transparent 1.6px), linear-gradient(#2f4b90, #5a85ce);
-    background-size: 100% auto, 37px 43px, 100% calc(100% - 60vw + 2px);
-    background-position: center bottom, 0 0, top;
-    background-repeat: no-repeat, repeat, no-repeat;
-    background-color: #5a85ce;
-  }
-  html.xmas body::before { background-image: url("assets/quad-snow.png?v=daylampsoff"), radial-gradient(#ffffff8c 1px, transparent 1.6px), linear-gradient(#2f4b90, #5a85ce); }
-  html.dark body::before { background-image: url("assets/quad-night.png?v=softlight"), radial-gradient(#ffffffa6 1px, transparent 1.6px), linear-gradient(#04061a, #090d25); background-color: #090d25; }
-  html.xmas.dark body::before { background-image: url("assets/quad-night-snow.png?v=softlight"), radial-gradient(#ffffffa6 1px, transparent 1.6px), linear-gradient(#04061a, #090d25); }
+  body::before { --w: 100vw; }
   main { padding-bottom: calc(48vw + 12px); }
   img { left: 5%; right: auto; bottom: 4px; width: 68px; margin-left: 0; }
 }

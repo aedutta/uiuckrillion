@@ -299,6 +299,7 @@
     // Headline plus a smaller line under it, so the big pixel text stays on one line.
     const [head, subText] = done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New Field at midnight!']
       : mode === 'single' ? [`1 prompt · ${SECONDS} seconds`, '']
+      : mode === 'archive' ? [`Field #${gameNo(playDay)}`, `${fmtDay(playDay)} · ${n} prompts · ${SECONDS}s each`]
       : DAILY ? [`Field #${gameNo(DAY)}`, `${n} prompts · ${SECONDS} seconds each`]
       : [`${n} questions · ${SECONDS}s each`, 'New mix every game']
     el.count.textContent = head
@@ -311,7 +312,7 @@
     }
     el.begin.firstChild.textContent = done ? 'See you tomorrow ' : 'Begin '
     el.begin.disabled = !bank.length || !!done
-    el.round.textContent = mode === 'single' ? 'ONE PROMPT' : DAILY ? 'TODAY’S FIELD' : 'NEW FIELD'
+    el.round.textContent = mode === 'single' ? 'ONE PROMPT' : mode === 'archive' ? 'PAST FIELD' : DAILY ? 'TODAY’S FIELD' : 'NEW FIELD'
   }
 
   function begin() {
@@ -339,6 +340,9 @@
     el.answer.value = ''
     el.hint.textContent = ''
     el.choices.innerHTML = ''
+    // A wrong guess shakes the answer area; never carry that into the next question (a hidden element's
+    // animation replays when it is shown again, so a leftover class would shake every new question).
+    el.entry.classList.remove('shake')
     el.clock.lastChild.textContent = `${SECONDS}s`
     el.clock.classList.remove('low')
     cancelAnimationFrame(barFrame)
@@ -481,6 +485,7 @@
       if (elsewhere) entry.outcome = `rejected (on ${elsewhere.where})`
       el.hint.textContent = `“${typed}” didn’t take root. Try another!`
       el.entry.classList.remove('shake'); void el.entry.offsetWidth; el.entry.classList.add('shake')
+      el.entry.addEventListener('animationend', () => el.entry.classList.remove('shake'), { once: true })
     }
     el.answer.select()
   }
@@ -740,7 +745,9 @@
     if (first) track('game', { pts: totalPts, note: grid, name: store.get('name') || '' })
     paintSummary()
     Sound.done()
-    el.share.focus()
+    // No focus on Share: the round's last Enter made focus keyboard-driven, so the browser drew a focus ring
+    // around it. Move focus off the hidden Next button without a ring instead.
+    document.activeElement && document.activeElement.blur()
   }
 
   // A saved day (history) with its rounds, or null for a day not played or saved before rounds were kept.
@@ -806,7 +813,16 @@
     const scores = d && Array.isArray(d.scores) ? d.scores.map(Number).filter(n => n >= 0 && n <= MAX_PTS) : null
     if (!scores) return note('Couldn’t load the scores right now.')
     // Your own score can take a minute to reach the sheet, so it may or may not be in the list yet.
-    if (scores.length < 3) return note(day === DAY ? 'You’re one of the first to finish today’s Field!' : `You’re one of the first to play the ${fmtDay(day)} Field!`)
+    // Too few scores for a curve (the first players of a day always see this): say so, and invite them back.
+    if (scores.length < 3) {
+      box.innerHTML = ''
+      const head = document.createElement('p'), sub = document.createElement('p')
+      head.className = 'curve-pct'
+      head.textContent = day === DAY ? 'You’re one of the first to finish today’s Field!' : `You’re one of the first to play the ${fmtDay(day)} Field!`
+      sub.className = 'curve-note curve-later'
+      sub.textContent = 'Check back later to see how you stack up.'
+      return box.append(head, sub)
+    }
     const pct = Results.betterThan(mine, scores)
     const W = 320, BASE = 74, TOPY = 18
     const pts = Results.scoreCurve(scores, MAX_PTS, 64)
@@ -841,6 +857,7 @@
       btn.querySelector('.hr-icon').innerHTML = iconOf(r)
       btn.querySelector('small').textContent = r.prompt
       btn.querySelector('.hr-text > span').textContent = r.answer ? r.answer.name : 'No answer'
+      if (r.answer) btn.title = r.answer.name   // a long answer is cut off with … ; the full name shows on hover
       btn.querySelector('b').textContent = t ? `${t.label} · ${t.pts}` : '0'
       const panel = document.createElement('div')
       panel.className = 'bank'
@@ -904,10 +921,14 @@
         li.dataset.tier = x.tier
         li.innerHTML = '<span class="bank-icon"></span><span class="bank-name"></span><b></b>'
         li.querySelector('.bank-icon').innerHTML = PixelIcons.svg(t.icon)
-        const name = li.querySelector('.bank-name')
-        name.textContent = x.a.name
-        if (x.a.status === 'closed') { const c = document.createElement('em'); c.textContent = 'closed'; name.append(' ', c) }
-        if (x.a.name === mineName) { li.classList.add('you'); const y = document.createElement('span'); y.className = 'bank-you'; y.textContent = 'you'; name.append(' ', y) }
+        // The name sits in its own box so a long one ends in … while its closed/you tags stay visible.
+        const name = li.querySelector('.bank-name'), text = document.createElement('span')
+        text.className = 'bank-text'
+        text.textContent = x.a.name
+        li.title = x.a.name
+        name.append(text)
+        if (x.a.status === 'closed') { const c = document.createElement('em'); c.textContent = 'closed'; name.append(c) }
+        if (x.a.name === mineName) { li.classList.add('you'); const y = document.createElement('span'); y.className = 'bank-you'; y.textContent = 'you'; name.append(y) }
         li.querySelector('b').textContent = `+${t.pts}`
         ul.append(li)
       }
@@ -1080,9 +1101,13 @@
     clearInterval(timer); clearTimeout(readyTimer); live = false
     if (savedDay(day)) return showSaved(day)
     if (day === DAY) return goToday()
+    // An unplayed past day opens on its own start screen; the player starts it with Begin.
     mode = 'archive'
     playDay = day
-    begin()
+    document.body.classList.remove('playing')
+    paintStart()
+    show(el.start)
+    el.begin.focus()
   }
   cal.grid.addEventListener('click', e => {
     const b = e.target.closest('button[data-day]')
@@ -1240,8 +1265,9 @@
     squirrel.style.width = `${fit.width}px`
     if (fit.shift) squirrel.style.left = `${parseFloat(getComputedStyle(squirrel).left) - fit.shift}px`
   }
-  let sqFrame = 0
-  const refitSquirrel = () => { cancelAnimationFrame(sqFrame); sqFrame = requestAnimationFrame(fitSquirrel) }
+  // Fit right away (observer callbacks run before the next paint), so the squirrel is never drawn for a frame
+  // in its old spot and then jumps.
+  const refitSquirrel = fitSquirrel
   addEventListener('resize', refitSquirrel)
   squirrel && squirrel.addEventListener('load', refitSquirrel)
   // The card changes size between screens (start dock, game card, results) and as fonts load.
