@@ -238,3 +238,12 @@ test("the title never runs under today's top-5 card on wide screens", () => {
     }
   }
 })
+
+test('streaks: today\'s plays are marked live, both screens show the streak, the curve uses the decimal text', () => {
+  assert.match(js, /savePlayed\(playDay, \{ pts: totalPts, grid, rounds, live: mode === 'daily' \}\)/)
+  assert.match(js, /Results\.streakOf\(history\(\), DAY\)/)
+  assert.match(js, /-day streak: keep it going/)
+  assert.match(js, /const pct = Results\.betterThanText\(mine, scores\)/)
+  assert.match(read('index.html'), /<h2 id="total"><\/h2>\s*<p id="streak" class="streak" hidden><\/p>/)
+  assert.match(css, /#count \.count-streak \{/)
+})

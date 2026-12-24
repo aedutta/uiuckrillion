@@ -10,6 +10,39 @@
     if (!scores || !scores.length) return 0
     return Math.floor(100 * scores.filter(x => x < mine).length / scores.length)
   }
+  // The same share as text for the results line. From 99% up a whole number hides how good it was (99% of 2,000
+  // players is anything from 1,980 to 1,999 beaten), so it gets a tenth, still rounded down: "99.6", "99.0".
+  function betterThanText(mine, scores) {
+    if (!scores || !scores.length) return '0'
+    const share = scores.filter(x => x < mine).length / scores.length
+    if (share < 0.99) return String(Math.floor(100 * share))
+    if (share >= 1) return '100'
+    return (Math.floor(1000 * share + 1e-9) / 10).toFixed(1)
+  }
+
+  // ---------- streak: Fields in a row played on their own day (Wordle-style) ----------
+  // history: the browser's saved days, { 'YYYY-MM-DD': { live?, ... } }. A day counts unless it was played later
+  // from Past Fields (live: false); days saved before the flag existed count. today: the game day as a day
+  // number (days since 1970, game days, so the 9 am switch is already built in). Not having played yet today
+  // keeps yesterday's streak alive until the next switch.
+  function streakOf(history, today) {
+    const dayNo = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5)
+    const days = new Set()
+    for (const [iso, rec] of Object.entries(history || {})) {
+      if (/^\d{4}-\d{2}-\d{2}$/.test(iso) && rec && rec.live !== false) days.add(dayNo(iso))
+    }
+    const playedToday = days.has(today)
+    let current = 0
+    for (let d = playedToday ? today : today - 1; days.has(d); d--) current++
+    let best = 0
+    for (const d of days) {
+      if (days.has(d - 1)) continue   // only start counting at the first day of a run
+      let n = 0
+      while (days.has(d + n)) n++
+      best = Math.max(best, n)
+    }
+    return { current, best, playedToday }
+  }
 
   // The score curve: a Gaussian kernel density of the scores over 0..max, at n+1 evenly spaced points, scaled
   // so the peak is 1. The bandwidth follows the spread (Silverman's rule), kept between 18 and 45 points so a
@@ -104,7 +137,7 @@
     return 'reload'
   }
 
-  const api = { MAX_PTS, TIER_ORDER, betterThan, scoreCurve, bankEntries, tierCounts, searchWords, filterBank, mockLeaders,
+  const api = { MAX_PTS, TIER_ORDER, betterThan, betterThanText, streakOf, scoreCurve, bankEntries, tierCounts, searchWords, filterBank, mockLeaders,
     centralDay, msToMidnight, midnightAction }
   if (typeof module === 'object' && module.exports) module.exports = api
   else root.KrillionResults = api

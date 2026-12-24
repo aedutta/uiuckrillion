@@ -271,6 +271,9 @@ html.xmas.dark .field { background: linear-gradient(transparent calc(100% - 30px
 
 /* start screen */
 #count .count-sub { display: block; margin-top: 4px; font: bold 14px VT323, Arial, sans-serif; color: var(--muted); letter-spacing: 0; }
+/* Streak lines: under the start card's title (before today's Field) and under the results score. */
+#count .count-streak { display: block; margin-top: 4px; font: bold 14px VT323, Arial, sans-serif; color: var(--accent-text); letter-spacing: 0; }
+#summary .streak { margin: -8px auto 12px; font: bold 18px VT323, Arial, sans-serif; color: var(--accent-text); }
 
 /* rank + leaderboard */
 .lb { margin: 10px 0; padding: 0; list-style: none; text-align: left; max-height: 50vh; overflow: auto; position: relative; }
@@ -577,6 +580,7 @@ body:not(.playing) main { flex: 1; }
   body:not(.playing) #count .count-sub { font-size: 22px; line-height: 1.1; margin-top: 8px; }
   body:not(.playing) #count.long { font-size: 34px; line-height: .98; }
   body:not(.playing) #count.long .count-sub { font-size: 16px; margin-top: 4px; }
+  body:not(.playing) #count .count-streak { font-size: 18px; margin-top: 6px; }
   body:not(.playing) #begin { grid-column: 2; grid-row: 1 / span 2; width: auto; margin: 0; padding: 16px 40px; }
   body:not(.playing) #start .link { grid-column: 1 / -1; margin: 10px auto 0; }
   body:not(.playing) section > small { display: block; margin-top: 4px; }

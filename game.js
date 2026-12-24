@@ -75,7 +75,7 @@
     grow: $('grow'), world: $('world'), score: $('score'),
     reveal: $('reveal'), rvTier: $('rv-tier'), rvAnswer: $('rv-answer'), rvPts: $('rv-pts'), rvNote: $('rv-note'),
     rvReport: $('rv-report'), next: $('next'),
-    summary: $('summary'), total: $('total'), field: $('field'), log: $('log'), curve: $('curve'), nextField: $('next-field'),
+    summary: $('summary'), total: $('total'), streak: $('streak'), field: $('field'), log: $('log'), curve: $('curve'), nextField: $('next-field'),
     share: $('share'), again: $('again'),
     suggest: $('suggest'), suggestForm: $('suggest-form'), suggestMsg: $('suggest-msg'),
   }
@@ -351,6 +351,14 @@
       sub.className = 'count-sub'
       sub.textContent = subText
       el.count.append(sub)
+    }
+    // A streak to keep: shown before today's Field is played (the start card is the reminder to come back).
+    const streak = DAILY && mode === 'daily' && !done ? Results.streakOf(history(), DAY) : null
+    if (streak && streak.current && !streak.playedToday) {
+      const line = document.createElement('small')
+      line.className = 'count-streak'
+      line.textContent = `🔥 ${streak.current}-day streak: keep it going`
+      el.count.append(line)
     }
     el.begin.firstChild.textContent = done ? 'See you tomorrow ' : 'Begin '
     el.begin.disabled = !bank.length || !!done
@@ -778,7 +786,8 @@
     const first = DAILY ? fieldGame && !history()[isoOf(playDay)] : mode !== 'single'
     if (fieldGame && first) {
       const rounds = results.map(r => ({ key: r.key, prompt: r.prompt, label: r.label, answer: r.answer ? r.answer.name : null, typed: r.typed || '', tier: r.tier, pts: r.pts }))
-      savePlayed(playDay, { pts: totalPts, grid, rounds })
+      // live: today's Field played today. Past Fields catch-up plays are saved but don't extend a streak.
+      savePlayed(playDay, { pts: totalPts, grid, rounds, live: mode === 'daily' })
     }
     if (first) track('game', { pts: totalPts, note: grid, name: store.get('name') || '' })
     paintSummary()
@@ -807,8 +816,19 @@
     paintSummary()
   }
 
+  // Results for today's Field: the streak this play makes (or keeps). Not on Past Fields, which don't count.
+  function paintStreak() {
+    const show = DAILY && mode === 'daily' && playDay === DAY
+    const s = show ? Results.streakOf(history(), DAY) : null
+    el.streak.hidden = !(s && s.current)
+    if (el.streak.hidden) return
+    el.streak.textContent = s.current === 1 ? '🔥 1-day streak: come back tomorrow'
+      : `🔥 ${s.current}-day streak${s.best > s.current ? ` · best ${s.best}` : ''}`
+  }
+
   function paintSummary() {
     el.total.innerHTML = `${totalPts} <small>pts</small>`
+    paintStreak()
     // The cornfield: one stalk per round, same log scale as the game, shrunk to fit.
     el.field.innerHTML = ''
     results.forEach((r, k) => {
@@ -861,7 +881,7 @@
       sub.textContent = 'Check back later to see how you stack up.'
       return box.append(head, sub)
     }
-    const pct = Results.betterThan(mine, scores)
+    const pct = Results.betterThanText(mine, scores)   // a tenth from 99% up: "99.6"
     const W = 320, BASE = 74, TOPY = 18
     const pts = Results.scoreCurve(scores, MAX_PTS, 64)
     const px = x => (x / MAX_PTS * W).toFixed(1), py = y => (BASE - y * (BASE - TOPY)).toFixed(1)

@@ -114,3 +114,41 @@ test('every field has five rounds and both backends cap scores at 500', () => {
   assert.match(read('scripts/schedule.js'), /const ROUNDS = Number\(\(gameSrc\.match\(/, 'the planner reads the round count from game.js')
   for (const [iso, keys] of Object.entries(JSON.parse(read('prompts/schedule.json')).days)) assert.strictEqual(keys.length, rounds, iso)
 })
+
+// ---------- streak and the top-1% decimal ----------
+const isoAt = n => new Date(n * 864e5).toISOString().slice(0, 10)
+const playedOn = (...days) => Object.fromEntries(days.map(n => [isoAt(n), { pts: 100 }]))
+const T = R.streakOf ? 20812 : 0   // a game day number (2026-12-24)
+
+test('a streak counts Fields in a row, from today or (not played yet) from yesterday', () => {
+  assert.deepStrictEqual(R.streakOf({}, T), { current: 0, best: 0, playedToday: false })
+  assert.deepStrictEqual(R.streakOf(playedOn(T), T), { current: 1, best: 1, playedToday: true })
+  assert.deepStrictEqual(R.streakOf(playedOn(T, T - 1, T - 2), T), { current: 3, best: 3, playedToday: true })
+  // Not played yet today: yesterday's streak is still alive until the next switch.
+  assert.deepStrictEqual(R.streakOf(playedOn(T - 1, T - 2), T), { current: 2, best: 2, playedToday: false })
+  // Missed yesterday: it's over.
+  assert.deepStrictEqual(R.streakOf(playedOn(T - 2, T - 3), T), { current: 0, best: 2, playedToday: false })
+  // The best run is remembered after a streak breaks.
+  assert.deepStrictEqual(R.streakOf(playedOn(T - 10, T - 9, T - 8, T - 7, T - 1, T), T), { current: 2, best: 4, playedToday: true })
+})
+
+test('catching up through Past Fields does not save a streak; saves from before the flag still count', () => {
+  const h = { ...playedOn(T, T - 2), [isoAt(T - 1)]: { pts: 100, live: false } }
+  assert.deepStrictEqual(R.streakOf(h, T), { current: 1, best: 1, playedToday: true })
+  const old = { [isoAt(T - 1)]: { pts: 90, grid: '' }, [isoAt(T)]: { pts: 80, live: true } }
+  assert.strictEqual(R.streakOf(old, T).current, 2)
+  assert.strictEqual(R.streakOf({ junk: {}, [isoAt(T)]: null }, T).current, 0)
+})
+
+test('"Better than" gets a tenth from 99% up, always rounded down, ties not beaten', () => {
+  const field = below => Array.from({ length: 1000 }, (_, k) => (k < below ? 0 : 999))
+  assert.strictEqual(R.betterThanText(500, field(500)), '50')
+  assert.strictEqual(R.betterThanText(500, field(989)), '98')
+  assert.strictEqual(R.betterThanText(500, field(990)), '99.0')
+  assert.strictEqual(R.betterThanText(500, field(996)), '99.6')
+  assert.strictEqual(R.betterThanText(500, field(999)), '99.9')
+  assert.strictEqual(R.betterThanText(500, field(1000)), '100')
+  assert.strictEqual(R.betterThanText(5, [1, 5, 5]), '33')           // ties don't count as beaten
+  assert.strictEqual(R.betterThanText(500, []), '0')
+  assert.strictEqual(R.betterThan(500, field(996)), 99)               // the whole-number version is unchanged
+})
