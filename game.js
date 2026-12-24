@@ -1352,9 +1352,20 @@
       lb.list.append(li)
       return
     }
+    // Everyone the board sent, in order. Your own game goes in where it ranks even before the board's cache
+    // catches up, and the list opens scrolled to you.
     const me = PLAYER.slice(0, 8)
-    rows.slice(0, 25).forEach(p => {
+    const list = rows.slice()
+    if (mine && !list.some(p => p.id === me)) {
+      const at = list.findIndex(p => p.pts < mine.pts)
+      const you = { id: me, name: store.get('name') || '', pts: mine.pts }
+      if (at >= 0) list.splice(at, 0, you)
+      else list.push(scores.length > rows.length ? { gap: true } : null, you)
+    }
+    let mineLi = null
+    list.filter(Boolean).forEach(p => {
       const li = document.createElement('li')
+      if (p.gap) { li.className = 'lb-gap'; li.textContent = '⋯'; lb.list.append(li); return }
       const pos = document.createElement('span')
       pos.className = 'lb-pos'
       pos.textContent = `#${placeOf(p.pts, scores)}`
@@ -1363,9 +1374,10 @@
       const b = document.createElement('b')
       b.textContent = `${p.pts} pts`
       li.append(pos, who, b)
-      if (p.id === me) { li.classList.add('me'); who.textContent += ' (you)' }
+      if (p.id === me) { li.classList.add('me'); who.textContent += ' (you)'; mineLi = li }
       lb.list.append(li)
     })
+    if (mineLi) lb.list.scrollTop = mineLi.offsetTop - lb.list.offsetTop - (lb.list.clientHeight - mineLi.offsetHeight) / 2
   }
   document.querySelectorAll('[data-dialog="leaders"]').forEach(b => b.addEventListener('click', openLeaders))
 

@@ -273,12 +273,13 @@ html.xmas.dark .field { background: linear-gradient(transparent calc(100% - 30px
 #count .count-sub { display: block; margin-top: 4px; font: bold 14px VT323, Arial, sans-serif; color: var(--muted); letter-spacing: 0; }
 
 /* rank + leaderboard */
-.lb { margin: 10px 0; padding: 0; list-style: none; text-align: left; max-height: 50vh; overflow: auto; }
+.lb { margin: 10px 0; padding: 0; list-style: none; text-align: left; max-height: 50vh; overflow: auto; position: relative; }
 .lb li { padding: 5px 4px; border-bottom: 1px dashed var(--rule); display: flex; justify-content: space-between; gap: 10px; }
 .lb li span { flex: 1; overflow-wrap: anywhere; }
 .lb li .lb-pos { flex: 0 0 3.2em; font-weight: bold; color: var(--muted); }
 .lb li b { float: none; white-space: nowrap; }
 .lb-me { margin: 0 auto 4px; font-weight: bold; color: var(--accent-text); }
+.lb li.lb-gap { justify-content: center; color: var(--muted); border-bottom: 0; }
 .lb li.me { font-weight: bold; background: color-mix(in srgb, var(--orange) 18%, transparent); }
 .lb-name { display: flex; gap: 6px; align-items: center; justify-content: center; flex-wrap: wrap; margin: 10px 0; font-size: 13px; }
 .lb-name input { width: 190px; padding: 11px 12px; font-size: 15px; }

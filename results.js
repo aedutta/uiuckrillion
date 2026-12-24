@@ -61,7 +61,7 @@
       id: `mock${k}`, name: MOCK_NAMES[k % MOCK_NAMES.length], pts: Array.from({ length: 5 }, round).reduce((a, b) => a + b, 0), grid: '',
     }))
     players.sort((a, b) => b.pts - a.pts)
-    return { updated: new Date().toISOString(), day, players: players.length, top: players.slice(0, 50), scores: players.map(p => p.pts) }
+    return { updated: new Date().toISOString(), day, players: players.length, top: players, scores: players.map(p => p.pts) }
   }
 
   // ---------- the game day: it turns over at 9 am Central time, for every player wherever they are ----------
