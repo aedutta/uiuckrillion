@@ -1,7 +1,7 @@
 // Results-screen math, kept free of the page so it can be tested in Node (tests/results.test.js):
 // the "Better than X%" line, the smooth score curve, The Harvest's answer lists, and the localhost mock crowd.
 ;(function (root) {
-  const MAX_PTS = 700   // 7 rounds x 100
+  const MAX_PTS = 500   // 5 rounds x 100
   // Rarest first: the order of The Harvest's tier chips and of each answer list.
   const TIER_ORDER = ['krillion', 'deep_cut', 'rare', 'schooler', 'plankton']
 
@@ -48,7 +48,7 @@
   }
 
   // Localhost ?mock=1: a made-up crowd for the leaderboard and score curve, shaped like the real reply
-  // (?view=leaders&day=). The same day always gets the same crowd. Each mock player plays 7 rounds:
+  // (?view=leaders&day=). The same day always gets the same crowd. Each mock player plays 5 rounds:
   // miss 15%, Popcorn 30%, Knee High 25%, Sky High 18%, Bell Tower 10%, Cornillion 2%.
   const MOCK_ODDS = [[0.15, 0], [0.45, 10], [0.70, 30], [0.88, 60], [0.98, 85], [1, 100]]
   const MOCK_NAMES = ['Grainger Ghost', 'Quad Squirrel', 'Murphy’s Regular', 'Altgeld Bells', 'Anonymous Squirrel',
@@ -58,7 +58,7 @@
     const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32)
     const round = () => { const x = rnd(); return MOCK_ODDS.find(o => x < o[0])[1] }
     const players = Array.from({ length: count }, (_, k) => ({
-      id: `mock${k}`, name: MOCK_NAMES[k % MOCK_NAMES.length], pts: Array.from({ length: 7 }, round).reduce((a, b) => a + b, 0), grid: '',
+      id: `mock${k}`, name: MOCK_NAMES[k % MOCK_NAMES.length], pts: Array.from({ length: 5 }, round).reduce((a, b) => a + b, 0), grid: '',
     }))
     players.sort((a, b) => b.pts - a.pts)
     return { updated: new Date().toISOString(), day, players: players.length, top: players.slice(0, 50), scores: players.map(p => p.pts) }

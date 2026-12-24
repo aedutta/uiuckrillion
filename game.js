@@ -1,4 +1,4 @@
-// Playtest game loop: loads prompts/manifest.json, plays up to 7 prompts, scores by tier.
+// Playtest game loop: loads prompts/manifest.json, plays up to 5 prompts, scores by tier.
 // After each answer a cornstalk grows: rarer answers grow taller, past real campus landmarks.
 // Uses KrillionMatcher (matcher.js), NameFilter (names.js), GameSound (sound.js) and GAME_CONFIG (config.js).
 (function () {
@@ -15,7 +15,7 @@
   const SECONDS = 25
   const READY_MS = 1800
   const GROW_MS = 2600
-  const ROUNDS = 7
+  const ROUNDS = 5
 
   // Tier keys stay the same as the data files; names and heights are ours.
   // `ft` is how tall a stalk of that tier grows: one height per tier, so every answer in a tier looks and
@@ -207,7 +207,6 @@
   // Everyone gets the same prompts each day: the day's entry in prompts/schedule.json (scripts/schedule.js),
   // so adding or removing prompts never changes a day players have already seen.
   function dailySet(list, day = DAY) {
-    if (day === LAUNCH && openingField.length) return openingField
     const planned = ((schedule && schedule[isoOf(day)]) || []).map(k => list.find(p => p.key === k)).filter(Boolean)
     if (planned.length >= Math.min(ROUNDS, list.length)) return planned.slice(0, ROUNDS)
     // Past the end of the schedule, or a scheduled prompt was removed: fill from the computed deck.
@@ -297,7 +296,6 @@
     if (!h) fitLabels(SOIL - H * 0.6)   // a new round: show every label again
   }
 
-  let openingField = []
   async function load() {
     // no-cache: answer lists change often, so always check for a newer copy (cheap 304 if unchanged).
     const planned = fetch('prompts/schedule.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null)
@@ -315,12 +313,13 @@
     KrillionMatcher.borrowAnswers(all)
     const only = new URLSearchParams(location.search).get('prompt')
     if (only) { bank = all.filter(d => d.key === only); mode = 'single' }
-    if (CFG.daily && mode !== 'single') {
-      const keys = schedule && schedule[isoOf(LAUNCH)]
-      openingField = (keys || []).map(key => all.find(p => p.key === key))
-      if (openingField.length !== 5 || openingField.some(p => !p)) {
-        if (DAY <= LAUNCH) throw new Error('Incomplete opening field')
-        openingField = []
+    if (mode !== 'single') {
+      if (bank.length < ROUNDS) throw new Error('Too few prompts')
+      if (CFG.daily) {
+        const keys = schedule && schedule[PREVIEW ? CFG.launch : TODAY]
+        if (!schedule || (keys && (keys.length !== ROUNDS || keys.some(key => !all.some(p => p.key === key))))) {
+          throw new Error('Incomplete daily field')
+        }
       }
     }
     paintStart()
@@ -332,8 +331,7 @@
   function paintStart() {
     // Only for a day saved before results were kept whole; a full save opens the results screen instead.
     const done = DAILY && mode === 'daily' && dailyDone()
-    const n = mode === 'single' ? 1 : (PREVIEW || (DAILY && playDay === LAUNCH)) && openingField.length
-      ? openingField.length : Math.min(ROUNDS, bank.length)
+    const n = Math.min(ROUNDS, bank.length)
     $('rule-count').textContent = n + (n === 1 ? ' question' : ' questions') + ', 25 seconds each.'
     // Headline plus a smaller line under it, so the big pixel text stays on one line.
     const [head, subText] = done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New Field at midnight!']
@@ -360,7 +358,7 @@
     Sound.unlock()
     if (mode === 'daily') playDay = DAY
     if (!fakeDay && CFG.daily && Results.centralDay() !== TODAY) return location.reload()
-    rounds = PREVIEW && mode !== 'single' ? openingField
+    rounds = PREVIEW && mode !== 'single' ? dailySet(bank, LAUNCH)
       : mode === 'daily' || mode === 'archive' ? dailySet(bank, playDay) : drawPrompts(bank, ROUNDS)
     results = []; misses = []; i = 0; totalPts = 0
     el.score.textContent = '0 pts'

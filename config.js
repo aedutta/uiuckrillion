@@ -10,11 +10,11 @@ window.GAME_CONFIG = {
   // The sheet's leaderboard counts only builds starting with "beta", so playtest rows
   // from before launch are kept but ignored.
   build: 'beta-2026-12-24b',
-  // true: everyone gets the same 7 prompts each day, with a #number, share text and a calendar of past days.
+  // true: everyone gets the same 5 prompts each day, with a #number, share text and a calendar of past days.
   // false: every game draws 5 random prompts from the whole bank.
   daily: true,
   // Daily mode starts on this date (Central time): it is field #1, and the first day the calendar offers.
-  // Before it, the game stays in random mode. Rerun `node scripts/schedule.js` after changing it.
+  // Before it, the game previews Field #1. Rerun `node scripts/schedule.js` after changing it.
   launch: '2026-12-25',
 }
 

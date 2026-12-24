@@ -8,7 +8,7 @@
 //   reports     missing-answer and wrong-match reports, prompt ideas (JSON)
 import NameFilter from '../names.js'
 
-export const MAX_GAME_PTS = 700   // 7 rounds x 100
+export const MAX_GAME_PTS = 500   // 5 rounds x 100
 export const BOARD_SIZE = 50
 
 const SCHEMA = [

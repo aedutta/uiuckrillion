@@ -82,7 +82,7 @@ test('only daily games of that day, received from launch, with possible scores a
       game('random-1', 260, { mode: 'practice' }),
       game('early-1', 270, { received: '2026-12-25T05:59:00Z' }),                // before midnight Central
       game('otherday', 280, { day: '2026-12-26', received: '2026-12-26T15:00:00Z' }),
-      game('toohigh1', 701),
+      game('toohigh1', 501),
       game('negative', -10),
       game('old-build', 290, { build: 'playtest-1' }),
       game('test-setup', 295),
@@ -118,14 +118,14 @@ test('incoming game rows: impossible scores are refused, names cleaned and filte
   const b = backend()
   const post = item => b.doPost({ postData: { contents: JSON.stringify(item) } }).text
   const base = { type: 'game', build: 'beta-x', player: 'p1', mode: 'daily', day: '2026-12-25' }
-  assert.strictEqual(post({ ...base, pts: 701 }), 'bad score')   // 7 rounds x 100 is the most a game can score
+  assert.strictEqual(post({ ...base, pts: 501 }), 'bad score')   // 5 rounds x 100 is the most a game can score
   assert.strictEqual(post({ ...base, pts: -1 }), 'bad score')
   assert.strictEqual(post({ ...base, pts: 12.5 }), 'bad score')
   assert.strictEqual(post({ ...base, pts: 'lots' }), 'bad score')
   assert.strictEqual(post({ ...base, pts: 245, name: 'Grainger <b>Ghost</b>!!' }), 'ok')
   assert.strictEqual(post({ ...base, pts: 100, name: 'sh!t head' }), 'ok')
   assert.strictEqual(post({ type: 'nope' }), 'unknown type')
-  assert.strictEqual(post({ ...base, player: 'p9', pts: 700 }), 'ok')   // a perfect game
+  assert.strictEqual(post({ ...base, player: 'p9', pts: 500 }), 'ok')   // a perfect game
   const tab = b.tabs.games, name = tab[0].indexOf('name'), pts = tab[0].indexOf('pts')
   assert.strictEqual(tab.length, 4)                         // header + the three good games
   assert.strictEqual(tab[1][name], 'Grainger bGhostb')      // only letters, digits, space _ . - kept
