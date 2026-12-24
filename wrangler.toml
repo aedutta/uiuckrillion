@@ -6,6 +6,14 @@ name = "uiuckrillion"
 pages_build_output_dir = "."
 compatibility_date = "2026-12-01"
 
+# The Google Sheet copy: /api/log passes every saved item on to this Apps Script after answering the game.
+# Production only: preview has no SHEET_URL, so test games from preview branches stay out of the sheet.
+[vars]
+SHEET_URL = "https://script.google.com/macros/s/AKfycbw27SJLcrLz8D9vIbt0P-FAO5aBkpIllxAXcQs_dpbih9FrSp-9OASPJ_-Cs0hhRHA/exec"
+
+[env.preview.vars]
+SHEET_URL = ""
+
 [[d1_databases]]
 binding = "DB"
 database_name = "cornillion"

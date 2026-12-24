@@ -229,14 +229,19 @@
     if (!SEND && !SEND_API) return
     const item = { type, player: PLAYER, mode, day: mode === 'archive' ? isoOf(playDay) : TODAY, build: CFG.build || 'dev', at: new Date().toISOString(), ...data }
     for (const k of Object.keys(item)) if (typeof item[k] === 'string') item[k] = item[k].slice(0, 400)
-    postApi(item)
-    if (SEND) fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) }).catch(() => {})
+    // The API passes it on to the sheet itself; the game posts to the sheet only when the API can't be reached.
+    postApi(item).then(ok => { if (!ok) postSheet(item, true).catch(() => {}) })
   }
-  // The game's own database (functions/api/log.js on Cloudflare): scores, names, rounds. The sheet still gets a copy.
+  // The game's own database (functions/api/log.js on Cloudflare): scores, names, rounds. It forwards a copy to the sheet.
   function postApi(item) {
     if (!SEND_API) return Promise.resolve(false)
     return fetch(`${CFG.apiUrl}/log`, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(item) })
       .then(r => r.ok).catch(() => false)
+  }
+  // Straight to the Apps Script sheet. text/plain + no-cors: a "simple" request Apps Script accepts without a CORS preflight.
+  function postSheet(item, keepalive) {
+    if (!SEND) return Promise.reject(new Error('sheet off'))
+    return fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', keepalive, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) })
   }
 
   // ---------- the field you see during a round ----------
@@ -742,19 +747,14 @@
     try { localStorage.setItem('feedback', JSON.stringify(q.slice(-300))) } catch (_) {}
   }
 
-  // Sends to CFG.feedbackUrl (Apps Script web app). Without one (or on localhost), keeps it on this device.
+  // Sends to the API (which copies it to the sheet), else straight to the sheet; failing both, keeps it on this device.
   async function sendFeedback(payload) {
     const item = { ...payload, player: PLAYER, mode, day: TODAY, build: CFG.build || 'dev', at: new Date().toISOString() }
     for (const k of Object.keys(item)) if (typeof item[k] === 'string') item[k] = item[k].slice(0, 400)
-    const toApi = postApi(item)
+    if (await postApi(item)) return 'sent'   // the API forwards it to the sheet
     if (SEND) {
-      try {
-        // text/plain + no-cors: a "simple" request Apps Script accepts without a CORS preflight.
-        await fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) })
-        return 'sent'
-      } catch (_) { /* offline: fall through and keep it */ }
+      try { await postSheet(item, false); return 'sent' } catch (_) { /* offline: fall through and keep it */ }
     }
-    if (await toApi) return 'sent'
     const q = readQueue(); q.push(item); saveQueue(q)
     return 'saved'
   }
