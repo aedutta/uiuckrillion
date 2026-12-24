@@ -357,7 +357,7 @@
     if (streak && streak.current && !streak.playedToday) {
       const line = document.createElement('small')
       line.className = 'count-streak'
-      line.textContent = `🔥 ${streak.current}-day streak: keep it going`
+      line.innerHTML = `${PixelIcons.svg('fire')} ${streak.current}-day streak: keep it going`   // numbers only, safe as HTML
       el.count.append(line)
     }
     el.begin.firstChild.textContent = done ? 'See you tomorrow ' : 'Begin '
@@ -822,8 +822,9 @@
     const s = show ? Results.streakOf(history(), DAY) : null
     el.streak.hidden = !(s && s.current)
     if (el.streak.hidden) return
-    el.streak.textContent = s.current === 1 ? '🔥 1-day streak: come back tomorrow'
-      : `🔥 ${s.current}-day streak${s.best > s.current ? ` · best ${s.best}` : ''}`
+    // The pixel flame matches the tier icons (icons.js); the text is numbers only, safe as HTML.
+    el.streak.innerHTML = PixelIcons.svg('fire') + (s.current === 1 ? ' 1-day streak: come back tomorrow'
+      : ` ${s.current}-day streak${s.best > s.current ? ` · best ${s.best}` : ''}`)
   }
 
   function paintSummary() {

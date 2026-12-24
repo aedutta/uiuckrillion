@@ -190,7 +190,7 @@ test('on narrow phones the tier moves under the answer', () => {
 
 test('tier icons have a closed outline at the top (no corn tassel chopped off by the icon edge)', () => {
   const { ART } = require('../icons.js')
-  for (const name of ['popcorn', 'knee', 'stalk', 'bell', 'corn']) {
+  for (const name of ['popcorn', 'knee', 'stalk', 'bell', 'corn', 'fire']) {
     const rows = ART[name]
     assert.strictEqual(rows.length, 12, name)
     rows.forEach((row, y) => {
@@ -246,4 +246,10 @@ test('streaks: today\'s plays are marked live, both screens show the streak, the
   assert.match(js, /const pct = Results\.betterThanText\(mine, scores\)/)
   assert.match(read('index.html'), /<h2 id="total"><\/h2>\s*<p id="streak" class="streak" hidden><\/p>/)
   assert.match(css, /#count \.count-streak \{/)
+})
+
+test('the streak uses the pixel flame, not the emoji', () => {
+  assert.match(js, /PixelIcons\.svg\('fire'\)\} \$\{streak\.current\}-day streak: keep it going/)
+  assert.match(js, /el\.streak\.innerHTML = PixelIcons\.svg\('fire'\)/)
+  assert.doesNotMatch(js, /🔥/)
 })

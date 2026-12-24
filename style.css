@@ -274,6 +274,7 @@ html.xmas.dark .field { background: linear-gradient(transparent calc(100% - 30px
 /* Streak lines: under the start card's title (before today's Field) and under the results score. */
 #count .count-streak { display: block; margin-top: 4px; font: bold 14px VT323, Arial, sans-serif; color: var(--accent-text); letter-spacing: 0; }
 #summary .streak { margin: -8px auto 12px; font: bold 18px VT323, Arial, sans-serif; color: var(--accent-text); }
+#count .count-streak svg.px, #summary .streak svg.px { vertical-align: -0.2em; }   /* the pixel flame sits on the text line */
 
 /* rank + leaderboard */
 .lb { margin: 10px 0; padding: 0; list-style: none; text-align: left; max-height: 50vh; overflow: auto; position: relative; }
