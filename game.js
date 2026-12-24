@@ -1065,12 +1065,14 @@
   el.again.addEventListener('click', begin)   // random mode only (before launch); daily results show paintNext's line
 
   // ---------- share ----------
-  // Same shape as other daily games:  "UIUC Cornillion #3 🌽 / 385 / emoji grid"
+  // Same shape as other daily games:  "UIUC Cornillion #3 🌽 / 385 / emoji grid / uiuccornillion.com"
+  // The link goes last on its own line, so chats turn it into a tap-to-play link (and a preview card).
+  const SHARE_LINK = 'uiuccornillion.com'
   function shareText() {
     const grid = gridOf(results)
     const icon = XMAS ? '🌽🎄' : '🌽'
     const title = mode === 'daily' || mode === 'archive' ? `UIUC Cornillion #${gameNo(playDay)} ${icon}` : DAILY ? `UIUC Cornillion practice ${icon}` : `UIUC Cornillion ${icon}`
-    return `${title}\n${totalPts}\n\n${grid}`
+    return `${title}\n${totalPts}\n\n${grid}\n${SHARE_LINK}`
   }
   el.share.addEventListener('click', async () => {
     const text = shareText()
