@@ -103,13 +103,13 @@ test('the page loads the shared modules before game.js', () => {
   }
 })
 
-test('a day is 7 questions everywhere: game, max score, rules, backend and schedule', () => {
+test('standard fields have seven rounds and the opening field has five', () => {
   const read = f => fs.readFileSync(path.join(__dirname, '..', f), 'utf8')
   const rounds = Number(read('game.js').match(/const ROUNDS = (\d+)/)[1])
   assert.strictEqual(rounds, 7)
   assert.strictEqual(R.MAX_PTS, rounds * 100)
   assert.strictEqual(Number(read('scripts/feedback_apps_script.gs').match(/const MAX_GAME_PTS = (\d+)/)[1]), rounds * 100)
-  assert.match(read('index.html'), new RegExp(`<b>${rounds} questions, 25 seconds each\\.</b>`))
+  assert.match(read('index.html'), /id="rule-count"/)
   assert.match(read('scripts/schedule.js'), /const ROUNDS = Number\(\(gameSrc\.match\(/, 'the planner reads the round count from game.js')
-  for (const [iso, keys] of Object.entries(JSON.parse(read('prompts/schedule.json')).days)) assert.strictEqual(keys.length, rounds, iso)
+  for (const [iso, keys] of Object.entries(JSON.parse(read('prompts/schedule.json')).days)) assert.strictEqual(keys.length, iso === '2026-12-25' ? 5 : rounds, iso)
 })

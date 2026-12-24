@@ -101,7 +101,7 @@
   ]
 
   let all = [], bank = [], rounds = [], results = [], misses = []
-  let schedule = null   // { 'YYYY-MM-DD': [5 prompt keys] } from prompts/schedule.json
+  let schedule = null   // { 'YYYY-MM-DD': [prompt keys] } from prompts/schedule.json
   let i = 0, deadline = 0, timer = null, barFrame = 0, readyTimer = null, totalPts = 0, live = false, lastLeft = 0
 
   const show = (...shown) => {
@@ -151,8 +151,9 @@
   const fakeDay = CFG.local && new URLSearchParams(location.search).get('day')
   const TODAY = fakeDay && /^\d{4}-\d{2}-\d{2}$/.test(fakeDay) ? fakeDay : Results.centralDay()
   const DAY = dayOf(TODAY)
-  // Daily mode starts on launch day; before it the game stays in random mode, so it can deploy any time.
+  // Daily mode starts on launch day; earlier visits preview the opening field without using a ranked attempt.
   const LAUNCH = dayOf(CFG.launch || TODAY)
+  const PREVIEW = CFG.daily === true && DAY < LAUNCH
   const DAILY = CFG.daily === true && DAY >= LAUNCH
   if (!DAILY) document.documentElement.classList.add('no-daily')
   let mode = DAILY ? 'daily' : 'practice', roundStart = 0, attempts = [], guessLog = [], pending = null
@@ -206,6 +207,7 @@
   // Everyone gets the same prompts each day: the day's entry in prompts/schedule.json (scripts/schedule.js),
   // so adding or removing prompts never changes a day players have already seen.
   function dailySet(list, day = DAY) {
+    if (day === LAUNCH && openingField.length) return openingField
     const planned = ((schedule && schedule[isoOf(day)]) || []).map(k => list.find(p => p.key === k)).filter(Boolean)
     if (planned.length >= Math.min(ROUNDS, list.length)) return planned.slice(0, ROUNDS)
     // Past the end of the schedule, or a scheduled prompt was removed: fill from the computed deck.
@@ -290,6 +292,7 @@
     if (!h) fitLabels(SOIL - H * 0.6)   // a new round: show every label again
   }
 
+  let openingField = []
   async function load() {
     // no-cache: answer lists change often, so always check for a newer copy (cheap 304 if unchanged).
     const planned = fetch('prompts/schedule.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null)
@@ -307,6 +310,14 @@
     KrillionMatcher.borrowAnswers(all)
     const only = new URLSearchParams(location.search).get('prompt')
     if (only) { bank = all.filter(d => d.key === only); mode = 'single' }
+    if (CFG.daily && mode !== 'single') {
+      const keys = schedule && schedule[isoOf(LAUNCH)]
+      openingField = (keys || []).map(key => all.find(p => p.key === key))
+      if (openingField.length !== 5 || openingField.some(p => !p)) {
+        if (DAY <= LAUNCH) throw new Error('Incomplete opening field')
+        openingField = []
+      }
+    }
     paintStart()
     buildWorld()
     // Already played today's field: show its results, every time the site is opened that day.
@@ -316,13 +327,15 @@
   function paintStart() {
     // Only for a day saved before results were kept whole; a full save opens the results screen instead.
     const done = DAILY && mode === 'daily' && dailyDone()
-    const n = Math.min(ROUNDS, bank.length)
+    const n = mode === 'single' ? 1 : (PREVIEW || (DAILY && playDay === LAUNCH)) && openingField.length
+      ? openingField.length : Math.min(ROUNDS, bank.length)
+    $('rule-count').textContent = n + (n === 1 ? ' question' : ' questions') + ', 25 seconds each.'
     // Headline plus a smaller line under it, so the big pixel text stays on one line.
     const [head, subText] = done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New Field at midnight!']
       : mode === 'single' ? [`1 prompt · ${SECONDS} seconds`, '']
       : mode === 'archive' ? [`Field #${gameNo(playDay)}`, `${fmtDay(playDay)} · ${n} prompts · ${SECONDS}s each`]
       : DAILY ? [`Field #${gameNo(DAY)}`, `${n} prompts · ${SECONDS} seconds each`]
-      : [`${n} questions · ${SECONDS}s each`, 'New mix every game']
+      : [`${n} questions · ${SECONDS}s each`, PREVIEW ? 'Field #1 preview' : 'New mix every game']
     el.count.textContent = head
     el.count.classList.toggle('long', head.length > 12)   // only short titles ("Field #12") get the big size
     if (subText) {
@@ -341,7 +354,9 @@
     if (!store.get('name') && !store.get('nameAsked')) return askName(begin)
     Sound.unlock()
     if (mode === 'daily') playDay = DAY
-    rounds = mode === 'daily' || mode === 'archive' ? dailySet(bank, playDay) : drawPrompts(bank, ROUNDS)
+    if (!fakeDay && CFG.daily && Results.centralDay() !== TODAY) return location.reload()
+    rounds = PREVIEW && mode !== 'single' ? openingField
+      : mode === 'daily' || mode === 'archive' ? dailySet(bank, playDay) : drawPrompts(bank, ROUNDS)
     results = []; misses = []; i = 0; totalPts = 0
     el.score.textContent = '0 pts'
     document.body.classList.add('playing')
@@ -817,9 +832,9 @@
   // ---------- score curve: where the day's players landed (daily results only) ----------
   // Like Krillion's: a smooth curve of every score for the day's Field, a YOU marker, and "Better than X%".
   // The scores come from the daily leaderboard (?view=leaders&day=), one per player, first play only.
-  const MAX_PTS = Results.MAX_PTS
   let curveToken = 0
   async function paintCurve() {
+    const MAX_PTS = results.length * 100
     const box = el.curve
     const daily = DAILY && (mode === 'daily' || mode === 'archive')
     box.hidden = !daily
@@ -1393,7 +1408,7 @@
   }
 
   load().catch(err => {
-    el.count.textContent = 'Couldn’t load prompts. Run a local server (see README).'
+    el.count.textContent = 'Couldn’t load the field. Refresh to try again.'
     el.begin.disabled = true
     console.error(err)
   })

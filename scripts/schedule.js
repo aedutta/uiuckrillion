@@ -74,9 +74,9 @@ function planDay(day, keep = []) {
 let planned = 0
 for (let day = LAUNCH; day <= TODAY + AHEAD; day++) {
   const have = days[isoOf(day)]
-  // A locked day that hasn't started yet (tomorrow) but is short of ROUNDS keeps its prompts and gets more
+  // Keep the shorter opening field intact. A locked day that hasn't started yet (tomorrow) but is short of ROUNDS keeps its prompts and gets more
   // added. Today's Field is never touched: people may be playing it.
-  if (have && have.length < ROUNDS && day > TODAY) { days[isoOf(day)] = planDay(day, have); for (const k of days[isoOf(day)]) last[k] = Math.max(last[k] ?? -Infinity, day); continue }
+  if (day !== LAUNCH && have && have.length < ROUNDS && day > TODAY) { days[isoOf(day)] = planDay(day, have); for (const k of days[isoOf(day)]) last[k] = Math.max(last[k] ?? -Infinity, day); continue }
   if (have) continue
   const picks = planDay(day)
   days[isoOf(day)] = picks
