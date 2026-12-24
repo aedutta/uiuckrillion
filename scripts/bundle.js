@@ -26,9 +26,19 @@ function build() {
   return { prompts }
 }
 
+// The custom domain caches JS and CSS for four hours. Give each deployment
+// fresh URLs while keeping the HTML entry point and local checkout stable.
+function versionAssets(html, revision) {
+  return html.replace(/((?:src|href)="[\w.-]+\.(?:js|css))(?:\?v=[\w-]+)?"/g, `$1?v=${revision}"`)
+}
+
 if (require.main === module) {
+  if (process.env.CF_PAGES_COMMIT_SHA) {
+    const entry = path.join(DIR, '..', 'index.html')
+    fs.writeFileSync(entry, versionAssets(fs.readFileSync(entry, 'utf8'), process.env.CF_PAGES_COMMIT_SHA))
+  }
   const out = JSON.stringify(build())
   fs.writeFileSync(path.join(DIR, 'bundle.json'), out)
   console.log(`prompts/bundle.json: ${JSON.parse(out).prompts.length} prompts, ${(out.length / 1024).toFixed(0)} KB`)
 }
-module.exports = { build, slim }
+module.exports = { build, slim, versionAssets }
