@@ -240,10 +240,6 @@ header { align-items: flex-start; position: relative; z-index: 20; }  /* the men
 html.dark .seg button[aria-checked="true"] { color: #fff; }
 .menu-row a.btn.menu-link { padding: 6px 10px; font-size: 15px; gap: 6px; box-shadow: 0 2px var(--ink); }
 .menu-link svg { width: 16px; }
-#summary .discord-link { display: inline-flex; align-items: center; gap: 7px; margin: 14px auto 0; font: bold 15px VT323, Arial, sans-serif; color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
-#summary .discord-link svg { width: 18px; }
-#rules .fine { margin: 12px 0 6px; text-align: center; font-size: 13px; line-height: 1.35; color: var(--muted); }
-#rules .fine a { color: var(--accent-text); }
 .menu-name { max-width: 150px; padding: 6px 10px; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
 
 /* first-time name prompt */
@@ -717,3 +713,51 @@ svg.px { stroke: none; stroke-width: 0; width: 1.15em; height: 1.15em; vertical-
   70% { filter: hue-rotate(-14deg) saturate(1.4); }
 }
 @media (prefers-reduced-motion: reduce) { #world .call, #world .rays, #world .tip.legend .ear, #world .tip.tease .ear { animation: none; } #world .rays { display: none; } }
+
+/* Today's top 5 on the start screen (game.js paintTop). Phones and narrow windows: one line in the start card
+   ("Alma leads with 470 · 23 played today", then a link to the full board). Wide screens: a small card in the
+   sky under the top-right buttons, clear of the title. Only on the start screen: it lives inside #start. */
+.top-today[hidden] { display: none; }
+.top-today { margin: 0 auto 8px; font-size: 14px; line-height: 1.25; color: var(--text); }
+.top-today h3, .top-today ol { display: none; }
+.top-today .tt-line { display: inline; margin: 0; }
+.top-today .tt-line svg { width: 15px; vertical-align: -2px; margin-right: 4px; }
+.top-today .tt-line b { color: var(--accent-text); }
+.top-today .tt-wide { display: none; }
+#start .top-today .tt-more { display: inline; margin: 0 0 0 6px; padding: 0; background: none; border: 0; box-shadow: none; font: bold 14px VT323, Arial, sans-serif; color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 761px) {
+  body:not(.playing) #start .top-today { grid-column: 1 / -1; margin: 8px auto 0; }
+}
+@media (min-width: 1000px) and (min-height: 600px) {
+  body:not(.playing) #start .top-today {
+    position: fixed; top: 76px; right: 18px; z-index: 5; width: 250px; margin: 0;
+    padding: 10px 14px 8px; text-align: left;
+    border: 4px solid var(--ink); border-radius: 14px; background: var(--paper);
+    box-shadow: 0 6px var(--ink), inset 0 -4px var(--card-edge);
+  }
+  .top-today h3 { display: flex; align-items: center; gap: 7px; margin: 0 0 6px; font: 26px/1 Jersey, monospace; letter-spacing: .03em; }
+  .top-today h3 svg { width: 20px; color: var(--accent-text); }
+  .top-today ol { display: block; margin: 0; padding: 0; list-style: none; }
+  .top-today li { display: flex; gap: 8px; padding: 3px 0; border-bottom: 1px dashed var(--rule); font-size: 16px; }
+  .top-today li .tt-pos { flex: 0 0 2em; font-weight: bold; color: var(--muted); }
+  .top-today li span:nth-child(2) { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .top-today li.me { font-weight: bold; background: color-mix(in srgb, var(--orange) 18%, transparent); }
+  .top-today li.empty { display: block; border: 0; color: var(--muted); }
+  .top-today .tt-line { display: block; margin-top: 6px; color: var(--muted); font-size: 15px; }
+  .top-today .tt-line .tt-lead, .top-today .tt-line svg { display: none; }
+  #start .top-today .tt-more { display: block; margin: 2px 0 0; font-size: 15px; }
+  .top-today .tt-wide { display: inline; }
+  .top-today .tt-narrow { display: none; }
+}
+
+/* Footer: small print over the ground at the bottom of the page (start and results screens, not mid-game). */
+.site-foot {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 14px;
+  padding: 6px 12px 8px; font-size: 14px; line-height: 1.2; text-align: center;
+  background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--ink) 70%, transparent) 35%);
+  color: #fff7df; text-shadow: 1px 1px var(--ink), 2px 2px var(--ink);
+}
+.site-foot a { color: #ffd27a; text-underline-offset: 3px; }
+.site-foot a svg { width: 15px; vertical-align: -3px; margin-right: 4px; }
+body.playing:not([data-panel~="summary"]) .site-foot { display: none; }
+@media (max-width: 560px) { .site-foot { font-size: 12.5px; gap: 1px 10px; padding-bottom: 6px; } }

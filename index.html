@@ -101,6 +101,12 @@
       <div id="start">
         <h2 id="count">Loading prompts…</h2>
         <button class="primary" id="begin" disabled>Begin <span aria-hidden="true">→</span></button>
+        <aside id="top-today" class="top-today daily-only" aria-label="Today’s top players" hidden>
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 3v5m-5 1h10"/></svg>Today’s top 5</h3>
+          <ol id="tt-list"></ol>
+          <p id="tt-line" class="tt-line"></p>
+          <button type="button" class="tt-more" data-dialog="leaders"><span class="tt-wide">See the full board</span><span class="tt-narrow">Full board</span></button>
+        </aside>
         <button class="link" type="button" data-suggest>Got a question idea? Suggest one</button>
       </div>
       <form id="entry" hidden>
@@ -143,13 +149,17 @@
           <button type="button" data-calendar>Past Fields</button>
           <button type="button" data-suggest>Suggest a question</button>
         </div>
-        <a class="discord-link" href="https://discord.gg/dUc5gz9m3q" target="_blank" rel="noopener"><svg class="solid" viewBox="0 0 24 24"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.61 1.25a18.3 18.3 0 0 0-5.49 0 12.6 12.6 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.7 19.7 0 0 0-4.88 1.52.07.07 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.05 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.23-1.99a.08.08 0 0 0-.04-.1 13.1 13.1 0 0 1-1.87-.9.08.08 0 0 1-.01-.12l.37-.3a.07.07 0 0 1 .08-.01 14.2 14.2 0 0 0 12.06 0 .07.07 0 0 1 .08.01l.37.3a.08.08 0 0 1-.01.12 12.3 12.3 0 0 1-1.87.9.08.08 0 0 0-.04.1c.36.7.77 1.36 1.22 1.99a.08.08 0 0 0 .09.03 19.8 19.8 0 0 0 6-3.03.08.08 0 0 0 .03-.05c.5-5.18-.84-9.68-3.55-13.66a.06.06 0 0 0-.03-.03zM8.02 15.33c-1.18 0-2.16-1.09-2.16-2.42s.96-2.42 2.16-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.96 2.42-2.16 2.42zm7.97 0c-1.18 0-2.15-1.09-2.15-2.42s.95-2.42 2.15-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.95 2.42-2.16 2.42z"/></svg>Talk answers in the Cornillion Discord</a>
         <p id="next-field" class="next-field" hidden></p>
         <button class="primary" id="again" hidden>Play again</button>
       </div>
     </section>
     <img src="assets/squirrel.png" alt="Pixel squirrel in a navy and orange Illini scarf and beanie">
   </main>
+  <footer class="site-foot">
+    <span>Unofficial fan game, not affiliated with the University of Illinois.</span>
+    <span>Want to help? <a href="mailto:contact@uiuccornillion.com">contact@uiuccornillion.com</a></span>
+    <a href="https://discord.gg/dUc5gz9m3q" target="_blank" rel="noopener"><svg class="solid" viewBox="0 0 24 24"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.61 1.25a18.3 18.3 0 0 0-5.49 0 12.6 12.6 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.7 19.7 0 0 0-4.88 1.52.07.07 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.05 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.23-1.99a.08.08 0 0 0-.04-.1 13.1 13.1 0 0 1-1.87-.9.08.08 0 0 1-.01-.12l.37-.3a.07.07 0 0 1 .08-.01 14.2 14.2 0 0 0 12.06 0 .07.07 0 0 1 .08.01l.37.3a.08.08 0 0 1-.01.12 12.3 12.3 0 0 1-1.87.9.08.08 0 0 0-.04.1c.36.7.77 1.36 1.22 1.99a.08.08 0 0 0 .09.03 19.8 19.8 0 0 0 6-3.03.08.08 0 0 0 .03-.05c.5-5.18-.84-9.68-3.55-13.66a.06.06 0 0 0-.03-.03zM8.02 15.33c-1.18 0-2.16-1.09-2.16-2.42s.96-2.42 2.16-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.96 2.42-2.16 2.42zm7.97 0c-1.18 0-2.15-1.09-2.15-2.42s.95-2.42 2.15-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.95 2.42-2.16 2.42z"/></svg>Discord</a>
+  </footer>
   <dialog id="rules" aria-labelledby="guide">
     <h2 id="guide" tabindex="-1" autofocus>How to play</h2>
     <p class="lede">Every answer is a seed <span aria-hidden="true" data-px="sprout"></span><br>The rarer it is, the taller it grows.<br><b>Can you grow a Cornillion?</b></p>
@@ -166,7 +176,6 @@
     <ul class="howto">
       <li class="daily-only"><span aria-hidden="true" data-px="calendar"></span><p><b>Same Field for everyone</b>, new one at 9 am (Central).</p></li>
     </ul>
-    <p class="fine">Unofficial fan game, not affiliated with the University of Illinois.<br>Questions or corrections: <a href="mailto:contact@uiuccornillion.com">contact@uiuccornillion.com</a></p>
     <form method="dialog"><button class="primary">Got it</button></form>
   </dialog>
   <dialog id="calendar" aria-labelledby="cal-title">

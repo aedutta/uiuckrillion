@@ -330,6 +330,7 @@
     buildWorld()
     // Already played today's field: show its results, every time the site is opened that day.
     if (DAILY && mode === 'daily' && savedDay(DAY)) showSaved(DAY)
+    paintTop()
   }
 
   function paintStart() {
@@ -1367,6 +1368,56 @@
     })
   }
   document.querySelectorAll('[data-dialog="leaders"]').forEach(b => b.addEventListener('click', openLeaders))
+
+  // ---------- today's top 5 on the start screen ----------
+  // A look at the board before playing, so there's someone to beat: one line in the card on phones, a small card
+  // beside the title on wide screens (style.css). Read on load and when the tab comes back, at most once a minute.
+  const top = { box: $('top-today'), list: $('tt-list'), line: $('tt-line') }
+  let topRead = 0
+  async function paintTop() {
+    if (!DAILY || mode === 'single' || !top.box || Date.now() - topRead < 60e3) return
+    topRead = Date.now()
+    const d = await fetchJSON('leaders', `&day=${TODAY}`)
+    if (!d || !Array.isArray(d.scores)) { topRead = 0; return }   // couldn't load: keep whatever is shown
+    const rows = (d.top || []).slice(0, 5)
+    const n = Math.max(Number(d.players) || 0, d.scores.length)
+    const me = PLAYER.slice(0, 8)
+    top.list.innerHTML = ''
+    rows.forEach(p => {
+      const li = document.createElement('li')
+      const pos = document.createElement('span'), who = document.createElement('span'), pts = document.createElement('b')
+      pos.className = 'tt-pos'
+      pos.textContent = `#${placeOf(p.pts, d.scores)}`
+      who.textContent = (p.name || ANON) + (p.id === me ? ' (you)' : '')
+      pts.textContent = p.pts
+      if (p.id === me) li.className = 'me'
+      li.append(pos, who, pts)
+      top.list.append(li)
+    })
+    if (!rows.length) {
+      const li = document.createElement('li')
+      li.className = 'empty'
+      li.textContent = 'No one yet. Be the first!'
+      top.list.append(li)
+    }
+    const lead = document.createElement('span'), count = document.createElement('span')
+    lead.className = 'tt-lead'
+    count.className = 'tt-count'
+    if (rows.length) {
+      const name = document.createElement('b')
+      name.textContent = rows[0].name || ANON
+      lead.append(name, ` leads with ${rows[0].pts} · `)
+      count.textContent = `${n} played`
+      const today = document.createElement('span')
+      today.className = 'tt-wide'
+      today.textContent = ' today'
+      count.append(today)
+    } else lead.textContent = 'No one on today’s board yet. Be the first!'
+    top.line.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 3v5m-5 1h10"/></svg>'
+    top.line.append(lead, count)
+    top.box.hidden = false
+  }
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !document.body.classList.contains('playing')) paintTop() })
   lb.form.addEventListener('submit', e => {
     e.preventDefault()
     const name = cleanName(lb.name.value)
