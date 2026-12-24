@@ -1,6 +1,6 @@
 # UIUC Cornillion
 
-An unofficial UIUC trivia game (formerly "UIUC Krillion"; the repo, URL and data keys keep that name), live at https://uiuckrillion.pages.dev/ (Cloudflare Pages; every push to `main` deploys automatically). All assets are local and there is no package install or build step.
+An unofficial UIUC trivia game (formerly "UIUC Krillion"; the repo, URL and data keys keep that name), live at https://uiuccornillion.com/ (the old https://uiuckrillion.pages.dev/ forwards there) (Cloudflare Pages; every push to `main` deploys automatically). All assets are local and there is no package install or build step.
 
 For local development with Python 3, run this from the checkout and visit http://127.0.0.1:8000/.
 

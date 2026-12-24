@@ -7,6 +7,30 @@
   <link rel="icon" href="assets/squirrel.png">
   <link rel="stylesheet" href="style.css">
   <script>
+    // The game lives at uiuccornillion.com. The old address (and www.) send players there, and carry this
+    // browser's saved game (player id, name, past days, settings) in the URL fragment, which never reaches a
+    // server; the new address saves whatever it doesn't already have and drops the fragment.
+    (function () {
+      var HOME = 'uiuccornillion.com'
+      var KEYS = ['player', 'name', 'nameAsked', 'history', 'daily', 'seen', 'theme', 'sound']
+      var h = location.hostname
+      if (h === 'uiuckrillion.pages.dev' || h === 'www.' + HOME) {
+        window.MOVING = true   // config.js: send nothing from the old address while the page moves
+        var data = {}
+        try { KEYS.forEach(function (k) { var v = localStorage.getItem(k); if (v !== null) data[k] = v }) } catch (e) {}
+        var json = JSON.stringify(data)
+        if (json.length > 60000) { delete data.seen; json = JSON.stringify(data) }   // keep the URL a sane length
+        location.replace('https://' + HOME + location.pathname + location.search + (json === '{}' ? '' : '#move=' + encodeURIComponent(json)))
+      } else if (location.hash.indexOf('#move=') === 0) {
+        try {
+          var got = JSON.parse(decodeURIComponent(location.hash.slice(6)))
+          KEYS.forEach(function (k) { if (typeof got[k] === 'string' && localStorage.getItem(k) === null) localStorage.setItem(k, got[k]) })
+        } catch (e) {}
+        history.replaceState(null, '', location.pathname + location.search)
+      }
+    })()
+  </script>
+  <script>
     // Night mode before first paint: the player's pick (Day/Night in the menu), else Auto, which is
     // night from 7 pm to 7 am on this device's clock (game.js keeps it in step after load).
     (function () {

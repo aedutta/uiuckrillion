@@ -31,5 +31,6 @@ window.GAME_CONFIG = {
   // The API only exists on Cloudflare (or under `npx wrangler pages dev`): ?api=1 uses it locally, without the sheet.
   cfg.sendApi = !local || q.get('api') === '1'
   cfg.readApi = !local || q.get('api') === '1'
+  if (window.MOVING) cfg.send = cfg.sendApi = false   // index.html is sending this page to uiuccornillion.com
   if (!cfg.send) console.info('Local dev: plays and reports are not sent to the sheet (add ?send=1 to send).')
 })(window.GAME_CONFIG)
