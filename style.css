@@ -238,6 +238,12 @@ header { align-items: flex-start; position: relative; z-index: 20; }  /* the men
 .seg button:last-child { border-radius: 0 8px 8px 0; }
 .seg button[aria-checked="true"] { background: var(--orange); color: #fff; }
 html.dark .seg button[aria-checked="true"] { color: #fff; }
+.menu-row a.btn.menu-link { padding: 6px 10px; font-size: 15px; gap: 6px; box-shadow: 0 2px var(--ink); }
+.menu-link svg { width: 16px; }
+#summary .discord-link { display: inline-flex; align-items: center; gap: 7px; margin: 14px auto 0; font: bold 15px VT323, Arial, sans-serif; color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+#summary .discord-link svg { width: 18px; }
+#rules .fine { margin: 12px 0 6px; text-align: center; font-size: 13px; line-height: 1.35; color: var(--muted); }
+#rules .fine a { color: var(--accent-text); }
 .menu-name { max-width: 150px; padding: 6px 10px; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
 
 /* first-time name prompt */
