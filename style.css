@@ -33,7 +33,7 @@ html.dark body::before {   /* scripts/make_night_art.py */
   --art: url("assets/quad-night.png?v=moonup"); --skyart: url("assets/sky-night.png?v=1"); --top: #040616;
 }
 html.dark .field { background: linear-gradient(transparent calc(100% - 30px), #3f7f30 calc(100% - 30px), #3f7f30 calc(100% - 24px), #4f331c calc(100% - 24px)), linear-gradient(#141f45, #5c76ad 85%); }
-html.dark button:not(.primary):not(.link) { color: var(--text); }
+html.dark button:not(.primary):not(.link), html.dark a.btn { color: var(--text); }
 body {
   margin: 0;
   color: var(--text);
@@ -68,7 +68,7 @@ body::before {
   background-color: var(--top);
   image-rendering: pixelated;
 }
-header, nav, button, .status, .steps, .status b {
+header, nav, button, a.btn, .status, .steps, .status b {
   display: flex;
   align-items: center;
 }
@@ -80,7 +80,7 @@ nav { gap: 12px; }
 /* While a round is being played (question, growing, reveal) the top-right buttons are hidden so nothing pulls
    away from the question; they come back on the results. Hidden, not removed, so the header doesn't jump. */
 body.playing:not([data-panel~="summary"]) nav { visibility: hidden; }
-button {
+button, a.btn {
   cursor: pointer;
   justify-content: center;
   gap: 8px;
@@ -93,8 +93,10 @@ button {
   font: bold 14px VT323, Arial, sans-serif;
 }
 svg { width: 19px; fill: none; stroke: currentColor; stroke-width: 2.2; }
-button:hover { filter: brightness(1.08); transform: translateY(-1px); }
-button:active { transform: translateY(2px); box-shadow: none; }
+button:hover, a.btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
+a.btn { text-decoration: none; }
+svg.solid { fill: currentColor; stroke: none; }
+button:active, a.btn:active { transform: translateY(2px); box-shadow: none; }
 :focus-visible { outline: 3px solid #135ad4; outline-offset: 3px; }
 main {
   text-align: center;
@@ -501,7 +503,7 @@ li b { float: right; }
   .tagline { text-wrap: balance; }
   header { padding: 16px 12px; }
   nav { gap: 7px; }
-  nav button { padding: 10px 8px; font-size: 12px; gap: 4px; }
+  nav button, nav a.btn { padding: 10px 8px; font-size: 12px; gap: 4px; }
   main { padding-top: 4vh; padding-bottom: 142px; }
   h1 { font-size: min(18.5vw, 106px); }
   section, dialog { padding: 18px 16px; }
@@ -521,7 +523,7 @@ li b { float: right; }
   label { margin-block: 16px; }
 }
 @media (max-width: 360px) {
-  nav button { padding-inline: 6px; }
+  nav button, nav a.btn { padding-inline: 6px; }
   label { font-size: 29px; }
   .tagline { font-size: 18px; margin-bottom: 16px; }
 }
