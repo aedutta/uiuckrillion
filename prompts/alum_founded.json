@@ -1,5 +1,6 @@
 {
  "prompt": "Name a company founded by a UIUC grad",
+ "category": "fame_culture",
  "label": "Alum-founded company",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

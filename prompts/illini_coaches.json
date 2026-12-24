@@ -1,5 +1,6 @@
 {
  "prompt": "Name an Illini head coach (any sport, any era)",
+ "category": "illini_sports",
  "label": "Illini coach",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

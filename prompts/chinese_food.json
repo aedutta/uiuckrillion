@@ -1,5 +1,6 @@
 {
  "prompt": "Name a Chinese restaurant in Champaign-Urbana",
+ "category": "eat_drink",
  "label": "Chinese food",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

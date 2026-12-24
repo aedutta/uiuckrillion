@@ -1,5 +1,6 @@
 {
  "prompt": "Name a Champaign-Urbana bar or restaurant that's gone for good",
+ "category": "eat_drink",
  "label": "Gone for good",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

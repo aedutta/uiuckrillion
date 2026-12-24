@@ -1,5 +1,6 @@
 {
  "prompt": "Name an Illini song, cheer or game-day chant",
+ "category": "illini_sports",
  "label": "Illini chant",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

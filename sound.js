@@ -138,7 +138,7 @@
         tone({ type: 'triangle', freq: f / 2, start: s, dur: 1.1, vol: 0.05 })
       })
     },
-    // A Cornion's legendary build-up before it grows: a low swell under a shimmering climb.
+    // A Cornillion's legendary build-up before it grows: a low swell under a shimmering climb.
     legend() {
       tone({ type: 'sine', freq: 130.81, to: 261.63, dur: 0.9, vol: 0.12, attack: 0.3 })
       ;[0, 2, 4, 5, 7, 8].forEach((n, k) => tone({ type: 'triangle', freq: SCALE[n] * 2, start: 0.12 + k * 0.11, dur: 0.22, vol: 0.06 }))

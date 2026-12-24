@@ -1,5 +1,6 @@
 {
  "prompt": "Name a UIUC professor every Illini has heard of",
+ "category": "academics",
  "label": "Famous prof",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

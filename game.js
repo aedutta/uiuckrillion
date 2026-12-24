@@ -1,6 +1,6 @@
-// Playtest game loop: loads prompts/manifest.json, plays up to 7 prompts, scores by tier.
+// Playtest game loop: loads prompts/manifest.json, plays up to 5 prompts, scores by tier.
 // After each answer a cornstalk grows: rarer answers grow taller, past real campus landmarks.
-// Uses KrillionMatcher (matcher.js), GameSound (sound.js) and GAME_CONFIG (config.js).
+// Uses KrillionMatcher (matcher.js), NameFilter (names.js), GameSound (sound.js) and GAME_CONFIG (config.js).
 (function () {
   'use strict'
 
@@ -12,22 +12,22 @@
   const SECONDS = 25
   const READY_MS = 1800
   const GROW_MS = 2600
-  const ROUNDS = 7
+  const ROUNDS = 5
 
   // Tier keys stay the same as the data files; names and heights are ours.
-  // `land` is the height range (feet) a stalk of that tier grows to.
+  // `ft` is how tall a stalk of that tier grows: one height per tier, so every answer in a tier looks and
+  // scores the same. Heights only place the stalk among the sky bands and landmarks; they are never shown.
   const TIERS = {
-    plankton: { label: 'Popcorn', pts: 10, emoji: '🍿', icon: 'popcorn', land: [1, 1.8], note: 'Popular pick. Half of campus said this.' },
-    schooler: { label: 'Knee-High', pts: 30, emoji: '🌿', icon: 'knee', land: [2.6, 4.5], note: 'Solid. Plenty of people got here.' },
-    rare: { label: 'Sky-High', pts: 60, emoji: '🌾', icon: 'stalk', land: [16, 28], note: 'Taller than the Alma. Not many people think of this one.' },
-    deep_cut: { label: 'Bell Tower', pts: 85, emoji: '🔔', icon: 'bell', land: [70, 128], note: 'Real insider knowledge.' },
-    krillion: { label: 'Cornion', pts: 100, emoji: '🌽', icon: 'corn', land: [300, 300], note: 'The best answer on the board.' },
+    plankton: { label: 'Popcorn', pts: 10, emoji: '🍿', icon: 'popcorn', ft: 1.4, note: 'Popular pick. Half of campus said this.' },
+    schooler: { label: 'Knee-High', pts: 30, emoji: '🌿', icon: 'knee', ft: 3.5, note: 'Solid. Plenty of people got here.' },
+    rare: { label: 'Sky-High', pts: 60, emoji: '🌾', icon: 'stalk', ft: 22, note: 'Taller than the Alma. Not many people think of this one.' },
+    deep_cut: { label: 'Bell Tower', pts: 85, emoji: '🔔', icon: 'bell', ft: 100, note: 'Real insider knowledge.' },
+    krillion: { label: 'Cornillion', pts: 100, emoji: '🌽', icon: 'corn', ft: 300, note: 'The best answer on the board.' },
   }
   const MISS_EMOJI = '🟫'   // emoji stay in the share text; the page draws pixel icons (icons.js)
   const iconOf = r => PixelIcons.svg(r.tier ? TIERS[r.tier].icon : 'miss')
-  const RATINGS = [[600, 'Alma Mater'], [450, 'Super senior'], [300, 'Upperclassman'], [150, 'Sophomore'], [0, 'Freshman orientation']]
 
-  // Sky bands (feet). Boundaries contain each tier's `land` range.
+  // Sky bands (feet). Each band contains its tier's `ft`.
   const ZONES = [
     { from: 0, to: 2, tier: 'plankton', color: '#fff1d2' },
     { from: 2, to: 6, tier: 'schooler', color: '#ffe0ae' },
@@ -40,10 +40,10 @@
   // Wikipedia "Altgeld Chimes" (tower, 132 ft), The Scientist 2017 (45 ft corn plant).
   const MARKERS = [
     [1.8, 'knee-high by the Fourth of July'],
-    [9, 'about 9 ft · a full-grown Illinois cornfield'],
-    [13, '13 ft · the Alma Mater'],
-    [45, '45 ft · tallest corn plant on record (2017)'],
-    [132, '132 ft · Altgeld bell tower'],
+    [9, 'a full-grown Illinois cornfield'],
+    [13, 'the Alma Mater'],
+    [45, 'tallest corn plant on record (2017)'],
+    [132, 'Altgeld bell tower'],
   ]
 
   // Feet → pixels above the ground. Log scale so 1 ft and 300 ft both fit.
@@ -52,19 +52,26 @@
   const ftAt = h => K * (Math.pow(2, h / SCALE) - 1)
   const SOIL = 300 // px of soil under the ground line, so the ground sits mid-view
   const TOP = s(ZONES[ZONES.length - 1].to)
-  const fmtFt = ft => ft < 10 ? `${ft.toFixed(1)} ft` : `${Math.round(ft)} ft`
 
-  const GEM_ONLY_KRILLION = true // only the prompt's gem scores Cornion
+  const GEM_ONLY_KRILLION = true // only the prompt's gem scores Cornillion
   // Crowd rarity (crowd.js): once enough players have played a prompt, what they actually typed
   // decides each answer's tier. Loaded from the sheet's web app; until then the file tiers stand.
   let crowd = null, lastCrowd = null
-  function scoreTier(p, answer) {
+  // The tier an answer scores. No side effects, so the results' answer lists show the same tiers.
+  function crowdOf(p, answer) {
     const isGem = !!(p.gem && p.gem.name === answer.name)
-    lastCrowd = crowd && window.KrillionCrowd ? KrillionCrowd.crowdTier(answer.name, answer.tier || 'rare', isGem, crowd[p.key]) : null
-    if (lastCrowd) return lastCrowd.tier
+    return crowd && window.KrillionCrowd ? KrillionCrowd.crowdTier(answer.name, answer.tier || 'rare', isGem, crowd[p.key]) : null
+  }
+  function tierOf(p, answer) {
+    const c = crowdOf(p, answer)
+    if (c) return c.tier
     if (GEM_ONLY_KRILLION && p.gem && p.gem.name === answer.name) return 'krillion'
     const t = answer.tier || 'rare'
     return GEM_ONLY_KRILLION && t === 'krillion' ? 'deep_cut' : t
+  }
+  function scoreTier(p, answer) {
+    lastCrowd = crowdOf(p, answer)
+    return tierOf(p, answer)
   }
 
   const $ = id => document.getElementById(id)
@@ -73,11 +80,11 @@
     start: $('start'), count: $('count'), begin: $('begin'),
     entry: $('entry'), q: $('q'), answer: $('answer'), hint: $('hint'), choices: $('choices'),
     submit: $('submit'), bar: $('timebar'), ready: $('ready'),
-    grow: $('grow'), world: $('world'), height: $('height'), score: $('score'),
+    grow: $('grow'), world: $('world'), score: $('score'),
     reveal: $('reveal'), rvTier: $('rv-tier'), rvAnswer: $('rv-answer'), rvPts: $('rv-pts'), rvNote: $('rv-note'),
     rvReport: $('rv-report'), next: $('next'),
-    summary: $('summary'), total: $('total'), rating: $('rating'), rankBox: $('rank'), dug: $('dug'), field: $('field'), log: $('log'),
-    share: $('share'), sharePreview: $('share-preview'), again: $('again'),
+    summary: $('summary'), total: $('total'), field: $('field'), log: $('log'), curve: $('curve'), nextField: $('next-field'),
+    share: $('share'), again: $('again'),
     suggest: $('suggest'), suggestForm: $('suggest-form'), suggestMsg: $('suggest-msg'),
   }
   let plant, tip, tag
@@ -102,8 +109,8 @@
   ]
 
   let all = [], bank = [], rounds = [], results = [], misses = []
-  let schedule = null   // { 'YYYY-MM-DD': [7 prompt keys] } from prompts/schedule.json
-  let i = 0, deadline = 0, timer = null, barFrame = 0, readyTimer = null, totalFt = 0, totalPts = 0, live = false, lastLeft = 0
+  let schedule = null   // { 'YYYY-MM-DD': [5 prompt keys] } from prompts/schedule.json
+  let i = 0, deadline = 0, timer = null, barFrame = 0, readyTimer = null, totalPts = 0, live = false, lastLeft = 0
 
   const show = (...shown) => {
     for (const x of [el.start, el.entry, el.grow, el.summary]) x.hidden = !shown.includes(x)
@@ -126,56 +133,18 @@
     }
     return id
   })()
-  // ---------- rank: placement games, then a rank from your recent average ----------
-  const LADDER = [[600, 'Alma Mater'], [450, 'Super senior'], [300, 'Upperclassman'], [150, 'Sophomore'], [0, 'Freshman']]
-  const PLACEMENT = 3, WINDOW = 10
-  function myScores() { try { return JSON.parse(store.get('scores') || '[]') } catch (_) { return [] } }
-  function rankOf(avg) {
-    const [floor, name] = LADDER.find(([min]) => avg >= min)
-    if (floor >= 600) return { name, label: name, floor, next: null }
-    const div = Math.min(2, Math.floor((avg - floor) / 50))
-    return { name, label: `${name} ${['I', 'II', 'III'][div]}`, floor: floor + div * 50, next: floor + (div + 1) * 50 }
-  }
-  function myRank(list = myScores()) {
-    if (list.length < PLACEMENT) return { placing: true, played: list.length }
-    const recent = list.slice(-WINDOW)
-    const avg = recent.reduce((a, b) => a + b, 0) / recent.length
-    return { avg: Math.round(avg), games: list.length, ...rankOf(avg) }
-  }
-  // Fills a .rank box: placement progress, or rank + average + a bar to the next division.
-  function paintRank(box, r, before) {
-    box.textContent = ''
-    const line = document.createElement('p')
-    if (r.placing) {
-      line.innerHTML = '<span aria-hidden="true">' + PixelIcons.svg('target') + '</span> '
-      line.append(r.played ? `Placement ${r.played}/${PLACEMENT}: ${PLACEMENT - r.played} more ${PLACEMENT - r.played === 1 ? 'game' : 'games'} to get your rank`
-        : `Play ${PLACEMENT} games to get your rank`)
-      box.append(line)
-      return
-    }
-    const b = document.createElement('b')
-    b.textContent = r.label
-    let tag = ''
-    if (before && before.placing) tag = ' · Placed!'
-    else if (before && before.label !== r.label) tag = r.avg > before.avg ? ' · ▲ Ranked up!' : ' · ▼ Dropped'
-    else if (before) tag = r.avg > before.avg ? ` · +${r.avg - before.avg}` : r.avg < before.avg ? ` · −${before.avg - r.avg}` : ''
-    line.append('Rank: ', b, ` · avg ${r.avg} over last ${Math.min(r.games, WINDOW)}${tag}`)
-    box.append(line)
-    if (r.next) {
-      const bar = document.createElement('div')
-      bar.className = 'rank-bar'
-      bar.style.setProperty('--p', `${Math.max(4, Math.min(100, (r.avg - r.floor) / (r.next - r.floor) * 100)).toFixed(0)}%`)
-      bar.title = `${r.next - r.avg} to go`
-      box.append(bar)
-    }
-  }
-  function fetchJSON(view, ms = 6000) {
+  function fetchJSON(view, params = '', ms = 6000) {
+    if (MOCK && view === 'leaders') return Promise.resolve(Results.mockLeaders((params.match(/day=([\d-]+)/) || [])[1] || ''))
     if (!CFG.feedbackUrl) return Promise.resolve(null)
     const ctl = new AbortController()
     const t = setTimeout(() => ctl.abort(), ms)
-    return fetch(`${CFG.feedbackUrl}?view=${view}`, { signal: ctl.signal })
+    return fetch(`${CFG.feedbackUrl}?view=${view}${params}`, { signal: ctl.signal })
       .then(r => (r.ok ? r.json() : null)).catch(() => null).finally(() => clearTimeout(t))
   }
+  // Localhost only: ?mock=1 makes the daily leaderboard and score curve use made-up players instead of the sheet,
+  // to see what they look like with a crowd (e.g. ?day=2026-12-25&mock=1). The same day always gets the same crowd.
+  const MOCK = CFG.local && new URLSearchParams(location.search).get('mock') === '1'
+  const Results = window.KrillionResults   // results.js: curve, Better than X%, answer lists, mock crowd
   // Day numbers are days since 1970 (UTC dates). Game #1 is launch day; archive games replay a past day.
   const dayOf = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5)
   const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
@@ -190,8 +159,6 @@
   if (!DAILY) document.documentElement.classList.add('no-daily')
   let mode = DAILY ? 'daily' : 'practice', roundStart = 0, attempts = [], guessLog = [], pending = null
   const LAUNCH_DAY = Math.min(LAUNCH, DAY)
-  // Ranks start fresh at launch, like the leaderboard: scores from before it (playtests) are dropped once.
-  if (DAILY && store.get('rankFrom') !== isoOf(LAUNCH)) { store.set('scores', '[]'); store.set('rankFrom', isoOf(LAUNCH)) }
   const gameNo = day => day - LAUNCH_DAY + 1
   let playDay = DAY
   function history() {
@@ -200,9 +167,11 @@
     try { const old = JSON.parse(store.get('daily') || 'null'); if (old && old.day && !h[old.day]) h[old.day] = old } catch (_) {}
     return h
   }
-  function savePlayed(day, pts, grid) {
+  // The first play of a day is kept whole (every round), so coming back shows the same results screen.
+  // Only that play counts; the day can't be played again.
+  function savePlayed(day, rec) {
     const h = history()
-    if (!h[isoOf(day)]) h[isoOf(day)] = { day: isoOf(day), pts, grid }   // first play of a day counts
+    if (!h[isoOf(day)]) h[isoOf(day)] = { day: isoOf(day), ...rec }
     store.set('history', JSON.stringify(h))
   }
 
@@ -318,38 +287,40 @@
     if (only) { bank = all.filter(d => d.key === only); mode = 'single' }
     paintStart()
     buildWorld()
+    // Already played today's field: show its results, every time the site is opened that day.
+    if (DAILY && mode === 'daily' && savedDay(DAY)) showSaved(DAY)
     fetchJSON('stats').then(d => { if (d && d.prompts) crowd = d.prompts })
   }
 
   function paintStart() {
-    const done = DAILY && mode !== 'single' && dailyDone()
-    if (done) mode = 'practice'
+    // Only for a day saved before results were kept whole; a full save opens the results screen instead.
+    const done = DAILY && mode === 'daily' && dailyDone()
     const n = Math.min(ROUNDS, bank.length)
     // Headline plus a smaller line under it, so the big pixel text stays on one line.
-    const [head, subText] = done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New field at midnight!']
+    const [head, subText] = done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New Field at midnight!']
       : mode === 'single' ? [`1 prompt · ${SECONDS} seconds`, '']
       : DAILY ? [`Field #${gameNo(DAY)}`, `${n} prompts · ${SECONDS} seconds each`]
       : [`${n} questions · ${SECONDS}s each`, 'New mix every game']
     el.count.textContent = head
+    el.count.classList.toggle('long', head.length > 12)   // only short titles ("Field #12") get the big size
     if (subText) {
       const sub = document.createElement('small')
       sub.className = 'count-sub'
       sub.textContent = subText
       el.count.append(sub)
     }
-    el.begin.firstChild.textContent = done ? 'Practice with random prompts ' : 'Begin '
-    el.begin.disabled = !bank.length
-    el.round.textContent = mode === 'single' ? 'ONE PROMPT' : DAILY && mode === 'daily' ? 'TODAY’S FIELD' : DAILY ? 'PRACTICE FIELD' : 'NEW FIELD'
-    const meRank = $('me-rank')
-    meRank.hidden = mode === 'single' || !myScores().length
-    if (!meRank.hidden) paintRank(meRank, myRank())
+    el.begin.firstChild.textContent = done ? 'See you tomorrow ' : 'Begin '
+    el.begin.disabled = !bank.length || !!done
+    el.round.textContent = mode === 'single' ? 'ONE PROMPT' : DAILY ? 'TODAY’S FIELD' : 'NEW FIELD'
   }
 
   function begin() {
+    // A first-time player is asked for a leaderboard name once (they can skip); then the game starts.
+    if (!store.get('name') && !store.get('nameAsked')) return askName(begin)
     Sound.unlock()
     if (mode === 'daily') playDay = DAY
     rounds = mode === 'daily' || mode === 'archive' ? dailySet(bank, playDay) : drawPrompts(bank, ROUNDS)
-    results = []; misses = []; i = 0; totalFt = 0; totalPts = 0
+    results = []; misses = []; i = 0; totalPts = 0
     el.score.textContent = '0 pts'
     document.body.classList.add('playing')
     el.steps.innerHTML = rounds.map(() => '<i></i>').join('')
@@ -551,7 +522,7 @@
     lastCrowd = null
     const tierKey = answer ? scoreTier(p, answer) : null
     const t = tierKey ? TIERS[tierKey] : null
-    const ft = t ? rand(t.land[0], t.land[1]) : 0
+    const ft = t ? t.ft : 0
     results.push({ key: p.key, prompt: p.prompt, label: p.label || p.prompt.replace(/^Name (a|an) /i, ''), answer, typed, tier: tierKey, pts: t ? t.pts : 0, ft })
     track('round', {
       prompt_key: p.key, prompt: p.prompt, round: i + 1, typed: typed || '', final_answer: answer ? answer.name : '',
@@ -570,7 +541,7 @@
     el.reveal.className = 'reveal'
     tag.textContent = answer ? answer.name : (typed ? typed : 'no answer')
     // The ear starts as a Popcorn bud and evolves each time the stalk climbs into the next tier's
-    // band, with a callout for each stage. A Cornion is different, like a legendary card: it glows
+    // band, with a callout for each stage. A Cornillion is different, like a legendary card: it glows
     // from the start, after a short build-up with light rays, then shoots up already gold.
     tip.className = `tip${t ? '' : ' seed'}`
     plant.className = 'plant'
@@ -597,14 +568,12 @@
     show(el.grow)
     setHeight(0)
     el.grow.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' })
-    totalFt += ft
     totalPts += t ? t.pts : 0
     el.score.textContent = `${totalPts - (t ? t.pts : 0)} pts`
-    el.height.textContent = '0 ft'
     const target = t ? s(ft) : 0
     const duration = !t || reduce ? 0 : GROW_MS * (0.45 + 0.55 * Math.min(1, target / TOP))
     const ease = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2
-    // The legendary build-up before a Cornion grows.
+    // The legendary build-up before a Cornillion grows.
     const wait = legend && !reduce ? LEGEND_MS : 0
     if (wait) {
       const rays = document.createElement('i')
@@ -615,8 +584,6 @@
       callout('krillion')
       Sound.legend()
     }
-    // A Bell Tower answer that stops just under the Cornion line nearly evolves, then doesn't.
-    const tease = tierKey === 'deep_cut' && ft >= TEASE_FT && !reduce
     setTimeout(() => {
       if (t) {
         Sound.plant()
@@ -628,21 +595,13 @@
         const k = duration ? Math.min(1, (now - t0) / duration) : 1
         const h = target * ease(k)
         setHeight(h)
-        el.height.textContent = fmtFt(k === 1 ? ft : ftAt(h))
         if (t && !legend) {
           const n = k === 1 ? ZONES.findIndex(Z => Z.tier === tierKey) : ZONES.findIndex(Z => ftAt(h) < Z.to)
           // One stage per frame, so a slow frame never skips a stage; the last frame lands on the final one.
           if (n > stage) evolve(k === 1 ? n : stage + 1)
         }
         if (k < 1) return requestAnimationFrame(frame)
-        let pause = t ? tierFx(tierKey) : 350
-        if (tease) {
-          tip.classList.add('tease')
-          callout('tease')
-          Sound.tease()
-          setTimeout(() => tip.classList.remove('tease'), 900)
-          pause = 1000
-        }
+        const pause = t ? tierFx(tierKey) : 350
         setTimeout(() => revealCard(p, answer, typed, tierKey, ft), pause)
       }
       requestAnimationFrame(frame)
@@ -651,18 +610,17 @@
 
   // A pixel tag that pops beside the ear when it evolves ("Sky-High!"), or "So close!" on a near miss.
   const LEGEND_MS = 900
-  const TEASE_FT = 105   // Bell Tower answers land at 70-128 ft; the Cornion line is 140 ft
   function callout(kind) {
     tip.querySelectorAll('.call').forEach(x => x.remove())
     const c = document.createElement('b')
     c.className = 'call'
     c.dataset.tier = kind
-    c.textContent = kind === 'tease' ? 'So close!' : kind === 'krillion' ? 'CORNION!' : `${TIERS[kind].label}!`
+    c.textContent = kind === 'tease' ? 'So close!' : kind === 'krillion' ? 'CORNILLION!' : `${TIERS[kind].label}!`
     tip.appendChild(c)
     setTimeout(() => c.remove(), kind === 'krillion' ? 1700 : 1100)
   }
 
-  // The Cornion ends with a burst of kernels at the top of the stalk; the other tiers' effect is
+  // The Cornillion ends with a burst of kernels at the top of the stalk; the other tiers' effect is
   // the ear evolving on the way up. Returns how long to wait before the reveal card.
   function tierFx(tierKey) {
     if (tierKey !== 'krillion' || matchMedia('(prefers-reduced-motion: reduce)').matches) return 250
@@ -689,7 +647,7 @@
     el.rvTier.textContent = t ? t.label : (misses.some(m => m.round === i) ? 'Not on our list' : 'Time’s up')
     el.rvTier.dataset.tier = tierKey || 'none'
     el.rvAnswer.textContent = answer ? answer.name : 'Nothing sprouted this round.'
-    el.rvPts.textContent = t ? `+${t.pts} pts · grew ${fmtFt(ft)}` : '+0 pts'
+    el.rvPts.textContent = t ? `+${t.pts} pts` : '+0 pts'
     const bits = []
     if (t && lastCrowd) {
       const pct = lastCrowd.share * 100
@@ -768,73 +726,251 @@
     else showSummary()
   }
 
+  const gridOf = list => list.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
   function showSummary() {
-    ;[...el.steps.children].forEach(x => { x.className = 'done' })
-    el.round.textContent = 'HARVEST'
-    el.clock.lastChild.textContent = '—'
-    el.clock.classList.remove('low')
-    el.total.textContent = `${totalPts} pts`
-    el.rating.textContent = RATINGS.find(([min]) => totalPts >= min)[1]
-    el.dug.textContent = `Your cornfield grew ${fmtFt(totalFt)} in all.`
+    const grid = gridOf(results)
+    // Daily mode: only the first play of each day's field is saved and sent (the leaderboard counts today's
+    // field played today). Before launch, every random game is sent.
+    const fieldGame = mode === 'daily' || mode === 'archive'
+    const first = DAILY ? fieldGame && !history()[isoOf(playDay)] : mode !== 'single'
+    if (fieldGame && first) {
+      const rounds = results.map(r => ({ key: r.key, prompt: r.prompt, label: r.label, answer: r.answer ? r.answer.name : null, typed: r.typed || '', tier: r.tier, pts: r.pts }))
+      savePlayed(playDay, { pts: totalPts, grid, rounds })
+    }
+    if (first) track('game', { pts: totalPts, note: grid, name: store.get('name') || '' })
+    paintSummary()
+    Sound.done()
+    el.share.focus()
+  }
+
+  // A saved day (history) with its rounds, or null for a day not played or saved before rounds were kept.
+  function savedDay(day) {
+    const rec = history()[isoOf(day)]
+    return rec && Array.isArray(rec.rounds) && rec.rounds.length ? rec : null
+  }
+  // Coming back to a played day: the same results screen, drawn from what was saved. Nothing is sent.
+  function showSaved(day) {
+    const rec = savedDay(day)
+    clearInterval(timer); clearTimeout(readyTimer); live = false
+    mode = day === DAY ? 'daily' : 'archive'
+    playDay = day
+    results = rec.rounds.map(r => ({ ...r, answer: r.answer ? { name: r.answer } : null }))
+    totalPts = rec.pts
+    el.score.textContent = `${totalPts} pts`
+    document.body.classList.add('playing')
+    el.steps.innerHTML = results.map(() => '<i></i>').join('')
+    paintSummary()
+  }
+
+  function paintSummary() {
+    el.total.innerHTML = `${totalPts} <small>pts</small>`
     // The cornfield: one stalk per round, same log scale as the game, shrunk to fit.
     el.field.innerHTML = ''
     results.forEach((r, k) => {
       const col = document.createElement('div')
       col.className = `stalk${r.tier ? '' : ' miss'}${r.tier === 'krillion' ? ' gold' : ''}`
-      col.style.setProperty('--h', r.tier ? (14 + 86 * s(r.ft) / TOP).toFixed(1) : '0')
+      col.style.setProperty('--h', r.tier ? (14 + 86 * s(TIERS[r.tier].ft) / TOP).toFixed(1) : '0')
       col.style.setProperty('--d', `${k * 140}ms`)
       col.dataset.tier = r.tier || 'none'
       col.setAttribute('role', 'listitem')
       col.title = `${r.prompt}: ${r.answer ? r.answer.name : 'no answer'}`
-      // Caption = what the player said; the prompt is in the tooltip and Round details.
+      // Caption = what the player said; the prompt is in the tooltip and The Harvest.
       col.innerHTML = '<div class="cap"><b></b></div><div class="mini"><i></i><i></i><b></b></div><span></span>'
       col.querySelector('.cap b').textContent = r.answer ? r.answer.name : '—'
       col.lastChild.innerHTML = iconOf(r)
       el.field.appendChild(col)
     })
-    el.log.innerHTML = ''
-    for (const r of results) {
-      const li = document.createElement('li')
-      const t = r.tier ? TIERS[r.tier] : null
-      li.innerHTML = '<span></span><b></b>'
-      li.firstChild.innerHTML = iconOf(r) + ' '
-      li.firstChild.append(`${r.prompt.replace(/^Name (a|an) /i, '')}: ${r.answer ? r.answer.name : '—'}`)
-      li.lastChild.textContent = t ? `${t.label} · ${t.pts}` : '0'
-      li.dataset.tier = r.tier || 'none'
-      el.log.appendChild(li)
-    }
-    const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
-    // Rank and leaderboard: in daily mode only the first play of each day's field counts (today's or a past
-    // day's), so practice games and replays of a day you've seen can't lift your average.
-    const fieldGame = mode === 'daily' || mode === 'archive'
-    const ranked = DAILY ? fieldGame && !history()[isoOf(playDay)] : mode !== 'single'
-    if (fieldGame) savePlayed(playDay, totalPts, grid)
-    if (ranked) track('game', { pts: totalPts, note: grid, name: store.get('name') || '' })
-    el.rankBox.hidden = mode === 'single'
-    if (mode !== 'single') {
-      const before = myRank()
-      if (ranked) {
-        const list = myScores()
-        list.push(totalPts)
-        store.set('scores', JSON.stringify(list.slice(-100)))
-      }
-      paintRank(el.rankBox, myRank(), ranked ? before : null)
-      if (!ranked) {
-        const note = document.createElement('p')
-        note.className = 'rank-note'
-        note.textContent = mode === 'practice' ? 'Practice games don’t count toward your rank.' : 'Replays don’t count toward your rank.'
-        el.rankBox.append(note)
-      }
-    }
-    // The preview draws the pixel icons; the text that is shared or copied keeps real emoji (shareText).
-    const [title, pts] = shareText().split('\n')
-    el.sharePreview.textContent = title.replace(/\s*🌽(🎄)?$/u, '') + ' '
-    el.sharePreview.insertAdjacentHTML('beforeend', PixelIcons.svg('corn') + '\n' + pts + '\n\n' + results.map(iconOf).join(''))
-    el.again.textContent = mode === 'single' || !DAILY ? 'Play again' : mode === 'practice' ? 'Another practice round' : 'Practice with random prompts'
+    paintHarvest()
+    paintCurve()
+    paintNext()
     show(el.summary)
     requestAnimationFrame(fitCaptions)
-    Sound.done()
-    el.share.focus()
+  }
+
+  // ---------- score curve: where the day's players landed (daily results only) ----------
+  // Like Krillion's: a smooth curve of every score for the day's Field, a YOU marker, and "Better than X%".
+  // The scores come from the daily leaderboard (?view=leaders&day=), one per player, first play only.
+  const MAX_PTS = Results.MAX_PTS
+  let curveToken = 0
+  async function paintCurve() {
+    const box = el.curve
+    const daily = DAILY && (mode === 'daily' || mode === 'archive')
+    box.hidden = !daily
+    if (!daily) return
+    const token = ++curveToken, day = playDay, mine = totalPts
+    const who = day === DAY ? 'today’s players' : `players on ${fmtDay(day)}`
+    const note = text => { box.innerHTML = ''; const p = document.createElement('p'); p.className = 'curve-note'; p.textContent = text; box.append(p) }
+    note('Loading scores…')
+    const d = await fetchJSON('leaders', `&day=${isoOf(day)}`)
+    if (token !== curveToken) return   // a newer results screen replaced this one
+    const scores = d && Array.isArray(d.scores) ? d.scores.map(Number).filter(n => n >= 0 && n <= MAX_PTS) : null
+    if (!scores) return note('Couldn’t load the scores right now.')
+    // Your own score can take a minute to reach the sheet, so it may or may not be in the list yet.
+    if (scores.length < 3) return note(day === DAY ? 'You’re one of the first to finish today’s Field!' : `You’re one of the first to play the ${fmtDay(day)} Field!`)
+    const pct = Results.betterThan(mine, scores)
+    const W = 320, BASE = 74, TOPY = 18
+    const pts = Results.scoreCurve(scores, MAX_PTS, 64)
+    const px = x => (x / MAX_PTS * W).toFixed(1), py = y => (BASE - y * (BASE - TOPY)).toFixed(1)
+    const line = pts.map((q, k) => `${k ? 'L' : 'M'}${px(q.x)} ${py(q.y)}`).join(' ')
+    const you = Math.max(6, Math.min(W - 6, mine / MAX_PTS * W))
+    box.innerHTML = `<svg class="curve-svg" viewBox="0 0 ${W} 92" role="img" aria-label="Score distribution of ${scores.length} players; your score beats ${pct}% of them">` +
+      `<path class="curve-area" d="${line} L${W} ${BASE} L0 ${BASE} Z"/><path class="curve-line" d="${line}"/>` +
+      `<line class="curve-base" x1="0" y1="${BASE}" x2="${W}" y2="${BASE}"/>` +
+      `<line class="curve-you" x1="${you.toFixed(1)}" y1="12" x2="${you.toFixed(1)}" y2="${BASE}"/>` +
+      `<text class="curve-you-label" x="${you.toFixed(1)}" y="9" text-anchor="middle">YOU</text>` +
+      `<text class="curve-axis" x="0" y="89">0</text><text class="curve-axis" x="${W}" y="89" text-anchor="end">${MAX_PTS}</text></svg>` +
+      `<p class="curve-pct">Better than <b>${pct}%</b> of ${who}</p>`
+  }
+
+  // ---------- The Harvest: your rounds; tap one to browse every answer it had ----------
+  // Like Krillion's "tap a round for every answer": tier chips (with counts) above a search box, then the list,
+  // rarest first, your own answer marked. Only this game's questions, so other days stay unspoiled.
+  const TIER_ORDER = Results.TIER_ORDER
+  const BANK_PAGE = 100
+  function paintHarvest() {
+    el.log.innerHTML = ''
+    results.forEach(r => {
+      const li = document.createElement('li')
+      li.dataset.tier = r.tier || 'none'
+      const t = r.tier ? TIERS[r.tier] : null
+      const btn = document.createElement('button')
+      btn.type = 'button'
+      btn.className = 'harvest-round'
+      btn.setAttribute('aria-expanded', 'false')
+      btn.innerHTML = '<span class="hr-icon"></span><span class="hr-text"><small></small><span></span></span><b></b>'
+      btn.querySelector('.hr-icon').innerHTML = iconOf(r)
+      btn.querySelector('small').textContent = r.prompt
+      btn.querySelector('.hr-text > span').textContent = r.answer ? r.answer.name : 'No answer'
+      btn.querySelector('b').textContent = t ? `${t.label} · ${t.pts}` : '0'
+      const panel = document.createElement('div')
+      panel.className = 'bank'
+      panel.hidden = true
+      btn.addEventListener('click', () => {
+        const wasOpen = btn.getAttribute('aria-expanded') === 'true'
+        el.log.querySelectorAll(':scope > li').forEach(x => {   // rounds only, not the answer rows inside an open one
+          x.querySelector('.harvest-round').setAttribute('aria-expanded', 'false')
+          const b = x.querySelector('.bank')
+          b.hidden = true
+          b.innerHTML = ''
+        })
+        if (!wasOpen) openBank(r, btn, panel)
+      })
+      li.append(btn, panel)
+      el.log.append(li)
+    })
+  }
+  function openBank(r, btn, panel) {
+    btn.setAttribute('aria-expanded', 'true')
+    panel.hidden = false
+    const p = all.find(q => q.key === r.key)
+    if (!p) { panel.textContent = 'This question’s answers aren’t available right now.'; return }
+    const norm = KrillionMatcher.normalize
+    const mineName = r.answer ? r.answer.name : null
+    const list = Results.bankEntries(p.answers, a => tierOf(p, a), norm)
+    const counts = Results.tierCounts(list)
+    // The list starts at 100 answers (classes has 6,000+); "Show all" lists the rest of the current filter.
+    let tier = r.tier && counts[r.tier] ? r.tier : 'all', words = [], showAll = false
+    panel.innerHTML = '<div class="bank-tiers" role="group" aria-label="Filter answers by tier"></div>' +
+      '<input type="search" class="bank-search" aria-label="Search answers" autocomplete="off" spellcheck="false">' +
+      '<ul class="bank-list" aria-label="Answers"></ul><p class="bank-count" role="status"></p>' +
+      '<button type="button" class="link bank-more" hidden></button>'
+    const chips = panel.querySelector('.bank-tiers'), search = panel.querySelector('.bank-search')
+    const ul = panel.querySelector('.bank-list'), count = panel.querySelector('.bank-count'), more = panel.querySelector('.bank-more')
+    for (const key of ['all', ...TIER_ORDER]) {
+      const c = document.createElement('button')
+      c.type = 'button'
+      c.dataset.tier = key
+      c.disabled = !counts[key]
+      c.innerHTML = key === 'all' ? '' : PixelIcons.svg(TIERS[key].icon)
+      c.append(`${key === 'all' ? 'All' : TIERS[key].label} `)
+      const n = document.createElement('small')
+      n.textContent = (counts[key] || 0).toLocaleString()
+      c.append(n)
+      c.addEventListener('click', () => { tier = key; showAll = false; draw() })
+      chips.append(c)
+    }
+    // Every typed word must appear somewhere in the name or an alias: "intro computer science" finds CS 124.
+    search.addEventListener('input', () => { words = Results.searchWords(search.value, norm); showAll = false; draw() })
+    more.addEventListener('click', () => { showAll = true; draw() })
+    function draw() {
+      chips.querySelectorAll('button').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.tier === tier)))
+      search.placeholder = tier === 'all' ? 'Search all answers…' : `Search ${TIERS[tier].label} answers…`
+      const hits = Results.filterBank(list, tier, words)
+      ul.innerHTML = ''
+      const shown = showAll ? hits.length : BANK_PAGE
+      for (const x of hits.slice(0, shown)) {
+        const t = TIERS[x.tier]
+        const li = document.createElement('li')
+        li.dataset.tier = x.tier
+        li.innerHTML = '<span class="bank-icon"></span><span class="bank-name"></span><b></b>'
+        li.querySelector('.bank-icon').innerHTML = PixelIcons.svg(t.icon)
+        const name = li.querySelector('.bank-name')
+        name.textContent = x.a.name
+        if (x.a.status === 'closed') { const c = document.createElement('em'); c.textContent = 'closed'; name.append(' ', c) }
+        if (x.a.name === mineName) { li.classList.add('you'); const y = document.createElement('span'); y.className = 'bank-you'; y.textContent = 'you'; name.append(' ', y) }
+        li.querySelector('b').textContent = `+${t.pts}`
+        ul.append(li)
+      }
+      count.textContent = hits.length ? `${Math.min(shown, hits.length).toLocaleString()} of ${hits.length.toLocaleString()} answers` : 'No matching answers'
+      more.hidden = hits.length <= shown
+      more.textContent = `Show all ${hits.length.toLocaleString()}`
+    }
+    draw()
+  }
+
+  // Under the results. Before launch: Play again. Today's Field: a countdown to the next one (a day can't be
+  // replayed). A past day's results: a link back to today.
+  let countdown = null
+  const centralDay = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
+  function msToMidnight() {
+    const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', hourCycle: 'h23', hour: 'numeric', minute: 'numeric', second: 'numeric' }).formatToParts(new Date())
+    const v = t => +parts.find(x => x.type === t).value
+    return (86400 - v('hour') * 3600 - v('minute') * 60 - v('second')) * 1000
+  }
+  function paintNext() {
+    clearInterval(countdown)
+    const random = !DAILY || mode === 'single'
+    el.again.hidden = !random
+    el.nextField.hidden = random
+    if (random) return
+    el.nextField.textContent = ''
+    if (mode === 'archive') {
+      const b = document.createElement('button')
+      b.type = 'button'
+      b.className = 'link'
+      b.textContent = 'Back to today’s Field'
+      b.addEventListener('click', goToday)
+      el.nextField.append(b)
+      return
+    }
+    const tick = () => {
+      // The real date moved past the Field on screen (left open overnight): the new one is ready.
+      if (!fakeDay && centralDay() !== TODAY) {
+        clearInterval(countdown)
+        el.nextField.textContent = ''
+        const b = document.createElement('button')
+        b.type = 'button'
+        b.className = 'link'
+        b.textContent = 'Play the new Field'
+        b.addEventListener('click', () => location.reload())
+        el.nextField.append(b)
+        return
+      }
+      const mins = Math.max(1, Math.ceil(msToMidnight() / 6e4))
+      el.nextField.textContent = `New Field in ${mins >= 60 ? `${Math.floor(mins / 60)}h ` : ''}${mins % 60}m`
+    }
+    tick()
+    countdown = setInterval(tick, 20000)
+  }
+  // Back to today: its results if it's been played, otherwise the start screen.
+  function goToday() {
+    clearInterval(countdown)
+    mode = 'daily'
+    playDay = DAY
+    if (savedDay(DAY)) return showSaved(DAY)
+    document.body.classList.remove('playing')
+    paintStart()
+    show(el.start)
   }
 
   async function copy(text, button) {
@@ -886,14 +1022,14 @@
     })
   }
   addEventListener('resize', () => { if (!el.summary.hidden) fitCaptions() })
-  el.again.addEventListener('click', () => { if (mode !== 'single') mode = 'practice'; begin() })
+  el.again.addEventListener('click', begin)   // random mode only (before launch); daily results show paintNext's line
 
   // ---------- share ----------
-  // Same shape as other daily games:  "UIUC Cornion #3 🌽 / 385 / emoji grid"
+  // Same shape as other daily games:  "UIUC Cornillion #3 🌽 / 385 / emoji grid"
   function shareText() {
-    const grid = results.map(r => (r.tier ? TIERS[r.tier].emoji : MISS_EMOJI)).join('')
+    const grid = gridOf(results)
     const icon = XMAS ? '🌽🎄' : '🌽'
-    const title = mode === 'daily' || mode === 'archive' ? `UIUC Cornion #${gameNo(playDay)} ${icon}` : DAILY ? `UIUC Cornion practice ${icon}` : `UIUC Cornion ${icon}`
+    const title = mode === 'daily' || mode === 'archive' ? `UIUC Cornillion #${gameNo(playDay)} ${icon}` : DAILY ? `UIUC Cornillion practice ${icon}` : `UIUC Cornillion ${icon}`
     return `${title}\n${totalPts}\n\n${grid}`
   }
   el.share.addEventListener('click', async () => {
@@ -906,7 +1042,7 @@
   })
 
   // ---------- calendar: past fields ----------
-  const cal = { dialog: $('calendar'), grid: $('cal-grid'), title: $('cal-title'), prev: $('cal-prev'), next: $('cal-next') }
+  const cal = { dialog: $('calendar'), grid: $('cal-grid'), title: $('cal-title'), prev: $('cal-prev'), next: $('cal-next'), note: $('cal-note') }
   let calMonth = 0   // months since year 0, for paging
   const monthIdx = iso => +iso.slice(0, 4) * 12 + (+iso.slice(5, 7) - 1)
   function openCalendar() {
@@ -927,18 +1063,24 @@
     for (let k = 0; k < lead; k++) cells.push('<span></span>')
     for (let d = 1; d <= days; d++) {
       const day = first + d - 1, iso = isoOf(day), played = h[iso]
-      const open = day >= LAUNCH_DAY && day <= DAY
+      const open = DAILY && day >= LAUNCH_DAY && day <= DAY   // before launch nothing opens
       const cls = ['day', played ? 'played' : '', day === DAY ? 'today' : '', open ? '' : 'locked'].join(' ').trim()
       const label = open ? `#${gameNo(day)}, ${iso}${played ? `, played: ${played.pts} points` : ', not played yet'}` : `${iso}, not available`
       cells.push(`<button type="button" class="${cls}" data-day="${day}" ${open ? '' : 'disabled'} aria-label="${label}">` +
         `<b>${d}</b>${played ? `<small>${played.pts}</small>` : open ? `<small>#${gameNo(day)}</small>` : ''}</button>`)
     }
     cal.grid.innerHTML = cells.join('')
+    // Before launch every day is locked: say when the first one opens.
+    cal.note.hidden = DAILY
+    cal.note.textContent = `Field #1 opens ${fmtDay(LAUNCH)}. Every day after that shows up here, so you can play any you missed.`
   }
+  // A played day opens its saved results; an unplayed one is played (and saved) once.
   function playArchive(day) {
     cal.dialog.close()
     clearInterval(timer); clearTimeout(readyTimer); live = false
-    mode = day === DAY && !dailyDone() ? 'daily' : 'archive'
+    if (savedDay(day)) return showSaved(day)
+    if (day === DAY) return goToday()
+    mode = 'archive'
     playDay = day
     begin()
   }
@@ -960,16 +1102,68 @@
   el.sound.addEventListener('click', () => { Sound.toggle(); paintSound(); if (Sound.isOn()) Sound.go() })
   paintSound()
 
-  // ---------- light / dark ----------
-  // Light by default. The inline script in index.html applies a saved choice before paint;
-  // this keeps the button in sync and saves the player's choice.
-  const themeBtn = $('theme')
-  function setTheme(dark) {
-    document.documentElement.classList.toggle('dark', dark)
-    themeBtn.setAttribute('aria-pressed', String(dark))
-    themeBtn.title = dark ? 'Switch to light mode' : 'Switch to dark mode'
+  // ---------- day / night ----------
+  // Auto (the default) is night from 7 pm to 7 am on this device's clock; Day or Night in the menu is the
+  // player's pick and stays. The inline script in index.html applies the same rule before first paint.
+  const themePref = () => { const t = store.get('theme'); return t === 'light' || t === 'dark' ? t : 'auto' }
+  const nightNow = () => { const h = new Date().getHours(); return h >= 19 || h < 7 }
+  const themeBtns = document.querySelectorAll('[data-theme]')
+  function applyTheme() {
+    const pref = themePref()
+    document.documentElement.classList.toggle('dark', pref === 'dark' || (pref === 'auto' && nightNow()))
+    themeBtns.forEach(b => b.setAttribute('aria-checked', String(b.dataset.theme === pref)))
   }
-  setTheme(document.documentElement.classList.contains('dark'))
+  themeBtns.forEach(b => b.addEventListener('click', () => { store.set('theme', b.dataset.theme); applyTheme() }))
+  // An open tab switches at 7 pm / 7 am too.
+  setInterval(() => { if (themePref() === 'auto') applyTheme() }, 60000)
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) applyTheme() })
+  applyTheme()
+
+  // ---------- menu (☰) ----------
+  const menu = { btn: $('menu-btn'), panel: $('menu'), name: $('menu-name') }
+  function setMenu(open) {
+    menu.panel.hidden = !open
+    menu.btn.setAttribute('aria-expanded', String(open))
+    if (open) { paintMenuName(); (menu.panel.querySelector('button') || menu.btn).focus() }
+  }
+  menu.btn.addEventListener('click', e => { e.stopPropagation(); setMenu(menu.panel.hidden) })
+  document.addEventListener('click', e => { if (!menu.panel.hidden && !menu.panel.contains(e.target)) setMenu(false) })
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.panel.hidden) { setMenu(false); menu.btn.focus() } })
+  function paintMenuName() { menu.name.textContent = store.get('name') || 'Add a name' }
+  menu.name.addEventListener('click', () => { setMenu(false); askName(null) })
+
+  // ---------- name (asked once, shown on the leaderboard) ----------
+  // names.js does the check (the sheet runs the same one). The typed text is checked too, before cleaning
+  // strips symbols, so "sh!t" can't slip through as "sht".
+  const cleanName = text => String(text || '').replace(/[^A-Za-z0-9 _.\-]/g, '').trim().slice(0, 20)
+  const badName = (name, typed = name) => !!window.NameFilter && (NameFilter.blocked(typed) || NameFilter.blocked(name))
+  const ANON = 'Anonymous Squirrel'
+  const nm = { dialog: $('name-dialog'), form: $('name-form'), input: $('name-input'), msg: $('name-msg'), skip: $('name-skip') }
+  let afterName = null
+  function askName(then) {
+    afterName = then
+    nm.input.value = store.get('name') || ''
+    nm.msg.textContent = ''
+    nm.skip.textContent = store.get('name') ? 'Cancel' : 'Skip'
+    nm.dialog.showModal()
+  }
+  nm.form.addEventListener('submit', e => {
+    e.preventDefault()
+    const name = cleanName(nm.input.value)
+    if (!name) { nm.msg.textContent = 'Type a name, or press Skip.'; return }
+    if (badName(name, nm.input.value)) { nm.msg.textContent = 'Pick a different name.'; return }
+    store.set('name', name)
+    nm.dialog.close()
+  })
+  nm.skip.addEventListener('click', () => nm.dialog.close())
+  // Save, Skip and Escape all end here: never ask again, then go on (start the game, if Begin opened it).
+  nm.dialog.addEventListener('close', () => {
+    store.set('nameAsked', '1')
+    paintMenuName()
+    const then = afterName
+    afterName = null
+    if (then) then()
+  })
 
   // ---------- Christmas edition ----------
   const XMAS = document.documentElement.classList.contains('xmas')
@@ -1030,34 +1224,78 @@
     stringLights()
     snowfall()
   }
-  themeBtn.addEventListener('click', () => {
-    const dark = !document.documentElement.classList.contains('dark')
-    store.set('theme', dark ? 'dark' : 'light')
-    setTheme(dark)
-  })
-  // ---------- leaderboard (from the sheet's web app) ----------
-  const lb = { list: $('lb-list'), me: $('lb-me'), form: $('lb-name-form'), name: $('lb-name') }
+  // ---------- squirrel: never on top of the card ----------
+  // The squirrel is placed with percentages of the window (style.css) while the card is a centered box, so at
+  // some sizes they would overlap. After every layout change, measure both. If they touch, first slide the
+  // squirrel toward the window's left edge, then shrink it (pinned by its bottom edge) until it fits beside the
+  // card, or below it when that leaves it bigger. When even a small one wouldn't fit, hide it.
+  const squirrel = document.querySelector('main > img')
+  function fitSquirrel() {
+    const card = document.querySelector('main > section')
+    if (!squirrel || !card) return
+    squirrel.style.width = squirrel.style.left = squirrel.style.visibility = ''
+    const fit = window.KrillionLayout.fitSquirrel(squirrel.getBoundingClientRect(), card.getBoundingClientRect())   // layout.js
+    if (!fit) return
+    if (fit.hidden) { squirrel.style.visibility = 'hidden'; return }
+    squirrel.style.width = `${fit.width}px`
+    if (fit.shift) squirrel.style.left = `${parseFloat(getComputedStyle(squirrel).left) - fit.shift}px`
+  }
+  let sqFrame = 0
+  const refitSquirrel = () => { cancelAnimationFrame(sqFrame); sqFrame = requestAnimationFrame(fitSquirrel) }
+  addEventListener('resize', refitSquirrel)
+  squirrel && squirrel.addEventListener('load', refitSquirrel)
+  // The card changes size between screens (start dock, game card, results) and as fonts load.
+  if (window.ResizeObserver) {
+    const ro = new ResizeObserver(refitSquirrel)
+    ro.observe(document.querySelector('main'))
+    document.querySelectorAll('main > section').forEach(x => ro.observe(x))
+  }
+  new MutationObserver(refitSquirrel).observe(document.body, { attributes: true, attributeFilter: ['class', 'data-panel'] })
+  refitSquirrel()
+
+  // ---------- daily leaderboard (from the sheet's web app) ----------
+  // Today's field only: each player's first play, highest score first. Ties share a rank.
+  const lb = { title: $('ranking'), list: $('lb-list'), me: $('lb-me'), form: $('lb-name-form'), name: $('lb-name') }
+  const fmtDay = day => new Date(day * 864e5).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+  const placeOf = (pts, scores) => 1 + scores.filter(x => x > pts).length
   async function openLeaders() {
     lb.name.value = store.get('name') || ''
-    paintRank(lb.me, myRank())
+    lb.list.innerHTML = ''
+    lb.me.textContent = ''
+    if (!DAILY) {
+      lb.title.textContent = 'Leaderboard'
+      lb.me.textContent = `Daily leaderboards start with Field #1 on ${fmtDay(LAUNCH)}.`
+      return
+    }
+    lb.title.textContent = `Field #${gameNo(DAY)} · ${fmtDay(DAY)}`
     lb.list.innerHTML = '<li>Loading…</li>'
-    const d = await fetchJSON('leaders')
+    const d = await fetchJSON('leaders', `&day=${TODAY}`)
     lb.list.innerHTML = ''
     const rows = d && d.top ? d.top : []
+    const scores = d && d.scores ? d.scores : rows.map(p => p.pts)
+    const mine = dailyDone()
+    if (mine) {
+      // Your row can take a minute to reach the board (cache); count it either way.
+      const place = placeOf(mine.pts, scores)
+      lb.me.textContent = `You’re #${place} of ${Math.max(scores.length, place)} today with ${mine.pts} pts.`
+    } else lb.me.textContent = 'Play today’s Field to get on the board.'
     if (!rows.length) {
       const li = document.createElement('li')
-      li.textContent = d ? `No one has placed yet. Play ${PLACEMENT} games to be first!` : 'Couldn’t load the leaderboard right now.'
+      li.textContent = d ? 'No one is on today’s board yet. Be the first!' : 'Couldn’t load the leaderboard right now.'
       lb.list.append(li)
       return
     }
     const me = PLAYER.slice(0, 8)
     rows.slice(0, 25).forEach(p => {
       const li = document.createElement('li')
+      const pos = document.createElement('span')
+      pos.className = 'lb-pos'
+      pos.textContent = `#${placeOf(p.pts, scores)}`
       const who = document.createElement('span')
-      who.textContent = p.name || `Squirrel ${p.id.slice(0, 4)}`
+      who.textContent = p.name || ANON
       const b = document.createElement('b')
-      b.textContent = `${rankOf(p.avg).label} · ${p.avg}`
-      li.append(who, b)
+      b.textContent = `${p.pts} pts`
+      li.append(pos, who, b)
       if (p.id === me) { li.classList.add('me'); who.textContent += ' (you)' }
       lb.list.append(li)
     })
@@ -1065,14 +1303,16 @@
   document.querySelectorAll('[data-dialog="leaders"]').forEach(b => b.addEventListener('click', openLeaders))
   lb.form.addEventListener('submit', e => {
     e.preventDefault()
-    let name = lb.name.value.replace(/[^A-Za-z0-9 _.\-]/g, '').trim().slice(0, 20)
-    if (/fuck|shit|bitch|cunt|nigg|fag|retard|whore|slut|dick|cock|pussy|porn|nazi|hitler|rape|penis|vagina|cum|sex|kkk/i.test(name.replace(/[^a-z]/gi, ''))) {
+    const name = cleanName(lb.name.value)
+    if (badName(name, lb.name.value)) {
       lb.form.querySelector('button').textContent = 'Pick a different name'
       setTimeout(() => { lb.form.querySelector('button').textContent = 'Save' }, 2500)
       return
     }
     lb.name.value = name
     store.set('name', name)
+    store.set('nameAsked', '1')
+    paintMenuName()
     lb.form.querySelector('button').textContent = name ? 'Saved! Shows after your next game' : 'Saved'
     setTimeout(() => { lb.form.querySelector('button').textContent = 'Save' }, 2500)
   })

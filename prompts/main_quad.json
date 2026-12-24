@@ -1,5 +1,6 @@
 {
   "prompt": "Name something on the Main Quad",
+  "category": "campus_places",
   "label": "Main Quad",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",

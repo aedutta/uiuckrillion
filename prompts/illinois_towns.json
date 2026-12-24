@@ -1,5 +1,6 @@
 {
  "prompt": "Name an Illinois town outside Chicagoland",
+ "category": "chicago_illinois",
  "label": "Downstate town",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

@@ -1,5 +1,6 @@
 {
  "prompt": "Name a movie or TV show set in Chicago",
+ "category": "fame_culture",
  "label": "Set in Chicago",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

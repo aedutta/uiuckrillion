@@ -1,5 +1,6 @@
 {
  "prompt": "Name a Mexican restaurant or taco spot in Champaign-Urbana",
+ "category": "eat_drink",
  "label": "Mexican food",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

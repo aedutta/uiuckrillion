@@ -1,5 +1,6 @@
 {
  "prompt": "Name a musician who's played a show at UIUC",
+ "category": "fame_culture",
  "label": "Played UIUC",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

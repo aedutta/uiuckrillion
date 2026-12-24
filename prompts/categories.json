@@ -1,0 +1,89 @@
+{
+  "note": "The kinds of question. Every prompt file names one of these keys in its \"category\" field (tests/categories.test.js checks). Order is the order they are listed in; ideas are prompts nobody has built yet.",
+  "categories": [
+    {
+      "key": "eat_drink",
+      "name": "Eat & Drink",
+      "icon": "🍕",
+      "about": "Restaurants, bars, cafés and food spots in Champaign-Urbana.",
+      "ideas": ["Korean, Indian, Thai or Japanese spots", "ice cream", "bakeries", "grocery stores", "chain restaurants in Campustown", "dining hall dishes"]
+    },
+    {
+      "key": "campus_places",
+      "name": "Campus Places",
+      "icon": "🏛️",
+      "about": "Buildings, spaces and spots on campus.",
+      "ideas": ["lecture halls", "gyms and rec facilities", "spots in the Illini Union", "campus museums", "Engineering Quad buildings"]
+    },
+    {
+      "key": "student_life",
+      "name": "Student Life",
+      "icon": "🎓",
+      "about": "What being a student here is like: where you live, what you use, what you do.",
+      "ideas": ["things you see at Quad Day", "campus jobs", "Illini merch stores", "finals week rituals", "ways to get to O'Hare"]
+    },
+    {
+      "key": "academics",
+      "name": "Academics",
+      "icon": "📚",
+      "about": "Classes, majors, professors and research.",
+      "ideas": ["UIUC colleges (Grainger, Gies, LAS, ACES)", "minors", "CS classes", "research institutes (NCSA, Beckman)", "study abroad destinations", "class nicknames"]
+    },
+    {
+      "key": "chicago_illinois",
+      "name": "Chicago & Illinois",
+      "icon": "🗺️",
+      "about": "The geography question: Chicagoland, the rest of the state, and getting around.",
+      "ideas": ["Chicago neighborhoods", "CTA L lines or stops", "Chicago landmarks", "Illinois state parks", "Big Ten college towns", "interstates out of C-U", "Amtrak stops between Chicago and Champaign"]
+    },
+    {
+      "key": "illini_sports",
+      "name": "Illini Sports",
+      "icon": "🏀",
+      "about": "Illini teams, players, coaches and game days.",
+      "ideas": ["Big Ten schools", "Illini sports venues", "Illini Olympians", "famous Illini games or rivalries", "Chicago pro teams and players", "club sports"]
+    },
+    {
+      "key": "fame_culture",
+      "name": "Fame & Culture",
+      "icon": "🎬",
+      "about": "Famous people, companies, music, movies and TV tied to UIUC or Chicago.",
+      "ideas": ["movies or shows filmed at UIUC", "famous people from Illinois", "musicians from Chicago", "songs played at Memorial Stadium", "Illinois authors", "Illinois politicians and presidents", "creators who went to UIUC"]
+    },
+    {
+      "key": "illini_things",
+      "name": "Illini Things",
+      "icon": "🧩",
+      "about": "Krillion's everyday-objects question with a campus twist.",
+      "ideas": ["something you'd bring to Quad Day", "something orange on campus", "something in every dorm room", "something you'd see on the Quad in spring"]
+    },
+    {
+      "key": "greek_life",
+      "name": "Greek Life",
+      "icon": "🏺",
+      "about": "Fraternities, sororities and everything around them.",
+      "ideas": ["Greek letters", "philanthropy events", "recruitment and rush terms", "Greek councils (IFC, Panhellenic, NPHC, MGC)", "streets and blocks with Greek houses", "Greek Week events"]
+    },
+    {
+      "key": "clubs_rsos",
+      "name": "Clubs & RSOs",
+      "icon": "🎭",
+      "about": "Registered student organizations and the groups people join.",
+      "ideas": ["consulting clubs", "cultural organizations", "a cappella groups", "dance teams", "engineering project teams"]
+    },
+    {
+      "key": "cu_town_life",
+      "name": "C-U Town Life",
+      "icon": "🌆",
+      "about": "Champaign-Urbana off campus: stores, venues and things to do.",
+      "ideas": ["music venues (Canopy Club, Virginia Theatre)", "stores downtown", "the farmers market", "things to do in downtown Champaign or Urbana"]
+    },
+    {
+      "key": "uiuc_history",
+      "name": "UIUC History",
+      "icon": "📜",
+      "about": "What used to be here: demolished buildings, retired traditions, past people.",
+      "ideas": ["demolished or renamed buildings", "retired traditions", "past chancellors", "famous moments in campus history"]
+    }
+  ]
+}

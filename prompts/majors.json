@@ -1,5 +1,6 @@
 {
   "prompt": "Name a major at UIUC",
+  "category": "academics",
   "label": "Major",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",

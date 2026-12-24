@@ -1,5 +1,6 @@
 {
  "prompt": "Name an animal you might see on campus",
+ "category": "student_life",
  "label": "Campus animal",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

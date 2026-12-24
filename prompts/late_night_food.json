@@ -1,5 +1,6 @@
 {
   "prompt": "Name a go-to late-night food spot on campus",
+  "category": "eat_drink",
   "label": "Late-night food",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",

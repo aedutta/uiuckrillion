@@ -47,6 +47,8 @@ def to_prompt_file(p, run_name):
             pairs.append(f'{c["a_text"]!r} ({c["a"]}) vs {c["b_text"]!r} ({c["b"]})')
     out = {
         "prompt": p["prompt"],
+        # One of the keys in prompts/categories.json; tests/categories.test.js fails until it is set.
+        "category": p.get("category"),
         "status": "draft - needs team review",
         "built": f"prompt pipeline; evidence in prompts/runs/{run_name}.json",
         "scope": p.get("scope"),
@@ -92,6 +94,9 @@ def main():
     manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {"prompts": []}
     for p in done:
         out = to_prompt_file(p, run_name)
+        dest = PROMPTS / f'{p["key"]}.json'
+        if not out["category"] and dest.exists():   # re-importing a prompt keeps the category it was given
+            out["category"] = json.loads(dest.read_text(encoding="utf-8")).get("category")
         (PROMPTS / f'{p["key"]}.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
         if p["key"] not in manifest["prompts"]:
             manifest["prompts"].append(p["key"])

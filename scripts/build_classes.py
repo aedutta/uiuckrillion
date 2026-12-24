@@ -225,6 +225,7 @@ def main():
     subjects = sorted({a["name"].split()[0].lower() for a in answers} | {o.split()[0].lower() for a in answers for o in a["aliases"] if CODE.fullmatch(o)})
     out = {
         "prompt": "Name a UIUC class",
+        "category": old.get("category", "academics"),
         "label": old.get("label", "Class"),
         "status": "draft - needs team review",
         "built": f"scripts/build_classes.py from the GPA dataset ({FIRST_YEAR} to {newest}) and the {' + '.join(CATALOG_URLS)} catalogs",

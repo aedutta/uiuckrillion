@@ -13,8 +13,20 @@ const launchIso = (fs.readFileSync(path.join(__dirname, '..', 'config.js'), 'utf
 const START = Math.max(TODAY, launchIso ? dayOf(launchIso) : TODAY)   // before launch, count from launch day
 const upcoming = Object.entries(days).filter(([iso]) => dayOf(iso) > TODAY)
 
-test('every day has 7 different prompts', () => {
-  for (const [iso, keys] of Object.entries(days)) assert.equal(new Set(keys).size, 7, iso)
+test('every day has 5 different prompts', () => {
+  for (const [iso, keys] of Object.entries(days)) assert.equal(new Set(keys).size, 5, iso)
+})
+
+test('upcoming days never repeat a category or a group (rerun scripts/schedule.js)', () => {
+  const src = fs.readFileSync(path.join(__dirname, '..', 'game.js'), 'utf8')
+  const GROUPS = Function(`return ${src.match(/const GROUPS = (\[[\s\S]*?\n {2}\])/)[1]}`)()
+  const category = k => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'prompts', `${k}.json`), 'utf8')).category
+  for (const [iso, keys] of upcoming) {
+    const cats = keys.map(category)
+    assert.equal(new Set(cats).size, cats.length, `${iso}: two prompts from one category (${cats.join(', ')})`)
+    const groups = keys.map(k => GROUPS.findIndex(g => g.includes(k))).filter(g => g >= 0)
+    assert.equal(new Set(groups).size, groups.length, `${iso}: two prompts from one group (${keys.join(', ')})`)
+  }
 })
 
 test('the schedule starts on launch day', () => {

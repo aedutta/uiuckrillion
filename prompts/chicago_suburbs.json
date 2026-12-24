@@ -1,5 +1,6 @@
 {
   "prompt": "Name a Chicago suburb UIUC students are from",
+  "category": "chicago_illinois",
   "label": "Chicago suburb",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",

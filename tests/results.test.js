@@ -1,0 +1,104 @@
+const test = require('node:test')
+const assert = require('node:assert')
+const fs = require('node:fs')
+const path = require('node:path')
+const R = require('../results.js')
+const { normalize } = require('../matcher.js')
+
+const root = path.join(__dirname, '..')
+const prompt = key => JSON.parse(fs.readFileSync(path.join(root, 'prompts', `${key}.json`), 'utf8'))
+const fileTier = a => a.tier || 'rare'
+
+test('"Better than X%" counts only scores strictly below yours, rounded down', () => {
+  assert.strictEqual(R.betterThan(230, [100, 200, 230, 300]), 50)       // the tie at 230 isn't beaten
+  assert.strictEqual(R.betterThan(500, [100, 200, 300]), 100)
+  assert.strictEqual(R.betterThan(0, [0, 10, 20]), 0)
+  assert.strictEqual(R.betterThan(250, [100, 200, 300]), 66)            // 66.67 rounds down
+  assert.strictEqual(R.betterThan(250, []), 0)
+})
+
+test('the score curve spans 0-500, peaks at 1 and sits where the scores are', () => {
+  const scores = [180, 190, 200, 200, 210, 220, 400]
+  const c = R.scoreCurve(scores, 500, 64)
+  assert.strictEqual(c.length, 65)
+  assert.strictEqual(c[0].x, 0)
+  assert.strictEqual(c[64].x, 500)
+  assert.ok(c.every(p => p.y >= 0 && p.y <= 1))
+  const top = c.reduce((a, b) => (b.y > a.y ? b : a))
+  assert.strictEqual(top.y, 1)
+  assert.ok(top.x >= 170 && top.x <= 230, `peak at ${top.x}`)
+  assert.ok(c.find(p => p.x === 312.5).y < c.find(p => p.x === 203.125).y)   // fewer players far from the crowd
+})
+
+test('the score curve ignores impossible scores and draws flat with none', () => {
+  assert.deepStrictEqual(R.scoreCurve([-5, 900], 500, 4).map(p => p.y), [0, 0, 0, 0, 0])
+  assert.deepStrictEqual(R.scoreCurve([], 500, 2), [{ x: 0, y: 0 }, { x: 250, y: 0 }, { x: 500, y: 0 }])
+})
+
+test('answer lists run rarest tier first, then A-Z, and the tier counts add up', () => {
+  const list = R.bankEntries(prompt('bars').answers, fileTier, normalize)
+  for (let k = 1; k < list.length; k++) {
+    const a = list[k - 1], b = list[k]
+    const ta = R.TIER_ORDER.indexOf(a.tier), tb = R.TIER_ORDER.indexOf(b.tier)
+    assert.ok(ta < tb || (ta === tb && a.a.name.localeCompare(b.a.name) <= 0), `${a.a.name} before ${b.a.name}`)
+  }
+  const counts = R.tierCounts(list)
+  assert.strictEqual(counts.all, list.length)
+  assert.strictEqual(R.TIER_ORDER.reduce((n, t) => n + (counts[t] || 0), 0), list.length)
+})
+
+test('the tier chips filter the list to one tier', () => {
+  const list = R.bankEntries(prompt('bars').answers, fileTier, normalize)
+  for (const t of R.TIER_ORDER) {
+    const hits = R.filterBank(list, t, [])
+    assert.ok(hits.every(x => x.tier === t))
+    assert.strictEqual(hits.length, R.tierCounts(list)[t] || 0)
+  }
+  assert.strictEqual(R.filterBank(list, 'all', []).length, list.length)
+})
+
+test('search matches names and aliases, every word, in any order', () => {
+  const classes = R.bankEntries(prompt('classes').answers, fileTier, normalize)
+  const find = q => R.filterBank(classes, 'all', R.searchWords(q, normalize)).map(x => x.a.name)
+  assert.ok(find('CS 124').includes('CS 124'))
+  assert.ok(find('cs124').includes('CS 124'))                          // normalized like the game's matcher
+  assert.ok(find('intro computer science').includes('CS 124'))         // by its alias
+  assert.deepStrictEqual(find('science computer intro'), find('intro computer science'))
+  assert.deepStrictEqual(find('zzzz nothing'), [])
+  const bars = R.bankEntries(prompt('bars').answers, fileTier, normalize)
+  assert.ok(R.filterBank(bars, 'all', R.searchWords("Kam's", normalize)).some(x => x.a.name === 'KAMS'))
+  // A search inside a tier stays in that tier.
+  const tier = classes.find(x => x.a.name === 'CS 124').tier
+  assert.ok(R.filterBank(classes, tier, R.searchWords('cs', normalize)).every(x => x.tier === tier))
+})
+
+test('the mock crowd is the same for a day, different across days, and shaped like the real reply', () => {
+  const a = R.mockLeaders('2026-12-25'), b = R.mockLeaders('2026-12-25'), c = R.mockLeaders('2026-12-26')
+  assert.deepStrictEqual(a.scores, b.scores)
+  assert.notDeepStrictEqual(a.scores, c.scores)
+  assert.strictEqual(a.players, 240)
+  assert.strictEqual(a.scores.length, 240)
+  assert.strictEqual(a.top.length, 50)
+  assert.ok(a.scores.every(s => s >= 0 && s <= 500 && s % 5 === 0))
+  assert.ok(a.scores.every((s, k) => k === 0 || a.scores[k - 1] >= s))   // highest first, like the sheet
+})
+
+test('tier points are unchanged and every tier grows to one fixed height', () => {
+  const game = fs.readFileSync(path.join(root, 'game.js'), 'utf8')
+  const want = { plankton: 10, schooler: 30, rare: 60, deep_cut: 85, krillion: 100 }
+  for (const [key, pts] of Object.entries(want)) {
+    const line = game.match(new RegExp(`\\n\\s+${key}: \\{[^\\n]*`))
+    assert.ok(line, `TIERS.${key}`)
+    assert.match(line[0], new RegExp(`pts: ${pts},`))
+    assert.match(line[0], /ft: [\d.]+,/)      // one height, not a random range
+    assert.doesNotMatch(line[0], /land:/)
+  }
+})
+
+test('the page loads the shared modules before game.js', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
+  const at = f => html.indexOf(`src="${f}"`)
+  for (const f of ['matcher.js', 'names.js', 'crowd.js', 'results.js', 'layout.js', 'icons.js']) {
+    assert.ok(at(f) > 0 && at(f) < at('game.js'), `${f} before game.js`)
+  }
+})

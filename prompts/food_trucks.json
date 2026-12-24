@@ -1,5 +1,6 @@
 {
  "prompt": "Name a food truck in Champaign-Urbana",
+ "category": "eat_drink",
  "label": "Food truck",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

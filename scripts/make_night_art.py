@@ -1,7 +1,9 @@
 """Builds assets/quad-night.png (dark mode background) from assets/quad.png.
 
 Night version of the same Quad: navy sky with more stars, the sun behind Foellinger turned into a
-rising moon, Altgeld's windows and Foellinger's portico lit, and warm light around each lamppost.
+rising moon, Altgeld's windows and Foellinger's portico lit (floodlights fade out, no hard edges), and the
+lampposts on with warm light around each.
+The day art has the lamps off (scripts/lamps_off_day.py); their unlit glass and frame are lit again here.
 Rerun after editing quad.png:  python scripts/make_night_art.py
 """
 import random
@@ -44,8 +46,12 @@ MOON_BOX = (355, 105, 445, 170)
 moon_px = [(x, y) for x in range(MOON_BOX[0], MOON_BOX[2]) for y in range(MOON_BOX[1], MOON_BOX[3]) if dp[x, y] in MOON]
 moon_c = (sum(x for x, _ in moon_px) / len(moon_px), sum(y for _, y in moon_px) / len(moon_px)) if moon_px else None
 
-# Lamps: glass pixels (#ffffc8) clustered into heads.
-glass = [(x, y) for x in range(W) for y in range(H) if dp[x, y] == (255, 255, 200)]
+# Lamps: glass pixels clustered into heads. The day art's lamps are off (scripts/lamps_off_day.py); older art had
+# them lit. Either way they come out lit: unlit glass/frame colors map to the lit ones.
+LIT_OF = {(150, 164, 184): (255, 255, 200), (62, 66, 98): (255, 180, 79),          # unlit glass, frame -> lit
+          (255, 255, 200): (255, 255, 200), (255, 180, 79): (255, 180, 79)}        # already lit
+GLASS = {(255, 255, 200), (150, 164, 184)}
+glass = [(x, y) for x in range(W) for y in range(H) if dp[x, y] in GLASS]
 lamps = []
 for p in glass:
     for c in lamps:
@@ -55,7 +61,6 @@ for p in glass:
     else:
         lamps.append([p])
 lamps = [(sum(x for x, _ in c) / len(c), sum(y for _, y in c) / len(c)) for c in lamps]
-LAMP_KEEP = {(255, 255, 200), (255, 180, 79)}   # glass and rim; the orange glow pixels get the halo instead
 
 def near_lamp(x, y, r=7):
     return any(abs(x - lx) <= r and abs(y - ly) <= 9 for lx, ly in lamps)
@@ -69,6 +74,20 @@ UNION = (150, 95, 292, 210)              # scripts/add_union_art.py
 UNION_PANE, UNION_PORTICO = (58, 57, 86), (196, 189, 246, 206)   # the lounge under the balustrade
 inside = lambda b, x, y: b[0] <= x < b[2] and b[1] <= y < b[3]
 
+def box_light(b, x, y, feather):
+    """1 inside box b, easing to 0 over `feather` pixels outside it (smoothstep), so a floodlight has no edge."""
+    dx = max(b[0] - x, 0, x - (b[2] - 1))
+    dy = max(b[1] - y, 0, y - (b[3] - 1))
+    d = (dx * dx + dy * dy) ** 0.5
+    if d >= feather:
+        return 0
+    t = 1 - d / feather
+    return t * t * (3 - 2 * t)
+
+# Floodlights: (box, extra brightness at full strength, fade distance). They used to brighten a hard-edged box,
+# which left visible lines across the trees beside Foellinger; now they fade out past the box.
+FLOODS = [(PORTICO, 0.35, 12), (UNION_PORTICO, 0.30, 8)]
+
 for y in range(H):
     for x in range(W):
         c = dp[x, y]
@@ -78,20 +97,20 @@ for y in range(H):
             out = (255, 255, 255)                       # existing stars
         elif moon_c and inside(MOON_BOX, x, y) and c in MOON:
             out = MOON[c]
-        elif c in LAMP_KEEP and near_lamp(x, y):
-            out = c                                     # lamp glass stays lit
+        elif c in LIT_OF and near_lamp(x, y):
+            out = LIT_OF[c]                             # lamp glass and frame lit
         elif inside(TOWER, x, y) and c == WINDOW:
             out = (255, 196, 110) if (y % 6) else (236, 160, 84)
         elif inside(UNION, x, y) and c == UNION_PANE:
             out = (255, 204, 120) if (x + y) % 5 else (236, 166, 88)   # lit Union windows
-        elif inside(UNION_PORTICO, x, y):
-            out = tuple(clamp(v * 1.3) for v in darken(c))   # lit lounge front
         elif inside(PORTICO, x, y) and c == GAP:
             out = (196, 122, 70)                        # lit lobby between the columns
-        elif inside(PORTICO, x, y):
-            out = tuple(clamp(v * 1.35) for v in darken(c))   # floodlit facade
         else:
             out = darken(c)
+            # Floodlit facades (Foellinger's portico, the Union's lounge front), fading out around them.
+            lift = 1 + sum(k * box_light(b, x, y, f) for b, k, f in FLOODS)
+            if lift > 1:
+                out = tuple(clamp(v * lift) for v in out)
         np_[x, y] = out
 
 def add_light(cx, cy, rx, ry, color, strength, only=None):
@@ -106,7 +125,7 @@ def add_light(cx, cy, rx, ry, color, strength, only=None):
 
 WARM = (255, 176, 92)
 for lx, ly in lamps:
-    keep = lambda x, y: not (dp[x, y] in LAMP_KEEP and near_lamp(x, y))
+    keep = lambda x, y: not (dp[x, y] in LIT_OF and near_lamp(x, y))
     add_light(lx, ly, 24, 24, WARM, 0.7, keep)          # halo around the head
     add_light(lx, ly + 40, 20, 5, WARM, 0.5)            # pool of light at the base
 if moon_c:

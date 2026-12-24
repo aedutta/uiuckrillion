@@ -1,5 +1,6 @@
 {
   "prompt": "Name a UIUC campus landmark, statue, or sculpture",
+  "category": "campus_places",
   "label": "Landmark",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",

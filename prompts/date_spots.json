@@ -1,5 +1,6 @@
 {
   "prompt": "Name a first-date spot in Champaign-Urbana",
+  "category": "student_life",
   "label": "First date",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",

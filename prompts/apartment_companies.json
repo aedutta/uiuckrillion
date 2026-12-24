@@ -1,5 +1,6 @@
 {
  "prompt": "Name a company you'd rent a campus apartment from",
+ "category": "student_life",
  "label": "Campus landlord",
  "status": "draft - needs team review",
  "built": "research agent 2026-12-23",

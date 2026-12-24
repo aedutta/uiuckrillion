@@ -55,7 +55,7 @@ const keys = keyArgs.length
 const own = process.argv.includes('--own')
 const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8')).prompts
 const loaded = {}
-for (const key of new Set([...manifest, ...keys.filter(k => k !== 'manifest' && k !== 'schedule' && !k.startsWith('--'))]))
+for (const key of new Set([...manifest, ...keys.filter(k => k !== 'manifest' && k !== 'schedule' && k !== 'categories' && !k.startsWith('--'))]))
   loaded[key] = { key, ...JSON.parse(fs.readFileSync(path.join(dir, `${key}.json`), 'utf8')) }
 if (!own) shareAliases(manifest.map(k => loaded[k]))
 borrowAnswers(manifest.map(k => loaded[k]))

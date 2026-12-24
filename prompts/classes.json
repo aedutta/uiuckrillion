@@ -1,5 +1,6 @@
 {
  "prompt": "Name a UIUC class",
+ "category": "academics",
  "label": "Class",
  "status": "draft - needs team review",
  "built": "scripts/build_classes.py from the GPA dataset (2022 to 2026-wi) and the 2027-sp + 2026-fa catalogs",

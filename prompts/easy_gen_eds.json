@@ -1,5 +1,6 @@
 {
   "prompt": "Name a Gen Ed people take for an easy A",
+  "category": "academics",
   "label": "Easy Gen Ed",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",

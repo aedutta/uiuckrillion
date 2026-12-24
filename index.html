@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UIUC Cornion • Campus trivia</title>
+  <title>UIUC Cornillion • Campus trivia</title>
   <link rel="icon" href="assets/squirrel.png">
   <link rel="stylesheet" href="style.css">
   <script>
-    // Light by default; dark only if the player switched to it. Runs before first paint.
+    // Night mode before first paint: the player's pick (Day/Night in the menu), else Auto, which is
+    // night from 7 pm to 7 am on this device's clock (game.js keeps it in step after load).
     (function () {
       var t = null
       try { t = localStorage.getItem('theme') } catch (e) {}
-      document.documentElement.classList.toggle('dark', t === 'dark')
+      var h = new Date().getHours()
+      document.documentElement.classList.toggle('dark', t === 'dark' || (t !== 'light' && (h >= 19 || h < 7)))
       // Christmas edition: Dec 1 – Jan 6 (Central time). ?season=christmas or ?season=off overrides.
       var q = new URLSearchParams(location.search).get('season')
       var md = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', month: '2-digit', day: '2-digit' })
@@ -22,36 +24,46 @@
   </script>
   <script defer src="config.js"></script>
   <script defer src="matcher.js"></script>
+  <script defer src="names.js"></script>
   <script defer src="sound.js"></script>
   <script defer src="crowd.js"></script>
+  <script defer src="results.js"></script>
+  <script defer src="layout.js"></script>
   <script defer src="icons.js"></script>
   <script defer src="game.js"></script>
 </head>
 <body>
   <header>
-    <strong>UIUC <span>CORNION</span></strong>
+    <div class="brand">
+      <button id="menu-btn" class="icon" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <div id="menu" class="menu" hidden>
+        <div class="menu-row"><span>Sound</span><button id="sound" class="icon" type="button" aria-pressed="true" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="mute" d="m16 9 6 6m0-6-6 6"/></svg></button></div>
+        <div class="menu-row"><span>Night mode</span><div class="seg" role="radiogroup" aria-label="Night mode">
+          <button type="button" role="radio" data-theme="auto" aria-checked="true" aria-label="Auto: night from 7 pm to 7 am" title="Night from 7 pm to 7 am">Auto</button>
+          <button type="button" role="radio" data-theme="light" aria-checked="false">Day</button>
+          <button type="button" role="radio" data-theme="dark" aria-checked="false">Night</button>
+        </div></div>
+        <div class="menu-row"><span>Name</span><button type="button" id="menu-name" class="menu-name">Add a name</button></div>
+      </div>
+    </div>
     <nav aria-label="Game information">
-      <button id="sound" class="icon" type="button" aria-pressed="true" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="mute" d="m16 9 6 6m0-6-6 6"/></svg></button>
-      <button id="theme" class="icon" type="button" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24"><path class="moon" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button>
-      <button class="icon" type="button" data-calendar aria-label="Past fields calendar" title="Past fields"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></svg></button>
+      <button type="button" data-calendar aria-label="Past Fields"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></svg><span class="label">Past Fields</span></button>
       <button data-dialog="rules" aria-label="How to play"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3l-1 1v1m0 2v2"/></svg><span class="label">How to play</span></button>
       <button data-dialog="leaders" aria-label="Leaderboard"><svg viewBox="0 0 24 24"><path d="M7 3h10v7a5 5 0 0 1-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 3v5m-5 1h10"/></svg><span class="label">Leaderboard</span></button>
     </nav>
   </header>
   <main>
-    <h1>UIUC <span>Cornion</span></h1>
+    <h1>UIUC <span>Cornillion</span></h1>
     <p class="tagline">Think like an Illini. Pick what others miss.</p>
     <section aria-label="Today’s game">
       <div class="status">
         <b id="round">TODAY’S FIELD</b>
-        <span class="steps" id="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="steps" id="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
         <b id="clock"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M9 2h6m-3 3V2m0 11V8m6-1 2-2"/></svg>25s</b>
       </div>
       <div id="start">
         <h2 id="count">Loading prompts…</h2>
-        <div id="me-rank" class="rank" hidden></div>
         <button class="primary" id="begin" disabled>Begin <span aria-hidden="true">→</span></button>
-        <button class="link" type="button" data-calendar>Missed a day? Play past fields</button>
         <button class="link" type="button" data-suggest>Got a question idea? Suggest one</button>
       </div>
       <form id="entry" hidden>
@@ -67,7 +79,7 @@
       </form>
       <div id="grow" hidden>
         <div id="world"></div>
-        <div class="hud"><b id="height">0 ft</b><b id="score">0 pts</b></div>
+        <div class="hud"><b id="score">0 pts</b></div>
         <div id="reveal" class="reveal" hidden aria-live="polite">
           <strong id="rv-tier"></strong>
           <h2 id="rv-answer"></h2>
@@ -79,37 +91,42 @@
       </div>
       <div id="summary" hidden>
         <h2 id="total"></h2>
-        <strong id="rating"></strong>
-        <div id="rank" class="rank" hidden></div>
         <div id="field" class="field" role="list" aria-label="Your cornfield: one stalk per round"></div>
-        <p id="dug"></p>
-        <details class="details"><summary>Round details</summary><ol id="log"></ol></details>
-        <pre id="share-preview" class="share-preview" aria-label="Your share text"></pre>
+        <div id="curve" class="curve" hidden></div>
         <div class="row">
           <button id="share" type="button" class="share-btn">Share results</button>
-          <button type="button" data-calendar>Past fields</button>
+          <button type="button" data-dialog="leaders" class="daily-only">Leaderboard</button>
+        </div>
+        <div class="harvest">
+          <h3>The Harvest</h3>
+          <p class="harvest-hint">Tap a round to see every answer.</p>
+          <ol id="log" class="harvest-list"></ol>
+        </div>
+        <div class="row">
+          <button type="button" data-calendar>Past Fields</button>
           <button type="button" data-suggest>Suggest a question</button>
         </div>
-        <button class="primary" id="again">Play again</button>
+        <p id="next-field" class="next-field" hidden></p>
+        <button class="primary" id="again" hidden>Play again</button>
       </div>
     </section>
     <img src="assets/squirrel.png" alt="Pixel squirrel in a navy and orange Illini scarf and beanie">
   </main>
   <dialog id="rules" aria-labelledby="guide">
     <h2 id="guide" tabindex="-1" autofocus>How to play</h2>
-    <p class="lede">Every answer is a seed <span aria-hidden="true" data-px="sprout"></span><br>The rarer it is, the taller it grows.<br><b>Can you grow a Cornion?</b></p>
+    <p class="lede">Every answer is a seed <span aria-hidden="true" data-px="sprout"></span><br>The rarer it is, the taller it grows.<br><b>Can you grow a Cornillion?</b></p>
     <ul class="howto">
-      <li><span aria-hidden="true" data-px="timer"></span><p><b>7 questions, 25 seconds each.</b> Name anything that fits.</p></li>
+      <li><span aria-hidden="true" data-px="timer"></span><p><b>5 questions, 25 seconds each.</b> Name anything that fits.</p></li>
     </ul>
     <ol class="tiers" aria-label="Scoring">
       <li data-tier="plankton"><span aria-hidden="true" data-px="popcorn"></span><b>Popcorn</b><em>Everybody planted this</em><strong>10</strong></li>
       <li data-tier="schooler"><span aria-hidden="true" data-px="knee"></span><b>Knee-High</b><em>A respectable sprout</em><strong>30</strong></li>
       <li data-tier="rare"><span aria-hidden="true" data-px="stalk"></span><b>Sky-High</b><em>Taller than the Alma</em><strong>60</strong></li>
       <li data-tier="deep_cut"><span aria-hidden="true" data-px="bell"></span><b>Bell Tower</b><em>Up with the Altgeld chimes</em><strong>85</strong></li>
-      <li data-tier="krillion"><span aria-hidden="true" data-px="corn"></span><b>CORNION</b><em>One per question. Legendary.</em><strong>100</strong></li>
+      <li data-tier="krillion"><span aria-hidden="true" data-px="corn"></span><b>CORNILLION</b><em>One per question. Legendary.</em><strong>100</strong></li>
     </ol>
     <ul class="howto">
-      <li class="daily-only"><span aria-hidden="true" data-px="calendar"></span><p><b>Same field for everyone</b>, new one at midnight (Central).</p></li>
+      <li class="daily-only"><span aria-hidden="true" data-px="calendar"></span><p><b>Same Field for everyone</b>, new one at midnight (Central).</p></li>
     </ul>
     <form method="dialog"><button class="primary">Got it</button></form>
   </dialog>
@@ -121,14 +138,27 @@
     </div>
     <div class="cal-week" aria-hidden="true"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div>
     <div class="cal-grid" id="cal-grid"></div>
-    <p class="cal-key"><span class="k played"></span> played <span class="k today"></span> today <span class="k open"></span> tap to play</p>
+    <p class="cal-note" id="cal-note" hidden></p>
+    <p class="cal-key"><span class="k played"></span> played <span class="k today"></span> today</p>
     <form method="dialog"><button class="primary">Close</button></form>
+  </dialog>
+  <dialog id="name-dialog" aria-labelledby="name-title">
+    <form id="name-form" class="name-form">
+      <h2 id="name-title">What should we call you?</h2>
+      <p>Your name shows on the daily leaderboard. You can change it any time in the menu.</p>
+      <input id="name-input" maxlength="20" placeholder="Nickname" autocomplete="nickname" aria-describedby="name-msg">
+      <p id="name-msg" class="name-msg" aria-live="polite"></p>
+      <div class="row">
+        <button type="button" id="name-skip">Skip</button>
+        <button type="submit" class="primary">Save</button>
+      </div>
+    </form>
   </dialog>
   <dialog id="leaders" aria-labelledby="ranking">
     <h2 id="ranking">Leaderboard</h2>
-    <div id="lb-me" class="rank"></div>
+    <p id="lb-me" class="lb-me"></p>
     <ol id="lb-list" class="lb"><li>Loading…</li></ol>
-    <small>Ranked by your average over your last 10 games<span class="daily-only"> (first play of each day’s field; practice and replays don’t count)</span>. Play 3 games to place.</small>
+    <small class="daily-only">Today’s Field only: your first play counts. A new board starts at midnight (Central).</small>
     <form id="lb-name-form" class="lb-name">
       <label for="lb-name">Show me as</label>
       <input id="lb-name" maxlength="20" placeholder="Nickname (optional)" autocomplete="nickname">

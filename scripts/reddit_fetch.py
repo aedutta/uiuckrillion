@@ -2,7 +2,7 @@
 
 Setup (once, done by a person, not by a script):
   1. Signed in to Reddit, open https://www.reddit.com/prefs/apps -> "create another app...".
-     Type: script. Name: anything (e.g. cornion-research). Redirect uri: http://localhost:8080 (unused).
+     Type: script. Name: anything (e.g. cornillion-research). Redirect uri: http://localhost:8080 (unused).
      Reddit may ask you to accept its Data API terms or request access first.
   2. Put the two values in environment variables (never in the repo):
        PowerShell:  $env:REDDIT_CLIENT_ID = "the id under the app name"
@@ -30,7 +30,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, '.cache')
 OUT = os.path.join(CACHE, 'reddit')
-UA = 'script:cornion-campus-trivia-research:0.1'
+UA = 'script:cornillion-campus-trivia-research:0.1'
 PAUSE = 1.1  # stay well under the free tier's rate limit
 
 

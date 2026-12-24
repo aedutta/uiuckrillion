@@ -1,4 +1,4 @@
-// Plans the daily fields: which 7 prompts each day gets, saved to prompts/schedule.json.
+// Plans the daily fields: which 5 prompts each day gets, saved to prompts/schedule.json.
 //
 // The game plays a day's scheduled prompts, so adding or removing prompts never changes a day players have
 // already seen. Days through tomorrow (Central time) are locked and kept as they are; every later day is
@@ -7,7 +7,9 @@
 //
 // How a day is filled: prompts never played yet go first, then any prompt that has waited too long, then a
 // random pick weighted toward prompts that haven't been played in a while. A prompt never repeats within
-// a few days, and at most 2 prompts from the same group (GROUPS in game.js: food, people, places) share a day.
+// a few days, and a day never has two prompts from the same category (prompts/categories.json, the "category"
+// in each prompt file) or the same group (GROUPS in game.js: food, people, places, which cut across categories,
+// e.g. professors and athletes are both "people").
 //
 // Run after adding or removing prompts, and before the schedule runs out (tests/schedule.test.js warns):
 //   node scripts/schedule.js [days ahead, default 120]
@@ -18,9 +20,10 @@ const path = require('path')
 
 const ROOT = path.join(__dirname, '..')
 const FILE = path.join(ROOT, 'prompts', 'schedule.json')
-const ROUNDS = 7
+const ROUNDS = 5
 const AHEAD = Number(process.argv[2]) || 120
-const PER_GROUP = 2
+const PER_GROUP = 1
+const PER_CATEGORY = 1
 
 const dayOf = iso => Math.round(Date.parse(`${iso}T00:00:00Z`) / 864e5)
 const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
@@ -35,6 +38,7 @@ const gameSrc = fs.readFileSync(path.join(ROOT, 'game.js'), 'utf8')
 const groupsSrc = (gameSrc.match(/const GROUPS = (\[[\s\S]*?\n {2}\])/) || [])[1]
 const GROUPS = groupsSrc ? Function(`return ${groupsSrc}`)() : []
 const groupOf = key => GROUPS.findIndex(g => g.includes(key))
+const CATEGORY = Object.fromEntries(manifest.map(k => [k, JSON.parse(fs.readFileSync(path.join(ROOT, 'prompts', `${k}.json`), 'utf8')).category || '']))
 
 const old = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')).days || {} : {}
 const days = {}
@@ -50,14 +54,18 @@ const OVERDUE = cycle * 2                                         // waited this
 function planDay(day) {
   const age = k => (k in last ? day - last[k] : Infinity)
   const picks = []
-  const fits = k => !picks.includes(k) && (groupOf(k) < 0 || picks.filter(p => groupOf(p) === groupOf(k)).length < PER_GROUP)
+  const fits = k => !picks.includes(k) &&
+    (groupOf(k) < 0 || picks.filter(p => groupOf(p) === groupOf(k)).length < PER_GROUP) &&
+    (!CATEGORY[k] || picks.filter(p => CATEGORY[p] === CATEGORY[k]).length < PER_CATEGORY)
   const take = list => { for (const k of list) if (picks.length < ROUNDS && fits(k)) picks.push(k) }
   const shuffled = list => list.map(k => [Math.random(), k]).sort((a, b) => a[0] - b[0]).map(x => x[1])
   take(shuffled(manifest.filter(k => age(k) === Infinity)))
   take(manifest.filter(k => age(k) >= OVERDUE && age(k) !== Infinity).sort((a, b) => age(b) - age(a)))
   // Weighted pick without replacement: key = rand^(1/weight), largest first; weight grows with age.
   take(manifest.filter(k => age(k) >= MIN_GAP).map(k => [Math.pow(Math.random(), 1 / (age(k) ** 2)), k]).sort((a, b) => b[0] - a[0]).map(x => x[1]))
-  // Small bank or tight groups: relax the rules rather than play fewer than 7.
+  // Not enough rested prompts in the missing categories: allow a sooner repeat before mixing categories.
+  take(manifest.filter(k => age(k) > 0).sort((a, b) => age(b) - age(a)))
+  // Small bank or tight groups: relax the rules rather than play fewer than 5.
   for (const k of manifest.slice().sort((a, b) => age(b) - age(a))) if (picks.length < ROUNDS && !picks.includes(k)) picks.push(k)
   return picks
 }

@@ -24,8 +24,10 @@
  *
  * GET ?view=stats    per prompt: distinct players who played it, who gave a matched answer, and how many gave each answer.
  *                    The game uses it to re-tier answers by what players really type (crowd.js).
- * GET ?view=leaders  leaderboard: players with 3+ daily games since launch, ranked by their average over their last 10.
- * Both are counts only (no ids, no typed text) and are cached for a few minutes.
+ * GET ?view=leaders&day=YYYY-MM-DD  that day's leaderboard (default: today, Central): each player's first game of
+ *                    the day's field, played on that day, highest score first. Returns the top 50 (short id, nickname,
+ *                    points, emoji grid) plus every score of the day, so the game can say "#12 of 340".
+ * Both are cached for a minute or more and carry no typed text.
  *
  * The endpoint is public, so this keeps only known fields, trims them, and caps how many rows one
  * minute can add. Review rows before adding anything to the answer lists.
@@ -48,7 +50,15 @@ function doPost(e) {
   try { item = JSON.parse(e.postData.contents) } catch (err) { return reply('bad json') }
   const tab = TYPES[item.type]
   if (!tab) return reply('unknown type')
+  // Check the name as typed and as cleaned: cleaning drops ! $ @ +, which can spell a blocked word (sh!t).
+  const typedName = String(item.name || '')
   if (item.name) item.name = String(item.name).replace(/[^A-Za-z0-9 _.\-]/g, '').trim().slice(0, 20)
+  if (item.name && (nameBlocked(item.name) || nameBlocked(typedName))) item.name = ''
+  // A game is 5 rounds of at most 100 points; anything else was not sent by the game.
+  if (item.type === 'game') {
+    const pts = Number(item.pts)
+    if (!Number.isInteger(pts) || pts < 0 || pts > MAX_GAME_PTS) return reply('bad score')
+  }
 
   const cache = CacheService.getScriptCache()
   const bucket = 'n' + Math.floor(Date.now() / 60000)
@@ -80,24 +90,104 @@ function doPost(e) {
 // Only public-beta rows count toward stats and the leaderboard; earlier playtest rows stay in the sheet.
 const COUNT_BUILD_PREFIX = 'beta'
 const SKIP_PLAYERS = { 'test-setup': true }
-// Nicknames containing any of these are shown as "Squirrel xxxx" instead.
-const BLOCKED_NAME = /fuck|shit|bitch|cunt|nigg|fag|retard|whore|slut|dick|cock|pussy|porn|nazi|hitler|rape|penis|vagina|cum|sex|kkk/i
-const PLACEMENT_GAMES = 3
-// Leaderboard season: only games this sheet received from launch (midnight Central, December 25, 2026) count,
-// and only daily-field games (the game sends a game row only for the first play of each day's field). Playtest
-// games stay in the sheet but don't rank. Crowd stats (stats) still use every round, playtests included.
+// Inappropriate nicknames are dropped when a row arrives and hidden on the leaderboard ("Anonymous Squirrel").
+// The block below is a copy of the one in names.js (the game's check); tests/names.test.js keeps them identical.
+// --- shared with scripts/feedback_apps_script.gs: start ---
+// Blocked anywhere in the name, even inside a longer word.
+const NAME_ANYWHERE = [
+  // profanity
+  'fuck', 'fvck', 'phuck', 'fck', 'fukker', 'fuking', 'fukin', 'bullshit', 'horseshit', 'dipshit', 'shithead', 'shitface',
+  'shitty', 'shitter', 'shitlord', 'shitpost', 'shitbag', 'holyshit', 'shyt', 'cunt', 'kunt', 'bitch', 'biatch', 'btch',
+  'bastard', 'asshole', 'arsehole', 'azzhole', 'asshat', 'asswipe', 'jackass', 'dumbass', 'fatass', 'dickhead',
+  'cocksucker', 'douche', 'twat', 'wanker', 'bollock', 'whore', 'slut', 'skank',
+  // sexual
+  'porn', 'dildo', 'vibrator', 'jizz', 'jizm', 'cumshot', 'cumslut', 'blowjob', 'handjob', 'rimjob', 'footjob',
+  'deepthroat', 'bukkake', 'creampie', 'gangbang', 'threesome', 'orgasm', 'masturbat', 'ejaculat', 'erection',
+  'penis', 'vagina', 'clitoris', 'scrotum', 'testicle', 'ballsack', 'butthole', 'buttplug', 'pussy', 'titties',
+  'boobies', 'sperm', 'queef', 'hentai', 'milf', 'dilf', 'onlyfans', 'fetish', 'bdsm', 'molest', 'pedophil',
+  'paedophil', 'incest', 'bestiality', 'beastiality', 'zoophil', 'necrophil', 'lolicon',
+  // slurs
+  'nigg', 'faggot', 'fagot', 'retard', 'wetback', 'jigaboo', 'porchmonkey', 'raghead', 'towelhead', 'zipperhead',
+  // hate and harm
+  'hitler', 'kkk', 'kukluxklan', 'klansman', 'siegheil', 'whitepower', 'whitepride', 'whitesupremac', 'killyourself',
+  'suicide', 'terrorist', 'xxx',
+]
+// Blocked as a whole word (plus s/es/z), or run together with an insult prefix/suffix (bigdick, cumlover).
+const NAME_WORDS = [
+  'fuk', 'fuq', 'fkn', 'fking', 'shit', 'crap', 'piss', 'pissed', 'ass', 'arse', 'prick', 'wank', 'bugger', 'slag', 'hoe',
+  'thot', 'hooker', 'pimp', 'stripper', 'dick', 'dck', 'cock', 'cum', 'sex', 'sexy', 'tit', 'titty', 'boob', 'boner',
+  'anal', 'anus', 'semen', 'nude', 'naked', 'horny', 'bondage', 'rape', 'raped', 'rapist', 'raping', 'rapey', 'pedo',
+  'fag', 'homo', 'dyke', 'tranny', 'negro', 'kike', 'kyke', 'chink', 'gook', 'spic', 'beaner', 'coon', 'paki',
+  'nazi', 'kys',
+]
+const NAME_PREFIXES = ['big', 'my', 'ur', 'your', 'suck', 'suckmy', 'eat', 'eatmy', 'lick', 'lickmy', 'huge', 'fat',
+  'small', 'tiny', 'hairy', 'wet', 'hard', 'hot', 'mr', 'lil', 'the', 'i', 'im', 'iam', 'ilove', 'ilike']
+const NAME_SUFFIXES = ['s', 'es', 'z', 'head', 'face', 'hole', 'lover', 'licker', 'sucker', 'slayer', 'master', 'king',
+  'queen', 'boy', 'girl', 'man', 'men', 'god', 'toy', 'slave', 'bag', 'wad']
+// Real names and words that contain a blocked spelling; removed before checking.
+const NAME_ALLOWED = ['therapist', 'scunthorpe', 'penistone', 'niggli']
+const NAME_LEET = { '0': 'o', '3': 'e', '4': 'a', '5': 's', '7': 't', '8': 'b', '9': 'g', '@': 'a', '$': 's', '!': 'i', '+': 't' }
+// Each letter may be stretched (fuuuck); a doubled letter must stay doubled (nigg, not Niger).
+function namePattern(term) { return term.replace(/(.)\1*/g, run => run[0] + '{' + run.length + ',}') }
+const NAME_ANY_RE = new RegExp(NAME_ANYWHERE.map(namePattern).join('|'))
+const NAME_WORD_GROUP = '(?:' + NAME_WORDS.map(namePattern).join('|') + ')'
+const NAME_WORD_RE = new RegExp('^' + NAME_WORD_GROUP + '(?:s|es|z)?$')
+const NAME_JOINED_RE = new RegExp('^(?:' + NAME_PREFIXES.join('|') + ')?' + NAME_WORD_GROUP + '(?:' + NAME_SUFFIXES.join('|') + ')?$')
+function nameBlocked(text) {
+  const raw = String(text || '')
+  if (/14\W*88/.test(raw)) return true   // white-supremacist code
+  // "1" can stand for i or l: try both.
+  for (const one of ['i', 'l']) {
+    const plain = s => {
+      let t = s.toLowerCase().replace(/[0-9@$!+]/g, c => (c === '1' ? one : NAME_LEET[c] || ''))
+      t = t.replace(/[^a-z]/g, '')
+      for (const ok of NAME_ALLOWED) t = t.split(ok).join('')
+      return t
+    }
+    // Words: split on spaces, punctuation and camelCase, with and without splitting at digits;
+    // runs of single letters join up ("B I G D I C K" -> "bigdick").
+    const spaced = raw.replace(/([a-z])([A-Z])/g, '$1 $2')
+    const words = []
+    for (const parts of [spaced.split(/[^A-Za-z0-9@$!+]+/), spaced.split(/[^A-Za-z]+/)]) {
+      let run = ''
+      for (const part of parts) {
+        const w = plain(part)
+        if (!w) continue
+        if (w.length === 1) { run += w; continue }
+        if (run) { words.push(run); run = '' }
+        words.push(w)
+      }
+      if (run) words.push(run)
+    }
+    const all = plain(raw)
+    if (NAME_ANY_RE.test(all) || NAME_JOINED_RE.test(all)) return true
+    if (words.some(w => NAME_ANY_RE.test(w) || NAME_WORD_RE.test(w) || NAME_JOINED_RE.test(w))) return true
+  }
+  return false
+}
+// --- shared with scripts/feedback_apps_script.gs: end ---
+const MAX_GAME_PTS = 500   // 5 rounds x 100
+// Daily leaderboards: only games this sheet received from launch (midnight Central, December 25, 2026) count,
+// and only games of the day's field played on that day (mode "daily"; the game sends a game row only for the
+// first play of each day's field). Playtest games stay in the sheet but don't rank. Crowd stats (stats) still
+// use every round, playtests included.
 const LEADERBOARD_FROM = new Date('2026-12-25T06:00:00Z')
-const RANKED_MODES = { daily: true, archive: true }
-const RANK_WINDOW = 10
+const BOARD_SIZE = 50
 
 function doGet(e) {
   const view = (e && e.parameter && e.parameter.view) || ''
   if (view !== 'stats' && view !== 'leaders') return reply('ok')
+  let day = ''
+  if (view === 'leaders') {
+    day = String(e.parameter.day || '')
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) day = Utilities.formatDate(new Date(), 'America/Chicago', 'yyyy-MM-dd')
+  }
+  const key = view === 'leaders' ? 'leaders:' + day : view
   const cache = CacheService.getScriptCache()
-  const hit = cache.get(view)
+  const hit = cache.get(key)
   if (hit) return json(hit)
-  const out = JSON.stringify(view === 'stats' ? stats() : leaders())
-  try { cache.put(view, out, view === 'stats' ? 600 : 120) } catch (err) {} // values over 100 KB just skip the cache
+  const out = JSON.stringify(view === 'stats' ? stats() : leaders(day))
+  try { cache.put(key, out, view === 'stats' ? 600 : 60) } catch (err) {} // values over 100 KB just skip the cache
   return json(out)
 }
 
@@ -133,24 +223,30 @@ function stats() {
   return { updated: new Date().toISOString(), prompts: prompts }
 }
 
-function leaders() {
-  const by = {}
+function leaders(day) {
+  // Sheets turns a "2026-12-25" cell into a date; read it back in the sheet's own time zone.
+  const tz = SpreadsheetApp.getActiveSpreadsheet().getSpreadsheetTimeZone()
+  const dayOf = v => (v instanceof Date ? Utilities.formatDate(v, tz, 'yyyy-MM-dd') : String(v).slice(0, 10))
+  const first = {}   // player -> their first game of the day
   for (const r of rows('games')) {
-    if (!r.player || !RANKED_MODES[r.mode] || !(new Date(r.received) >= LEADERBOARD_FROM)) continue
-    const p = by[r.player] || (by[r.player] = { pts: [], name: '' })
-    p.pts.push(Number(r.pts) || 0)
-    if (r.name) p.name = BLOCKED_NAME.test(String(r.name).replace(/[^a-z]/gi, '')) ? '' : String(r.name)
+    if (!r.player || r.mode !== 'daily' || dayOf(r.day) !== day) continue
+    const at = new Date(r.received)
+    if (!(at >= LEADERBOARD_FROM)) continue
+    const pts = Number(r.pts)
+    if (!(pts >= 0 && pts <= MAX_GAME_PTS)) continue
+    if (first[r.player] && first[r.player].at <= at) continue
+    const name = r.name && !nameBlocked(String(r.name)) ? String(r.name) : ''
+    first[r.player] = { at: at, id: String(r.player).slice(0, 8), name: name, pts: pts, grid: String(r.note || '') }
   }
-  const list = []
-  for (const id in by) {
-    const p = by[id]
-    if (p.pts.length < PLACEMENT_GAMES) continue
-    const recent = p.pts.slice(-RANK_WINDOW)
-    const avg = recent.reduce((x, y) => x + y, 0) / recent.length
-    list.push({ id: String(id).slice(0, 8), name: p.name, avg: Math.round(avg), best: Math.max.apply(null, p.pts), games: p.pts.length })
+  // Highest score first; on a tie, whoever finished first.
+  const list = Object.keys(first).map(k => first[k]).sort((x, y) => y.pts - x.pts || x.at - y.at)
+  return {
+    updated: new Date().toISOString(),
+    day: day,
+    players: list.length,
+    top: list.slice(0, BOARD_SIZE).map(p => ({ id: p.id, name: p.name, pts: p.pts, grid: p.grid })),
+    scores: list.map(p => p.pts),
   }
-  list.sort((x, y) => y.avg - x.avg || y.games - x.games)
-  return { updated: new Date().toISOString(), players: list.length, top: list.slice(0, 50) }
 }
 
 function json(text) {
