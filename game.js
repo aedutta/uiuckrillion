@@ -7,6 +7,9 @@
   const CFG = window.GAME_CONFIG || {}
   // Post plays and reports to the sheet? config.js turns this off on localhost; reads (stats, leaderboard) still work.
   const SEND = !!CFG.feedbackUrl && CFG.send !== false
+  // The game's own API (Cloudflare Pages Functions). config.js decides when to use it (off on plain local dev).
+  const SEND_API = !!CFG.apiUrl && CFG.sendApi === true
+  const READ_API = !!CFG.apiUrl && CFG.readApi === true
   const Sound = window.GameSound || { isOn: () => false, toggle() {}, unlock() {}, go() {}, tick() {}, nope() {}, maybe() {}, plant() {}, grow() {}, reveal() {}, done() {} }
 
   const SECONDS = 25
@@ -124,11 +127,18 @@
   })()
   function fetchJSON(view, params = '', ms = 6000) {
     if (MOCK && view === 'leaders') return Promise.resolve(Results.mockLeaders((params.match(/day=([\d-]+)/) || [])[1] || ''))
-    if (!CFG.feedbackUrl) return Promise.resolve(null)
-    const ctl = new AbortController()
-    const t = setTimeout(() => ctl.abort(), ms)
-    return fetch(`${CFG.feedbackUrl}?view=${view}${params}`, { signal: ctl.signal })
-      .then(r => (r.ok ? r.json() : null)).catch(() => null).finally(() => clearTimeout(t))
+    const get = url => {
+      const ctl = new AbortController()
+      const t = setTimeout(() => ctl.abort(), ms)
+      return fetch(url, { signal: ctl.signal })
+        .then(r => (r.ok ? r.json() : null)).catch(() => null).finally(() => clearTimeout(t))
+    }
+    const sheet = () => (CFG.feedbackUrl ? get(`${CFG.feedbackUrl}?view=${view}${params}`) : null)
+    // The leaderboard comes from the game's database (functions/api/leaders.js); the sheet is the fallback.
+    if (view === 'leaders' && CFG.apiUrl && READ_API) {
+      return get(`${CFG.apiUrl}/leaders?${params.replace(/^&/, '')}`).then(d => (d && Array.isArray(d.scores) ? d : sheet()))
+    }
+    return Promise.resolve(sheet())
   }
   // Localhost only: ?mock=1 makes the daily leaderboard and score curve use made-up players instead of the sheet,
   // to see what they look like with a crowd (e.g. ?day=2026-12-25&mock=1). The same day always gets the same crowd.
@@ -214,10 +224,17 @@
 
   // Anonymous play log: every round's guesses and final answer, so tiers can come from real answers.
   function track(type, data) {
-    if (!SEND) return
+    if (!SEND && !SEND_API) return
     const item = { type, player: PLAYER, mode, day: mode === 'archive' ? isoOf(playDay) : TODAY, build: CFG.build || 'dev', at: new Date().toISOString(), ...data }
     for (const k of Object.keys(item)) if (typeof item[k] === 'string') item[k] = item[k].slice(0, 400)
-    fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) }).catch(() => {})
+    postApi(item)
+    if (SEND) fetch(CFG.feedbackUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(item) }).catch(() => {})
+  }
+  // The game's own database (functions/api/log.js on Cloudflare): scores, names, rounds. The sheet still gets a copy.
+  function postApi(item) {
+    if (!SEND_API) return Promise.resolve(false)
+    return fetch(`${CFG.apiUrl}/log`, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(item) })
+      .then(r => r.ok).catch(() => false)
   }
 
   // ---------- the field you see during a round ----------
@@ -276,9 +293,14 @@
   async function load() {
     // no-cache: answer lists change often, so always check for a newer copy (cheap 304 if unchanged).
     const planned = fetch('prompts/schedule.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null)
-    const manifest = await (await fetch('prompts/manifest.json', { cache: 'no-cache' })).json()
-    const files = await Promise.all(manifest.prompts.map(k =>
-      fetch(`prompts/${k}.json`, { cache: 'no-cache' }).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))
+    // One file with every prompt (scripts/bundle.js, built on each deploy); without it, one file per prompt.
+    const bundle = await fetch('prompts/bundle.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null)
+    let files = bundle && Array.isArray(bundle.prompts) ? bundle.prompts : null
+    if (!files) {
+      const manifest = await (await fetch('prompts/manifest.json', { cache: 'no-cache' })).json()
+      files = await Promise.all(manifest.prompts.map(k =>
+        fetch(`prompts/${k}.json`, { cache: 'no-cache' }).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))
+    }
     all = bank = files.filter(d => d && d.answers && d.answers.length)
     schedule = ((await planned) || {}).days || null
     KrillionMatcher.shareAliases(all)
@@ -709,6 +731,7 @@
   async function sendFeedback(payload) {
     const item = { ...payload, player: PLAYER, mode, day: TODAY, build: CFG.build || 'dev', at: new Date().toISOString() }
     for (const k of Object.keys(item)) if (typeof item[k] === 'string') item[k] = item[k].slice(0, 400)
+    const toApi = postApi(item)
     if (SEND) {
       try {
         // text/plain + no-cors: a "simple" request Apps Script accepts without a CORS preflight.
@@ -716,6 +739,7 @@
         return 'sent'
       } catch (_) { /* offline: fall through and keep it */ }
     }
+    if (await toApi) return 'sent'
     const q = readQueue(); q.push(item); saveQueue(q)
     return 'saved'
   }
@@ -1158,6 +1182,8 @@
   const cleanName = text => String(text || '').replace(/[^A-Za-z0-9 _.\-]/g, '').trim().slice(0, 20)
   const badName = (name, typed = name) => !!window.NameFilter && (NameFilter.blocked(typed) || NameFilter.blocked(name))
   const ANON = 'Anonymous Squirrel'
+  // The database keeps each player's latest name, so a new name shows on every board right away.
+  const saveNameOnline = name => postApi({ type: 'name', player: PLAYER, name, build: CFG.build || 'dev' })
   const nm = { dialog: $('name-dialog'), form: $('name-form'), input: $('name-input'), msg: $('name-msg'), skip: $('name-skip') }
   let afterName = null
   function askName(then) {
@@ -1173,6 +1199,7 @@
     if (!name) { nm.msg.textContent = 'Type a name, or press Skip.'; return }
     if (badName(name, nm.input.value)) { nm.msg.textContent = 'Pick a different name.'; return }
     store.set('name', name)
+    saveNameOnline(name)
     nm.dialog.close()
   })
   nm.skip.addEventListener('click', () => nm.dialog.close())
@@ -1332,9 +1359,10 @@
     }
     lb.name.value = name
     store.set('name', name)
+    const online = saveNameOnline(name)
     store.set('nameAsked', '1')
     paintMenuName()
-    lb.form.querySelector('button').textContent = name ? 'Saved! Shows after your next game' : 'Saved'
+    online.then(ok => { lb.form.querySelector('button').textContent = name && !ok ? 'Saved! Shows after your next game' : 'Saved!' })
     setTimeout(() => { lb.form.querySelector('button').textContent = 'Save' }, 2500)
   })
   document.querySelectorAll('[data-dialog]').forEach(b =>

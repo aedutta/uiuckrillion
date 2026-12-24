@@ -4,6 +4,8 @@ window.GAME_CONFIG = {
   // web-app URL here (see scripts/feedback_apps_script.gs). While empty, nothing is logged and
   // reports stay on the player's device.
   feedbackUrl: 'https://script.google.com/macros/s/AKfycbw27SJLcrLz8D9vIbt0P-FAO5aBkpIllxAXcQs_dpbih9FrSp-9OASPJ_-Cs0hhRHA/exec',
+  // The game's own API on Cloudflare (functions/api/): the database for scores, names and the daily leaderboard.
+  apiUrl: '/api',
   // Sent with every report so we know which answer lists a player was looking at.
   // The sheet's leaderboard counts only builds starting with "beta", so playtest rows
   // from before launch are kept but ignored.
@@ -24,6 +26,10 @@ window.GAME_CONFIG = {
   var h = location.hostname
   var local = h === 'localhost' || h === '127.0.0.1' || h === '[::1]' || /\.localhost$/.test(h)
   cfg.local = local
-  cfg.send = !local || new URLSearchParams(location.search).get('send') === '1'
+  var q = new URLSearchParams(location.search)
+  cfg.send = !local || q.get('send') === '1'
+  // The API only exists on Cloudflare (or under `npx wrangler pages dev`): ?api=1 uses it locally, without the sheet.
+  cfg.sendApi = !local || q.get('api') === '1'
+  cfg.readApi = !local || q.get('api') === '1'
   if (!cfg.send) console.info('Local dev: plays and reports are not sent to the sheet (add ?send=1 to send).')
 })(window.GAME_CONFIG)

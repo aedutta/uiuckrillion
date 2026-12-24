@@ -1,0 +1,91 @@
+// POST /api/log: the game's play log (same items the Apps Script sheet gets).
+//   game     a finished game. Only the first game of each day's field per player is kept; daily games
+//            from today or yesterday (Central) count toward that day's leaderboard and score curve.
+//   round    one round: final answer, tier, time, and up to 30 guesses
+//   name     a player saved a leaderboard name (shows on every board right away)
+//   missing_answer, wrong_match, prompt_idea, rating   reports for the team
+// The endpoint is public: everything is checked, trimmed and capped. Bad items get 400; nothing is echoed back.
+import { setup, centralDay, addDays, isDay, isPlayer, str, int, cleanName, MAX_GAME_PTS } from '../../server/db.js'
+
+const MODES = { daily: true, archive: true, practice: true }
+const REPORTS = { missing_answer: true, wrong_match: true, prompt_idea: true, rating: true }
+const GUESS_FIELDS = ['guess', 'result', 'matched', 'outcome', 'ms']
+const MAX_BODY = 32 * 1024
+
+export async function onRequestPost({ request, env }) {
+  const text = await request.text()
+  if (text.length > MAX_BODY) return new Response('too big', { status: 413 })
+  let item
+  try { item = JSON.parse(text) } catch (_) { return new Response('bad json', { status: 400 }) }
+  if (!item || typeof item !== 'object' || !isPlayer(item.player)) return new Response('bad item', { status: 400 })
+
+  const db = env.DB
+  await setup(db)
+  const now = Date.now()
+  const player = item.player
+  const build = str(item.build, 40)
+
+  if (item.type === 'name') {
+    await savePlayerName(db, player, item.name, now)
+    return new Response(null, { status: 204 })
+  }
+
+  if (item.type === 'game') {
+    const pts = Number(item.pts)
+    const mode = str(item.mode, 20)
+    const day = str(item.day, 10)
+    if (!Number.isInteger(pts) || pts < 0 || pts > MAX_GAME_PTS || !MODES[mode] || !isDay(day)) {
+      return new Response('bad game', { status: 400 })
+    }
+    // A daily game ranks only on its own day (yesterday too, for games finished just after midnight).
+    const today = centralDay()
+    const ranked = mode === 'daily' && (day === today || day === addDays(today, -1))
+    const name = cleanName(item.name)
+    const res = await db.prepare(
+      'INSERT OR IGNORE INTO games (player, day, mode, pts, grid, name, build, received) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)')
+      .bind(player, day, ranked ? 'daily' : mode === 'daily' ? 'late' : mode, pts, str(item.note, 40), name, build, now).run()
+    const fresh = res.meta && res.meta.changes > 0
+    const writes = []
+    if (fresh && ranked) {
+      writes.push(db.prepare('INSERT INTO day_scores (day, pts, n) VALUES (?1, ?2, 1) ON CONFLICT (day, pts) DO UPDATE SET n = n + 1')
+        .bind(day, pts))
+    }
+    if (name) writes.push(playerName(db, player, name, now))
+    if (writes.length) await db.batch(writes)
+    return new Response(null, { status: 204 })
+  }
+
+  if (item.type === 'round') {
+    const list = Array.isArray(item.guess_list) ? item.guess_list.slice(0, 30).filter(g => g && typeof g === 'object') : []
+    const guesses = list.map(g => {
+      const o = {}
+      for (const f of GUESS_FIELDS) if (g[f] !== undefined && g[f] !== null && g[f] !== '') o[f] = f === 'ms' ? int(g[f]) : str(g[f], 120)
+      return o
+    })
+    await db.prepare(
+      `INSERT INTO rounds (received, player, mode, day, round, prompt_key, final_answer, tier, pts, ms, guesses, build)
+       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12)`)
+      .bind(now, player, str(item.mode, 20), str(item.day, 10), int(item.round), str(item.prompt_key, 60),
+        str(item.final_answer, 200), str(item.tier, 20), int(item.pts), int(item.ms), JSON.stringify(guesses), build).run()
+    return new Response(null, { status: 204 })
+  }
+
+  if (REPORTS[item.type]) {
+    const data = {}
+    for (const k of ['prompt', 'typed', 'matched', 'note', 'vote', 'mode', 'day', 'build']) if (item[k] !== undefined) data[k] = str(item[k])
+    await db.prepare('INSERT INTO reports (received, type, player, prompt_key, data) VALUES (?1, ?2, ?3, ?4, ?5)')
+      .bind(now, item.type, player, str(item.prompt_key, 60), JSON.stringify(data)).run()
+    return new Response(null, { status: 204 })
+  }
+
+  return new Response('unknown type', { status: 400 })
+}
+
+function playerName(db, player, name, now) {
+  return db.prepare('INSERT INTO players (id, name, updated) VALUES (?1, ?2, ?3) ON CONFLICT (id) DO UPDATE SET name = ?2, updated = ?3')
+    .bind(player, name, now)
+}
+// A saved name replaces the old one; an empty or blocked name clears it (the board shows Anonymous Squirrel).
+async function savePlayerName(db, player, typed, now) {
+  await playerName(db, player, cleanName(typed), now).run()
+}

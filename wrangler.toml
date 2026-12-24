@@ -1,0 +1,17 @@
+# Cloudflare Pages config, read on every deploy from GitHub. The site is the repo root (no build output folder);
+# functions/ holds the API (functions/api/log.js, functions/api/leaders.js), which uses the D1 database bound as DB.
+# Production (branch main) uses "cornillion"; preview branches (feature/corn-beta ...) use "cornillion-preview",
+# so test games never reach the real leaderboard.
+name = "uiuckrillion"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cornillion"
+database_id = "9d3854b0-7119-4b8c-8bef-19e04151a3ca"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "cornillion-preview"
+database_id = "b20b3ffe-0bb3-47c8-99b7-cde7d1a7c813"

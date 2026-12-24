@@ -9,7 +9,7 @@ const read = f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))
 const { categories } = read('categories.json')
 const keys = categories.map(c => c.key)
 // Every prompt file, in the manifest or not: a prompt out of rotation keeps its category for when it comes back.
-const promptFiles = fs.readdirSync(dir).filter(f => f.endsWith('.json') && !['manifest.json', 'schedule.json', 'categories.json'].includes(f))
+const promptFiles = fs.readdirSync(dir).filter(f => f.endsWith('.json') && !['manifest.json', 'schedule.json', 'categories.json', 'bundle.json'].includes(f))
 
 test('categories have unique keys, names and icons', () => {
   assert.equal(new Set(keys).size, keys.length, 'duplicate category key')
