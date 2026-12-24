@@ -225,3 +225,16 @@ test("on wide screens today's top-5 card lines up with the top-right buttons", (
   const card = css.match(/body:not\(\.playing\) #start \.top-today \{[^}]*position: fixed;[^}]*\}/)[0]
   assert.strictEqual(card.match(/; right: ([^;]+);/)[1], pad)
 })
+
+test("the title never runs under today's top-5 card on wide screens", () => {
+  // Card: fixed, right 4vw, 250px wide. Title: centred, half its width is about 2.41em (Jersey, measured).
+  const rule = css.match(/:has\(#start:not\(\[hidden\]\) #top-today:not\(\[hidden\]\)\) h1 \{ font-size: clamp\(64px, min\(11\.5vw, 17vh, \(46vw - 274px\) \/ 2\.45\), 164px\); \}/)
+  assert.ok(rule, 'the title cap is in place while the card shows')
+  for (let w = 1000; w <= 2560; w += 20) {
+    for (const h of [600, 700, 800, 900, 1080, 1440]) {
+      const font = Math.max(64, Math.min(0.115 * w, 0.17 * h, (0.46 * w - 274) / 2.45, 164))
+      const titleRight = w / 2 + 2.41 * font, cardLeft = w - 0.04 * w - 250
+      assert.ok(cardLeft - titleRight >= 16, `${w}x${h}: title ends ${titleRight.toFixed(0)}, card starts ${cardLeft.toFixed(0)}`)
+    }
+  }
+})

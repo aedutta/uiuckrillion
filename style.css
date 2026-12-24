@@ -730,6 +730,9 @@ svg.px { stroke: none; stroke-width: 0; width: 1.15em; height: 1.15em; vertical-
   body:not(.playing) #start .top-today { grid-column: 1 / -1; margin: 8px auto 0; }
 }
 @media (min-width: 1000px) and (min-height: 600px) {
+  /* While the card floats at the top right, the centred title stops short of it: the title's half-width is about
+     2.45em, so its right end (50vw + 2.45em) stays left of the card (100vw - 4vw - 250px) with a 24px gap. */
+  body:not(.playing):has(#start:not([hidden]) #top-today:not([hidden])) h1 { font-size: clamp(64px, min(11.5vw, 17vh, (46vw - 274px) / 2.45), 164px); }
   body:not(.playing) #start .top-today {
     /* right: the header's side padding, so the card lines up with the Past Fields / How to play / Leaderboard row */
     position: fixed; top: 76px; right: 4vw; z-index: 5; width: 250px; margin: 0;
