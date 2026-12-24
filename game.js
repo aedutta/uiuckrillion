@@ -54,24 +54,13 @@
   const TOP = s(ZONES[ZONES.length - 1].to)
 
   const GEM_ONLY_KRILLION = true // only the prompt's gem scores Cornillion
-  // Crowd rarity (crowd.js): once enough players have played a prompt, what they actually typed
-  // decides each answer's tier. Loaded from the sheet's web app; until then the file tiers stand.
-  let crowd = null, lastCrowd = null
-  // The tier an answer scores. No side effects, so the results' answer lists show the same tiers.
-  function crowdOf(p, answer) {
-    const isGem = !!(p.gem && p.gem.name === answer.name)
-    return crowd && window.KrillionCrowd ? KrillionCrowd.crowdTier(answer.name, answer.tier || 'rare', isGem, crowd[p.key]) : null
-  }
+  // The tier an answer scores. Tiers are fixed: they come only from the reviewed prompt file, never from
+  // what players type, so an answer is worth the same to everyone on every day (like Krillion's set bank).
+  // The results' answer lists use this too, so they always match what was scored.
   function tierOf(p, answer) {
-    const c = crowdOf(p, answer)
-    if (c) return c.tier
     if (GEM_ONLY_KRILLION && p.gem && p.gem.name === answer.name) return 'krillion'
     const t = answer.tier || 'rare'
     return GEM_ONLY_KRILLION && t === 'krillion' ? 'deep_cut' : t
-  }
-  function scoreTier(p, answer) {
-    lastCrowd = crowdOf(p, answer)
-    return tierOf(p, answer)
   }
 
   const $ = id => document.getElementById(id)
@@ -190,16 +179,11 @@
     for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(rnd() * (k + 1)); [a[k], a[j]] = [a[j], a[k]] }
     return a
   }
-  // Random draw: tilted toward prompts that few players have tried (so every prompt collects
-  // enough answers to re-tier) and away from ones this player saw recently (so games don't repeat).
+  // Random draw (before launch): tilted away from prompts this player saw recently, so games don't repeat.
   function mySeen() { try { return JSON.parse(store.get('seen') || '{}') } catch (_) { return {} } }
   function drawPrompts(list, count) {
     const seen = mySeen()
-    const weight = q => {
-      const s = crowd && crowd[q.key]
-      const played = s ? (s.played || s.n || 0) : 0
-      return 1 / (1 + played / 25) / (1 + 2 * (seen[q.key] || 0))
-    }
+    const weight = q => 1 / (1 + 2 * (seen[q.key] || 0))
     // Weighted sampling without replacement (each prompt gets key rnd^(1/w); take the largest).
     const picks = list.map(q => ({ q, k: Math.pow(Math.random(), 1 / Math.max(weight(q), 1e-6)) }))
       .sort((a, b) => b.k - a.k).slice(0, count).map(x => x.q)
@@ -289,7 +273,6 @@
     buildWorld()
     // Already played today's field: show its results, every time the site is opened that day.
     if (DAILY && mode === 'daily' && savedDay(DAY)) showSaved(DAY)
-    fetchJSON('stats').then(d => { if (d && d.prompts) crowd = d.prompts })
   }
 
   function paintStart() {
@@ -524,8 +507,7 @@
     live = false
     clearInterval(timer)
     const p = rounds[i]
-    lastCrowd = null
-    const tierKey = answer ? scoreTier(p, answer) : null
+    const tierKey = answer ? tierOf(p, answer) : null
     const t = tierKey ? TIERS[tierKey] : null
     const ft = t ? t.ft : 0
     results.push({ key: p.key, prompt: p.prompt, label: p.label || p.prompt.replace(/^Name (a|an) /i, ''), answer, typed, tier: tierKey, pts: t ? t.pts : 0, ft })
@@ -533,7 +515,6 @@
       prompt_key: p.key, prompt: p.prompt, round: i + 1, typed: typed || '', final_answer: answer ? answer.name : '',
       tier: tierKey || 'miss', pts: t ? t.pts : 0, guesses: attempts.join(' | '), ms: Math.round(performance.now() - roundStart),
       guess_list: guessLog.slice(0, 30),
-      note: lastCrowd ? `crowd tier (${lastCrowd.n} players)` : '',
     })
     grow(p, answer, typed, tierKey, ft)
   }
@@ -654,10 +635,7 @@
     el.rvAnswer.textContent = answer ? answer.name : 'Nothing sprouted this round.'
     el.rvPts.textContent = t ? `+${t.pts} pts` : '+0 pts'
     const bits = []
-    if (t && lastCrowd) {
-      const pct = lastCrowd.share * 100
-      bits.push(`${pct < 1 ? 'Under 1%' : `${Math.round(pct)}%`} of ${lastCrowd.n} players said this.`)
-    } else if (t) bits.push(t.note)
+    if (t) bits.push(t.note)
     const closedNote = p.key in CLOSED_NOTE ? CLOSED_NOTE[p.key] : 'Closed now, but it counts.'
     if (answer && answer.status === 'closed' && closedNote) bits.push(closedNote)
     el.rvNote.textContent = bits.join(' ')

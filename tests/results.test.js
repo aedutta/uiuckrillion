@@ -98,7 +98,7 @@ test('tier points are unchanged and every tier grows to one fixed height', () =>
 test('the page loads the shared modules before game.js', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
   const at = f => html.indexOf(`src="${f}"`)
-  for (const f of ['matcher.js', 'names.js', 'crowd.js', 'results.js', 'layout.js', 'icons.js']) {
+  for (const f of ['matcher.js', 'names.js', 'results.js', 'layout.js', 'icons.js']) {
     assert.ok(at(f) > 0 && at(f) < at('game.js'), `${f} before game.js`)
   }
 })

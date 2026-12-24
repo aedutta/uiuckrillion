@@ -5,7 +5,7 @@ window.GAME_CONFIG = {
   // reports stay on the player's device.
   feedbackUrl: 'https://script.google.com/macros/s/AKfycbw27SJLcrLz8D9vIbt0P-FAO5aBkpIllxAXcQs_dpbih9FrSp-9OASPJ_-Cs0hhRHA/exec',
   // Sent with every report so we know which answer lists a player was looking at.
-  // The sheet's leaderboard and crowd stats count only builds starting with "beta", so playtest rows
+  // The sheet's leaderboard counts only builds starting with "beta", so playtest rows
   // from before launch are kept but ignored.
   build: 'beta-2026-12-24b',
   // true: everyone gets the same 5 prompts each day, with a #number, share text and a calendar of past days.
@@ -16,7 +16,7 @@ window.GAME_CONFIG = {
   launch: '2026-12-25',
 }
 
-// Local dev (scripts/serve.py on localhost): still read the live leaderboard and crowd stats, but send nothing
+// Local dev (scripts/serve.py on localhost): still read the live leaderboard, but send nothing
 // to the sheet, so test games don't count toward them. Reports queue on the device instead. Add ?send=1 to send anyway.
 // Also local only: ?day=YYYY-MM-DD pretends it is that day (Central), to preview launch day or any scheduled field,
 // and ?mock=1 fills the daily leaderboard and score curve with made-up players (results.js mockLeaders).

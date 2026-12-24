@@ -23,7 +23,7 @@
  * optional leaderboard nickname they type (column "name").
  *
  * GET ?view=stats    per prompt: distinct players who played it, who gave a matched answer, and how many gave each answer.
- *                    The game uses it to re-tier answers by what players really type (crowd.js).
+ *                    For the team to see what players type. The game no longer reads it: tiers are fixed in the prompt files.
  * GET ?view=leaders&day=YYYY-MM-DD  that day's leaderboard (default: today, Central): each player's first game of
  *                    the day's field, played on that day, highest score first. Returns the top 50 (short id, nickname,
  *                    points, emoji grid) plus every score of the day, so the game can say "#12 of 340".

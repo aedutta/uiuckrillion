@@ -30,8 +30,7 @@ html.dark {
   --t-plankton: #7bd35f; --t-schooler: #6fcf86; --t-rare: #e6c25a; --t-deep: #8cc0ea;
 }
 html.dark body::before {   /* scripts/make_night_art.py */
-  --art: url("assets/quad-night.png?v=softlight"); --dots: radial-gradient(#ffffffa6 1px, transparent 1.6px);
-  --sky: #04061a, #090d24; background-color: #090d24;
+  --art: url("assets/quad-night.png?v=moonup"); --skyart: url("assets/sky-night.png?v=1"); --top: #040616;
 }
 html.dark .field { background: linear-gradient(transparent calc(100% - 30px), #3f7f30 calc(100% - 30px), #3f7f30 calc(100% - 24px), #4f331c calc(100% - 24px)), linear-gradient(#141f45, #5c76ad 85%); }
 html.dark button:not(.primary):not(.link) { color: var(--text); }
@@ -49,8 +48,9 @@ body {
    - a window wider than the art: full width, a little sky and lawn cropped (anchored at 55%, below)
    - a window a bit taller than the art: full height, the sides cropped, at most a twelfth of the art on
      each side, which keeps Altgeld and the Auditorium dome in view
-   - taller still: the scene stays that size at the bottom and its sky (--sky, plus stars or snow in --dots)
-     carries on above it.
+   - taller still: the scene stays that size at the bottom and a painted sky (--skyart, same width, its bottom
+     row continuing the Quad's top row) carries on above it, up through deep blue into space with stars and
+     planets (scripts/make_sky_art.py). Past its top (screens over ~2.85x taller than wide) the plain --top color.
    Each step meets the next at the same size, so resizing the window never makes the scene jump. */
 body::before {
   content: "";
@@ -58,14 +58,14 @@ body::before {
   inset: 0;
   z-index: -1;
   --art: url("assets/quad.png?v=daylampsoff");
-  --dots: none;
-  --sky: #2f4b90, #5984ce;
+  --skyart: url("assets/sky.png?v=1");
+  --top: #070b24;
   --w: max(100vw, min(166.667vh, 120vw));
-  background-image: var(--art), var(--dots), linear-gradient(var(--sky));
-  background-size: var(--w) auto, 37px 43px, 100% calc(100% - .6 * var(--w) + 2px);
-  background-position: center bottom, 0 0, top;
-  background-repeat: no-repeat, repeat, no-repeat;
-  background-color: #5984ce;
+  background-image: var(--art), var(--skyart);
+  background-size: var(--w) auto, var(--w) auto;
+  background-position: center bottom, center bottom calc(.6 * var(--w) - 2px);
+  background-repeat: no-repeat;
+  background-color: var(--top);
   image-rendering: pixelated;
 }
 header, nav, button, .status, .steps, .status b {
@@ -112,6 +112,9 @@ h1 span { color: var(--orange); }
 .tagline {
   margin: 16px auto clamp(22px, 4vh, 46px);
   font: clamp(20px, 2.1vw, 30px)/1 Jersey, monospace;
+  /* Light with a dark drop like the title: it sits on the sky, which runs from pale sunset to deep space. */
+  color: #fff7df;
+  text-shadow: 2px 2px var(--ink);
 }
 section, dialog {
   width: min(100%, 500px);
@@ -242,8 +245,8 @@ html.dark .seg button[aria-checked="true"] { color: #fff; }
 #sound .mute { display: none; }
 
 /* Christmas edition: html.xmas (Dec 1 – Jan 6, see index.html). Art from scripts/make_snow_art.py */
-html.xmas body::before { --art: url("assets/quad-snow.png?v=daylampsoff"); --dots: radial-gradient(#ffffff8c 1px, transparent 1.6px); }
-html.xmas.dark body::before { --art: url("assets/quad-night-snow.png?v=softlight"); --dots: radial-gradient(#ffffffa6 1px, transparent 1.6px); }
+html.xmas body::before { --art: url("assets/quad-snow.png?v=domesnow"); }   /* same skies: snow is only on the ground */
+html.xmas.dark body::before { --art: url("assets/quad-night-snow.png?v=domesnow"); }
 html.xmas header, html.xmas main { position: relative; z-index: 1; }
 html.xmas header { z-index: 20; }   /* above main, so the ☰ menu opens over the page */
 .snowfall { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
@@ -522,7 +525,7 @@ li b { float: right; }
 }
 
 /* Wider than the art: the scene overflows top and bottom; keep the buildings, not just the lawn. */
-@media (min-aspect-ratio: 5/3) { body::before { background-position: center 55%, 0 0, top; } }
+@media (min-aspect-ratio: 5/3) { body::before { background-position: center 55%, center bottom calc(.6 * var(--w) - 2px); } }
 
 /* Phones: the whole scene full-width at the bottom (Altgeld left, the Auditorium right), sky above it. */
 @media (max-width: 760px) {

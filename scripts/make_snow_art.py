@@ -11,6 +11,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 from PIL import Image
+from sun_glow import sun_glow   # scripts/sun_glow.py
 
 ROOT = Path(__file__).resolve().parent.parent
 A = ROOT / 'assets'
@@ -47,21 +48,24 @@ for y in range(200, H):
         if dp[x, y] in LAWN:
             sp[x, y] = snow_for(dp[x, y])
 
-# Snow caps: wherever something solid has open sky (or lawn-turned-snow) right above it.
+# Snow caps: wherever something solid has open sky (or lawn-turned-snow) right above it. The low sun behind
+# Foellinger and its glow count as sky (scripts/sun_glow.py): otherwise the sun's top edge got snow, which
+# floated in the night sky once the sun is gone. The dome under it gets its snow instead.
+GLOW = sun_glow()
 def open_above(x, y):
     if y == 0:
         return False
     c = dp[x, y - 1]
-    return c in SKY or (y - 1 < HORIZON and c == row_sky.get(y - 1))
+    return c in SKY or (x, y - 1) in GLOW or (y - 1 < HORIZON and c == row_sky.get(y - 1))
 
 for y in range(1, H):
     for x in range(W):
         c = dp[x, y]
-        if c in SKY or (y < HORIZON and c == row_sky.get(y)) or c in LAWN:
+        if c in SKY or (x, y) in GLOW or (y < HORIZON and c == row_sky.get(y)) or c in LAWN:
             continue
         if open_above(x, y):
             sp[x, y] = (250, 252, 255)
-            if y + 1 < H and dp[x, y + 1] not in SKY:
+            if y + 1 < H and dp[x, y + 1] not in SKY and (x, y + 1) not in GLOW:
                 sp[x, y + 1] = (214, 226, 244)
 
 snow.save(A / 'quad-snow.png')

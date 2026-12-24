@@ -41,7 +41,11 @@ const W_EXPR = base.match(/--w:\s*([^;]+);/)[1]
 const artWidth = (vw, vh) => Function('vw', 'vh', 'return ' + W_EXPR
   .replace(/max\(/g, 'Math.max(').replace(/min\(/g, 'Math.min(')
   .replace(/([\d.]+)vw/g, '($1 * vw / 100)').replace(/([\d.]+)vh/g, '($1 * vh / 100)'))(vw, vh)
-const ART = 288 / 480   // assets/quad*.png are 480x288
+// Image sizes straight from the PNG headers (width and height sit at bytes 16-23).
+const pngSize = f => { const b = fs.readFileSync(path.join(__dirname, '..', 'assets', f)); return [b.readUInt32BE(16), b.readUInt32BE(20)] }
+const [QW, QH] = pngSize('quad.png')
+const ART = QH / QW                   // 288 / 480
+const SKY = pngSize('sky.png')[1] / QW   // the painted sky above it, same width
 
 test('the background is pinned to the window, so a long results page never stretches it', () => {
   assert.match(base, /position:\s*fixed/)
@@ -50,8 +54,17 @@ test('the background is pinned to the window, so a long results page never stret
 })
 
 test('the background keeps the art’s shape: width from the formula, height auto', () => {
-  assert.match(base, /background-size:\s*var\(--w\) auto,/)
-  assert.match(base, /calc\(100% - \.6 \* var\(--w\) \+ 2px\)/, 'the sky layer starts where the art ends')
+  assert.match(base, /background-image:\s*var\(--art\), var\(--skyart\);/)
+  assert.match(base, /background-size:\s*var\(--w\) auto, var\(--w\) auto;/, 'art and sky share one width')
+  // The sky sits right on top of the art: its bottom edge is the art's height (.6 of its width) up.
+  assert.ok(Math.abs(ART - 0.6) < 1e-9)
+  assert.match(base, /background-position:\s*center bottom, center bottom calc\(\.6 \* var\(--w\) - 2px\);/)
+})
+
+test('the painted skies are as wide as the Quad art (so they line up pixel for pixel)', () => {
+  for (const f of ['sky.png', 'sky-night.png']) assert.strictEqual(pngSize(f)[0], QW, f)
+  for (const f of ['quad-night.png', 'quad-snow.png', 'quad-night-snow.png']) assert.deepStrictEqual(pngSize(f), [QW, QH], f)
+  assert.deepStrictEqual(pngSize('sky-night.png'), pngSize('sky.png'))
 })
 
 test('the art always spans the window width and the sky fills any gap above it', () => {
@@ -59,7 +72,7 @@ test('the art always spans the window width and the sky fills any gap above it',
     for (const vh of [500, 700, 800, 900, 1100, 1400]) {
       const w = artWidth(vw, vh), h = w * ART
       assert.ok(w >= vw - 1e-6, `${vw}x${vh}: art ${w} narrower than the window`)
-      assert.ok(h >= vh - 1e-6 || vh - h + 2 > 0, `${vw}x${vh}: gap with no sky`)
+      assert.ok(h + SKY * w >= vh, `${vw}x${vh}: the painted sky doesn't reach the top`)
       // Side crop stays small enough to keep Altgeld (left) and the Auditorium (right) on screen.
       assert.ok((w - vw) / 2 / w <= 1 / 12 + 1e-9, `${vw}x${vh}: sides cropped too far`)
       // Windows a bit taller than the art (aspect 5/3 down to 5/3 / 1.2, about 1.39) get full-height art.
@@ -78,16 +91,30 @@ test('resizing never makes the background jump (the formula is continuous)', () 
       assert.ok(Math.abs(artWidth(vw, vh + 1) - artWidth(vw, vh)) <= 1.67, `height ${vh} at ${vw}: jump`)
 })
 
-test('phones show the whole scene full-width', () => {
+test('phones show the whole scene full-width, with painted sky all the way to the top', () => {
   assert.match(css, /@media \(max-width: 760px\) \{\s*body::before \{ --w: 100vw; \}/)
+  // Phones from 320 wide up, including tall ones (19.5:9 and taller).
+  for (const [vw, vh] of [[320, 568], [320, 700], [360, 800], [375, 812], [390, 844], [412, 915], [430, 932], [360, 1000]])
+    assert.ok(vw * ART + vw * SKY >= vh, `${vw}x${vh}: sky runs out`)
+})
+
+test('no plain dot pattern stands in for sky any more', () => {
+  assert.doesNotMatch(css, /--dots/)
 })
 
 test('each theme sets its own art, and only the art layer (so night and snow keep the same shape)', () => {
   for (const sel of ['html.dark body::before', 'html.xmas body::before', 'html.xmas.dark body::before']) {
     const r = rule(sel)
     assert.match(r, /--art:\s*url\(/, sel)
+    if (sel.includes('dark')) assert.match(rule('html.dark body::before'), /--skyart:\s*url\("assets\/sky-night\.png/)
     assert.doesNotMatch(r, /background-image|background-size/, `${sel} must not override the sizing`)
   }
+})
+
+test('the tagline stays readable on the sky: light text with a dark drop', () => {
+  const r = rule('.tagline')
+  assert.match(r, /color:\s*#fff7df/)
+  assert.match(r, /text-shadow:\s*2px 2px var\(--ink\)/)
 })
 
 // ---------- playing a round ----------

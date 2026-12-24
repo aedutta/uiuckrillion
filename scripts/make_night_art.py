@@ -1,7 +1,7 @@
 """Builds assets/quad-night.png (dark mode background) from assets/quad.png.
 
-Night version of the same Quad: navy sky with more stars, the sun behind Foellinger turned into a
-rising moon, Altgeld's windows and Foellinger's portico lit (floodlights fade out, no hard edges), and the
+Night version of the same Quad: navy sky with more stars, the sunset sun behind Foellinger gone and a
+full moon up in the open sky to the upper right (clear of the dome, the clouds and the title), Altgeld's windows and Foellinger's portico lit (floodlights fade out, no hard edges), and the
 lampposts on with warm light around each.
 The day art has the lamps off (scripts/lamps_off_day.py); their unlit glass and frame are lit again here.
 Rerun after editing quad.png:  python scripts/make_night_art.py
@@ -10,6 +10,7 @@ import random
 import sys
 from collections import Counter
 from PIL import Image
+from sun_glow import sun_glow   # scripts/sun_glow.py
 
 src = sys.argv[1] if len(sys.argv) > 1 else 'assets/quad.png'
 dst = sys.argv[2] if len(sys.argv) > 2 else 'assets/quad-night.png'
@@ -39,12 +40,15 @@ def sky_at(y):
     t = min(1, y / HORIZON) ** 1.3
     return tuple(clamp(a + (b - a) * t) for a, b in zip(TOP, LOW))
 
-# Sun disc behind Foellinger becomes the moon.
+inside = lambda b, x, y: b[0] <= x < b[2] and b[1] <= y < b[3]
+
+# The day art's sun sits low behind Foellinger's dome. At night it becomes plain sky, and the moon is drawn
+# whole in open sky instead (MOON_AT), so it isn't hidden behind the dome.
 MOON = {(255, 246, 202): (238, 242, 255), (255, 235, 151): (214, 222, 248), (255, 221, 186): (178, 188, 228),
         (248, 178, 166): (120, 130, 186)}
-MOON_BOX = (355, 105, 445, 170)
-moon_px = [(x, y) for x in range(MOON_BOX[0], MOON_BOX[2]) for y in range(MOON_BOX[1], MOON_BOX[3]) if dp[x, y] in MOON]
-moon_c = (sum(x for x, _ in moon_px) / len(moon_px), sum(y for _, y in moon_px) / len(moon_px)) if moon_px else None
+# The sun and its glow (found in the day art, so the snowy version gets exactly the same area) become plain sky.
+sun_px = sun_glow()
+MOON_AT, MOON_R = (364, 30), 10      # upper right: right of the title, below the header buttons, left of the tree
 
 # Lamps: glass pixels clustered into heads. The day art's lamps are off (scripts/lamps_off_day.py); older art had
 # them lit. Either way they come out lit: unlit glass/frame colors map to the lit ones.
@@ -72,7 +76,6 @@ PORTICO = (350, 160, 442, 206)
 GAP = (81, 39, 65)
 UNION = (150, 95, 292, 210)              # scripts/add_union_art.py
 UNION_PANE, UNION_PORTICO = (58, 57, 86), (196, 189, 246, 206)   # the lounge under the balustrade
-inside = lambda b, x, y: b[0] <= x < b[2] and b[1] <= y < b[3]
 
 def box_light(b, x, y, feather):
     """1 inside box b, easing to 0 over `feather` pixels outside it (smoothstep), so a floodlight has no edge."""
@@ -95,8 +98,8 @@ for y in range(H):
             out = sky_at(y)
         elif y < HORIZON and min(c) > 235 and c not in MOON and not near_lamp(x, y):
             out = (255, 255, 255)                       # existing stars
-        elif moon_c and inside(MOON_BOX, x, y) and c in MOON:
-            out = MOON[c]
+        elif (x, y) in sun_px:
+            out = sky_at(y)                             # the sun is gone; the moon is drawn below
         elif c in LIT_OF and near_lamp(x, y):
             out = LIT_OF[c]                             # lamp glass and frame lit
         elif inside(TOWER, x, y) and c == WINDOW:
@@ -128,14 +131,31 @@ for lx, ly in lamps:
     keep = lambda x, y: not (dp[x, y] in LIT_OF and near_lamp(x, y))
     add_light(lx, ly, 24, 24, WARM, 0.7, keep)          # halo around the head
     add_light(lx, ly + 40, 20, 5, WARM, 0.5)            # pool of light at the base
-if moon_c:
-    add_light(moon_c[0], moon_c[1], 46, 46, (120, 140, 220), 0.35, lambda x, y: night.getpixel((x, y)) not in MOON.values())
+# The moon: a full disc, lit from the upper left, with a few darker craters, and a soft glow around it.
+mx, my = MOON_AT
+moon_cells = set()
+for y in range(my - MOON_R, my + MOON_R + 1):
+    for x in range(mx - MOON_R, mx + MOON_R + 1):
+        dx, dy = x - mx, y - my
+        if dx * dx + dy * dy <= MOON_R * MOON_R + MOON_R * 0.6:
+            moon_cells.add((x, y))
+add_light(mx, my, 40, 40, (120, 140, 220), 0.35, lambda x, y: (x, y) not in moon_cells)
+CRATERS = {(-4, -3), (-3, -3), (-4, -2), (3, 2), (4, 2), (3, 3), (-2, 4), (5, -4), (1, -6)}
+for x, y in moon_cells:
+    dx, dy = x - mx, y - my
+    edge = (dx * dx + dy * dy) ** 0.5 / MOON_R
+    lit = -(dx + dy) / (2 * MOON_R)          # upper left is brightest
+    c = (238, 242, 255) if lit > 0.25 else (214, 222, 248) if edge < 0.86 or lit > 0 else (178, 188, 228)
+    if (dx, dy) in CRATERS:
+        c = (178, 188, 228) if lit > -0.1 else (150, 160, 206)
+    np_[x, y] = c
+moon_c = MOON_AT
 
 # More stars in the open sky (fixed seed so the picture never changes between builds).
 rng = random.Random(7)
 for _ in range(90):
     x, y = rng.randrange(W), rng.randrange(0, 120)
-    if dp[x, y] == row_sky.get(y):
+    if dp[x, y] == row_sky.get(y) and (x, y) not in moon_cells:
         np_[x, y] = rng.choice([(255, 255, 255), (214, 222, 255), (255, 236, 190), (150, 160, 210)])
 
 night.save(dst)
