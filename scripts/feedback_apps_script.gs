@@ -167,11 +167,11 @@ function nameBlocked(text) {
 }
 // --- shared with scripts/feedback_apps_script.gs: end ---
 const MAX_GAME_PTS = 500   // 5 rounds x 100
-// Daily leaderboards: only games this sheet received from launch (midnight Central, December 25, 2026) count,
+// Daily leaderboards: only games this sheet received from launch (midnight Central, December 24, 2026) count,
 // and only games of the day's field played on that day (mode "daily"; the game sends a game row only for the
 // first play of each day's field). Playtest games stay in the sheet but don't rank. Crowd stats (stats) still
 // use every round, playtests included.
-const LEADERBOARD_FROM = new Date('2026-12-25T06:00:00Z')
+const LEADERBOARD_FROM = new Date('2026-12-24T06:00:00Z')
 const BOARD_SIZE = 50
 
 function doGet(e) {

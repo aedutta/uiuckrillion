@@ -80,7 +80,7 @@ test('only daily games of that day, received from launch, with possible scores a
       game('ok-player', 200),
       game('archive-1', 250, { mode: 'archive' }),                               // replaying a past day
       game('random-1', 260, { mode: 'practice' }),
-      game('early-1', 270, { received: '2026-12-25T05:59:00Z' }),                // before midnight Central
+      game('early-1', 270, { received: '2026-12-24T05:59:00Z' }),                // before launch (midnight Central, Dec 24)
       game('otherday', 280, { day: '2026-12-26', received: '2026-12-26T15:00:00Z' }),
       game('toohigh1', 501),
       game('negative', -10),

@@ -15,7 +15,7 @@ window.GAME_CONFIG = {
   daily: true,
   // Daily mode starts on this date (Central time): it is field #1, and the first day the calendar offers.
   // Before it, the game previews Field #1. Rerun `node scripts/schedule.js` after changing it.
-  launch: '2026-12-25',
+  launch: '2026-12-24',
 }
 
 // Local dev (scripts/serve.py on localhost): still read the live leaderboard, but send nothing
