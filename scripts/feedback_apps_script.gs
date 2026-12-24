@@ -126,6 +126,17 @@ const NAME_SUFFIXES = ['s', 'es', 'z', 'head', 'face', 'hole', 'lover', 'licker'
   'queen', 'boy', 'girl', 'man', 'men', 'god', 'toy', 'slave', 'bag', 'wad']
 // Real names and words that contain a blocked spelling; removed before checking.
 const NAME_ALLOWED = ['therapist', 'scunthorpe', 'penistone', 'niggli']
+// "cock" at the end of a run-together name ("mananlikecock") is blocked unless it ends one of these
+// real names and words (Hancock, Grainger Hancock, shuttlecock).
+const NAME_COCK_ENDINGS = ['hancock', 'handcock', 'peacock', 'babcock', 'hitchcock', 'adcock', 'alcock', 'allcock',
+  'laycock', 'woodcock', 'glasscock', 'hiscock', 'wilcock', 'willcock', 'simcock', 'pocock', 'bocock', 'haycock',
+  'maycock', 'meacock', 'heathcock', 'hedgecock', 'hillcock', 'silcock', 'badcock', 'bulcock', 'pidcock', 'hiccock',
+  'shuttlecock', 'gamecock', 'stopcock', 'ballcock', 'weathercock', 'poppycock', 'moorcock', 'woodcock']
+// Words that turn a body word into an insult when the body word ends the name or a word ("mananlikecock",
+// "i like dick"), but not when it starts a longer word ("Like Titan", "Lovedickson").
+const NAME_LEADS = ['like', 'likes', 'love', 'loves', 'suck', 'sucks', 'lick', 'licks', 'eat', 'eats', 'ride', 'rides',
+  'want', 'wants', 'need', 'needs', 'gobble', 'gobbles', 'swallow', 'swallows']
+const NAME_BODY = ['cock', 'dick', 'dck', 'cum', 'tit', 'titty', 'boob', 'boner', 'penis', 'pussy']
 const NAME_LEET = { '0': 'o', '3': 'e', '4': 'a', '5': 's', '7': 't', '8': 'b', '9': 'g', '@': 'a', '$': 's', '!': 'i', '+': 't' }
 // Each letter may be stretched (fuuuck); a doubled letter must stay doubled (nigg, not Niger).
 function namePattern(term) { return term.replace(/(.)\1*/g, run => run[0] + '{' + run.length + ',}') }
@@ -133,6 +144,9 @@ const NAME_ANY_RE = new RegExp(NAME_ANYWHERE.map(namePattern).join('|'))
 const NAME_WORD_GROUP = '(?:' + NAME_WORDS.map(namePattern).join('|') + ')'
 const NAME_WORD_RE = new RegExp('^' + NAME_WORD_GROUP + '(?:s|es|z)?$')
 const NAME_JOINED_RE = new RegExp('^(?:' + NAME_PREFIXES.join('|') + ')?' + NAME_WORD_GROUP + '(?:' + NAME_SUFFIXES.join('|') + ')?$')
+const NAME_COCK_END_RE = new RegExp(namePattern('cock') + 's?$')
+const NAME_LEAD_RE = new RegExp('(?:' + NAME_LEADS.join('|') + ')(?:' + NAME_BODY.map(namePattern).join('|') + ')(?:s|es|z)?$')
+const nameCockEnd = t => NAME_COCK_END_RE.test(t) && !NAME_COCK_ENDINGS.some(ok => t.endsWith(ok) || t.endsWith(ok + 's'))
 function nameBlocked(text) {
   const raw = String(text || '')
   if (/14\W*88/.test(raw)) return true   // white-supremacist code
@@ -160,8 +174,9 @@ function nameBlocked(text) {
       if (run) words.push(run)
     }
     const all = plain(raw)
-    if (NAME_ANY_RE.test(all) || NAME_JOINED_RE.test(all)) return true
-    if (words.some(w => NAME_ANY_RE.test(w) || NAME_WORD_RE.test(w) || NAME_JOINED_RE.test(w))) return true
+    if (NAME_ANY_RE.test(all) || NAME_JOINED_RE.test(all) || NAME_LEAD_RE.test(all) || nameCockEnd(all)) return true
+    if (words.some(w => NAME_ANY_RE.test(w) || NAME_WORD_RE.test(w) || NAME_JOINED_RE.test(w) || nameCockEnd(w) || NAME_LEAD_RE.test(w))) return true
+    if (words.some((w, k) => k > 0 && NAME_LEAD_RE.test(words[k - 1] + w))) return true   // "likes" + "cock"
   }
   return false
 }

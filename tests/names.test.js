@@ -13,7 +13,8 @@ const BAD = [
   'ass', 'Eat My Ass', 'jackass', 'dumbass', 'prick', 'crap', 'piss', 'bollocks',
   // sexual
   'dick', 'Dick', 'd!ck', 'BigDick', 'bigdick69', 'Big D1ck', 'B I G D I C K', 'lilDick', 'DickLicker', 'dick head',
-  'cock', 'c0ck', 'cOcK', 'suckmycock', 'cocksucker', 'cum', 'cumlover', 'sex', 's3x', 'Sexy Sam', 'sexgod',
+  'cock', 'c0ck', 'cOcK', 'suckmycock', 'cocksucker', 'mananlikecock', 'MananLikeCock', 'manan_likes_cock',
+  'manan likes cock lol', 'manancock', 'loves cocks', 'iliketits', 'lovesdick', 'i like dick', 'ridesdick', 'cum', 'cumlover', 'sex', 's3x', 'Sexy Sam', 'sexgod',
   'ilovesex', 'i love sex', 'pussy', 'pu55y', 'porn', 'PornHub', 'tits', 'titty', 'boobs', 'b00bs', 'anal', 'an4l',
   'penis', 'pen1s', 'Mr Penis', 'vagina', 'dildo', 'jizz', 'blowjob', 'whore', 'slut', 'sluttt', 'hoe', 'hoes', 'thot',
   'milf', 'hentai', 'onlyfans', 'skank', 'horny', 'IAmHorny', 'nude', 'naked', 'semen', 'ballsack', 'buttplug', 'xxx',
@@ -35,6 +36,9 @@ const OK = [
   'Analyst', 'Annalise', 'Therapist', 'Grape Ape', 'Drape', 'Scraping', 'Essex', 'Sussex', 'Sexton', 'Cumming',
   'Scum', 'Titus', 'Titan', 'Petit', 'Shoe', 'Pedro', 'Montenegro', 'Raccoon', 'Spicy', 'Pakistan', 'Nazir', 'Heilman',
   'Niger', 'Nigeria', 'Manan', 'Hannah', 'Shivani', 'Kumar',
+  // -cock names and words, and lookalikes of "likes ..." that are fine
+  'Babcock', 'Woodcock', 'Glasscock', 'Adcock', 'Grainger Hancock', 'Alice Peacock', 'shuttlecock', 'Gamecocks',
+  'cocktail', 'Cocky', 'Cockrell', 'Like Titan', 'Eats Titanic', 'Lovedickson', 'I Like Cumin', 'Loves Basketballs',
 ]
 
 test('blocks inappropriate names, however they are spelled', () => {
