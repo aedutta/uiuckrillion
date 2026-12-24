@@ -1469,6 +1469,22 @@
   })
   document.querySelectorAll('[data-dialog]').forEach(b =>
     b.addEventListener('click', () => document.getElementById(b.dataset.dialog).showModal()))
+  // Past Fields, How to play and the leaderboard also close on a click outside the panel (the dimmed backdrop).
+  // A backdrop click lands on the <dialog> itself, but so does a click on its own padding, so check the point
+  // against its box. The press must start outside too: dragging a text selection out of the panel doesn't close it.
+  // Not the name or suggestion forms, where a stray click would throw away what was typed.
+  for (const d of ['rules', 'calendar', 'leaders'].map(id => document.getElementById(id))) {
+    const outside = e => {
+      const r = d.getBoundingClientRect()
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom
+    }
+    let pressedOutside = false
+    d.addEventListener('pointerdown', e => { pressedOutside = e.target === d && outside(e) })
+    d.addEventListener('click', e => {
+      if (pressedOutside && e.target === d && outside(e)) d.close()
+      pressedOutside = false
+    })
+  }
 
   // 9 am Central: the next Field opens for everyone at once. A page left open (or a phone tab woken up the
   // next morning) moves over by itself when the player isn't in the middle of something; see
