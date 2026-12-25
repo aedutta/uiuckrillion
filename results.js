@@ -90,9 +90,12 @@
     let seed = [...String(day)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7)
     const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32)
     const round = () => { const x = rnd(); return MOCK_ODDS.find(o => x < o[0])[1] }
-    const players = Array.from({ length: count }, (_, k) => ({
-      id: `mock${k}`, name: MOCK_NAMES[k % MOCK_NAMES.length], pts: Array.from({ length: 5 }, round).reduce((a, b) => a + b, 0), grid: '',
-    }))
+    const EMOJI = { 0: '🟫', 10: '🍿', 30: '🌿', 60: '🌾', 85: '🔔', 100: '🌽' }   // the share grid's tier emoji
+    const players = Array.from({ length: count }, (_, k) => {
+      const rounds = Array.from({ length: 5 }, round)
+      return { id: `mock${k}`, name: MOCK_NAMES[k % MOCK_NAMES.length], pts: rounds.reduce((a, b) => a + b, 0),
+        grid: rounds.map(r => EMOJI[r]).join('') }
+    })
     players.sort((a, b) => b.pts - a.pts)
     return { updated: new Date().toISOString(), day, players: players.length, top: players, scores: players.map(p => p.pts) }
   }

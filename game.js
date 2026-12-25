@@ -1395,13 +1395,29 @@
       who.textContent = p.name || ANON
       const b = document.createElement('b')
       b.textContent = `${p.pts} pts`
-      li.append(pos, who, b)
+      li.append(pos, who)
+      const corn = cornBadge(p.grid)
+      if (corn) li.append(corn)
+      li.append(b)
       if (p.id === me) { li.classList.add('me'); who.textContent += ' (you)'; mineLi = li }
       lb.list.append(li)
     })
     if (mineLi) lb.list.scrollTop = mineLi.offsetTop - lb.list.offsetTop - (lb.list.clientHeight - mineLi.offsetHeight) / 2
   }
   document.querySelectorAll('[data-dialog="leaders"]').forEach(b => b.addEventListener('click', openLeaders))
+
+  // A player's Cornillions on a board row: counted from the row's emoji grid (🌽 is the Cornillion tier) and shown
+  // after the name as the orange pixel corn, with ×2, ×3... for more than one. Nothing for a row without any.
+  const cornCount = grid => [...String(grid || '')].filter(ch => ch === TIERS.krillion.emoji).length
+  function cornBadge(grid) {
+    const n = cornCount(grid)
+    if (!n) return null
+    const badge = document.createElement('span')
+    badge.className = 'cn-badge'
+    badge.title = n === 1 ? '1 Cornillion' : `${n} Cornillions`
+    badge.innerHTML = PixelIcons.svg('corn', badge.title) + (n > 1 ? `×${n}` : '')   // a number only: safe as HTML
+    return badge
+  }
 
   // ---------- today's top 5 on the start screen ----------
   // A look at the board before playing, so there's someone to beat: one line in the card on phones, a small card
@@ -1426,7 +1442,10 @@
       who.textContent = (p.name || ANON) + (p.id === me ? ' (you)' : '')
       pts.textContent = p.pts
       if (p.id === me) li.className = 'me'
-      li.append(pos, who, pts)
+      li.append(pos, who)
+      const corn = cornBadge(p.grid)
+      if (corn) li.append(corn)
+      li.append(pts)
       top.list.append(li)
     })
     if (!rows.length) {
