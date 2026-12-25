@@ -81,7 +81,8 @@
         "Armory Ave",
         "E Armory Ave",
         "Armory",
-        "Armory Street"
+        "Armory Street",
+        "Armory St"
       ],
       "tier": "schooler",
       "status": "open",
@@ -115,7 +116,9 @@
         "Daniel St",
         "E Daniel St",
         "Daniel",
-        "Daniels Street"
+        "Daniels Street",
+        "Daniels",
+        "Daniels St"
       ],
       "tier": "schooler",
       "status": "open",
@@ -174,7 +177,8 @@
         "Fourth St",
         "S Fourth St",
         "4th",
-        "fourth st"
+        "fourth st",
+        "Fourth"
       ],
       "tier": "schooler",
       "status": "open",
@@ -207,7 +211,8 @@
       "aliases": [
         "Lincoln Ave",
         "S Lincoln Ave",
-        "Lincoln"
+        "Lincoln",
+        "Lincoln Street"
       ],
       "tier": "schooler",
       "status": "open",
@@ -224,7 +229,8 @@
         "Springfield Ave",
         "E Springfield Ave",
         "W Springfield Ave",
-        "Springfield"
+        "Springfield",
+        "Springfield Street"
       ],
       "tier": "schooler",
       "status": "open",
@@ -242,7 +248,9 @@
         "Univ Ave",
         "W University Ave",
         "E University Ave",
-        "University"
+        "University",
+        "Univ",
+        "University Street"
       ],
       "tier": "schooler",
       "status": "open",
@@ -257,7 +265,8 @@
       "aliases": [
         "Florida Ave",
         "W Florida Ave",
-        "Florida"
+        "Florida",
+        "Florida Street"
       ],
       "tier": "rare",
       "status": "open",
@@ -273,7 +282,8 @@
       "aliases": [
         "Goodwin Ave",
         "S Goodwin Ave",
-        "Goodwin"
+        "Goodwin",
+        "Goodwin Street"
       ],
       "tier": "rare",
       "status": "open",
@@ -306,7 +316,8 @@
       "name": "Illinois Street",
       "aliases": [
         "Illinois St",
-        "W Illinois St"
+        "W Illinois St",
+        "Illinois"
       ],
       "tier": "rare",
       "status": "open",
@@ -321,7 +332,9 @@
       "name": "Kirby Avenue",
       "aliases": [
         "Kirby Ave",
-        "Kirby"
+        "Kirby",
+        "Kirby St",
+        "Kirby Street"
       ],
       "tier": "rare",
       "status": "open",
@@ -339,7 +352,8 @@
         "S Mathews Ave",
         "Mathews",
         "Matthews Avenue",
-        "Matthews"
+        "Matthews",
+        "Mathews Street"
       ],
       "tier": "rare",
       "status": "open",
@@ -374,7 +388,8 @@
       "name": "Oregon Street",
       "aliases": [
         "Oregon St",
-        "W Oregon St"
+        "W Oregon St",
+        "Oregon"
       ],
       "tier": "rare",
       "status": "open",
@@ -391,7 +406,8 @@
         "Peabody Dr",
         "E Peabody Dr",
         "W Peabody Dr",
-        "Peabody"
+        "Peabody",
+        "Peabody Street"
       ],
       "tier": "rare",
       "status": "open",
@@ -406,7 +422,11 @@
       "aliases": [
         "Pennsylvania Ave",
         "W Pennsylvania Ave",
-        "Pennsylvania"
+        "Pennsylvania",
+        "Penn Ave",
+        "Penn Avenue",
+        "Pennsylvania Street",
+        "Penn St"
       ],
       "tier": "rare",
       "status": "open",
@@ -425,7 +445,8 @@
         "Second St",
         "S Second St",
         "2nd",
-        "second st"
+        "second st",
+        "Second"
       ],
       "tier": "rare",
       "status": "open",
@@ -439,7 +460,9 @@
     {
       "name": "Stadium Drive",
       "aliases": [
-        "Stadium Dr"
+        "Stadium Dr",
+        "Stadium",
+        "Stadium Street"
       ],
       "tier": "rare",
       "status": "open",
@@ -550,7 +573,8 @@
       "name": "Main Street",
       "aliases": [
         "Main St",
-        "W Main St"
+        "W Main St",
+        "Main"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -584,7 +608,8 @@
       "name": "Nevada Street",
       "aliases": [
         "Nevada St",
-        "W Nevada St"
+        "W Nevada St",
+        "Nevada"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -599,7 +624,8 @@
       "name": "Oak Street",
       "aliases": [
         "Oak St",
-        "S Oak St"
+        "S Oak St",
+        "Oak"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -639,6 +665,20 @@
         "https://jsmliving.com/buildings",
         "https://fs.illinois.edu/Projects/mcore",
         "https://docs.fs.illinois.edu/wp-content/uploads/2026/02/AP0001_M027-Street-Ownership-GIS_114.pdf"
+      ]
+    },
+    {
+      "name": "Bash Court",
+      "aliases": [
+        "Bash Ct"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Champaign",
+      "sources": [
+        "https://nominatim.openstreetmap.org/search?q=Bash%20Court%2C%20Champaign%2C%20IL&format=json",
+        "https://www.redfin.com/sitemap/3210/IL/Champaign-County/Champaign/street/Bash+Ct",
+        "https://www.walkscore.com/score/515-bash-ct-champaign-il-61820"
       ]
     },
     {
@@ -685,7 +725,8 @@
     {
       "name": "Dorner Drive",
       "aliases": [
-        "Dorner Dr"
+        "Dorner Dr",
+        "Dorner Street"
       ],
       "tier": "krillion",
       "status": "open",
@@ -715,7 +756,8 @@
       "name": "Locust Street",
       "aliases": [
         "Locust St",
-        "S Locust St"
+        "S Locust St",
+        "Locust"
       ],
       "tier": "krillion",
       "status": "open",
@@ -742,7 +784,8 @@
     {
       "name": "Virginia Drive",
       "aliases": [
-        "Virginia Dr"
+        "Virginia Dr",
+        "Virginia Street"
       ],
       "tier": "krillion",
       "status": "open",
@@ -769,7 +812,8 @@
     {
       "name": "Western Avenue",
       "aliases": [
-        "Western Ave"
+        "Western Ave",
+        "Western Street"
       ],
       "tier": "krillion",
       "status": "open",
@@ -886,6 +930,14 @@
       {
         "name": "Harvard Street",
         "reason": "Real, but W. Harvard St. is southwest of downtown Champaign, west of Neil St., outside the Campustown box."
+      },
+      {
+        "name": "State Street",
+        "reason": "Downtown Champaign, west of Neil, not Campustown"
+      },
+      {
+        "name": "State St",
+        "reason": "Downtown Champaign, west of Neil, not Campustown"
       }
     ],
     "rejected": [
@@ -900,10 +952,6 @@
       {
         "name": "ISR (alias on Illinois Street)",
         "reason": "This is the name of the Illinois Street Residence Halls complex, not a street name. Removed from the aliases."
-      },
-      {
-        "name": "Penn Ave (alias on Pennsylvania Avenue)",
-        "reason": "No source found. A search turned up only 'Pennsylvania Ave'. Removed."
       },
       {
         "name": "Taft Drive (alias on Lorado Taft Drive)",
@@ -924,6 +972,14 @@
       {
         "name": "West",
         "reason": "Too vague. Western Avenue (Urbana) counts."
+      },
+      {
+        "name": "Seventh Street",
+        "reason": "Champaign's numbered streets stop at Sixth; Wright is next"
+      },
+      {
+        "name": "7th Street",
+        "reason": "Champaign's numbered streets stop at Sixth; Wright is next"
       }
     ]
   },
@@ -958,7 +1014,22 @@
       "e",
       "w",
       "n",
-      "s"
+      "s",
+      "avenue",
+      "ave",
+      "drive",
+      "dr",
+      "road",
+      "rd",
+      "court",
+      "ct",
+      "boulevard",
+      "blvd",
+      "place",
+      "pl",
+      "champaign",
+      "urbana",
+      "campustown"
     ]
   }
 }

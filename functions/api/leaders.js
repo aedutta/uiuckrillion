@@ -1,9 +1,9 @@
 // GET /api/leaders?day=YYYY-MM-DD (default: today, Central): that day's leaderboard, the same shape the
 // Apps Script returned, so the game can use either:
 //   { updated, day, players, top: [{ id, name, pts, grid }], scores: [every player's score] }
-// Each player's first daily game of the day only. Highest score first; on a tie, whoever finished first.
+// Every player who finished the day's Field (their first daily game only). Highest score first; on a tie, whoever finished first.
 // Cached at the edge for 30 s, so a crowd refreshing the results page costs a handful of queries a minute.
-import { setup, centralDay, isDay, shownName, BOARD_SIZE } from '../../server/db.js'
+import { setup, centralDay, isDay, shownName } from '../../server/db.js'
 
 const CACHE_SECONDS = 30
 
@@ -25,7 +25,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
   const [top, hist] = await db.batch([
     db.prepare(`SELECT g.player, g.pts, g.grid, COALESCE(p.name, g.name, '') AS name
                 FROM games g LEFT JOIN players p ON p.id = g.player
-                WHERE g.day = ?1 AND g.mode = 'daily' ORDER BY g.pts DESC, g.received ASC LIMIT ?2`).bind(day, BOARD_SIZE),
+                WHERE g.day = ?1 AND g.mode = 'daily' ORDER BY g.pts DESC, g.received ASC`).bind(day),
     db.prepare('SELECT pts, n FROM day_scores WHERE day = ?1 ORDER BY pts DESC').bind(day),
   ])
   const scores = []

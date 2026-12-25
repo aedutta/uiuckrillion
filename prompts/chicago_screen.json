@@ -23,7 +23,8 @@
    "name": "The Bear",
    "aliases": [
     "The Bear FX",
-    "Bear"
+    "Bear",
+    "The Bear show"
    ],
    "tier": "plankton",
    "status": "open",
@@ -82,7 +83,8 @@
    "aliases": [
     "Chi Fire",
     "One Chicago",
-    "Chicago Fire NBC"
+    "Chicago Fire NBC",
+    "Chicago Fire Dept"
    ],
    "tier": "plankton",
    "status": "open",
@@ -167,7 +169,8 @@
   {
    "name": "The Blues Brothers",
    "aliases": [
-    "Blues Brothers"
+    "Blues Brothers",
+    "Blues Bros"
    ],
    "tier": "schooler",
    "status": "open",
@@ -187,6 +190,7 @@
    ],
    "tier": "schooler",
    "status": "open",
+   "share": false,
    "area": "2002 Best Picture musical, Jazz Age Chicago",
    "sources": [
     "https://en.wikipedia.org/wiki/Chicago_(2002_film)",
@@ -210,7 +214,9 @@
   {
    "name": "ER",
    "aliases": [
-    "E.R."
+    "E.R.",
+    "Emergency Room",
+    "ER TV show"
    ],
    "tier": "schooler",
    "status": "open",
@@ -237,7 +243,8 @@
    "name": "Candyman",
    "aliases": [
     "Candy Man",
-    "Candyman 2021"
+    "Candyman 2021",
+    "Candyman 1992"
    ],
    "tier": "schooler",
    "status": "open",
@@ -303,7 +310,8 @@
   {
    "name": "The Chi",
    "aliases": [
-    "Chi"
+    "Chi",
+    "The Chi Showtime"
    ],
    "tier": "rare",
    "status": "open",
@@ -318,7 +326,10 @@
    "aliases": [
     "Barbershop 2",
     "Barbershop: The Next Cut",
-    "Barber Shop"
+    "Barber Shop",
+    "Barbershop 2: Back in Business",
+    "Barbershop: The Series",
+    "Barbershop 3"
    ],
    "tier": "rare",
    "status": "open",
@@ -394,7 +405,9 @@
   },
   {
    "name": "Uncle Buck",
-   "aliases": [],
+   "aliases": [
+    "Uncle Buck TV show"
+   ],
    "tier": "rare",
    "status": "open",
    "area": "John Hughes, 1989; Chicago suburbs",
@@ -525,7 +538,9 @@
   },
   {
    "name": "Cheaper by the Dozen",
-   "aliases": [],
+   "aliases": [
+    "Cheaper by the Dozen 2003"
+   ],
    "tier": "rare",
    "status": "open",
    "area": "2003; the Bakers move to Evanston",
@@ -649,7 +664,8 @@
   {
    "name": "A Raisin in the Sun",
    "aliases": [
-    "Raisin in the Sun"
+    "Raisin in the Sun",
+    "Raisin in the Sun 1961"
    ],
    "tier": "rare",
    "status": "open",
@@ -1005,7 +1021,9 @@
   },
   {
    "name": "Soul Food",
-   "aliases": [],
+   "aliases": [
+    "Soul Food: The Series"
+   ],
    "tier": "deep_cut",
    "status": "open",
    "area": "1997 film and 2000-2004 Showtime series",
@@ -1386,7 +1404,9 @@
    "name": "Child's Play",
    "aliases": [
     "Childs Play",
-    "Chucky"
+    "Chucky",
+    "Child's Play 2",
+    "Childs Play 2"
    ],
    "tier": "deep_cut",
    "status": "open",
@@ -1716,6 +1736,932 @@
     "https://en.wikipedia.org/wiki/Return_to_Me",
     "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
    ]
+  },
+  {
+   "name": "My Big Fat Greek Wedding",
+   "aliases": [
+    "Big Fat Greek Wedding",
+    "My Big Fat Greek Wedding 2",
+    "Greek Wedding",
+    "MBFGW"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "2002; Toula Portokalos and her loud Greek family in Chicago (the 2016 sequel too)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/My_Big_Fat_Greek_Wedding",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Vow",
+   "aliases": [
+    "Vow"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2012; Rachel McAdams and Channing Tatum, married at the Art Institute of Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Vow_(2012_film)"
+   ]
+  },
+  {
+   "name": "Fred Claus",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2007; Vince Vaughn is a Chicago repo man before he is hauled to the North Pole",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fred_Claus"
+   ]
+  },
+  {
+   "name": "Eagle Eye",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2008; Shia LaBeouf, a Chicago copy-shop clerk, is framed and run around Chicago before the chase heads to DC",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eagle_Eye",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "John Q",
+   "aliases": [
+    "John Q."
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2002; Denzel Washington takes a Chicago hospital ER hostage",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Q."
+   ]
+  },
+  {
+   "name": "Bad Teacher",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2011; Cameron Diaz teaches at John Adams Middle School in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bad_Teacher"
+   ]
+  },
+  {
+   "name": "Home Sweet Home Alone",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2021 Disney+ reboot; Max is left home alone in the Chicago suburbs",
+   "sources": [
+    "https://www.disneyplus.com/explore/articles/home-alone-movies",
+    "https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+   ]
+  },
+  {
+   "name": "Superior Donuts",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "CBS sitcom 2017-2018; Judd Hirsch runs a donut shop in Uptown",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_Donuts_(TV_series)"
+   ]
+  },
+  {
+   "name": "Cadillac Records",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "2008; Chess Records, Muddy Waters and Etta James in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_Records"
+   ]
+  },
+  {
+   "name": "Presumed Innocent",
+   "aliases": [],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Apple TV+ 2024; Jake Gyllenhaal as Chicago's chief deputy prosecutor (the 1990 film used fictional Kindle County)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Presumed_Innocent_(TV_series)",
+    "https://www.apple.com/tv-pr/originals/presumed-innocent/"
+   ]
+  },
+  {
+   "name": "Sense8",
+   "aliases": [
+    "Sense 8"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Netflix 2015-2018; one of the eight, Will Gorski, is a Chicago cop (one of its main settings)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sense8",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Mercury Rising",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1998; Bruce Willis protects an autistic boy in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mercury_Rising"
+   ]
+  },
+  {
+   "name": "About Last Night",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1986; Rob Lowe and Demi Moore as Chicago yuppies (from Mamet's Sexual Perversity in Chicago)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/About_Last_Night_(1986_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Rel",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Fox sitcom 2018-2019; Lil Rel Howery as a nurse on the West Side",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rel_(TV_series)"
+   ]
+  },
+  {
+   "name": "Death Wish",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2018 remake; Bruce Willis as a Chicago trauma surgeon",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_Wish_(2018_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Watcher",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2000; Keanu Reeves as a serial killer following an FBI agent to Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Watcher_(2000_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Crazy Ones",
+   "aliases": [
+    "Crazy Ones"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CBS 2013-2014; Robin Williams runs a Chicago ad agency",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Crazy_Ones",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Life Goes On",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ABC 1989-1993; the Thatcher family in the Chicago suburb of Glenbrook",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Life_Goes_On_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Biker Mice from Mars",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1993 cartoon; three Martian mice crash-land in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biker_Mice_from_Mars",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Cupid",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ABC 1998; Jeremy Piven and a Chicago psychologist",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cupid_(1998_TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Playboy Club",
+   "aliases": [
+    "Playboy Club"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "NBC 2011; the original Chicago Playboy Club in 1961",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Playboy_Club",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "APB",
+   "aliases": [
+    "A.P.B."
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Fox 2017; a tech billionaire takes over a Chicago police district",
+   "sources": [
+    "https://en.wikipedia.org/wiki/APB_(TV_series)"
+   ]
+  },
+  {
+   "name": "The Mob Doctor",
+   "aliases": [
+    "Mob Doctor"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Fox 2012-2013; a Chicago surgeon in debt to the Outfit",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Mob_Doctor"
+   ]
+  },
+  {
+   "name": "Turks",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CBS 1999; an Irish American family of Chicago cops",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turks_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Beast",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "A&E 2009; Patrick Swayze as a Chicago FBI agent",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Beast_(2009_TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Chicago Sons",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "NBC sitcom 1997; three brothers in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_Sons",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "61st Street",
+   "aliases": [
+    "61st St"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "AMC 2022; a South Side athlete caught in Chicago's justice system",
+   "sources": [
+    "https://en.wikipedia.org/wiki/61st_Street_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Running Scared",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1986; Billy Crystal and Gregory Hines as Chicago cops",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Running_Scared_(1986_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Above the Law",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1988; Steven Seagal as a Chicago cop",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Above_the_Law_(1988_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Code of Silence",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1985; Chuck Norris as a Chicago cop",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Code_of_Silence_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Next of Kin",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1989; Patrick Swayze as a Chicago cop (also Kentucky)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Next_of_Kin_(1989_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Mo' Money",
+   "aliases": [
+    "Mo Money"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1992; Damon and Marlon Wayans",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mo'_Money",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Kissing a Fool",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1998; David Schwimmer and Jason Lee",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kissing_a_Fool",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Straight Talk",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1992; Dolly Parton as a Chicago radio advice host",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Straight_Talk",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Only the Lonely",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1991; John Candy as a Chicago cop",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Only_the_Lonely_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Angel Eyes",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2001; Jennifer Lopez as a Chicago cop",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angel_Eyes_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Doctor Detroit",
+   "aliases": [
+    "Dr. Detroit",
+    "Dr Detroit"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1983; Dan Aykroyd as a Chicago literature professor turned pimp",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Doctor_Detroit"
+   ]
+  },
+  {
+   "name": "Lucas",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1986; Corey Haim as a 14-year-old in suburban Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lucas_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "She's Having a Baby",
+   "aliases": [
+    "Shes Having a Baby"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1988; John Hughes, Kevin Bacon in the Chicago suburbs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/She's_Having_a_Baby",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Mad Dog and Glory",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1993; Robert De Niro as a Chicago police photographer",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mad_Dog_and_Glory"
+   ]
+  },
+  {
+   "name": "The St. Valentine's Day Massacre",
+   "aliases": [
+    "St. Valentine's Day Massacre",
+    "St Valentines Day Massacre",
+    "Saint Valentine's Day Massacre"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1967 mob film about Capone and Bugs Moran",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_St._Valentine's_Day_Massacre_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Henry: Portrait of a Serial Killer",
+   "aliases": [
+    "Henry Portrait of a Serial Killer"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1986; Michael Rooker",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry:_Portrait_of_a_Serial_Killer",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "V.I. Warshawski",
+   "aliases": [
+    "VI Warshawski",
+    "Warshawski"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1991; Kathleen Turner as a Chicago private eye",
+   "sources": [
+    "https://en.wikipedia.org/wiki/V.I._Warshawski_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Wildcats",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1986; Goldie Hawn coaches a Chicago high school football team",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wildcats_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Man with the Golden Arm",
+   "aliases": [
+    "Man with the Golden Arm"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1955; Frank Sinatra",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Man_with_the_Golden_Arm",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Call Northside 777",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1948 noir; James Stewart as a Chicago reporter",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Call_Northside_777",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Blankman",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1994; Damon Wayans as a homemade superhero",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blankman",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Three to Tango",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1999; Matthew Perry and Neve Campbell",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Three_to_Tango",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "I Love Trouble",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1994; Julia Roberts and Nick Nolte as rival Chicago reporters",
+   "sources": [
+    "https://en.wikipedia.org/wiki/I_Love_Trouble_(1994_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Judgment Night",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1993; Emilio Estevez and Cuba Gooding Jr. lost in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Judgment_Night",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Dragonfly",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "2002; Kevin Costner as a Chicago doctor",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dragonfly_(2002_film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Prelude to a Kiss",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1992; Alec Baldwin and Meg Ryan",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Prelude_to_a_Kiss_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "My Bodyguard",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1980; a Chicago high school",
+   "sources": [
+    "https://en.wikipedia.org/wiki/My_Bodyguard",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Girls Just Want to Have Fun",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1985; Sarah Jessica Parker and a Chicago TV dance show",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Girls_Just_Want_to_Have_Fun_(film)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Life with Bonnie",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ABC 2002-2004; Bonnie Hunt hosts a Chicago morning show",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Life_with_Bonnie",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Lady Blue",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ABC 1985-1986; a Chicago police detective",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lady_Blue",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "M Squad",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "NBC 1957-1960; Lee Marvin as a Chicago detective",
+   "sources": [
+    "https://en.wikipedia.org/wiki/M_Squad",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Chicago Story",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "NBC 1982 drama",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_Story",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Loop",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Fox 2006-2007 sitcom about a young airline exec downtown",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Loop_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Pepper Dennis",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "The WB 2006; Rebecca Romijn as a Chicago TV reporter",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pepper_Dennis",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Special Unit 2",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "UPN 2001-2002; a secret Chicago police unit hunting monsters",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Special_Unit_2",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Traffic Light",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Fox 2011 sitcom",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Traffic_Light_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "What About Joan?",
+   "aliases": [
+    "What About Joan"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "ABC 2001; Joan Cusack as a Chicago teacher",
+   "sources": [
+    "https://en.wikipedia.org/wiki/What_About_Joan%3F",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "Charlie & Co.",
+   "aliases": [
+    "Charlie and Co",
+    "Charlie & Co"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "CBS 1985-1986; Flip Wilson",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charlie_%26_Co.",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "name": "The Public Enemy",
+   "aliases": [
+    "Public Enemy"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "1931; James Cagney as a Chicago bootlegger",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Public_Enemy",
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "The Big Sick",
+   "aliases": [
+    "Big Sick"
+   ],
+   "tier": "rare",
+   "area": "Film (2017), set in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Big_Sick"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Bad Moms",
+   "aliases": [],
+   "tier": "rare",
+   "area": "Film (2016), set in the Chicago suburbs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bad_Moms"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Holidate",
+   "aliases": [],
+   "tier": "deep_cut",
+   "area": "Film (2020), set in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Holidate"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Home Alone 4",
+   "aliases": [
+    "Home Alone 4: Taking Back the House",
+    "Home Alone 4 Taking Back the House"
+   ],
+   "tier": "deep_cut",
+   "area": "TV film (2002), a Chicago-suburb mansion",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Home_Alone_4"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Nothing Like the Holidays",
+   "aliases": [],
+   "tier": "deep_cut",
+   "area": "Film (2008), Humboldt Park",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nothing_like_the_Holidays"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "The Exorcist (TV series)",
+   "aliases": [
+    "The Exorcist TV series",
+    "The Exorcist series",
+    "Exorcist TV show"
+   ],
+   "tier": "deep_cut",
+   "area": "TV (2016), season 1 on the South Side",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Exorcist_(TV_series)"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Losing Isaiah",
+   "aliases": [],
+   "tier": "krillion",
+   "area": "Film (1995), set in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Losing_Isaiah"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Marry Me (TV series)",
+   "aliases": [
+    "Marry Me"
+   ],
+   "tier": "krillion",
+   "area": "NBC sitcom (2014), set in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marry_Me_(American_TV_series)"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Work in Progress",
+   "aliases": [],
+   "tier": "krillion",
+   "area": "Showtime series (2019), set in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Work_in_Progress_(TV_series)"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Chicagoland",
+   "aliases": [],
+   "tier": "krillion",
+   "area": "CNN documentary series (2014)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicagoland_(TV_series)"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "The Interrupters",
+   "aliases": [],
+   "tier": "krillion",
+   "area": "Documentary (2011), Chicago violence interrupters",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Interrupters_(film)"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "America to Me",
+   "aliases": [],
+   "tier": "krillion",
+   "area": "Documentary series (2018), Oak Park",
+   "sources": [
+    "https://en.wikipedia.org/wiki/America_to_Me"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Endless Love (1981)",
+   "aliases": [
+    "Endless Love"
+   ],
+   "tier": "krillion",
+   "area": "Film (1981), suburban Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Endless_Love_(1981_film)"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "In Old Chicago",
+   "aliases": [],
+   "tier": "krillion",
+   "area": "Film (1938), the Great Chicago Fire",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Chicago Cab",
+   "aliases": [],
+   "tier": "krillion",
+   "area": "Film (1997), set in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Damien: Omen II",
+   "aliases": [
+    "Omen 2",
+    "Damien Omen II",
+    "Omen II"
+   ],
+   "tier": "krillion",
+   "area": "Film (1978), set in Chicago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_fiction_set_in_Chicago"
+   ]
   }
  ],
  "excluded": {
@@ -1739,6 +2685,18 @@
    {
     "name": "High Fidelity (2020 series)",
     "reason": "The Hulu series moved to Brooklyn; the 2000 film counts"
+   },
+   {
+    "name": "Love Is Blind",
+    "reason": "Reality TV (season 2 was set in Chicago)"
+   },
+   {
+    "name": "Top Chef",
+    "reason": "Reality TV is out"
+   },
+   {
+    "name": "Windy City Rehab",
+    "reason": "Reality TV is out"
    }
   ],
   "rejected": [
@@ -1897,6 +2855,70 @@
    {
     "name": "Freddy Krueger",
     "reason": "A character, not a title, and A Nightmare on Elm Street is set in Springwood, Ohio, not Chicago."
+   },
+   {
+    "name": "Better Call Saul",
+    "reason": "Set in Albuquerque; Jimmy McGill is from Cicero, Illinois, seen only in flashbacks"
+   },
+   {
+    "name": "Boardwalk Empire",
+    "reason": "Set in Atlantic City; Capone's Chicago is a side storyline"
+   },
+   {
+    "name": "Hill Street Blues",
+    "reason": "The city is never named (inspired by Chicago, filmed in Los Angeles)"
+   },
+   {
+    "name": "Home Alone 2",
+    "reason": "Set in New York"
+   },
+   {
+    "name": "Batman v Superman",
+    "reason": "Set in Metropolis and Gotham"
+   },
+   {
+    "name": "Carrie",
+    "reason": "Set in Maine"
+   },
+   {
+    "name": "Barbie",
+    "reason": "Set in Barbieland and Los Angeles"
+   },
+   {
+    "name": "The Butler",
+    "reason": "Set in Washington, DC"
+   },
+   {
+    "name": "Watchmen",
+    "reason": "Set in New York"
+   },
+   {
+    "name": "Spider-Man 2",
+    "reason": "Shot partly on the Chicago L, but set in New York"
+   },
+   {
+    "name": "Major League",
+    "reason": "Set in Cleveland"
+   },
+   {
+    "name": "Grease",
+    "reason": "The film is set in California (the original stage musical was Chicago)"
+   },
+   {
+    "name": "Minding the Gap",
+    "reason": "Set in Rockford"
+   },
+   {
+    "name": "Chicago Typewriter",
+    "reason": "A K-drama set in Seoul"
+   },
+   {
+    "name": "Watch Dogs",
+    "reason": "A video game"
+   },
+   {
+    "name": "The Wire",
+    "reason": "Set in Baltimore"
    }
   ]
  },
@@ -1907,13 +2929,16 @@
    "\"Boss\" (Starz series) is one letter from \"Boys\"; \"The Boys\" is in rejected. The 2016 film The Boss was left off so it would not collide with Boss.",
    "\"Bear\"/\"Bears\" match The Bear; no Bears film uses that word except Brian's Song.",
    "\"Southside\" goes to South Side; Southside with You must be typed in full.",
-   "\"Transformers\" alone suggests Transformers: Dark of the Moon (the player confirms)."
+   "\"Transformers\" alone suggests Transformers: Dark of the Moon (the player confirms).",
+   "\"Chicago\" has \"share\": false. The musical; must not pick up the city or band aliases (Navy Pier, Windy City) from other lists."
   ],
   "closed_or_uncertain": [
    "Prison Break (status uncertain): season 1 starts with a Chicago bank robbery and Lincoln's Chicago case, but the show never names Fox River prison's town (it was shot at Joliet prison).",
    "Roseanne / The Conners: Lanford is fictional. Wikipedia puts it in Kane County (near Aurora and Elgin), but early episodes placed it hours from Chicago.",
    "Transformers: Dark of the Moon is kept as an answer even though the task brief listed it as filmed-elsewhere: the final act is the invasion of Chicago, named on screen.",
-   "Partly-set films kept: Bridesmaids (Milwaukee + Chicago), Some Like It Hot (opens in Chicago), Road to Perdition, Till, Planes Trains and Automobiles."
+   "Partly-set films kept: Bridesmaids (Milwaukee + Chicago), Some Like It Hot (opens in Chicago), Road to Perdition, Till, Planes Trains and Automobiles.",
+   "Added 2026-12-25 audit, partly set in Chicago: Fred Claus (Chicago until the North Pole), Eagle Eye (first half Chicago, then DC), Sense8 (Chicago is one of eight cities).",
+   "Not added, for the lead: Transformers: Age of Extinction (KSI headquarters act is in Chicago; would make \"Transformers\" ambiguous), U.S. Marshals (opens in Chicago, mostly southern Illinois and New York), Scarface (1932) and Bad Boys (1983) are Chicago-set but share names with rejected Miami films, The Princess Bride (frame story only, per Wikipedia in Evanston), The Exorcist TV series season 1 (Chicago South Side, only filming confirmed on Wikipedia), Proven Innocent, Mind Games, Betrayal, Crisis (filmed in Chicago, setting not confirmed)."
   ],
   "untiered": []
  }

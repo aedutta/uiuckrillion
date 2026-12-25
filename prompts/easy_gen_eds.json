@@ -24,7 +24,10 @@
         "ANTH 246",
         "ANTH246",
         "Forensic Science",
-        "Forensics"
+        "Forensics",
+        "forensics class",
+        "the forensics class",
+        "CSI class"
       ],
       "tier": "plankton",
       "status": "open",
@@ -43,7 +46,9 @@
         "ESE 120",
         "ESE120",
         "Severe and Hazardous Weather",
-        "Severe Weather"
+        "Severe Weather",
+        "weather class",
+        "the weather class"
       ],
       "tier": "plankton",
       "status": "open",
@@ -62,7 +67,12 @@
         "MACS100",
         "Intro to Popular TV and Movies",
         "Intro to Popular TV & Movies",
-        "Popular TV & Movies"
+        "Popular TV & Movies",
+        "TV and Movies",
+        "Popular TV and Movies",
+        "movie class",
+        "the movie class",
+        "TV class"
       ],
       "tier": "plankton",
       "status": "open",
@@ -99,7 +109,8 @@
         "ADV 150",
         "ADV150",
         "Intro to Advertising",
-        "Introduction to Advertising"
+        "Introduction to Advertising",
+        "Advertising"
       ],
       "tier": "schooler",
       "status": "open",
@@ -117,7 +128,10 @@
         "ASTR100",
         "Intro to Astronomy",
         "Perspectives in Astronomy",
-        "Astronomy"
+        "Astronomy",
+        "Intro Astro",
+        "Astronomy 101",
+        "ASTR 101"
       ],
       "tier": "schooler",
       "status": "open",
@@ -262,7 +276,9 @@
         "PSYC100",
         "Psych 100",
         "Intro Psych",
-        "Intro to Psychology"
+        "Intro to Psychology",
+        "Psych 101",
+        "PSYC 101"
       ],
       "tier": "schooler",
       "status": "open",
@@ -464,7 +480,9 @@
       "aliases": [
         "DANC 100",
         "DANC100",
-        "Intro to Contemporary Dance"
+        "Intro to Contemporary Dance",
+        "Dance",
+        "Intro to Dance"
       ],
       "tier": "rare",
       "status": "open",
@@ -537,7 +555,9 @@
         "FSHN 101",
         "FSHN101",
         "Science of Food",
-        "The Science of Food"
+        "The Science of Food",
+        "Food Science 101",
+        "Science of Food 101"
       ],
       "tier": "rare",
       "status": "open",
@@ -602,7 +622,8 @@
         "CHLH 101",
         "CHLH101",
         "Intro to Public Health",
-        "Introduction to Public Health"
+        "Introduction to Public Health",
+        "Public Health"
       ],
       "tier": "rare",
       "status": "open",
@@ -687,7 +708,11 @@
         "MUS 132",
         "MUS132",
         "Popular Music Studies",
-        "History of Rock"
+        "History of Rock",
+        "rock and roll",
+        "rock music",
+        "rock class",
+        "rock music class"
       ],
       "tier": "rare",
       "status": "open",
@@ -706,7 +731,9 @@
         "PHIL110",
         "RLST 110",
         "RLST110",
-        "World Religions"
+        "World Religions",
+        "Intro to World Religions",
+        "Introduction to World Religions"
       ],
       "tier": "schooler",
       "status": "open",
@@ -759,7 +786,8 @@
         "MDVL251",
         "REL 251",
         "REL251",
-        "Viking Mythology"
+        "Viking Mythology",
+        "Norse mythology"
       ],
       "tier": "rare",
       "status": "open",
@@ -885,7 +913,9 @@
         "JS 231",
         "JS231",
         "Ancient Cities",
-        "Development of Ancient Cities"
+        "Development of Ancient Cities",
+        "ARTH 217",
+        "ARTH217"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1028,7 +1058,9 @@
         "HK302",
         "REHB 330",
         "REHB330",
-        "Disability in American Society"
+        "Disability in American Society",
+        "CHLH 330",
+        "CHLH330"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1094,7 +1126,8 @@
       "aliases": [
         "LEAD 260",
         "LEAD260",
-        "Foundations of Leadership"
+        "Foundations of Leadership",
+        "Leadership"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1236,7 +1269,8 @@
         "GEOL104",
         "ESE 104",
         "ESE104",
-        "Geology of the National Parks"
+        "Geology of the National Parks",
+        "National Parks"
       ],
       "tier": "krillion",
       "status": "open",
@@ -1396,7 +1430,9 @@
         "Grimm's Fairy Tales",
         "Grimms Fairytales",
         "Grimms Fairy Tales",
-        "Grimm Fairy Tales"
+        "Grimm Fairy Tales",
+        "Fairy Tales",
+        "Grimm"
       ],
       "tier": "rare",
       "status": "open",
@@ -1444,7 +1480,9 @@
       "aliases": [
         "ECE 316",
         "ECE316",
-        "Engineering Ethics"
+        "Engineering Ethics",
+        "PHIL 316",
+        "PHIL316"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1520,6 +1558,1046 @@
         "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv",
         "r/UIUC"
       ]
+    },
+    {
+      "name": "STAT 107: Data Science Discovery",
+      "aliases": [
+        "STAT 107",
+        "STAT107",
+        "CS 107",
+        "CS107",
+        "IS 107",
+        "IS107",
+        "Data Science Discovery",
+        "Data Science"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - QR1; GPA 3.55 over ~6.8k students since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "AAS 100: Intro to Asian American Studies",
+      "aliases": [
+        "AAS 100",
+        "AAS100",
+        "Intro to Asian American Studies",
+        "Asian American Studies",
+        "Intro Asian American Studies"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Social Sci; GPA 3.53 over ~1.6k since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "STAT 212: Biostatistics",
+      "aliases": [
+        "STAT 212",
+        "STAT212",
+        "Biostatistics",
+        "Biostats"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - QR1; GPA 3.54 over ~3.9k since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "SHS 120: Child, Communication & Language Ability",
+      "aliases": [
+        "SHS 120",
+        "SHS120"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Beh Sci - Beh Sci; GPA 3.54 over ~3.3k since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "STAT 200: Statistical Analysis",
+      "aliases": [
+        "STAT 200",
+        "STAT200",
+        "Statistical Analysis"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - QR1; GPA 3.54 over ~2.3k since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "LLS 100: Intro to Latina/Latino Studies",
+      "aliases": [
+        "LLS 100",
+        "LLS100",
+        "Intro to Latina/Latino Studies",
+        "Intro to Latino Studies",
+        "Latino Studies",
+        "Latina Latino Studies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Social Sci; GPA 3.53 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "GWS 100: Intro to Gender & Women's Studies",
+      "aliases": [
+        "GWS 100",
+        "GWS100",
+        "SOC 130",
+        "SOC130",
+        "HDFS 140",
+        "HDFS140",
+        "GWSS 100",
+        "Gender and Womens Studies",
+        "Intro to Gender and Womens Studies",
+        "Womens Studies",
+        "Gender Studies"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci; GPA 3.51 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "SOCW 240: Death & Dying",
+      "aliases": [
+        "SOCW 240",
+        "SOCW240",
+        "Death and Dying"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci; GPA 3.58 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HDFS 220: Families in Global Perspective",
+      "aliases": [
+        "HDFS 220",
+        "HDFS220",
+        "ANTH 210",
+        "ANTH210",
+        "Families in Global Perspective"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Cultures / Social Sci; GPA 3.71 over ~1.2k since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HDFS 225: Close Relationships",
+      "aliases": [
+        "HDFS 225",
+        "HDFS225",
+        "Close Relationships"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci; GPA 3.54 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ADV 175: Introduction to Multicultural Advertising",
+      "aliases": [
+        "ADV 175",
+        "ADV175",
+        "Multicultural Advertising",
+        "Intro to Multicultural Advertising"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures; GPA 3.57 over ~1.3k since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CS 211: Ethical and Professional Conduct",
+      "aliases": [
+        "CS 211",
+        "CS211",
+        "Ethical and Professional Conduct",
+        "CS Ethics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition; GPA 3.70 over ~1.1k since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "BADM 340: Ethical Dilemmas of Business",
+      "aliases": [
+        "BADM 340",
+        "BADM340",
+        "Ethical Dilemmas of Business",
+        "Business Ethics"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition; GPA 3.76 over ~950 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ANSC 205: World Animal Resources",
+      "aliases": [
+        "ANSC 205",
+        "ANSC205",
+        "World Animal Resources"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition; GPA 3.62 over ~2.2k since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "LAW 303: Living the Law",
+      "aliases": [
+        "LAW 303",
+        "LAW303",
+        "Living the Law"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities - Hist & Phil; GPA 3.80 over ~800 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 201: Health Sciences Research Methods",
+      "aliases": [
+        "HK 201",
+        "HK201",
+        "Health Sciences Research Methods"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "UIUC Gen Ed - QR2; GPA 3.72 over ~800 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "PS 270: Intro to Political Theory",
+      "aliases": [
+        "PS 270",
+        "PS270",
+        "Intro to Political Theory",
+        "Political Theory"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities - Hist & Phil; GPA 3.57 over ~1.3k since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ENGL 109: Introduction to Fiction",
+      "aliases": [
+        "ENGL 109",
+        "ENGL109",
+        "Intro to Fiction"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition / Humanities Lit & Arts; GPA 3.71 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "AIS 101: Intro to American Indian Studies",
+      "aliases": [
+        "AIS 101",
+        "AIS101",
+        "Intro to American Indian Studies",
+        "American Indian Studies"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Hist & Phil; GPA 3.61 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CI 210: Introduction to Digital Learning Environments",
+      "aliases": [
+        "CI 210",
+        "CI210",
+        "Digital Learning Environments"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Beh Sci - Beh Sci; GPA 3.89 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "SPED 322: Introduction to Intellectual Disability",
+      "aliases": [
+        "SPED 322",
+        "SPED322",
+        "PSYC 322",
+        "PSYC322",
+        "REHB 322",
+        "REHB322",
+        "Intro to Intellectual Disability",
+        "Intellectual Disability"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Beh Sci - Beh Sci; GPA 3.79 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "LAST 210: Life in the Andes",
+      "aliases": [
+        "LAST 210",
+        "LAST210",
+        "Life in the Andes"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Cultures / Social Sci; GPA 3.77 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ARTS 220: Introduction to Fashion",
+      "aliases": [
+        "ARTS 220",
+        "ARTS220",
+        "FAA 220",
+        "FAA220",
+        "Intro to Fashion"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts; GPA 3.75 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ANTH 278: Climate Change & Civilization",
+      "aliases": [
+        "ANTH 278",
+        "ANTH278",
+        "Climate Change and Civilization"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Cultures; GPA 3.74 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CMN 220: Communicating Public Policy",
+      "aliases": [
+        "CMN 220",
+        "CMN220",
+        "Communicating Public Policy"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition; GPA 3.74 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "REL 214: Introduction to Islam",
+      "aliases": [
+        "REL 214",
+        "REL214",
+        "SAME 214",
+        "SAME214",
+        "Intro to Islam"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Cultures / Hist & Phil; GPA 3.73 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "SOCW 297: Asian Families in America",
+      "aliases": [
+        "SOCW 297",
+        "SOCW297",
+        "AAS 297",
+        "AAS297",
+        "HDFS 221",
+        "HDFS221",
+        "Asian Families in America"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Social Sci; GPA 3.73 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "SHS 271: Communication and Aging",
+      "aliases": [
+        "SHS 271",
+        "SHS271",
+        "Communication and Aging"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci; GPA 3.69 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 209: Introduction to Biostatistics and Health Data Analysis",
+      "aliases": [
+        "HK 209",
+        "HK209",
+        "Intro to Biostatistics"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - QR1; GPA 3.68 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "LING 250: American Voices: Linguistic Diversity in the US",
+      "aliases": [
+        "LING 250",
+        "LING250",
+        "American Voices",
+        "Linguistic Diversity in the US"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Social Sci; GPA 3.68 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "AGCM 220: Communicating Agriculture",
+      "aliases": [
+        "AGCM 220",
+        "AGCM220",
+        "ENVS 220",
+        "ENVS220",
+        "NRES 220",
+        "NRES220",
+        "Communicating Agriculture"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition; GPA 3.68 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CMN 250: Social Movement Communication",
+      "aliases": [
+        "CMN 250",
+        "CMN250",
+        "Social Movement Communication"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures; GPA 3.65 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "GLBL 240: Global Health",
+      "aliases": [
+        "GLBL 240",
+        "GLBL240",
+        "Global Health"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Western/Comparative Cultures; GPA 3.65 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "GWS 275: The Politics of Fashion",
+      "aliases": [
+        "GWS 275",
+        "GWS275",
+        "AAS 275",
+        "AAS275",
+        "Politics of Fashion"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures; GPA 3.65 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ANSC 305: Human-Animal Interactions",
+      "aliases": [
+        "ANSC 305",
+        "ANSC305",
+        "Human Animal Interactions"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci; GPA 3.64 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "UP 185: Cities in a Global Perspective",
+      "aliases": [
+        "UP 185",
+        "UP185",
+        "Cities in a Global Perspective"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Cultures / Social Sci; GPA 3.64 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ENGL 200: Introduction to the Study of Literature and Culture",
+      "aliases": [
+        "ENGL 200",
+        "ENGL200"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts; GPA 3.63 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ENGL 218: Introduction to Shakespeare",
+      "aliases": [
+        "ENGL 218",
+        "ENGL218",
+        "Intro to Shakespeare",
+        "Shakespeare"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts; GPA 3.62 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ADV 393: Advertising and Society",
+      "aliases": [
+        "ADV 393",
+        "ADV393",
+        "Advertising and Society"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social Sci; GPA 3.62 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "DANC 200: Explore Music through Dance",
+      "aliases": [
+        "DANC 200",
+        "DANC200",
+        "Explore Music through Dance"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts; GPA 3.62 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "LEAD 340: Leadership Ethics & Society",
+      "aliases": [
+        "LEAD 340",
+        "LEAD340",
+        "Leadership Ethics and Society"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures; GPA 3.62 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ACES 102: Intro to Sustainable Food Systems",
+      "aliases": [
+        "ACES 102",
+        "ACES102",
+        "Sustainable Food Systems"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci - Life Sci; GPA 3.59 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HIST 281: Constructing Race in America",
+      "aliases": [
+        "HIST 281",
+        "HIST281",
+        "AAS 281",
+        "AAS281",
+        "AFRO 281",
+        "AFRO281",
+        "LLS 281",
+        "LLS281",
+        "Constructing Race in America"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Hist & Phil; GPA 3.59 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ANTH 106: Historical Archaeology of the Americas",
+      "aliases": [
+        "ANTH 106",
+        "ANTH106",
+        "AFRO 106",
+        "AFRO106"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Hist & Phil; GPA 3.58 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CPSC 112: Introduction to Crop Sciences",
+      "aliases": [
+        "CPSC 112",
+        "CPSC112",
+        "Intro to Crop Sciences"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Nat Sci - Life Sci; GPA 3.57 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "CWL 241: Early Masterpieces of Western Culture",
+      "aliases": [
+        "CWL 241",
+        "CWL241"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition / Western Cultures / Lit & Arts; GPA 3.55 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "GGIS 204: Cities of the World",
+      "aliases": [
+        "GGIS 204",
+        "GGIS204",
+        "GEOG 204",
+        "GEOG204",
+        "Cities of the World"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Western/Comparative Cultures / Social Sci; GPA 3.55 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HIST 236: Madness and Modern Society",
+      "aliases": [
+        "HIST 236",
+        "HIST236",
+        "PSYC 236",
+        "PSYC236",
+        "Madness and Modern Society"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Western Cultures / Hist & Phil; GPA 3.54 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HIST 103: A History of Everything: The Big Bang to Big Data",
+      "aliases": [
+        "HIST 103",
+        "HIST103",
+        "History of Everything"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Western Cultures / Hist & Phil; GPA 3.53 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "AAS 200: U.S. Race and Empire",
+      "aliases": [
+        "AAS 200",
+        "AAS200",
+        "LLS 200",
+        "LLS200",
+        "US Race and Empire"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Hist & Phil; GPA 3.53 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "EPOL 310: Race and Cultural Diversity",
+      "aliases": [
+        "EPOL 310",
+        "EPOL310",
+        "AAS 310",
+        "AAS310",
+        "AFRO 310",
+        "AFRO310",
+        "LLS 310",
+        "LLS310",
+        "Race and Cultural Diversity"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Advanced Composition / US Minority Cultures; GPA 3.73 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "AAS 246: Asian American Youth in Film",
+      "aliases": [
+        "AAS 246",
+        "AAS246",
+        "Asian American Youth in Film"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Social Sci; GPA 3.90 since 2021 (small)",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "AFRO 228: Hip Hop Music: History & Culture",
+      "aliases": [
+        "AFRO 228",
+        "AFRO228",
+        "Hip Hop Music",
+        "Hip Hop class",
+        "Hip Hop"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - US Minority Cultures / Lit & Arts; GPA 3.72 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ARTJ 302: Intro to Anime",
+      "aliases": [
+        "ARTJ 302",
+        "ARTJ302",
+        "Anime",
+        "Anime class"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Cultures / Hist & Phil; GPA 3.76 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ARTJ 301: Manga: Art of Image and Word",
+      "aliases": [
+        "ARTJ 301",
+        "ARTJ301",
+        "Manga"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Cultures / Lit & Arts; GPA 3.74 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "EALC 285: Intro to Korea Through Film",
+      "aliases": [
+        "EALC 285",
+        "EALC285",
+        "ANTH 285",
+        "ANTH285",
+        "Korea Through Film"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Non-Western Cultures; GPA 3.70 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "ENGL 119: Literature of Fantasy",
+      "aliases": [
+        "ENGL 119",
+        "ENGL119",
+        "CWL 119",
+        "CWL119",
+        "Literature of Fantasy",
+        "Harry Potter",
+        "Harry Potter class",
+        "Harry Potter and More"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Humanities Lit & Arts; GPA 3.52 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "name": "HK 250: Motor Development and Control",
+      "aliases": [
+        "HK 250",
+        "HK250",
+        "KIN 259",
+        "KIN259",
+        "HDFS 259",
+        "HDFS259",
+        "Motor Development"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "UIUC Gen Ed - Social & Beh Sci - Beh Sci; GPA 3.66 since 2021",
+      "sources": [
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/gened-courses.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/geneds/history/sp2023.csv",
+        "https://raw.githubusercontent.com/wadefagen/datasets/main/gpa/uiuc-gpa-dataset.csv"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "ANSC 110: Life With Animals and Biotech",
+      "aliases": [
+        "ANSC 110",
+        "ANSC110",
+        "Life with Animals",
+        "Life with Animals and Biotech"
+      ],
+      "tier": "deep_cut",
+      "area": "Gen Ed (life sciences); avg GPA about 3.55",
+      "sources": [
+        "https://github.com/wadefagen/datasets/tree/main/geneds",
+        "https://www.vergeillinois.com/easy-courses-to-take-for-all-majors"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "ARTJ 209: Chado (The Way of Tea)",
+      "aliases": [
+        "ARTJ 209",
+        "ARTJ209",
+        "Tea Ceremony",
+        "Japanese Tea Ceremony",
+        "Chado",
+        "Way of Tea",
+        "Tea class"
+      ],
+      "tier": "krillion",
+      "area": "Gen Ed (non-Western culture); the Japan House tea class",
+      "sources": [
+        "https://github.com/wadefagen/datasets/tree/main/geneds",
+        "https://talk.collegeconfidential.com/t/most-easy-classes-avaliable-to-take-at-uiuc/1391835"
+      ]
     }
   ],
   "excluded": {
@@ -1541,6 +2619,62 @@
       {
         "name": "CLCV 221",
         "reason": "CLCV 221 (Odysseus and Other Heroes) is a real Gen Ed (Humanities Lit & Arts, Western), but its GPA is about 2.96 since 2022 (3.12 all-time) with small enrollment, which is not easy-A territory. CLCV 115 and CLCV 224 are the classics easy As."
+      },
+      {
+        "name": "CHLH 206: Human Sexuality",
+        "reason": "Classic UIUC easy A (GPA ~3.4-3.5, huge enrollment) but not on any Gen Ed list (Fall 2019, Spring 2023, Spring 2027)."
+      },
+      {
+        "name": "CHLH 243: Drug Use and Misuse",
+        "reason": "Popular easy A (GPA ~3.5) but not a Gen Ed in the Fall 2019, Spring 2023 or Spring 2027 lists."
+      },
+      {
+        "name": "CMN 101: Public Speaking",
+        "reason": "Required for many majors and high GPA (~3.5), but not a Gen Ed course."
+      },
+      {
+        "name": "HORT 105: Vegetable Gardening",
+        "reason": "Easy-A reputation (GPA ~3.8) but not on the Gen Ed lists."
+      },
+      {
+        "name": "KIN 100",
+        "reason": "Not a Gen Ed"
+      },
+      {
+        "name": "KIN 104",
+        "reason": "Skating activity class, not a Gen Ed"
+      },
+      {
+        "name": "KIN 122",
+        "reason": "Not a Gen Ed"
+      },
+      {
+        "name": "FSHN 175",
+        "reason": "Fermented foods (the \"beer class\") is not a Gen Ed"
+      },
+      {
+        "name": "ASL 101",
+        "reason": "A language course, not a Gen Ed"
+      },
+      {
+        "name": "PE class",
+        "reason": "Activity classes are not Gen Eds"
+      },
+      {
+        "name": "GEOL 100",
+        "reason": "A real Gen Ed, but its average GPA is about 3.0"
+      },
+      {
+        "name": "IB 108",
+        "reason": "The dinosaur class is a Gen Ed, but its average GPA is about 3.2"
+      },
+      {
+        "name": "Planets",
+        "reason": "ASTR 121 (the planets class) averages about a 3.3, not an easy A"
+      },
+      {
+        "name": "Planets class",
+        "reason": "ASTR 121 averages about a 3.3, not an easy A"
       }
     ]
   },
@@ -1973,7 +3107,43 @@
       "communication": "cmn",
       "comm": "cmn",
       "classics": "clcv",
-      "spanish": "span"
+      "spanish": "span",
+      "food science": "fshn",
+      "anthro": "anth",
+      "religion": "rel",
+      "religious studies": "rel",
+      "rlst": "rel",
+      "relst": "rel",
+      "linguistics": "ling",
+      "geography": "ggis",
+      "dance": "danc",
+      "theater": "thea",
+      "theatre": "thea",
+      "social work": "socw",
+      "advertising": "adv",
+      "political science": "ps",
+      "poli sci": "ps",
+      "polisci": "ps",
+      "gwss": "gws",
+      "special ed": "sped",
+      "animal science": "ansc",
+      "animal sciences": "ansc",
+      "crop sciences": "cpsc",
+      "crop science": "cpsc",
+      "journalism": "jour",
+      "global studies": "glbl",
+      "atmospheric sciences": "atms",
+      "meteorology": "atms",
+      "creative writing": "cw",
+      "art history": "arth",
+      "french": "fr",
+      "german": "ger",
+      "comp lit": "cwl",
+      "educational psychology": "epsy",
+      "ed psych": "epsy",
+      "info sci": "is",
+      "food sci": "fshn",
+      "crop sci": "cpsc"
     }
   }
 }

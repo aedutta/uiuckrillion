@@ -24,7 +24,16 @@
         "Ike Dining Center",
         "Ikenberry",
         "Ikenberry Dining Hall",
-        "Ikenberry Dining Center (Ike)"
+        "Ikenberry Dining Center (Ike)",
+        "Ike Dining Hall",
+        "Ike Dhall",
+        "Ikenberry Dining",
+        "Ikenberry Dhall",
+        "SDRP",
+        "SDRP Dining",
+        "SDRP Dining Hall",
+        "Ikenberry Commons",
+        "Ike Commons"
       ],
       "tier": "plankton",
       "status": "open",
@@ -42,7 +51,10 @@
         "ISR Dining Center",
         "ISR Dining Hall",
         "Illinois Street",
-        "Illinois Street Dining Center (ISR)"
+        "Illinois Street Dining Center (ISR)",
+        "ISR Dhall",
+        "Illinois Street Dining Hall",
+        "Illinois Street Residence"
       ],
       "tier": "plankton",
       "status": "open",
@@ -59,7 +71,12 @@
         "PAR",
         "PAR Dining Hall",
         "Pennsylvania Avenue",
-        "Penn Ave Dining Hall"
+        "Penn Ave Dining Hall",
+        "PAR Dhall",
+        "Penn Ave Dining",
+        "Pennsylvania Avenue Dining",
+        "PAR Dining Center",
+        "Penn Avenue"
       ],
       "tier": "plankton",
       "status": "open",
@@ -74,7 +91,8 @@
       "aliases": [
         "57-North",
         "Fifty-Seven North",
-        "57N"
+        "57N",
+        "57"
       ],
       "tier": "schooler",
       "status": "open",
@@ -89,7 +107,12 @@
       "aliases": [
         "Corner Cafe",
         "FAR Corner Cafe",
-        "FAR"
+        "FAR",
+        "FAR Dining",
+        "FAR Dining Hall",
+        "FAR Dhall",
+        "Florida Avenue",
+        "Florida Ave Dining"
       ],
       "tier": "schooler",
       "status": "open",
@@ -107,7 +130,14 @@
         "Lincoln/Allen Dining Hall",
         "Lincoln Avenue",
         "LAR/Allen",
-        "Allen"
+        "Allen",
+        "LAR Dhall",
+        "Allen Hall",
+        "Allen Dining Hall",
+        "Lincoln Ave Dining Hall",
+        "Lincoln Avenue Dining",
+        "LAR Dining Center",
+        "Lincoln Avenue Residence"
       ],
       "tier": "schooler",
       "status": "open",
@@ -134,7 +164,8 @@
       "name": "Don's Chophouse",
       "aliases": [
         "Dons Chophouse",
-        "Don's Chop House"
+        "Don's Chop House",
+        "Don's"
       ],
       "tier": "rare",
       "status": "open",
@@ -469,7 +500,12 @@
   ],
   "excluded": {
     "out_of_scope": [],
-    "rejected": []
+    "rejected": [
+      {
+        "name": "Busey-Evans dining hall",
+        "reason": "Closed in May 2020 when the new ISR dining center opened"
+      }
+    ]
   },
   "review": {
     "alias_collisions": [

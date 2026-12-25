@@ -466,7 +466,8 @@
     const hm = heldMatcherOf(p)
     if (hm) {
       const r = hm.match(typed)
-      if (sure(r)) return { text: `We’ve looked at ${r.answer.name} for this one and left it off for now.`, where: 'held' }
+      // Held names can carry a reviewer's note in brackets ("Taft Drive (alias on Lorado Taft Drive)"): players see the name only.
+      if (sure(r)) return { text: `We’ve looked at ${r.answer.name.replace(/\s*\([^)]*\)\s*$/, '')} for this one and left it off for now.`, where: 'held' }
     }
     const group = GROUPS.find(g => g.includes(p.key)) || []
     for (const key of group) {

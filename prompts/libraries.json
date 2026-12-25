@@ -26,7 +26,10 @@
         "ACES Library",
         "Funk ACES Library",
         "Funk ACES",
-        "ACES"
+        "ACES",
+        "ag library",
+        "agriculture library",
+        "agricultural library"
       ],
       "tier": "plankton",
       "status": "open",
@@ -59,7 +62,10 @@
     {
       "name": "Main Library",
       "aliases": [
-        "Main"
+        "Main",
+        "main reading room",
+        "reading room",
+        "main lib on wright"
       ],
       "tier": "plankton",
       "status": "open",
@@ -75,7 +81,11 @@
         "Ricker",
         "Ricker Library",
         "Ricker Library of Architecture and Art",
-        "Architecture and Art Library"
+        "Architecture and Art Library",
+        "Architecture Library",
+        "Art and Architecture Library",
+        "art library",
+        "ricker art"
       ],
       "tier": "schooler",
       "status": "open",
@@ -89,7 +99,10 @@
       "name": "Law Library",
       "aliases": [
         "Albert E. Jenner, Jr. Library",
-        "Jenner Library"
+        "Jenner Library",
+        "Law",
+        "Law School Library",
+        "College of Law Library"
       ],
       "tier": "schooler",
       "status": "open",
@@ -104,7 +117,9 @@
       "aliases": [
         "MPAL",
         "Music and Performing Arts Library",
-        "Music Library"
+        "Music Library",
+        "performing arts library",
+        "smith music library"
       ],
       "tier": "schooler",
       "status": "open",
@@ -118,7 +133,10 @@
       "name": "Undergraduate Library",
       "aliases": [
         "UGL",
-        "Undergrad Library"
+        "Undergrad Library",
+        "underground library",
+        "the underground library",
+        "upside down library"
       ],
       "tier": "schooler",
       "status": "closed",
@@ -163,7 +181,8 @@
       "name": "Mathematics Library",
       "aliases": [
         "Math Library",
-        "Altgeld library"
+        "Altgeld library",
+        "math lib"
       ],
       "tier": "rare",
       "status": "open",
@@ -175,20 +194,26 @@
     },
     {
       "name": "Media Commons",
-      "aliases": [],
+      "aliases": [
+        "Scholarly Commons"
+      ],
       "tier": "rare",
       "status": "open",
       "area": "Main Library, Room 306",
       "sources": [
         "https://libdirectory.library.illinois.edu/Api/UnitsInGateway",
-        "https://www.library.illinois.edu/sc/"
+        "https://www.library.illinois.edu/sc/",
+        "https://libdirectory.library.illinois.edu/Api/Unit/57"
       ]
     },
     {
       "name": "Rare Book and Manuscript Library",
       "aliases": [
         "RBML",
-        "Rare Book Library"
+        "Rare Book Library",
+        "Rare Books",
+        "Rare Books Library",
+        "Rare Book and Manuscript"
       ],
       "tier": "rare",
       "status": "open",
@@ -202,7 +227,12 @@
       "name": "Social Sciences, Health, and Education Library (SSHEL)",
       "aliases": [
         "SSHEL",
-        "Social Sciences, Health, and Education Library"
+        "Social Sciences, Health, and Education Library",
+        "Education Library",
+        "Social Sciences Library",
+        "Social Science Library",
+        "ed library",
+        "health library"
       ],
       "tier": "rare",
       "status": "open",
@@ -214,7 +244,11 @@
     },
     {
       "name": "Veterinary Medicine Library",
-      "aliases": [],
+      "aliases": [
+        "Vet Med Library",
+        "Vet Library",
+        "Veterinary Library"
+      ],
       "tier": "rare",
       "status": "open",
       "area": "Veterinary Medicine Basic Sciences Building, Room 1257",
@@ -229,7 +263,8 @@
         "Comms Library",
         "Comm Library",
         "Gregory Hall library",
-        "Greg Hall library"
+        "Greg Hall library",
+        "journalism library"
       ],
       "tier": "rare",
       "status": "open",
@@ -242,7 +277,11 @@
     {
       "name": "History, Philosophy, and Newspaper Library",
       "aliases": [
-        "HPNL"
+        "HPNL",
+        "History Library",
+        "Philosophy Library",
+        "Newspaper Library",
+        "History, Philosophy, and Newspaper"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -270,7 +309,11 @@
       "name": "International and Area Studies Library",
       "aliases": [
         "IAS",
-        "IAS Library"
+        "IAS Library",
+        "asian library",
+        "slavic library",
+        "africana library",
+        "latin american library"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -283,7 +326,11 @@
     {
       "name": "Literatures and Languages Library",
       "aliases": [
-        "English Library"
+        "English Library",
+        "Lit and Lang",
+        "Literatures and Languages",
+        "Lit and Lang Library",
+        "modern languages library"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -295,7 +342,10 @@
     },
     {
       "name": "Map Library",
-      "aliases": [],
+      "aliases": [
+        "geography library",
+        "map and geography library"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Main Library, Room 418",
@@ -325,7 +375,8 @@
       "aliases": [
         "Sousa Archives",
         "Sousa Archives and Center for American Music",
-        "Center for American Music"
+        "Center for American Music",
+        "sousa library"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -349,9 +400,42 @@
       ]
     },
     {
+      "name": "ISR Library (residence hall library)",
+      "aliases": [
+        "ISR Library",
+        "Illinois Street Residence Halls Library",
+        "Illinois Street Library"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "FORMER University Housing residence hall library in Illinois Street Residence Halls; the Residence Hall Libraries program closed July 1, 2024.",
+      "sources": [
+        "https://housing.illinois.edu/Explore/Get-Involved/Residence-Hall-Libraries",
+        "https://housing.illinois.edu/updates"
+      ]
+    },
+    {
+      "name": "Ikenberry Library (residence hall library)",
+      "aliases": [
+        "Ikenberry Library",
+        "Ike Library",
+        "Ikenberry Commons Library"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "FORMER University Housing residence hall library in Ikenberry Commons; the Residence Hall Libraries program closed July 1, 2024.",
+      "sources": [
+        "https://housing.illinois.edu/Explore/Get-Involved/Residence-Hall-Libraries",
+        "https://housing.illinois.edu/updates"
+      ]
+    },
+    {
       "name": "Center for Children's Books",
       "aliases": [
-        "CCB"
+        "CCB",
+        "Children's Books",
+        "Children's Book Center",
+        "childrens library"
       ],
       "tier": "krillion",
       "status": "open",
@@ -363,7 +447,13 @@
     },
     {
       "name": "Government Information Services",
-      "aliases": [],
+      "aliases": [
+        "Government Documents",
+        "Government Documents Library",
+        "Gov Docs",
+        "Gov Info",
+        "Government Information Library"
+      ],
       "tier": "krillion",
       "status": "open",
       "area": "Main Library, Room 305",
@@ -375,7 +465,10 @@
     {
       "name": "Illinois Fire Service Institute Library",
       "aliases": [
-        "IFSI Library"
+        "IFSI Library",
+        "IFSI",
+        "Fire Service Library",
+        "Fire Service Institute Library"
       ],
       "tier": "krillion",
       "status": "open",
@@ -401,7 +494,9 @@
       "name": "Student Life and Culture Archives / Archives Research Center",
       "aliases": [
         "Student Life and Culture Archives",
-        "Archives Research Center"
+        "Archives Research Center",
+        "Student Life Archives",
+        "SLC Archives"
       ],
       "tier": "krillion",
       "status": "open",
@@ -428,7 +523,52 @@
   ],
   "excluded": {
     "out_of_scope": [],
-    "rejected": []
+    "rejected": [
+      {
+        "name": "Business Library",
+        "reason": "Business & Economics Library closed in 2012; its service moved to Grainger"
+      },
+      {
+        "name": "Geology Library",
+        "reason": "Closed in 2010"
+      },
+      {
+        "name": "Biology Library",
+        "reason": "Closed; now a virtual library"
+      },
+      {
+        "name": "Physics Library",
+        "reason": "Closed; now a virtual library"
+      },
+      {
+        "name": "Labor Library",
+        "reason": "Closed in 2007-08"
+      },
+      {
+        "name": "City Planning Library",
+        "reason": "The CPLA library closed"
+      },
+      {
+        "name": "LIS Library",
+        "reason": "Closed; now the Information Sciences Virtual Library"
+      },
+      {
+        "name": "Prairie Research Institute Library",
+        "reason": "Closed Dec 2015"
+      },
+      {
+        "name": "Urbana Free Library",
+        "reason": "City public library, not UIUC"
+      },
+      {
+        "name": "Champaign Public Library",
+        "reason": "City public library, not UIUC"
+      },
+      {
+        "name": "Lincoln Presidential Library",
+        "reason": "In Springfield, not at UIUC"
+      }
+    ]
   },
   "review": {
     "alias_collisions": [

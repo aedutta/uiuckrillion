@@ -4,7 +4,7 @@
  "label": "Greek life",
  "status": "draft - needs team review",
  "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-2.json",
- "scope": "Fraternities and sororities currently recognized at UIUC per the Office of Fraternity & Sorority Affairs (or the councils' official sites). Include Greek-letter names and common nicknames (e.g. \"Sig Ep\", \"Pike\"). Tag council (IFC, Panhellenic, NPHC, MGC, etc.).",
+ "scope": "Fraternities and sororities currently recognized at UIUC per the Office of Fraternity & Sorority Affairs (or the councils' official sites). Include Greek-letter names and common nicknames (e.g. \"Sig Ep\", \"Pike\"). Tag council (IFC, Panhellenic, NPHC, MGC, etc.). Professional, service and other Greek-letter fraternities and sororities registered as student orgs (one.illinois.edu) count too; pure honor societies (HKN, Tau Beta Pi, Phi Beta Kappa) do not.",
  "gem": {
   "name": "Triangle Fraternity",
   "why": "Active engineering, architecture and science fraternity founded at the University of Illinois in 1907. It's a satisfying one-word answer that only STEM-minded or history-aware students will type."
@@ -23,7 +23,8 @@
    "name": "Alpha Phi Fraternity",
    "aliases": [
     "Alpha Phi",
-    "APhi"
+    "APhi",
+    "APhis"
    ],
    "tier": "plankton",
    "status": "open",
@@ -38,7 +39,8 @@
    "aliases": [
     "Kappa Kappa Gamma",
     "Kappa",
-    "KKG"
+    "KKG",
+    "Kappa Kappa"
    ],
    "tier": "plankton",
    "status": "open",
@@ -54,7 +56,8 @@
     "Pi Kappa Alpha",
     "Pike",
     "Pikes",
-    "PKA"
+    "PKA",
+    "PiKA"
    ],
    "tier": "plankton",
    "status": "open",
@@ -68,7 +71,9 @@
    "name": "Sigma Alpha Epsilon Fraternity",
    "aliases": [
     "Sigma Alpha Epsilon",
-    "SAE"
+    "SAE",
+    "Sig Alph",
+    "Sig Alphs"
    ],
    "tier": "plankton",
    "status": "open",
@@ -116,7 +121,8 @@
     "Alpha Delta Pi",
     "ADPi",
     "AD Pi",
-    "ADP"
+    "ADP",
+    "ADPis"
    ],
    "tier": "schooler",
    "status": "open",
@@ -132,7 +138,8 @@
     "Alpha Epsilon Pi",
     "AEPi",
     "AE Pi",
-    "AEP"
+    "AEP",
+    "AEPis"
    ],
    "tier": "schooler",
    "status": "open",
@@ -226,7 +233,8 @@
    "name": "Delta Gamma Fraternity",
    "aliases": [
     "Delta Gamma",
-    "DG"
+    "DG",
+    "DGs"
    ],
    "tier": "schooler",
    "status": "open",
@@ -287,7 +295,8 @@
    "aliases": [
     "Kappa Sigma",
     "Kappa Sig",
-    "KS"
+    "KS",
+    "Kap Sig"
    ],
    "tier": "schooler",
    "status": "open",
@@ -344,7 +353,9 @@
    "name": "Sigma Nu Fraternity",
    "aliases": [
     "Sigma Nu",
-    "SN"
+    "SN",
+    "Sig Nu",
+    "SigNu"
    ],
    "tier": "schooler",
    "status": "open",
@@ -388,7 +399,8 @@
    "name": "Zeta Beta Tau Fraternity",
    "aliases": [
     "Zeta Beta Tau",
-    "ZBT"
+    "ZBT",
+    "ZBTs"
    ],
    "tier": "schooler",
    "status": "open",
@@ -479,7 +491,8 @@
     "AOPi",
     "AO Pi",
     "AOII",
-    "AOP"
+    "AOP",
+    "AOPis"
    ],
    "tier": "rare",
    "status": "open",
@@ -582,7 +595,8 @@
    "name": "Delta Zeta Sorority",
    "aliases": [
     "Delta Zeta",
-    "DZ"
+    "DZ",
+    "DZs"
    ],
    "tier": "rare",
    "status": "open",
@@ -610,7 +624,8 @@
    "name": "Kappa Delta Sorority",
    "aliases": [
     "Kappa Delta",
-    "KD"
+    "KD",
+    "KDs"
    ],
    "tier": "rare",
    "status": "open",
@@ -640,7 +655,9 @@
    "aliases": [
     "Omega Psi Phi",
     "Omegas",
-    "Ques"
+    "Ques",
+    "Que",
+    "Q Dogs"
    ],
    "tier": "rare",
    "status": "open",
@@ -729,7 +746,8 @@
    "name": "Sigma Delta Tau National Sorority",
    "aliases": [
     "Sigma Delta Tau",
-    "SDT"
+    "SDT",
+    "SDTs"
    ],
    "tier": "rare",
    "status": "open",
@@ -1510,7 +1528,8 @@
     "Kappa Alpha Psi",
     "Nupes",
     "Kappas",
-    "KAPsi"
+    "KAPsi",
+    "Nupe"
    ],
    "tier": "rare",
    "status": "closed",
@@ -1658,6 +1677,424 @@
    "sources": [
     "https://en.wikipedia.org/wiki/List_of_University_of_Illinois_Urbana-Champaign_fraternities_and_sororities"
    ]
+  },
+  {
+   "name": "Alpha Kappa Psi Professional Business Fraternity",
+   "aliases": [
+    "Alpha Kappa Psi",
+    "AKPsi",
+    "AK Psi",
+    "AKPsi Illinois"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Professional business fraternity, Epsilon chapter (the first business fraternity at Illinois); registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/AlphaKappaPsi/",
+    "https://giesgroups.illinois.edu/akpsi/about-us/"
+   ]
+  },
+  {
+   "name": "Delta Sigma Pi Business Fraternity",
+   "aliases": [
+    "Delta Sigma Pi",
+    "DSP",
+    "DSPi"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Co-ed professional business fraternity, Upsilon chapter (1922); registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/DeltaSigmaPi/",
+    "https://giesgroups.illinois.edu/DSP/"
+   ]
+  },
+  {
+   "name": "Theta Tau Professional Engineering Fraternity",
+   "aliases": [
+    "Theta Tau"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Co-ed professional engineering fraternity; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/ThetaTau/"
+   ]
+  },
+  {
+   "name": "Phi Delta Epsilon Medical Fraternity",
+   "aliases": [
+    "Phi Delta Epsilon",
+    "PhiDE",
+    "Phi DE",
+    "PDE"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Co-ed pre-medical fraternity, IL Beta chapter (2008); registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/PhiDeltaEpsilon/",
+    "https://giesgroups.illinois.edu/advising/blog/pre-health-at-illinois--phi-delta-epsilon-recruitment/9206/"
+   ]
+  },
+  {
+   "name": "Alpha Phi Omega",
+   "aliases": [
+    "APO",
+    "A Phi O",
+    "Alpha Phi Omega Service Fraternity"
+   ],
+   "tier": "rare",
+   "status": "open",
+   "area": "Co-ed national service fraternity, Alpha Alpha chapter (1932), one of the largest RSOs on campus; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/AlphaPhiOmega/",
+    "https://apo-alphaalpha.squarespace.com",
+    "https://en.wikipedia.org/wiki/List_of_Alpha_Phi_Omega_chapters"
+   ]
+  },
+  {
+   "name": "Alpha Chi Sigma",
+   "aliases": [
+    "AXE",
+    "AXS",
+    "Alpha Chi Sig",
+    "Alpha Chi Sigma Chemistry Fraternity"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Professional chemistry fraternity, Zeta chapter (1908); registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/AlphaChiSigma/",
+    "https://scs.illinois.edu/academics/student-and-professional-organizations"
+   ]
+  },
+  {
+   "name": "Phi Gamma Nu Professional Business Fraternity",
+   "aliases": [
+    "Phi Gamma Nu",
+    "PGN"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Co-ed professional business fraternity; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/PhiGammaNu/",
+    "https://one.illinois.edu/club_signup?view=all&"
+   ]
+  },
+  {
+   "name": "Phi Chi Theta Professional Business Fraternity",
+   "aliases": [
+    "Phi Chi Theta",
+    "PCT"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Co-ed professional business fraternity; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/PhiChiTheta/",
+    "https://one.illinois.edu/club_signup?view=all&"
+   ]
+  },
+  {
+   "name": "Phi Alpha Delta",
+   "aliases": [
+    "Phi Alpha Delta Law Fraternity",
+    "PAD",
+    "Phi Alpha Delta Pre-Law"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Co-ed professional law fraternity: an undergraduate pre-law chapter and the College of Law's Magruder chapter; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/PhiAlphaDeltaPreLawUndergraduate/",
+    "https://one.illinois.edu/PhiAlphaDeltaLawFraternityMagruderChapter/"
+   ]
+  },
+  {
+   "name": "Phi Chi Medical Fraternity",
+   "aliases": [
+    "Phi Chi",
+    "Phi Chi Premedical Society",
+    "Phi Chi Pre-Med"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Chapter of the Phi Chi medical fraternity for pre-meds (Phi Chi Premedical Society); registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/PhiChi/",
+    "https://lists.illinois.edu/lists/info/phi_chi"
+   ]
+  },
+  {
+   "name": "Kappa Kappa Psi",
+   "aliases": [
+    "KKPsi",
+    "KK Psi",
+    "KKY",
+    "Kappa Kappa Psi Band Fraternity"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "National honorary band service fraternity; serves the Illinois bands (Marching Illini); registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/KappaKappaPsi/"
+   ]
+  },
+  {
+   "name": "Kappa Alpha Pi",
+   "aliases": [
+    "KAPi",
+    "Kappa Alpha Pi Pre-Law Fraternity"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Co-ed professional pre-law fraternity; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/KappaAlphaPi/",
+    "https://publish.illinois.edu/prelawadvising/2025/09/10/2025-2026-pre-law-student-orgs/"
+   ]
+  },
+  {
+   "name": "Alpha Rho Chi",
+   "aliases": [
+    "APX",
+    "ARX",
+    "Alpha Rho Chi Architecture Fraternity"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Co-ed professional architecture fraternity, Anthemios chapter; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/AlphaRhoChi/"
+   ]
+  },
+  {
+   "name": "Sigma Alpha Iota International Music Fraternity for Women",
+   "aliases": [
+    "Sigma Alpha Iota",
+    "SAI"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Women's music fraternity; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/SigmaAlphaIota/"
+   ]
+  },
+  {
+   "name": "Phi Mu Alpha Sinfonia Fraternity",
+   "aliases": [
+    "Phi Mu Alpha Sinfonia",
+    "Phi Mu Alpha",
+    "Sinfonia",
+    "Sinfonians"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Men's music fraternity; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/phimualphasinfonia/"
+   ]
+  },
+  {
+   "name": "Psi Eta Mu",
+   "aliases": [
+    "Psi Eta Mu iSchool Fraternity"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Professional information sciences fraternity (iSchool); registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/PsiEtaMu/"
+   ]
+  },
+  {
+   "name": "Gamma Iota Sigma",
+   "aliases": [
+    "Gamma Iota Sig"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Professional insurance, risk management and actuarial science fraternity; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/GammaIotaSigma/",
+    "https://en.wikipedia.org/wiki/Gamma_Iota_Sigma"
+   ]
+  },
+  {
+   "name": "Rho Epsilon",
+   "aliases": [
+    "Rho Epsilon Real Estate",
+    "Rho Epsilon Student Real Estate Association"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Chapter of the national professional real estate fraternity (Student Real Estate Association); registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/RhoEpsilon/"
+   ]
+  },
+  {
+   "name": "Beta Psi Omega",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Professional fraternity for students in the biological sciences; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/BetaPsiOmega/"
+   ]
+  },
+  {
+   "name": "Mu Epsilon Delta",
+   "aliases": [
+    "MED"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Co-ed pre-health professional fraternity, Epsilon chapter (2023); registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/MuEpsilonDelta/",
+    "https://mednational.org/chapters/"
+   ]
+  },
+  {
+   "name": "Mu Sigma Lambda",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Professional sport-industry fraternity; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/musigmalambda/"
+   ]
+  },
+  {
+   "name": "Pi Rho Omega",
+   "aliases": [],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Professional business fraternity; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/pirhoomega/",
+    "https://one.illinois.edu/club_signup?view=all&"
+   ]
+  },
+  {
+   "name": "Iota Phi Lambda Sorority, Inc.",
+   "aliases": [
+    "Iota Phi Lambda"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Historically Black business and professional sorority; registered student org, not an FS Affairs council chapter",
+   "sources": [
+    "https://one.illinois.edu/iotaphilambda/"
+   ]
+  },
+  {
+   "name": "Chi Phi Fraternity",
+   "aliases": [
+    "Chi Phi"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Sigma chapter, 1912-1986; not on the current FSA chapter list",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Chi_Phi_chapters",
+    "https://fsaffairs.illinois.edu/resources/history"
+   ]
+  },
+  {
+   "name": "Zeta Tau Alpha Fraternity",
+   "aliases": [
+    "Zeta Tau Alpha",
+    "ZTA",
+    "Zeta Tau",
+    "ZTAs"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Alpha Kappa chapter, 1921-1994; not on the current FSA chapter list",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Zeta_Tau_Alpha_chapters"
+   ]
+  },
+  {
+   "name": "Omega Phi Beta Sorority, Inc.",
+   "aliases": [
+    "Omega Phi Beta"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Multicultural sorority; recognition revoked (FSA status page)",
+   "sources": [
+    "https://fsaffairs.illinois.edu/information/status"
+   ]
+  },
+  {
+   "name": "Phi Beta Chi National Sorority",
+   "aliases": [
+    "Phi Beta Chi"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Founded at Illinois in 1978 (Alpha chapter); not on the current FSA chapter list",
+   "sources": [
+    "https://fsaffairs.illinois.edu/resources/history",
+    "https://en.wikipedia.org/wiki/Phi_Beta_Chi"
+   ]
+  },
+  {
+   "name": "Tau Phi Sigma Multicultural Fraternity, Inc.",
+   "aliases": [
+    "Tau Phi Sigma"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Founded at Illinois in 1992, the first multicultural fraternity here; not on the current FSA chapter list",
+   "sources": [
+    "https://fsaffairs.illinois.edu/resources/history",
+    "https://en.wikipedia.org/wiki/Tau_Phi_Sigma"
+   ]
+  },
+  {
+   "name": "Alpha Delta Rho Multicultural Sorority, Inc.",
+   "aliases": [
+    "Alpha Delta Rho"
+   ],
+   "tier": "krillion",
+   "status": "closed",
+   "area": "Founded at Illinois in 1999; not on the current FSA chapter list",
+   "sources": [
+    "https://fsaffairs.illinois.edu/resources/history"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Epsilon Eta Epsilon",
+   "aliases": [
+    "Epsilon Eta"
+   ],
+   "tier": "krillion",
+   "area": "Co-ed professional environmental fraternity (chartered 2018)",
+   "sources": [
+    "https://one.illinois.edu/EpsilonEtaEpsilon/",
+    "https://dailyillini.com/features/2018/10/08/new-professional-fraternity-joins-campus/"
+   ]
+  },
+  {
+   "status": "closed",
+   "name": "Alpha Chi Rho Fraternity",
+   "aliases": [
+    "Alpha Chi Rho",
+    "AXP"
+   ],
+   "tier": "krillion",
+   "area": "Former chapter (Phi Kappa, 1916 to 2017)",
+   "sources": [
+    "https://www.alphachirho.org/?p=1732"
+   ]
   }
  ],
  "excluded": {
@@ -1669,12 +2106,168 @@
    {
     "name": "HKN",
     "reason": "Eta Kappa Nu, the ECE honor society, not a social fraternity"
+   },
+   {
+    "name": "Tau Beta Pi",
+    "reason": "Engineering honor society, not a fraternity"
+   },
+   {
+    "name": "TBP",
+    "reason": "Tau Beta Pi, the engineering honor society"
+   },
+   {
+    "name": "Phi Beta Kappa",
+    "reason": "Liberal arts honor society, not a fraternity"
+   },
+   {
+    "name": "PBK",
+    "reason": "Phi Beta Kappa, the liberal arts honor society"
+   },
+   {
+    "name": "Alpha Epsilon Delta",
+    "reason": "National health preprofessional honor society (UIUC: Alpha Epsilon Delta Pre-Health Society)"
+   },
+   {
+    "name": "Beta Alpha Psi",
+    "reason": "Accounting and finance honor organization"
+   },
+   {
+    "name": "Chi Epsilon",
+    "reason": "Civil engineering honor society"
+   },
+   {
+    "name": "Omega Chi Epsilon",
+    "reason": "Chemical engineering honor society"
+   },
+   {
+    "name": "Phi Alpha Theta",
+    "reason": "History honor society"
+   },
+   {
+    "name": "Phi Delta Phi",
+    "reason": "Legal honor society at the College of Law"
+   },
+   {
+    "name": "Phi Eta Sigma",
+    "reason": "First-year honor society"
+   },
+   {
+    "name": "Phi Sigma Tau",
+    "reason": "Philosophy honor society"
+   },
+   {
+    "name": "Pi Mu Epsilon",
+    "reason": "Math honor society"
+   },
+   {
+    "name": "Alpha Tau Alpha",
+    "reason": "Professional honorary for agricultural education (combined with the Ag Ed Club)"
+   },
+   {
+    "name": "Delta Delta Sigma",
+    "reason": "Pre-dental society; calls itself a society, not a fraternity"
+   },
+   {
+    "name": "Pi Lambda Sigma",
+    "reason": "Pre-law and public policy society (POLIS); not a fraternity"
+   },
+   {
+    "name": "Alpha Zeta",
+    "reason": "An honor society, not a social or professional fraternity"
+   },
+   {
+    "name": "Order of Omega",
+    "reason": "An honor society, not a social or professional fraternity"
+   },
+   {
+    "name": "Alpha Lambda Delta",
+    "reason": "An honor society, not a social or professional fraternity"
+   },
+   {
+    "name": "Phi Kappa Phi",
+    "reason": "An honor society, not a social or professional fraternity"
+   },
+   {
+    "name": "Pi Sigma Alpha",
+    "reason": "An honor society, not a social or professional fraternity"
+   },
+   {
+    "name": "Sigma Delta Pi",
+    "reason": "An honor society, not a social or professional fraternity"
+   },
+   {
+    "name": "Alpha Psi Omega",
+    "reason": "An honor society, not a social or professional fraternity"
+   },
+   {
+    "name": "Alpha Omega",
+    "reason": "Alpha Omega is a campus ministry, not a sorority"
+   },
+   {
+    "name": "Chi Alpha",
+    "reason": "A Christian campus ministry, not a fraternity"
+   },
+   {
+    "name": "Evans Scholars",
+    "reason": "A caddie scholarship house, not a fraternity"
    }
   ],
   "rejected": [
    {
     "name": "Beta Kappa Beta",
     "reason": "No chapter by this name is recognized at UIUC, or that I know of anywhere. It's likely a garble of Beta Theta Pi, Beta Chi Theta or Kappa Pi Beta."
+   },
+   {
+    "name": "Delta Epsilon Mu",
+    "reason": "No UIUC chapter (not in the RSO directory). The co-ed pre-health fraternity here is Mu Epsilon Delta, which is on the list."
+   },
+   {
+    "name": "Delta Sigma Delta",
+    "reason": "A dental fraternity with no UIUC chapter"
+   },
+   {
+    "name": "Sigma Kappa",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Sigma Sigma Sigma",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Sigma Sigma Rho",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Theta Nu Xi",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Delta Phi Epsilon",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Gamma Sigma Sigma",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Alpha Sigma Alpha",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Alpha Sigma Tau",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Phi Sigma Pi",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Pi Alpha Phi",
+    "reason": "No UIUC chapter we could find"
+   },
+   {
+    "name": "Kappa Zeta Phi",
+    "reason": "No UIUC chapter we could find"
    }
   ]
  },
@@ -1755,7 +2348,7 @@
   "https://www.illinoisifc.com/chapters"
  ],
  "official_complete": true,
- "coverage_note": "The list comes from the Office of Fraternity & Sorority Affairs (fsaffairs.illinois.edu). I downloaded the raw HTML of both directory tables and parsed every row. Neither page is paginated. The fraternities page has 52 rows and the sororities page has 44. Alpha Psi Lambda (coed, UGC) appears on both pages, so it is listed once here, giving 95 unique organizations. Councils use the page's own key: BGC = Black Greek Council (UIUC's NPHC-style council; its member orgs are NPHC organizations), IFC = Interfraternity Council, PHC = Panhellenic Council, and UGC = United Greek Council (UIUC's multicultural council, equivalent to an MGC). Four groups are marked TBD for council: Lambda Sigma Upsilon, Tau Epsilon Phi, Delta Xi Phi and Mu Sigma Upsilon. TEP and Mu Sigma Upsilon are flagged as new or returning to Illinois. Aliases come mostly from the 'Nickname:' field on each chapter's own FS Affairs page, which I fetched for all 95. I also added the short name without suffixes like 'Fraternity' or ', Inc.', and spacing variants of official nicknames (e.g. 'Sig Ep' for 'SigEp'). Nothing comes from unofficial sources. Note that FS Affairs gives the same nickname 'Phi Sig' to both Phi Sigma Kappa and Phi Sigma Sigma. 'Alpha', 'Delta', 'Sigma', 'Zeta', 'Beta', 'Theta' and 'Kappa' are official nicknames for several organizations, and the matcher should handle those collisions. The IFC chapters page links to 25 of the IFC groups. FS Affairs lists 34 IFC rows, so I treated FS Affairs as authoritative.",
+ "coverage_note": "The list comes from the Office of Fraternity & Sorority Affairs (fsaffairs.illinois.edu). I downloaded the raw HTML of both directory tables and parsed every row. Neither page is paginated. The fraternities page has 52 rows and the sororities page has 44. Alpha Psi Lambda (coed, UGC) appears on both pages, so it is listed once here, giving 95 unique organizations. Councils use the page's own key: BGC = Black Greek Council (UIUC's NPHC-style council; its member orgs are NPHC organizations), IFC = Interfraternity Council, PHC = Panhellenic Council, and UGC = United Greek Council (UIUC's multicultural council, equivalent to an MGC). Four groups are marked TBD for council: Lambda Sigma Upsilon, Tau Epsilon Phi, Delta Xi Phi and Mu Sigma Upsilon. TEP and Mu Sigma Upsilon are flagged as new or returning to Illinois. Aliases come mostly from the 'Nickname:' field on each chapter's own FS Affairs page, which I fetched for all 95. I also added the short name without suffixes like 'Fraternity' or ', Inc.', and spacing variants of official nicknames (e.g. 'Sig Ep' for 'SigEp'). Nothing comes from unofficial sources. Note that FS Affairs gives the same nickname 'Phi Sig' to both Phi Sigma Kappa and Phi Sigma Sigma. 'Alpha', 'Delta', 'Sigma', 'Zeta', 'Beta', 'Theta' and 'Kappa' are official nicknames for several organizations, and the matcher should handle those collisions. The IFC chapters page links to 25 of the IFC groups. FS Affairs lists 34 IFC rows, so I treated FS Affairs as authoritative. Dec 2026: added 23 professional/service Greek-letter orgs from the one.illinois.edu RSO directory (AKPsi, DSP, Theta Tau, PhiDE, APO, AXE, etc.), six former chapters (Chi Phi, ZTA, Omega Phi Beta, Phi Beta Chi, Tau Phi Sigma, Alpha Delta Rho), and honor societies to out_of_scope.",
  "match": {
   "filler": [
    "fraternity",

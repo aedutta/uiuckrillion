@@ -29,7 +29,9 @@
     "free bus",
     "bus pass",
     "free bus rides",
-    "Mass Transit District"
+    "Mass Transit District",
+    "free bus pass",
+    "transit"
    ],
    "tier": "plankton",
    "status": "open",
@@ -85,14 +87,31 @@
     "campus rec",
     "rec center",
     "gym membership",
-    "workout"
+    "workout",
+    "sauna",
+    "indoor track",
+    "running track",
+    "basketball courts",
+    "basketball court",
+    "pickup basketball",
+    "racquetball courts",
+    "squash",
+    "squash courts",
+    "weight room",
+    "weights",
+    "open rec",
+    "arc gym",
+    "crce gym",
+    "lockers",
+    "day lockers"
    ],
    "tier": "plankton",
    "status": "open",
    "area": "Campus Rec membership; paid by the Student Service Fee (full-time students)",
    "sources": [
     "https://www.campusrec.illinois.edu/membership/types-eligibility/students-alumni",
-    "https://campusrec.illinois.edu/membership/facility-access"
+    "https://campusrec.illinois.edu/membership/facility-access",
+    "https://www.campusrec.illinois.edu/facilities/arc"
    ]
   },
   {
@@ -103,7 +122,8 @@
     "Ice Arena",
     "open skate",
     "public skate",
-    "lunch skate"
+    "lunch skate",
+    "ice rink"
    ],
    "tier": "rare",
    "status": "open",
@@ -124,7 +144,8 @@
     "health center",
     "clinic",
     "health care",
-    "telehealth"
+    "telehealth",
+    "health center visits"
    ],
    "tier": "plankton",
    "status": "open",
@@ -430,14 +451,24 @@
     "scopus",
     "proquest",
     "nexis uni",
-    "lexisnexis"
+    "lexisnexis",
+    "statista",
+    "pitchbook",
+    "pitch book",
+    "wrds",
+    "ibisworld",
+    "ibis world",
+    "compustat",
+    "business databases"
    ],
    "tier": "deep_cut",
    "status": "open",
    "area": "The library pays for IEEE Xplore, JSTOR and hundreds more; log in off campus with your NetID",
    "sources": [
     "https://www.library.illinois.edu/geninfo/?p=76",
-    "https://www.library.illinois.edu/geninfo/?p=4692"
+    "https://www.library.illinois.edu/geninfo/?p=4692",
+    "https://guides.library.illinois.edu/badm550/database_overview",
+    "https://dsrs.illinois.edu/datahub/pitchbook/overview"
    ]
   },
   {
@@ -545,7 +576,14 @@
     "Microsoft Word",
     "Microsoft Excel",
     "Microsoft Teams",
-    "Teams"
+    "Teams",
+    "email",
+    "illinois email",
+    "student email",
+    "school email",
+    "outlook email",
+    "exchange",
+    "Microsoft Exchange"
    ],
    "tier": "plankton",
    "status": "open",
@@ -646,7 +684,8 @@
    "name": "Mathematica",
    "aliases": [
     "Wolfram Mathematica",
-    "Wolfram"
+    "Wolfram",
+    "mathematica online"
    ],
    "tier": "deep_cut",
    "status": "open",
@@ -677,7 +716,8 @@
    "aliases": [
     "Zoom account",
     "Zoom Pro",
-    "Illinois Zoom"
+    "Illinois Zoom",
+    "zoom ai companion"
    ],
    "tier": "rare",
    "status": "open",
@@ -692,7 +732,10 @@
    "aliases": [
     "Box",
     "U of I Box",
-    "Illinois Box"
+    "Illinois Box",
+    "cloud storage",
+    "free cloud storage",
+    "file storage"
    ],
    "tier": "deep_cut",
    "status": "open",
@@ -911,7 +954,12 @@
     "drop in tutoring",
     "peer tutoring",
     "omsa tutoring",
-    "learning center"
+    "learning center",
+    "math tutoring",
+    "chem tutoring",
+    "chemistry tutoring",
+    "physics tutoring",
+    "tutoring center"
    ],
    "tier": "schooler",
    "status": "open",
@@ -1506,7 +1554,11 @@
     "senior recitals",
     "smith memorial hall",
     "smith hall recitals",
-    "free concerts"
+    "free concerts",
+    "concerts",
+    "music concerts",
+    "concert",
+    "school of music concerts"
    ],
    "tier": "rare",
    "status": "open",
@@ -1720,7 +1772,9 @@
     "esri",
     "arcgis online",
     "gis software",
-    "arcmap"
+    "arcmap",
+    "esri training",
+    "esri e-learning"
    ],
    "tier": "rare",
    "status": "open",
@@ -2019,6 +2073,118 @@
     "https://faq.library.illinois.edu/faq/130958",
     "https://giesgroups.illinois.edu/marketlab/certifications/"
    ]
+  },
+  {
+   "name": "Malwarebytes Premium",
+   "aliases": [
+    "malwarebytes",
+    "malware bytes",
+    "antivirus",
+    "anti-virus",
+    "anti virus",
+    "antivirus software",
+    "anti-malware",
+    "antimalware",
+    "virus protection"
+   ],
+   "tier": "deep_cut",
+   "status": "open",
+   "area": "Free Malwarebytes Premium for active students on personal devices; get it from the WebStore with your NetID",
+   "sources": [
+    "https://answers.uillinois.edu/113669",
+    "https://help.uillinois.edu/TDClient/42/UIUC/Requests/ServiceDet?ID=664",
+    "https://www.cybersecurity.illinois.edu/?p=612"
+   ]
+  },
+  {
+   "name": "Website hosting (Publish Illinois)",
+   "aliases": [
+    "publish illinois",
+    "publish.illinois.edu",
+    "publish at illinois",
+    "web hosting",
+    "website hosting",
+    "free website",
+    "personal website",
+    "wordpress",
+    "wordpress site",
+    "cpanel",
+    "web.illinois.edu"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "NetID WordPress sites on publish.illinois.edu, free for students (Tech Services web hosting)",
+   "sources": [
+    "https://publish.illinois.edu/what-is-publish/",
+    "https://help.uillinois.edu/TDClient/42/UIUC/Requests/ServiceDet?ID=144"
+   ]
+  },
+  {
+   "name": "Adobe Sign",
+   "aliases": [
+    "adobe acrobat sign",
+    "acrobat sign",
+    "e-signature",
+    "esignature",
+    "electronic signature"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "Adobe Sign for e-signatures, free to UIUC students on the WebStore (separate from the paid Acrobat)",
+   "sources": [
+    "https://webstore.illinois.edu/Shop/category.aspx?zcid=154"
+   ]
+  },
+  {
+   "name": "Career Closet",
+   "aliases": [
+    "career closet",
+    "career clothing closet",
+    "free suits",
+    "free interview clothes",
+    "interview clothes",
+    "professional clothing",
+    "business attire",
+    "suit rental"
+   ],
+   "tier": "krillion",
+   "status": "open",
+   "area": "The Career Center's closet of free, gently used interview clothing",
+   "sources": [
+    "https://dailyillini.com/features/2018/02/06/career-closet-helps-students-better-prepare-interviews",
+    "https://blogs.illinois.edu/view/6115/400819"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Illinois Chat",
+   "aliases": [
+    "illinois chat",
+    "chat.illinois.edu",
+    "uiuc chat"
+   ],
+   "tier": "deep_cut",
+   "area": "Campus AI chat app, free to students with NetID",
+   "sources": [
+    "https://genai.illinois.edu/ai-apps/"
+   ]
+  },
+  {
+   "status": "open",
+   "name": "Free period products",
+   "aliases": [
+    "tampons",
+    "pads",
+    "free tampons",
+    "free pads",
+    "period products",
+    "menstrual products"
+   ],
+   "tier": "deep_cut",
+   "area": "Free in campus restrooms (state law 110 ILCS 305/130)",
+   "sources": [
+    "https://ilga.gov/legislation/ilcs/documents/011003050K130.htm"
+   ]
   }
  ],
  "excluded": {
@@ -2054,6 +2220,18 @@
    {
     "name": "Quad Day free stuff",
     "reason": "RSO giveaways, not an i-card benefit"
+   },
+   {
+    "name": "RStudio",
+    "reason": "Free to anyone (open-source R IDE), not a UIUC perk"
+   },
+   {
+    "name": "JetBrains",
+    "reason": "JetBrains student licenses are a company deal for any student, not a UIUC benefit"
+   },
+   {
+    "name": "Champaign Public Library",
+    "reason": "City public library, not a UIUC service"
    }
   ],
   "rejected": [
@@ -2344,6 +2522,46 @@
    {
     "name": "Money Mentors",
     "reason": "Free coaching moved to U of I Extension and is open to anyone"
+   },
+   {
+    "name": "Dental",
+    "reason": "McKinley has no dental service (dental dams at the Self-Care Station are a different thing)"
+   },
+   {
+    "name": "ChatGPT",
+    "reason": "ChatGPT Edu is faculty and staff only, paid through WebStore"
+   },
+   {
+    "name": "GitHub Copilot",
+    "reason": "Faculty and staff only (genai.illinois.edu)"
+   },
+   {
+    "name": "Football games",
+    "reason": "Student season tickets are sold, not free"
+   },
+   {
+    "name": "Free shirts",
+    "reason": "Quad Day and event swag, not an i-card perk"
+   },
+   {
+    "name": "Plays",
+    "reason": "Krannert Center and theatre shows are ticketed"
+   },
+   {
+    "name": "Transcripts",
+    "reason": "Official transcripts cost $8 a copy"
+   },
+   {
+    "name": "Cable TV",
+    "reason": "Xfinity On Campus was discontinued in the residence halls"
+   },
+   {
+    "name": "Hoopla",
+    "reason": "Comes with an Urbana Free Library card, not the UIUC Library"
+   },
+   {
+    "name": "Amtrak",
+    "reason": "Student discount only, not free"
    }
   ]
  },

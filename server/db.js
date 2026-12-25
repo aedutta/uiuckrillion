@@ -9,7 +9,6 @@
 import NameFilter from '../names.js'
 
 export const MAX_GAME_PTS = 500   // 5 rounds x 100
-export const BOARD_SIZE = 1000   // names on a day's board; the score curve always counts everyone
 
 const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS games (player TEXT NOT NULL, day TEXT NOT NULL, mode TEXT NOT NULL, pts INTEGER NOT NULL,

@@ -26,7 +26,17 @@
         "light-emitting diode",
         "light emitting diode",
         "visible LED",
-        "red LED"
+        "red LED",
+        "LEDs",
+        "LED light",
+        "LED lights",
+        "LED lighting",
+        "LED bulb",
+        "Holonyak",
+        "Nick Holonyak",
+        "LED light bulb",
+        "visible laser diode",
+        "laser diode"
       ],
       "tier": "plankton",
       "status": "open",
@@ -43,7 +53,11 @@
         "Mosaic",
         "NCSA Mosaic",
         "Mosaic browser",
-        "xmosaic"
+        "xmosaic",
+        "web browser",
+        "graphical web browser",
+        "first graphical web browser",
+        "internet browser"
       ],
       "tier": "plankton",
       "status": "closed",
@@ -126,7 +140,9 @@
       "name": "Netscape",
       "aliases": [
         "Netscape Navigator",
-        "Mosaic Communications"
+        "Mosaic Communications",
+        "Netscape browser",
+        "Mosaic Netscape"
       ],
       "tier": "schooler",
       "status": "closed",
@@ -141,7 +157,12 @@
       "aliases": [
         "PLATO system",
         "PLATO IV",
-        "PLATO computer"
+        "PLATO computer",
+        "computer-assisted instruction",
+        "computer-based education",
+        "e-learning",
+        "online learning",
+        "online education"
       ],
       "tier": "schooler",
       "status": "closed",
@@ -181,7 +202,12 @@
       "aliases": [
         "Instantwhip",
         "canned whipped cream",
-        "spray whipped cream"
+        "spray whipped cream",
+        "whipped cream",
+        "whipped cream can",
+        "Reddi-wip",
+        "Reddi wip",
+        "Reddiwip"
       ],
       "tier": "rare",
       "status": "open",
@@ -297,7 +323,9 @@
     {
       "name": "Dad's Day",
       "aliases": [
-        "Dads Day"
+        "Dads Day",
+        "Dads Weekend",
+        "Dad's Weekend"
       ],
       "tier": "rare",
       "status": "open",
@@ -357,7 +385,9 @@
         "ILLIAC III",
         "ILLIAC IV",
         "Illiac 4",
-        "Illiac computer"
+        "Illiac computer",
+        "supercomputer",
+        "parallel computer"
       ],
       "tier": "rare",
       "status": "closed",
@@ -424,7 +454,8 @@
     {
       "name": "Mathematica",
       "aliases": [
-        "Wolfram Mathematica"
+        "Wolfram Mathematica",
+        "Wolfram Language"
       ],
       "tier": "rare",
       "status": "open",
@@ -437,7 +468,9 @@
     {
       "name": "Mom's Day",
       "aliases": [
-        "Moms Day"
+        "Moms Day",
+        "Moms Weekend",
+        "Mom's Weekend"
       ],
       "tier": "rare",
       "status": "open",
@@ -503,7 +536,9 @@
       "aliases": [
         "emoji",
         "emojis",
-        "first emoji"
+        "first emoji",
+        "emoticon",
+        "emoticons"
       ],
       "tier": "rare",
       "status": "open",
@@ -519,7 +554,11 @@
         "plasma screen",
         "plasma TV",
         "plasma display panel",
-        "plasma panel"
+        "plasma panel",
+        "flat panel display",
+        "flat-panel display",
+        "flat screen",
+        "flat screen TV"
       ],
       "tier": "rare",
       "status": "open",
@@ -545,7 +584,14 @@
     {
       "name": "Project Gutenberg",
       "aliases": [
-        "Gutenberg"
+        "Gutenberg",
+        "ebook",
+        "ebooks",
+        "e-book",
+        "e-books",
+        "first ebook",
+        "electronic book",
+        "digital library"
       ],
       "tier": "rare",
       "status": "open",
@@ -598,7 +644,10 @@
         "sound on film",
         "optical soundtrack",
         "optical sound",
-        "sound film"
+        "sound film",
+        "talkies",
+        "talking pictures",
+        "talking movies"
       ],
       "tier": "rare",
       "status": "open",
@@ -614,7 +663,8 @@
         "super sweet corn",
         "Illini Xtra Sweet",
         "Illini Xtra-Sweet",
-        "Illini Supersweet"
+        "Illini Supersweet",
+        "sweet corn"
       ],
       "tier": "rare",
       "status": "open",
@@ -891,7 +941,8 @@
       "name": "Illiac Suite",
       "aliases": [
         "computer-generated music",
-        "computer music"
+        "computer music",
+        "first computer music"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -975,7 +1026,9 @@
     {
       "name": "Moment distribution method",
       "aliases": [
-        "moment distribution"
+        "moment distribution",
+        "Hardy Cross",
+        "Hardy Cross method"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -999,7 +1052,8 @@
       "name": "NCSA HTTPd",
       "aliases": [
         "HTTPd",
-        "NCSA web server"
+        "NCSA web server",
+        "web server"
       ],
       "tier": "deep_cut",
       "status": "closed",
@@ -1025,7 +1079,8 @@
       "aliases": [
         "NWBA",
         "collegiate wheelchair basketball",
-        "Gizz Kids"
+        "Gizz Kids",
+        "wheelchair basketball"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1154,7 +1209,9 @@
       "name": "Talkomatic",
       "aliases": [
         "chat room",
-        "online chat room"
+        "online chat room",
+        "first chatroom",
+        "first chat room"
       ],
       "tier": "deep_cut",
       "status": "closed",
@@ -1441,7 +1498,9 @@
     },
     {
       "name": "Neoprene",
-      "aliases": [],
+      "aliases": [
+        "synthetic rubber"
+      ],
       "tier": "krillion",
       "status": "open",
       "area": "by_alumni_later | chemistry",
@@ -1485,7 +1544,10 @@
     {
       "name": "Rocket eBook",
       "aliases": [
-        "NuvoMedia Rocket eBook"
+        "NuvoMedia Rocket eBook",
+        "e-reader",
+        "ebook reader",
+        "e-book reader"
       ],
       "tier": "krillion",
       "status": "closed",
@@ -1544,7 +1606,9 @@
     },
     {
       "name": "Threonine",
-      "aliases": [],
+      "aliases": [
+        "essential amino acids"
+      ],
       "tier": "krillion",
       "status": "open",
       "area": "made_at_uiuc | biochemistry discovery",
@@ -1620,7 +1684,8 @@
     {
       "name": "PrairieLearn",
       "aliases": [
-        "Prairie Learn"
+        "Prairie Learn",
+        "PrairieTest"
       ],
       "tier": "rare",
       "area": "made_at_uiuc | education software (online homework/exam platform, developed since 2014 by Matthew West, Craig Zilles and others in the College of Engineering)",
@@ -1694,6 +1759,361 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Four_color_theorem"
       ]
+    },
+    {
+      "name": "covidSHIELD saliva test",
+      "aliases": [
+        "covidSHIELD",
+        "covid SHIELD",
+        "SHIELD test",
+        "SHIELD Illinois",
+        "saliva test",
+        "COVID saliva test",
+        "COVID test",
+        "COVID-19 test",
+        "saliva-based COVID test"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | medicine (saliva PCR test from Martin Burke and Paul Hergenrother's team, 2020; FDA emergency use authorization 2021)",
+      "sources": [
+        "https://uillinois.edu/covidSHIELD",
+        "https://abc7chicago.com/health/u-of-i-saliva-based-covid-test-gets-fda-authorization/10380448/"
+      ]
+    },
+    {
+      "name": "Chief Illiniwek",
+      "aliases": [
+        "Illiniwek",
+        "the Chief",
+        "Chief"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "made_at_uiuc | tradition (created 1926 by Ray Dvorak, assistant director of bands, with student Lester Leutwiler; retired 2007)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chief_Illiniwek"
+      ]
+    },
+    {
+      "name": "Hail to the Orange",
+      "aliases": [
+        "Hail to the Orange, Hail to the Blue",
+        "Illinois alma mater song",
+        "alma mater song"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | song (written about 1910 by students Howard R. Green and Harold V. Hill)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hail_to_the_Orange"
+      ]
+    },
+    {
+      "name": "The Daily Illini",
+      "aliases": [
+        "Daily Illini"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | student newspaper (founded 1871)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Daily_Illini"
+      ]
+    },
+    {
+      "name": "Quad Day",
+      "aliases": [
+        "Quadday"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | tradition (first official Quad Day 1971, growing out of 1970's \"Rap on Quad\")",
+      "sources": [
+        "https://www.library.illinois.edu/slc/?p=4215",
+        "https://dailyillini.com/uncategorized/2013/08/23/history-of-quad-day-40-years-of-campus-tradition"
+      ]
+    },
+    {
+      "name": "Flea flicker",
+      "aliases": [
+        "flea-flicker",
+        "flea flicker play"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "made_at_uiuc | football play (credited to Illini coach Bob Zuppke)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob_Zuppke"
+      ]
+    },
+    {
+      "name": "Football huddle",
+      "aliases": [
+        "huddle",
+        "the huddle"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | football (Wikipedia credits Bob Zuppke with the huddle; Gallaudet's Paul Hubbard, 1894, has an earlier claim)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob_Zuppke"
+      ]
+    },
+    {
+      "name": "Auto-Tune",
+      "aliases": [
+        "Autotune",
+        "Auto Tune"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | music technology (Andy Hildebrand, UIUC MSEE 1972 and PhD 1976, released it in 1997)",
+      "sources": [
+        "https://ece.illinois.edu/news/alumni-news/field-report/4430",
+        "https://en.wikipedia.org/wiki/Andy_Hildebrand"
+      ]
+    },
+    {
+      "name": "W. W. Grainger",
+      "aliases": [
+        "Grainger",
+        "WW Grainger",
+        "Grainger Inc"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "by_alumni_later | company (founded 1927 by William W. Grainger, UIUC BSEE 1919)",
+      "sources": [
+        "https://grainger.illinois.edu/alumni/hall-of-fame/william-grainger",
+        "https://en.wikipedia.org/wiki/W._W._Grainger"
+      ]
+    },
+    {
+      "name": "Phi Eta Sigma",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | honor society (founded at Illinois by Dean Thomas Arkle Clark, 1923)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Phi_Eta_Sigma"
+      ]
+    },
+    {
+      "name": "Alpha Lambda Delta",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | honor society (founded at Illinois by Dean of Women Maria Leonard, 1924)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alpha_Lambda_Delta"
+      ]
+    },
+    {
+      "name": "Braid (band)",
+      "aliases": [
+        "Braid"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | band (formed in Champaign in 1993 by Bob Nanna while he was a UIUC student)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Braid_(band)"
+      ]
+    },
+    {
+      "name": "Term-talk",
+      "aliases": [
+        "Term talk",
+        "Termtalk",
+        "instant messaging",
+        "direct messaging"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "made_at_uiuc | software (PLATO one-on-one chat, a precursor of instant messaging)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PLATO_(computer_system)"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Marching Illini",
+      "aliases": [
+        "the Marching Illini",
+        "Illinois marching band"
+      ],
+      "tier": "deep_cut",
+      "area": "made_at_uiuc | the university marching band, founded 1867-68",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marching_Illini"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Orange Krush",
+      "aliases": [
+        "the Orange Krush"
+      ],
+      "tier": "deep_cut",
+      "area": "made_at_uiuc | student section founded in 1975 by Lou Henson and four students",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Orange_Krush"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "NFL",
+      "aliases": [
+        "National Football League",
+        "APFA"
+      ],
+      "tier": "deep_cut",
+      "area": "by_alumni_later | George Halas (UIUC 1914-17) co-founded the APFA, later the NFL, in 1920",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Halas"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Mozilla",
+      "aliases": [
+        "Mozilla Foundation",
+        "Mozilla project"
+      ],
+      "tier": "deep_cut",
+      "area": "by_alumni_later | Brendan Eich (UIUC MS 1985) co-founded the Mozilla project in 1998",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brendan_Eich"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Brave browser",
+      "aliases": [
+        "Brave",
+        "Brave Software"
+      ],
+      "tier": "krillion",
+      "area": "by_alumni_later | Brendan Eich (UIUC MS 1985) co-founded Brave Software",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brendan_Eich"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Motorola",
+      "aliases": [
+        "Galvin Manufacturing"
+      ],
+      "tier": "deep_cut",
+      "area": "by_alumni_later | Paul Galvin studied at UIUC and founded Galvin Manufacturing, later Motorola, in 1928",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paul_Galvin_(businessman)"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Pi Tau Sigma",
+      "aliases": [],
+      "tier": "krillion",
+      "area": "made_at_uiuc | mechanical engineering honor society, founded at Illinois in 1915",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pi_Tau_Sigma"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Chi Epsilon",
+      "aliases": [],
+      "tier": "krillion",
+      "area": "made_at_uiuc | civil engineering honor society, founded at Illinois in 1922",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chi_Epsilon"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "VMD (Visual Molecular Dynamics)",
+      "aliases": [
+        "VMD",
+        "Visual Molecular Dynamics"
+      ],
+      "tier": "krillion",
+      "area": "made_at_uiuc | molecular visualization software from the Schulten group at the Beckman Institute",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Visual_Molecular_Dynamics"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Charm++",
+      "aliases": [
+        "charmpp",
+        "charm plus plus"
+      ],
+      "tier": "krillion",
+      "area": "made_at_uiuc | parallel programming system from Kale's Parallel Programming Lab",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charm%2B%2B"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "HPSCHD",
+      "aliases": [],
+      "tier": "krillion",
+      "area": "made_at_uiuc | John Cage and Lejaren Hiller piece, premiered at UIUC in 1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/HPSCHD"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Overhauser effect",
+      "aliases": [
+        "nuclear Overhauser effect",
+        "NOE"
+      ],
+      "tier": "krillion",
+      "area": "made_at_uiuc | Albert Overhauser worked out the theory as a UIUC postdoc",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albert_Overhauser"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Adams' catalyst",
+      "aliases": [
+        "Adams catalyst"
+      ],
+      "tier": "krillion",
+      "area": "made_at_uiuc | Voorhees and Roger Adams at Illinois, 1922",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adams%27_catalyst"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Molecule-making machine",
+      "aliases": [
+        "molecule making machine"
+      ],
+      "tier": "krillion",
+      "area": "made_at_uiuc | Martin Burke's automated small-molecule synthesizer (2015)",
+      "sources": [
+        "https://news.illinois.edu/molecule-making-machine-simplifies-complex-chemistry/"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Poster Children",
+      "aliases": [],
+      "tier": "krillion",
+      "area": "made_at_uiuc | band formed at the University of Illinois in 1987",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Poster_Children"
+      ]
     }
   ],
   "excluded": {
@@ -1743,6 +2163,70 @@
       {
         "name": "Light Bulb",
         "reason": "The incandescent light bulb came from Edison's Menlo Park lab and earlier inventors, not from UIUC. UIUC's lighting claim to fame, the visible LED, is already on the list."
+      },
+      {
+        "name": "The Internet",
+        "reason": "Not invented at UIUC (ARPANET came from DARPA and its contractors). The Mosaic web browser and NCSA tools that made it popular are on the list."
+      },
+      {
+        "name": "World Wide Web",
+        "reason": "Invented by Tim Berners-Lee at CERN in 1989. UIUC made Mosaic, the browser that popularized it, which is on the list."
+      },
+      {
+        "name": "Jimmy John's",
+        "reason": "Opened in Charleston, IL in 1983; only its headquarters is in Champaign"
+      },
+      {
+        "name": "Cell phone",
+        "reason": "Martin Cooper at Motorola; not a UIUC invention"
+      },
+      {
+        "name": "Blue LED",
+        "reason": "Invented in Japan; Holonyak's LED was red"
+      },
+      {
+        "name": "Laser",
+        "reason": "Theodore Maiman at Hughes, 1960"
+      },
+      {
+        "name": "Email",
+        "reason": "Not invented at UIUC (Eudora, an email app, was)"
+      },
+      {
+        "name": "HTTP",
+        "reason": "Tim Berners-Lee at CERN (NCSA HTTPd, a web server, was made here)"
+      },
+      {
+        "name": "Radar",
+        "reason": "Not invented at UIUC"
+      },
+      {
+        "name": "Microsoft",
+        "reason": "Not a UIUC creation"
+      },
+      {
+        "name": "PBS",
+        "reason": "Founded in Washington, DC"
+      },
+      {
+        "name": "NPR",
+        "reason": "Founded in Washington, DC"
+      },
+      {
+        "name": "MRI machine",
+        "reason": "Lauterbur did his MRI work at Stony Brook; he came to UIUC later"
+      },
+      {
+        "name": "NMR",
+        "reason": "Not invented at UIUC"
+      },
+      {
+        "name": "Polyvinyl Records",
+        "reason": "Founded by Danville high schoolers; moved to C-U in 2001"
+      },
+      {
+        "name": "Solitaire",
+        "reason": "Not made at UIUC (FreeCell on PLATO was)"
       }
     ]
   },

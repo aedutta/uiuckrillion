@@ -44,10 +44,45 @@
         "Chi-Town",
         "Chitown",
         "Windy City",
-        "Chicago IL"
+        "Chicago IL",
+        "Chi",
+        "Navy Pier",
+        "Shedd Aquarium",
+        "Shedd",
+        "Field Museum",
+        "Art Institute",
+        "Art Institute of Chicago",
+        "Millennium Park",
+        "The Bean",
+        "Cloud Gate",
+        "Lincoln Park Zoo",
+        "Wrigley Field",
+        "Wrigley",
+        "Museum of Science and Industry",
+        "Chinatown",
+        "Magnificent Mile",
+        "Mag Mile",
+        "Willis Tower",
+        "Sears Tower",
+        "Brookfield Zoo",
+        "downtown Chicago",
+        "Lollapalooza",
+        "Lolla",
+        "Sox game",
+        "White Sox game",
+        "Cubs game",
+        "Soldier Field",
+        "Bears game",
+        "United Center",
+        "Bulls game",
+        "Skydeck",
+        "Chicago Riverwalk",
+        "architecture boat tour",
+        "Michigan Avenue"
       ],
       "tier": "plankton",
       "status": "open",
+      "share": false,
       "area": "City, ~138 mi / ~2-2.5 hr north (I-57, Amtrak)",
       "sources": [
         "https://dailyillini.com/special-sections/2017/08/24/top-7-places-visit-illinois-2017/",
@@ -59,7 +94,10 @@
       "name": "Starved Rock State Park",
       "aliases": [
         "Starved Rock",
-        "Starved Rock Illinois"
+        "Starved Rock Illinois",
+        "Starved Rock Lodge",
+        "Utica",
+        "Utica IL"
       ],
       "tier": "plankton",
       "status": "open",
@@ -107,7 +145,22 @@
       "aliases": [
         "Indy",
         "Indianapolis IN",
-        "Children's Museum of Indianapolis"
+        "Children's Museum of Indianapolis",
+        "Indianapolis Zoo",
+        "Indy Zoo",
+        "Indy 500",
+        "Indianapolis 500",
+        "Indianapolis Motor Speedway",
+        "Lucas Oil Stadium",
+        "Newfields",
+        "Indianapolis Museum of Art",
+        "White River State Park",
+        "IMS",
+        "Indy Speedway",
+        "Broad Ripple",
+        "Mass Ave",
+        "Colts game",
+        "Pacers game"
       ],
       "tier": "schooler",
       "status": "open",
@@ -122,7 +175,10 @@
       "name": "Peoria",
       "aliases": [
         "Peoria IL",
-        "Grand View Drive"
+        "Grand View Drive",
+        "Bradley",
+        "Bradley University",
+        "Peoria Heights"
       ],
       "tier": "schooler",
       "status": "open",
@@ -139,13 +195,19 @@
         "Jackson Falls",
         "Garden of the Gods",
         "Garden of the Gods Illinois",
-        "Garden of the Gods Recreation Area"
+        "Garden of the Gods Recreation Area",
+        "Giant City",
+        "Giant City State Park",
+        "Little Grand Canyon",
+        "Pomona Natural Bridge",
+        "Shawnee Hills Wine Trail"
       ],
       "tier": "schooler",
       "status": "open",
       "area": "National forest, southern Illinois, ~214 mi / ~3+ hr south",
       "sources": [
-        "https://dailyillini.com/uncategorized/2013/04/23/university-students-share-5-summer-getaways"
+        "https://dailyillini.com/uncategorized/2013/04/23/university-students-share-5-summer-getaways",
+        "https://en.wikipedia.org/wiki/Giant_City_State_Park"
       ]
     },
     {
@@ -170,7 +232,11 @@
         "Springfield IL",
         "Springfield Illinois",
         "Dana-Thomas House",
-        "Lake Springfield"
+        "Lake Springfield",
+        "Illinois State Capitol",
+        "State Capitol",
+        "Cozy Dog",
+        "Cozy Dog Drive In"
       ],
       "tier": "schooler",
       "status": "open",
@@ -186,7 +252,22 @@
         "Saint Louis",
         "St Louis",
         "STL",
-        "St. Louis MO"
+        "St. Louis MO",
+        "St. Louis Zoo",
+        "Saint Louis Zoo",
+        "Missouri Botanical Garden",
+        "Forest Park",
+        "Busch Stadium",
+        "Anheuser-Busch Brewery",
+        "Grant's Farm",
+        "Ted Drewes",
+        "Cardinals game",
+        "St Louis Cardinals",
+        "Soulard",
+        "The Hill",
+        "Magic House",
+        "St Louis Science Center",
+        "Saint Louis Art Museum"
       ],
       "tier": "schooler",
       "status": "open",
@@ -253,7 +334,10 @@
         "Bloomington IL",
         "Normal",
         "Normal IL",
-        "Illinois State University"
+        "Illinois State University",
+        "Bloomington",
+        "Uptown Normal",
+        "Illinois Wesleyan"
       ],
       "tier": "rare",
       "status": "open",
@@ -293,7 +377,8 @@
     {
       "name": "Decatur",
       "aliases": [
-        "Decatur IL"
+        "Decatur IL",
+        "Millikin"
       ],
       "tier": "rare",
       "status": "open",
@@ -306,14 +391,18 @@
       "name": "Effingham",
       "aliases": [
         "Effingham IL",
-        "Firefly Grill"
+        "Firefly Grill",
+        "Cross at the Crossroads",
+        "The Cross at the Crossroads",
+        "Effingham Cross"
       ],
       "tier": "rare",
       "status": "open",
       "area": "City, ~1 hr 15 min south (I-57)",
       "sources": [
         "https://www.chambanamoms.com/day-trips/",
-        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/"
+        "https://www.chambanamoms.com/2026/05/04/champaign-urbana-day-trips-summer/",
+        "https://en.wikipedia.org/wiki/The_Cross_at_the_Crossroads"
       ]
     },
     {
@@ -518,7 +607,10 @@
       "aliases": [
         "Casey IL",
         "Casey Big Things",
-        "Big Things Small Town"
+        "Big Things Small Town",
+        "world's largest wind chime",
+        "world's largest rocking chair",
+        "Casey Illinois"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -606,7 +698,8 @@
         "Paris sunflower maze",
         "L&A Family Farms",
         "Paris IL",
-        "Paris sunflowers"
+        "Paris sunflowers",
+        "Paris Illinois"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -995,7 +1088,10 @@
         "Moline",
         "Moline IL",
         "Quad Cities",
-        "John Deere Pavilion"
+        "John Deere Pavilion",
+        "Davenport",
+        "Davenport Iowa",
+        "Rock Island"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1022,6 +1118,267 @@
         "https://chambanatoday.com/?p=21133",
         "https://www.atlasobscura.com/places/harvest-moon-twin-drive-in-theatre-illinois"
       ]
+    },
+    {
+      "name": "Charleston",
+      "aliases": [
+        "Charleston IL",
+        "EIU",
+        "Eastern Illinois",
+        "Eastern Illinois University"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "City, home of Eastern Illinois University, ~50 mi / ~1 hr south (I-57)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charleston,_Illinois",
+        "https://en.wikipedia.org/wiki/Eastern_Illinois_University"
+      ]
+    },
+    {
+      "name": "Mattoon",
+      "aliases": [
+        "Mattoon IL",
+        "Bagelfest"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "City next to Charleston (Bagelfest each July), ~50 mi / ~1 hr south (I-57)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mattoon,_Illinois"
+      ]
+    },
+    {
+      "name": "Brown County State Park",
+      "aliases": [
+        "Brown County",
+        "Brown County Indiana",
+        "Nashville Indiana"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Indiana's largest state park, by the arts town of Nashville, Indiana; ~170 mi / ~3 hr east",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brown_County_State_Park",
+        "https://en.wikipedia.org/wiki/Nashville,_Indiana"
+      ]
+    },
+    {
+      "name": "Fair Oaks Farms",
+      "aliases": [
+        "Fair Oaks"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Dairy and pig farm attraction off I-65, Fair Oaks, Indiana; ~2 hr northeast",
+      "sources": [
+        "https://fofarms.com/",
+        "https://en.wikipedia.org/wiki/Fair_Oaks_Farms"
+      ]
+    },
+    {
+      "name": "Indiana Beach",
+      "aliases": [
+        "Indiana Beach Amusement Park"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lakeside amusement park on Lake Shafer, Monticello, Indiana; ~2 hr northeast",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Indiana_Beach"
+      ]
+    },
+    {
+      "name": "Wolf Park",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Wolf research and education park, Battle Ground, Indiana (by Lafayette); ~1 hr 45 min east",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wolf_Park",
+        "https://wolfpark.org/"
+      ]
+    },
+    {
+      "name": "Prophetstown State Park",
+      "aliases": [
+        "Prophetstown"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "State park and living-history farm, Battle Ground, Indiana; ~1 hr 45 min east",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Prophetstown_State_Park"
+      ]
+    },
+    {
+      "name": "Parke County Covered Bridge Festival",
+      "aliases": [
+        "Covered Bridge Festival",
+        "Parke County",
+        "Parke County Covered Bridges",
+        "Rockville Indiana"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Ten-day October festival of 31 covered bridges, Rockville, Indiana; ~1 hr 30 min east (near Turkey Run)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Parke_County_Covered_Bridge_Festival",
+        "https://www.coveredbridges.com/"
+      ]
+    },
+    {
+      "name": "Conner Prairie",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Living-history museum, Fishers, Indiana (north of Indianapolis); ~2 hr 15 min east",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Conner_Prairie"
+      ]
+    },
+    {
+      "name": "Bloomington, Indiana (IU)",
+      "aliases": [
+        "Bloomington Indiana",
+        "Bloomington IN",
+        "Indiana University",
+        "IU",
+        "IU Bloomington"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "College town, home of Indiana University; ~170 mi / ~3 hr southeast",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bloomington,_Indiana",
+        "https://en.wikipedia.org/wiki/Indiana_University_Bloomington"
+      ]
+    },
+    {
+      "name": "Kankakee River State Park",
+      "aliases": [
+        "Kankakee River",
+        "Kankakee"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "State park on the Kankakee River near Bourbonnais; ~85 mi / ~1 hr 20 min north (I-57)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kankakee_River_State_Park"
+      ]
+    },
+    {
+      "name": "Walnut Point State Park",
+      "aliases": [
+        "Walnut Point"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Small state park and lake near Oakland (Douglas County); ~45 mi / ~1 hr southeast",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Walnut_Point_State_Park"
+      ]
+    },
+    {
+      "name": "Funks Grove",
+      "aliases": [
+        "Funk's Grove",
+        "Funks Grove Maple Sirup",
+        "Funks Grove Pure Maple Sirup"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Maple sirup grove on Route 66 near Shirley, south of Bloomington; ~60 mi / ~1 hr",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Funks_Grove,_Illinois",
+        "https://www.funkspuremaplesirup.com/"
+      ]
+    },
+    {
+      "name": "Pontiac",
+      "aliases": [
+        "Pontiac IL",
+        "Route 66 Museum",
+        "Illinois Route 66 Hall of Fame and Museum",
+        "Route 66",
+        "Route 66 Illinois",
+        "Mother Road"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Route 66 town (Illinois Route 66 Hall of Fame and Museum, murals); ~75 mi / ~1 hr 15 min north (I-55)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pontiac,_Illinois"
+      ]
+    },
+    {
+      "name": "Morton",
+      "aliases": [
+        "Morton IL",
+        "Morton Pumpkin Festival",
+        "Pumpkin Festival"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Pumpkin Capital of the World (Morton Pumpkin Festival each September), by Peoria; ~1 hr 20 min west (I-74)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Morton,_Illinois"
+      ]
+    },
+    {
+      "name": "Six Flags St. Louis",
+      "aliases": [
+        "Six Flags St Louis",
+        "Six Flags Saint Louis"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Amusement park, Eureka, Missouri (past St. Louis); ~3 hr 15 min southwest",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+      ]
+    },
+    {
+      "name": "Vandalia",
+      "aliases": [
+        "Vandalia IL",
+        "Vandalia Statehouse"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Old state capital (Vandalia Statehouse State Historic Site); ~1 hr 50 min southwest",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vandalia_Statehouse_State_Historic_Site",
+        "https://en.wikipedia.org/wiki/Vandalia,_Illinois"
+      ]
+    },
+    {
+      "name": "Morton Arboretum",
+      "aliases": [
+        "The Morton Arboretum"
+      ],
+      "tier": "krillion",
+      "status": "open",
+      "area": "Arboretum in Lisle (Illumination lights in winter); ~2 hr 20 min north",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Morton_Arboretum"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Atlanta, Illinois",
+      "aliases": [
+        "Atlanta IL",
+        "Atlanta Illinois",
+        "Tall Paul",
+        "Paul Bunyan statue",
+        "Paul Bunyon"
+      ],
+      "tier": "krillion",
+      "area": "Route 66 town with the 'Tall Paul' Paul Bunyon statue, about 1h15",
+      "sources": [
+        "https://www.atlasobscura.com/places/paul-bunyon-atlanta-illinois"
+      ]
     }
   ],
   "excluded": {
@@ -1033,6 +1390,78 @@
       {
         "name": "Meramec Caverns",
         "reason": "ChambanaMoms says it is 'about an hour outside of St. Louis', and St. Louis is already about 3 hr away, so the total is about 4 hr. That's outside the 3-hour scope, and it's only suggested as an add-on to a St. Louis trip."
+      },
+      {
+        "name": "Milwaukee",
+        "reason": "About 225 mi / 3.5 hr, past the 3-hour scope"
+      },
+      {
+        "name": "Holiday World",
+        "reason": "Santa Claus, Indiana, about 3 hr 45 min away"
+      },
+      {
+        "name": "Galena",
+        "reason": "About 4.5 hr away in the far northwest corner of Illinois"
+      },
+      {
+        "name": "Wisconsin Dells",
+        "reason": "About 4.5 hr away"
+      },
+      {
+        "name": "Lake Geneva",
+        "reason": "About 3.5 hr away in Wisconsin"
+      },
+      {
+        "name": "Madison",
+        "reason": "About 4 hr away"
+      },
+      {
+        "name": "Louisville",
+        "reason": "About 4 hr away"
+      },
+      {
+        "name": "Cincinnati",
+        "reason": "About 4 hr away"
+      },
+      {
+        "name": "Kings Island",
+        "reason": "Mason, Ohio, about 4 hr away"
+      },
+      {
+        "name": "Meadowbrook Park",
+        "reason": "In Urbana, so a local outing, not a day trip"
+      },
+      {
+        "name": "Nashville",
+        "reason": "Nashville, TN is about 5 hours away (Nashville, Indiana counts: Brown County)"
+      },
+      {
+        "name": "Nashville TN",
+        "reason": "About 5 hours away"
+      },
+      {
+        "name": "Spring Mill State Park",
+        "reason": "In southern Indiana, about 3.5 hours away"
+      },
+      {
+        "name": "Mammoth Cave",
+        "reason": "More than 4 hours away"
+      },
+      {
+        "name": "Memphis",
+        "reason": "More than 4 hours away"
+      },
+      {
+        "name": "Hocking Hills",
+        "reason": "More than 4 hours away"
+      },
+      {
+        "name": "Columbus Ohio",
+        "reason": "More than 4 hours away"
+      },
+      {
+        "name": "Detroit",
+        "reason": "More than 4 hours away"
       }
     ],
     "rejected": [
@@ -1079,11 +1508,14 @@
     ]
   },
   "review": {
-    "alias_collisions": [],
+    "alias_collisions": [
+      "\"Chicago\" has \"share\": false. The city; its aliases (Navy Pier, the Bean...) must not spread to Chicago the musical or the band on other lists."
+    ],
     "closed_or_uncertain": [
       "Chanute Air Museum [closed] tier=deep_cut",
       "Rockome Gardens [closed] tier=deep_cut",
-      "Grand Bear Resort [uncertain] tier=krillion"
+      "Grand Bear Resort [uncertain] tier=krillion",
+      "Added 2026-12-25 audit: Chicago, St. Louis and Indianapolis attractions (Navy Pier, Shedd, the Bean, Wrigley, St. Louis Zoo, Busch Stadium, Indy 500, Indianapolis Zoo...) are aliases of their city, like Children's Museum of Indianapolis already was. Milwaukee (~3.5 hr) went to out_of_scope; move it to answers if 3.5 hr counts, as Shawnee (~3+ hr) and Six Flags St. Louis (~3 hr 15) do. BloNo still not re-added (no source found)."
     ],
     "untiered": []
   }

@@ -23,7 +23,8 @@
     "Coach Bielema",
     "Bret Bielma",
     "Brett Bielema",
-    "Bielma"
+    "Bielma",
+    "Bret"
    ],
    "tier": "plankton",
    "status": "open",
@@ -416,7 +417,10 @@
     "Henson",
     "Coach Henson",
     "Louis Henson",
-    "Lou Hensen"
+    "Lou Hensen",
+    "Lou",
+    "Lou-Do",
+    "Loudo"
    ],
    "tier": "schooler",
    "status": "closed",
@@ -753,7 +757,9 @@
    "name": "Itch Jones",
    "aliases": [
     "Richard Itch Jones",
-    "Richard Jones"
+    "Richard Jones",
+    "Itchy",
+    "Itchy Jones"
    ],
    "tier": "krillion",
    "status": "closed",
@@ -1159,6 +1165,30 @@
    {
     "name": "John Havlicek",
     "reason": "Ohio State player and Celtics star; he never coached at Illinois."
+   },
+   {
+    "name": "Bob Knight",
+    "reason": "Indiana coach, never coached Illinois"
+   },
+   {
+    "name": "Jimmy Collins",
+    "reason": "Illinois assistant under Lou Henson, then UIC head coach"
+   },
+   {
+    "name": "Mike Thomas",
+    "reason": "Athletic director, not a coach"
+   },
+   {
+    "name": "Pat Fitzgerald",
+    "reason": "Northwestern coach"
+   },
+   {
+    "name": "Tony Yates",
+    "reason": "Illinois basketball assistant"
+   },
+   {
+    "name": "Wayne McClain",
+    "reason": "Illinois basketball assistant"
    }
   ]
  },
