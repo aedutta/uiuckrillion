@@ -1,39 +1,46 @@
 """Redraw Foellinger Auditorium in the Quad art (assets/quad.png, 480x288 pixel art) as it really looks from the Quad.
 
-The first art drew it as a cream Greek temple: a triangular pediment on eight columns, a tall teal dome. The real
-north front (photos on Wikimedia Commons, Category:Foellinger Auditorium) is red brick with cream stone trim:
+The first art drew it as a big cream Greek temple: a triangular pediment on eight columns, a tall teal dome, as tall
+as the Illini Union. The real north front (photos on Wikimedia Commons, Category:Foellinger Auditorium) is red brick
+with cream stone trim, and smaller than the Union across the Quad:
   - a wide, low ribbed dome of grey-blue metal, with a ring of ornaments and a small lantern on top,
   - a green copper cornice with a row of little palmette ornaments, bigger ones at the corners,
   - a brick attic band with cream panels and round medallions,
   - a plain cream stone entablature (no pediment),
   - six cream columns paired 1-2-2-1, with three tall arched doorways and a square cream panel above each,
   - a brick wing either side with stone corners and two windows, one above the other, and wide steps in front.
+Its top stays below the Union's roof ridge and its cornice near the Union's eaves.
 
 What stands in front of it stays: the tree and lamppost on the right, the tree on the left, the big tree overhead.
-Where the old, taller dome covered the low sun behind it, the sun and its glow are filled back in from their own
-rings, so the sun stays whole. The doorway glass and window panes use the color make_night_art.py lights at night
-inside its PORTICO box, so they glow after dark.
+Where the old, bigger building stood, what was behind it is filled back in: the far tree line (copied from the open
+stretch of it between the Union and Foellinger) and the low sun with its glow (from its own rings). The doorway glass
+and window panes use the color make_night_art.py lights at night inside its PORTICO box, so they glow after dark.
 
-Safe to rerun: it only repaints the building's own outline. To change its shape (say, the dome's height), run it
-on the art from before the redraw, so nothing of the old shape is left:
-  git show 9e479e2^:assets/quad.png > old.png && python scripts/redraw_foellinger_art.py old.png assets/quad.png
-Then rebuild the other backgrounds (and the share card: python scripts/make_share_card.py):
+It always starts from the art as it was before the redraw (from git, commit 9e479e2^), so changing the shape here
+and rerunning leaves nothing of an earlier shape behind. Then rebuild the other backgrounds and the share card:
   python scripts/redraw_foellinger_art.py && python scripts/make_night_art.py && python scripts/make_snow_art.py
+  python scripts/make_share_card.py
 """
+import io
 import math
+import subprocess
 import sys
 from collections import Counter
+from pathlib import Path
 from PIL import Image
 
-src = sys.argv[1] if len(sys.argv) > 1 else 'assets/quad.png'
-dst = sys.argv[2] if len(sys.argv) > 2 else src
-im = Image.open(src).convert('RGB')
+ROOT = Path(__file__).resolve().parent.parent
+BEFORE = '9e479e2^:assets/quad.png'    # the art with the old temple-style Foellinger
+dst = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / 'assets' / 'quad.png')
+im = Image.open(io.BytesIO(subprocess.run(['git', 'show', BEFORE], cwd=ROOT, capture_output=True, check=True).stdout))
+im = im.convert('RGB')
 px = im.load()
 W, H = im.size
 
 CX = 390                         # the building is symmetric about this column: x' = 2 * CX - x
-L, R = 345, 435                  # outline columns either side of the block
+L, R = 358, 422                  # outline columns either side of the block
 BASE = 206                       # last row (the bottom step)
+m = lambda x: 2 * CX - x         # mirror
 
 OUTLINE = (24, 33, 65)
 BRICK, BRICK_SHADE, BRICK_DEEP = (166, 74, 56), (148, 64, 50), (110, 48, 40)
@@ -83,202 +90,192 @@ def rect(x0, y0, x1, y1, c):     # inclusive
             put(x, y, c)
 
 
-def both(x0, y0, x1, y1, c):     # a rect and its mirror image
-    rect(x0, y0, x1, y1, c)
-    rect(2 * CX - x1, y0, 2 * CX - x0, y1, c)
-
-
 def brick(x0, y0, x1, y1, base=BRICK, shade=BRICK_SHADE):
     for y in range(y0, y1 + 1):
         for x in range(x0, x1 + 1):
             put(x, y, shade if y % 3 == 2 and (x + (y // 3) * 2) % 4 == 0 else base)
 
 
+# Rows, top to bottom.
+TOP_ORN, CORNICE, ATTIC, LEDGE, FRIEZE, PORTICO_TOP, STEPS = 166, 168, 172, 176, 177, 181, 203
+
 # Dome: a low ellipse, ribbed, lit from the left; cut flat at the top for the ring.
-D_BASE, D_HW, D_H, D_TOP = 150, 30, 14, 138
+D_BASE, D_HW, D_H, D_TOP = 167, 21, 11, 158
 for y in range(D_TOP, D_BASE + 1):
     hw = D_HW * math.sqrt(max(0, 1 - ((D_BASE - y) / D_H) ** 2))
     for x in range(CX - int(hw), CX + int(hw) + 1):
         s = (x - CX) / hw if hw else 0
         th = math.asin(max(-1, min(1, s)))
-        k = th / math.radians(15)
-        edge = abs(x - CX) >= int(hw)
-        if edge or y == D_TOP:
+        k = th / math.radians(18)
+        if abs(x - CX) >= int(hw) or y == D_TOP:
             c = OUTLINE
-        elif abs(k - round(k)) * math.radians(15) * hw * max(math.cos(th), 0.2) < 0.55 and round(k) != 0:
+        elif abs(k - round(k)) * math.radians(18) * hw * max(math.cos(th), 0.2) < 0.55 and round(k) != 0:
             c = DOME_RIB
-        elif s < -0.45 and D_TOP + 2 <= y <= D_TOP + 7:
+        elif s < -0.45 and D_TOP + 2 <= y <= D_TOP + 5:
             c = DOME_HI
         elif s > 0.5:
             c = DOME_SHADE
         else:
             c = DOME
         put(x, y, c)
-# A darker band low on the dome with a row of little round windows.
-for x in range(CX - 27, CX + 28):
-    if (x, 147) in art and art[(x, 147)] != OUTLINE:
-        put(x, 147, DOME_SHADE)
-        put(x, 148, DOME_SHADE if (x - CX) % 4 else OUTLINE)
+for x in range(CX - 19, CX + 20):   # a darker band low on the dome with a row of little round windows
+    if art.get((x, 165)) not in (None, OUTLINE):
+        put(x, 165, DOME_SHADE if (x - CX) % 3 else OUTLINE)
 # Ring of ornaments at the top, a small lantern and a finial.
-rect(CX - 13, 135, CX + 13, 137, RING)
-rect(CX - 13, 135, CX + 13, 135, RING_HI)
-rect(CX - 14, 137, CX + 14, 137, OUTLINE)
-rect(CX - 14, 134, CX + 14, 134, OUTLINE)
-for x in range(CX - 12, CX + 13, 4):
-    put(x, 134, RING_HI)
-    put(x, 133, OUTLINE)
-rect(CX - 14, 135, CX - 14, 136, OUTLINE)
-rect(CX + 14, 135, CX + 14, 136, OUTLINE)
-rect(CX - 3, 131, CX + 3, 133, RING)
-rect(CX - 2, 131, CX + 2, 131, RING_HI)
-rect(CX - 3, 130, CX + 3, 130, OUTLINE)
-rect(CX - 4, 131, CX - 4, 133, OUTLINE)
-rect(CX + 4, 131, CX + 4, 133, OUTLINE)
-rect(CX, 128, CX, 129, OUTLINE)
+rect(CX - 10, 155, CX + 10, 157, RING)
+rect(CX - 10, 155, CX + 10, 155, RING_HI)
+rect(CX - 11, 154, CX + 11, 154, OUTLINE)
+rect(CX - 11, 157, CX + 11, 157, OUTLINE)
+rect(CX - 11, 155, CX - 11, 156, OUTLINE)
+rect(CX + 11, 155, CX + 11, 156, OUTLINE)
+for x in range(CX - 9, CX + 10, 3):
+    put(x, 153, OUTLINE)
+rect(CX - 2, 151, CX + 2, 153, RING)
+rect(CX - 1, 151, CX + 1, 151, RING_HI)
+rect(CX - 2, 150, CX + 2, 150, OUTLINE)
+rect(CX - 3, 151, CX - 3, 153, OUTLINE)
+rect(CX + 3, 151, CX + 3, 153, OUTLINE)
+put(CX, 149, OUTLINE)
 
 # The block: outline, copper cornice with ornaments, attic, entablature.
-rect(L, 150, R, BASE, OUTLINE)
+rect(L, CORNICE - 1, R, BASE, OUTLINE)
 for x in range(L, R + 1):        # copper cornice, overhanging by a pixel
-    put(x, 151, COPPER_HI)
-    put(x, 152, COPPER)
-    put(x, 153, COPPER_SHADE)
-for x in range(L + 4, R - 3, 5):   # little palmettes along the top
-    put(x, 149, COPPER)
-    put(x, 148, OUTLINE)
-    put(x - 1, 149, OUTLINE)
-    put(x + 1, 149, OUTLINE)
-for cx in (L + 1, CX - 31, 2 * CX - (CX - 31), R - 1):   # bigger ones at the corners and either end of the dome
-    rect(cx - 1, 146, cx + 1, 149, COPPER)
-    put(cx, 146, COPPER_HI)
-    put(cx, 147, COPPER_HI)
-    rect(cx - 2, 146, cx - 2, 149, OUTLINE)
-    rect(cx + 2, 146, cx + 2, 149, OUTLINE)
-    rect(cx - 1, 145, cx + 1, 145, OUTLINE)
-rect(L + 1, 154, R - 1, 154, BRICK_DEEP)          # shadow under the cornice
-brick(L + 1, 155, R - 1, 160)                     # attic
+    put(x, CORNICE, COPPER_HI)
+    put(x, CORNICE + 1, COPPER)
+    put(x, CORNICE + 2, COPPER_SHADE)
+for x in range(L + 3, R - 2, 4):   # little palmettes along the top
+    put(x, TOP_ORN, OUTLINE)
+for cx in (L + 1, CX - 22, m(CX - 22), R - 1):   # bigger ones at the corners and either end of the dome
+    rect(cx - 1, TOP_ORN - 1, cx + 1, CORNICE - 1, OUTLINE)
+    put(cx, TOP_ORN, COPPER_HI)
+    put(cx, TOP_ORN + 1, COPPER)
+rect(L + 1, CORNICE + 3, R - 1, CORNICE + 3, BRICK_DEEP)    # shadow under the cornice
+brick(L + 1, ATTIC, R - 1, LEDGE - 1)                       # attic
 
-
-def panel(cx, w):                                 # cream panel with a round medallion, in the attic
-    rect(cx - w, 156, cx + w, 159, STONE)
-    rect(cx - w, 159, cx + w, 159, STONE_SHADE)
-    put(cx, 157, STONE_SHADE)
-    put(cx, 158, STONE_SHADE)
-    if w >= 3:
-        put(cx - 2, 157, STONE_HI)
-        put(cx + 2, 157, STONE_HI)
-
-
-def medallion(cx):
-    rect(cx - 1, 157, cx + 1, 158, STONE)
-    put(cx, 157, STONE_HI)
-
-
-BAYS = (372, 390, 408)            # door bays' centers
-COLS = ((364, 367), (377, 380), (382, 385), (395, 398), (400, 403), (413, 416))
-WING = 354                        # left wing window center; the right one is 2 * CX - 354
-for c in BAYS:
-    panel(c, 3)
-for c in (381, 399):
-    medallion(c)
-for c in (WING, 2 * CX - WING):
-    panel(c, 2)
-rect(L, 161, R, 161, STONE_HI)                    # entablature: a ledge, the band, a fine line, a shadow
-rect(L + 1, 162, R - 1, 168, STONE)
-rect(L + 1, 162, R - 1, 162, STONE_SHADE)
-rect(L + 1, 165, R - 1, 165, STONE_SHADE)
-for c in (365, 415):                               # small wreaths over the outer columns
-    put(c, 166, STONE_DEEP)
-    put(c + 1, 167, STONE_DEEP)
-    put(c - 1, 167, STONE_DEEP)
-rect(L + 1, 168, R - 1, 168, STONE_SHADE)
+BAYS = (376, 390, 404)            # door bays' centers
+COLS = ((370, 372), (380, 382), (384, 386), (394, 396), (398, 400), (408, 410))
+WING = 364                        # left wing window center; the right one is its mirror
+for c in BAYS:                    # attic: cream panels over the bays, medallions over the column pairs and wings
+    rect(c - 2, ATTIC + 1, c + 2, ATTIC + 2, STONE)
+    put(c, ATTIC + 1, STONE_SHADE)
+for c in (383, 397, WING, m(WING)):
+    put(c, ATTIC + 1, STONE)
+    put(c, ATTIC + 2, STONE_SHADE)
+rect(L, LEDGE, R, LEDGE, STONE_HI)                         # entablature: a ledge, the band, a line, a shadow
+rect(L + 1, FRIEZE, R - 1, PORTICO_TOP - 1, STONE)
+rect(L + 1, FRIEZE, R - 1, FRIEZE, STONE_SHADE)
+rect(L + 1, PORTICO_TOP - 1, R - 1, PORTICO_TOP - 1, STONE_SHADE)
 
 # Wings: brick with stone corners, a pilaster against the portico, two windows and a stone base.
 for side in (0, 1):
-    m = (lambda x: x) if side == 0 else (lambda x: 2 * CX - x)
-    xa, xb = sorted((m(L + 1), m(363)))
-    brick(xa, 169, xb, 201)
-    for y in range(169, 202):                       # stone quoins at the outer corner
-        q = STONE if (y - 169) % 4 < 2 else STONE_SHADE
-        put(m(L + 1), y, q)
-        if (y - 169) % 4 < 2:
-            put(m(L + 2), y, q)
-    for x in (m(362), m(363)):                      # pilaster beside the portico
-        rect(x, 169, x, 201, STONE if x == m(362) else STONE_SHADE)
-    w = m(WING)
-    rect(w - 2, 171, w + 2, 177, STONE)             # upper window: cream frame, dark glass, a sill
-    rect(w - 1, 172, w + 1, 176, GLASS)
-    rect(w - 3, 178, w + 3, 178, STONE_HI)
-    rect(w - 2, 181, w + 2, 182, STONE)             # little carved panel
-    put(w, 181, STONE_SHADE)
-    rect(w - 2, 185, w + 2, 195, STONE)             # lower window, with a transom bar
-    rect(w - 1, 186, w + 1, 194, GLASS)
-    rect(w - 1, 189, w + 1, 189, STONE)
-    rect(w - 3, 196, w + 3, 196, STONE_HI)
-    rect(xa, 198, xb, 201, STONE_SHADE)             # stone base course
-    rect(xa, 198, xb, 198, STONE)
-    rect(xa, 202, xb, 205, STONE_DEEP)              # plinth beside the steps
+    f = (lambda x: x) if side == 0 else m
+    xa, xb = sorted((f(L + 1), f(369)))
+    brick(xa, PORTICO_TOP, xb, 202)
+    for y in range(PORTICO_TOP, 200):                # stone quoins at the outer corner
+        if (y - PORTICO_TOP) % 3 < 2:
+            put(f(L + 1), y, STONE if (y - PORTICO_TOP) % 3 == 0 else STONE_SHADE)
+    rect(f(368), PORTICO_TOP, f(368), 199, STONE)   # pilaster beside the portico
+    rect(f(369), PORTICO_TOP, f(369), 199, STONE_SHADE)
+    w = f(WING)
+    rect(w - 2, 183, w + 2, 187, STONE)              # upper window: cream frame, dark glass, a sill
+    rect(w - 1, 184, w + 1, 186, GLASS)
+    rect(w - 2, 188, w + 2, 188, STONE_HI)
+    rect(w - 2, 191, w + 2, 197, STONE)              # lower window
+    rect(w - 1, 192, w + 1, 196, GLASS)
+    rect(w - 2, 198, w + 2, 198, STONE_HI)
+    rect(xa, 200, xb, 202, STONE_SHADE)              # stone base course
+    rect(xa, 200, xb, 200, STONE)
+    rect(xa, STEPS, xb, BASE - 1, STONE_DEEP)        # plinth beside the steps
 
 # Portico: recessed brick back wall, three bays, six columns.
-brick(368, 169, 412, 201, BRICK_SHADE, BRICK_DEEP)
-rect(368, 169, 412, 169, BRICK_DEEP)               # shadow under the entablature
+brick(373, PORTICO_TOP, 407, 202, BRICK_SHADE, BRICK_DEEP)
+rect(373, PORTICO_TOP, 407, PORTICO_TOP, BRICK_DEEP)   # shadow under the entablature
 for c in BAYS:
-    rect(c - 2, 172, c + 2, 176, STONE)             # square panel with a round boss
-    rect(c - 1, 173, c + 1, 175, STONE_SHADE)
-    put(c, 174, STONE_HI)
-    put(c, 179, STONE_HI)                           # keystone
-    # Arched doorway: a cream frame, a fanlight, then glass doors with wooden frames.
-    for y in range(180, 202):
-        for dx in range(-3, 4):
+    rect(c - 1, 183, c + 1, 185, STONE)             # square panel with a boss
+    put(c, 184, STONE_SHADE)
+    put(c, 187, STONE_HI)                           # keystone
+    for y in range(188, 203):                       # arched doorway: cream frame, fanlight, glass doors
+        for dx in range(-2, 3):
             x = c + dx
-            if y < 184:                              # arch: a half circle of radius 3.5 around (c, 184)
-                r = math.hypot(dx, 184 - y)
-                if r > 3.6:
-                    continue
-                put(x, y, STONE if r > 2.6 else GLASS)
-                continue
-            if abs(dx) == 3:
+            if y < 190:                              # the arch: a half circle of radius 2.5 around (c, 190)
+                r = math.hypot(dx, 190 - y)
+                if r <= 2.6:
+                    put(x, y, STONE if r > 1.6 else GLASS)
+            elif abs(dx) == 2:
                 put(x, y, STONE)
-            elif y == 184 or y == 185:
-                put(x, y, STONE if y == 185 else GLASS)
-            elif dx == 0 or y == 193:
+            elif y == 190:
+                put(x, y, STONE)
+            elif dx == 0:
                 put(x, y, WOOD)
             else:
                 put(x, y, GLASS)
-    put(c, 181, STONE)                              # fanlight bar
-    put(c, 182, STONE)
 for a, b in COLS:
-    rect(a - 1, 169, b + 1, 170, STONE_HI)         # capital
-    rect(a, 171, b - 1, 199, STONE)
-    rect(b, 171, b, 199, STONE_SHADE)
-    rect(a, 171, a, 199, STONE_HI)
-    rect(a - 1, 200, b + 1, 201, STONE)            # base
-    rect(a - 1, 201, b + 1, 201, STONE_SHADE)
-# Steps across the front.
-for i, y in enumerate(range(202, BASE + 1)):
-    x0, x1 = 361 - i // 2, 419 + i // 2
-    rect(x0, y, x1, y, STONE_HI if i % 2 == 0 else STONE_SHADE)
-rect(361 - 2, BASE, 419 + 2, BASE, STONE_DEEP)
+    rect(a - 1, PORTICO_TOP, b + 1, PORTICO_TOP, STONE_HI)   # capital
+    rect(a, PORTICO_TOP + 1, b, 200, STONE)
+    rect(a, PORTICO_TOP + 1, a, 200, STONE_HI)
+    rect(b, PORTICO_TOP + 1, b, 200, STONE_SHADE)
+    rect(a - 1, 201, b + 1, 202, STONE)            # base
+    rect(a - 1, 202, b + 1, 202, STONE_SHADE)
+for i, y in enumerate(range(STEPS, BASE + 1)):   # steps across the front
+    rect(367 - i // 2, y, m(367 - i // 2), y, STONE_HI if i % 2 == 0 else STONE_SHADE)
+rect(365, BASE, m(365), BASE, STONE_DEEP)
 
-# ---------- the low sun behind it: fill in what the old dome hid ----------
-SX, SY, SR = 402, 137, 26        # its center and the reach of its rings (from the visible part)
+# ---------- fill in what the old, bigger building hid, and set the sun lower behind the smaller dome ----------
+light_warm = lambda c: c[0] >= 230 and 0.3 * c[0] + 0.59 * c[1] + 0.11 * c[2] >= 175
+# Plain sky, row by row: the most common light, warm color in the open sky between the Union and Foellinger
+# (high up, where the sky is still blue, just the most common color).
+row_sky = {}
+for y in range(160):
+    seen = Counter(px[x, y] for x in range(286, 346) if light_warm(px[x, y]))
+    row_sky[y] = (seen or Counter(px[x, y] for x in range(286, 346))).most_common(1)[0][0]
+
+# The old sun and its glow: the disc colors, then everything light and warm around them (as scripts/sun_glow.py).
+SUN = {(255, 246, 202), (255, 235, 151), (255, 221, 186), (248, 178, 166)}
+GLOW_BOX = (345, 95, 455, 160)
+old_sun = {(x, y) for x in range(355, 445) for y in range(105, 160) if px[x, y] in SUN}
+todo = list(old_sun)
+while todo:
+    x, y = todo.pop()
+    for n in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+        if n not in old_sun and inside(GLOW_BOX, *n) and light_warm(px[n]) and n not in front:
+            old_sun.add(n)
+            todo.append(n)
+
+# Everything the old building covered: its own colors anywhere around it, and all of its block (the pediment's
+# light edges are colors the sky has too, so the block is taken whole).
+OLD_BLOCK = (346, 140, 435, BASE + 1)
 uncover = {(x, y) for x in range(ZONE[0], ZONE[2]) for y in range(ZONE[1], ZONE[3])
-           if (x, y) not in art and (x, y) not in front and px[x, y] in OLD}
-visible = {(x, y): px[x, y] for x in range(ZONE[0], ZONE[2]) for y in range(ZONE[1], 160)
-           if px[x, y] not in OLD and (x, y) not in front and (x, y) not in art}
-by_ring = {}
-for (x, y), c in visible.items():
-    by_ring.setdefault(round(math.hypot(x - SX, y - SY)), Counter())[c] += 1
-row_sky = {y: Counter(px[x, y] for x in range(286, 346)).most_common(1)[0][0] for y in range(160)}
+           if (x, y) not in art and (x, y) not in front and (px[x, y] in OLD or inside(OLD_BLOCK, x, y))}
+# The far tree line runs behind Foellinger; its open stretch between the Union and Foellinger (x 284-334) is the
+# pattern, repeated across. Where that stretch shows sky, it's sky here too.
+TREELINE = {(183, 106, 112), (166, 99, 118)}
+DONOR = range(284, 335)
 filled = {}
 for x, y in uncover:
-    m = (2 * SX - x, y)                              # the same spot on the far side of the sun
-    r = round(math.hypot(x - SX, y - SY))
-    if m in visible and r <= SR:
-        filled[(x, y)] = visible[m]
-    elif r <= SR and r in by_ring:
-        filled[(x, y)] = by_ring[r].most_common(1)[0][0]
-    else:
-        filled[(x, y)] = row_sky.get(y, px[x, y])
+    d = px[DONOR[(x - DONOR[0]) % len(DONOR)], y]
+    filled[(x, y)] = d if d in TREELINE else row_sky[min(y, 159)]
+for x, y in old_sun:
+    filled[(x, y)] = row_sky[y]
+
+# The new sun: low behind the dome, a pale core, a gold band and a soft halo fading into the sky.
+SX, SY = 398, 150
+CORE, RIM, HALO = 12.5, 16.5, 25.0
+SUN_CORE, SUN_RIM, SUN_HALO = (255, 246, 202), (255, 235, 151), (255, 221, 186)
+for y in range(int(SY - HALO), 160):
+    for x in range(int(SX - HALO), int(SX + HALO) + 1):
+        if (x, y) in art or (x, y) in front:
+            continue
+        c = filled.get((x, y), px[x, y])
+        if c != row_sky[y]:
+            continue                                  # only open sky: clouds, the tree line and the trees stay
+        r = math.hypot(x - SX, y - SY)
+        if r <= CORE:
+            filled[(x, y)] = SUN_CORE
+        elif r <= RIM:
+            filled[(x, y)] = SUN_RIM
+        elif r <= HALO:
+            t = ((r - RIM) / (HALO - RIM)) ** 0.8
+            filled[(x, y)] = tuple(round(a + (b - a) * t) for a, b in zip(SUN_HALO, row_sky[y]))
 
 for (x, y), c in filled.items():
     px[x, y] = c
@@ -286,4 +283,4 @@ for (x, y), c in art.items():
     if (x, y) not in front:
         px[x, y] = c
 im.save(dst)
-print('wrote', dst, '| drawn', len(art), 'kept in front', len(front & set(art)), 'sun filled', len(filled))
+print('wrote', dst, '| drawn', len(art), 'kept in front', len(front & set(art)), 'filled in', len(filled))
