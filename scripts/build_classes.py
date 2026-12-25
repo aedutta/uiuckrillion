@@ -1,17 +1,20 @@
-"""Build prompts/classes.json ("Name a UIUC class").
+"""Build prompts/classes.json ("Name a UIUC class taught in the last 5 years").
 
-Valid answers: every SUBJECT NUMBER at the 100-599 level that either gave letter grades since 2022
-(Wade Fagen-Ulmschneider's GPA dataset) or is in the current Course Explorer catalog (his course-catalog
-dataset: the newest spring and fall terms). Grad courses count: players named MATH 541 and ECE 449.
+Valid answers: every SUBJECT NUMBER at any level that either gave letter grades since VALID_FROM (2021) in
+Wade Fagen-Ulmschneider's GPA dataset or is in any of his Course Explorer catalog terms since then. Older,
+retired courses don't count, which the prompt says. Grad, law and vet courses count: players named
+MATH 541 and ECE 449.
 Cross-listed codes ("Same as CS 446") and known renumberings (CS 241 -> CS 341) are one answer, named
 after the code with the most students; the others are aliases.
 Rarity: total students since 2022, ranked (more students = more players think of it). Courses with no
-grade data (catalog only, S/U-graded, brand new) are the rarest tier unless OVERRIDES says otherwise.
+grade data since 2022 (retired, catalog only, S/U-graded, brand new) are the rarest tier unless OVERRIDES
+says otherwise.
 
 Usage: python scripts/build_classes.py
 Downloads the CSVs (about 30 MB) to scripts/.cache/ (git-ignored) the first time.
 """
 import csv
+import html
 import io
 import json
 import re
@@ -27,8 +30,13 @@ CATALOG_URLS = {  # newest spring + fall, so courses taught once a year are both
     "2027-sp": "https://raw.githubusercontent.com/wadefagen/datasets/master/course-catalog/data/2027-sp.csv",
     "2026-fa": "https://raw.githubusercontent.com/wadefagen/datasets/master/course-catalog/data/2026-fa.csv",
 }
-FIRST_YEAR = 2022  # enrollment window: 2022 through the newest term in the GPA file
-LEVELS = range(100, 600)
+# Every other catalog term in the dataset: only adds courses (and their old cross-listings), never tiers.
+VALID_FROM = 2021  # "the last 5 years": courses taught or listed from 2021 on are answers
+OLD_CATALOGS = [f"{y}-{t}" for y in range(VALID_FROM, 2027) for t in ("sp", "su", "fa", "wi")
+                if f"{y}-{t}" not in CATALOG_URLS]
+CATALOG_BASE = "https://raw.githubusercontent.com/wadefagen/datasets/master/course-catalog/data/"
+FIRST_YEAR = 2022  # enrollment window for rarity: 2022 through the newest term in the GPA file
+LEVELS = range(1, 1000)
 
 # Tier cut points by enrollment rank (1 = biggest course).
 TIER_RANKS = [("plankton", 12), ("schooler", 60), ("rare", 250), ("deep_cut", 900)]  # rest: krillion
@@ -114,7 +122,8 @@ def load_rows(path):
         text = raw.decode("utf-8-sig")
     except UnicodeDecodeError:  # the GPA dataset is Latin-1 (e.g. accented instructor names)
         text = raw.decode("latin-1")
-    yield from csv.DictReader(io.StringIO(text))
+    for row in csv.DictReader(io.StringIO(text)):  # some catalog titles carry HTML entities ("Farm, Food &amp; ...")
+        yield {k: html.unescape(v) if isinstance(v, str) else v for k, v in row.items()}
 
 
 CODE = re.compile(r"\b([A-Z]{2,5}) (\d{3})\b")
@@ -125,11 +134,15 @@ def main():
     titles = defaultdict(lambda: defaultdict(int))
     terms = defaultdict(set)
     newest = ""
+    old_titles = defaultdict(lambda: defaultdict(int))   # before FIRST_YEAR: valid, but no rank
     for r in load_rows(fetch(GPA_URL, "uiuc-gpa-dataset.csv")):
-        if int(r["Year"]) < FIRST_YEAR:
-            continue
         code = f'{r["Subject"].strip()} {r["Number"].strip()}'
         n = int(r["Students"] or 0)
+        if int(r["Year"]) < VALID_FROM:
+            continue
+        if int(r["Year"]) < FIRST_YEAR:
+            old_titles[code][r["Course Title"].strip()] += n
+            continue
         students[code] += n
         titles[code][r["Course Title"].strip()] += n
         terms[code].add(r["YearTerm"])
@@ -149,11 +162,30 @@ def main():
                 for other in CODE.findall(m.group(1)):
                     same_as[code].add(" ".join(other))
 
+    # Older terms: courses since retired or renumbered. Their cross-listings join only old-only codes,
+    # so a course that split from another since then can't change a current course's tier.
+    current = set(students) | in_catalog
+    old_same_as = defaultdict(set)
+    for term in OLD_CATALOGS:
+        for r in load_rows(fetch(CATALOG_BASE + term + ".csv", f"course-catalog-{term}.csv")):
+            code = f'{r["Subject"].strip()} {r["Number"].strip()}'
+            if code in current:
+                continue
+            old_titles[code][r["Name"].strip()] += 1
+            m = re.search(r"Same as ([^.]*)", r.get("Section Info") or "")
+            if m:
+                for other in CODE.findall(m.group(1)):
+                    if " ".join(other) not in current:
+                        old_same_as[code].add(" ".join(other))
+    for code, votes in old_titles.items():
+        if code not in current:
+            titles[code] = votes
+
     def level_ok(c):
         num = c.split()[1]
         return num.isdigit() and int(num) in LEVELS
 
-    codes = {c for c in set(students) | in_catalog if level_ok(c)}
+    codes = {c for c in set(students) | in_catalog | set(old_titles) if level_ok(c)}
 
     # Group cross-lists and renumberings (union-find).
     parent = {c: c for c in codes}
@@ -165,7 +197,7 @@ def main():
     def join(a, b):
         if a in parent and b in parent:
             parent[find(a)] = find(b)
-    for c, others in same_as.items():
+    for c, others in list(same_as.items()) + list(old_same_as.items()):
         for o in others:
             join(c, o)
     for old, new in RENUMBERED.items():
@@ -195,21 +227,30 @@ def main():
     # Enrolled courses ranked by students; catalog-only ones after them.
     entries.sort(key=lambda e: (-e[3], e[0]))
 
-    title_count = defaultdict(int)
+    # A retired course with the same title as a current one doesn't take the title away from it.
+    title_count, current_titles = defaultdict(int), defaultdict(int)
     for e in entries:
         title_count[e[2].lower()] += 1
+        if e[3] or any(c in in_catalog for c in [e[0], *e[1]]):
+            current_titles[e[2].lower()] += 1
+    def title_unique(e):
+        is_current = e[3] or any(c in in_catalog for c in [e[0], *e[1]])
+        return current_titles[e[2].lower()] == 1 if is_current else title_count[e[2].lower()] == 1
 
-    answers, ranks = [], {"ug": 0, "grad": 0}
+    # Law, vet med (600+) and the few sub-100 courses rank on their own, so adding them moved no one else.
+    answers, ranks = [], {"ug": 0, "grad": 0, "other": 0}
     for name, others, title, total, taught in entries:
-        grad = int(name.split()[1]) >= 500
+        num = int(name.split()[1])
+        band = "ug" if 100 <= num < 500 else "grad" if 500 <= num < 600 else "other"
+        grad = band != "ug"
         cuts = GRAD_TIER_RANKS if grad else TIER_RANKS
         if total:
-            ranks["grad" if grad else "ug"] += 1
-        rank = ranks["grad" if grad else "ug"]
+            ranks[band] += 1
+        rank = ranks[band]
         tier = OVERRIDES.get(name) or (next((t for t, cut in cuts if rank <= cut), "krillion") if total else "krillion")
         aliases = list(others)  # "CS 241", "ECE 374": the matcher already reads "cs241" / "cs-241" as the same
         # A title is a usable alias only if exactly one course has it and it is not generic.
-        if title and name not in topics and title_count[title.lower()] == 1 and not GENERIC_TITLES.match(title):
+        if title and name not in topics and title_unique((name, others, title, total)) and not GENERIC_TITLES.match(title):
             aliases.append(title)
         aliases += [n for n in NICKNAMES.get(name, []) if n not in aliases]
         a = {"name": name, "title": title, "aliases": aliases, "tier": tier,
@@ -224,17 +265,17 @@ def main():
         old = json.loads(dest.read_text(encoding="utf-8"))
     subjects = sorted({a["name"].split()[0].lower() for a in answers} | {o.split()[0].lower() for a in answers for o in a["aliases"] if CODE.fullmatch(o)})
     out = {
-        "prompt": "Name a UIUC class",
+        "prompt": "Name a UIUC class taught in the last 5 years",
         "category": old.get("category", "academics"),
         "label": old.get("label", "Class"),
         "status": "draft - needs team review",
-        "built": f"scripts/build_classes.py from the GPA dataset ({FIRST_YEAR} to {newest}) and the {' + '.join(CATALOG_URLS)} catalogs",
+        "built": f"scripts/build_classes.py from the GPA dataset ({VALID_FROM} to {newest}, rarity from {FIRST_YEAR}) and the {VALID_FROM}-sp to {max(CATALOG_URLS)} catalogs",
         "source": [GPA_URL, *CATALOG_URLS.values()],
-        "rules": "Valid = 100-599 level course that gave letter grades since 2022 or is in the current catalog. "
+        "rules": f"Valid = any course that gave letter grades since {VALID_FROM} or is in any catalog term since {VALID_FROM}. "
                  "Cross-listed and renumbered codes are one answer. Tier = rank by total students since 2022.",
         "known_gaps": [
-            "Courses not taught since 2022 and not in the newest catalogs are missing (e.g. CS 125).",
-            "Catalog-only courses (S/U graded, new, rarely taught) have no enrollment, so they sit in the rarest tier.",
+            f"Courses last taught before {VALID_FROM} are left out on purpose (the prompt says the last 5 years).",
+            "Courses with no letter grades since 2022 (retired, S/U graded, new) sit in the rarest tier.",
             "Enrollment is a proxy for how many players think of a course; tune with real play data.",
         ],
         "gem": old.get("gem"),

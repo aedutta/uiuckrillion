@@ -25,13 +25,28 @@ const ROUNDS = Number((gameSrc.match(/const ROUNDS = (\d+)/) || [])[1]) || 5   /
 const AHEAD = Number(process.argv[2]) || 120
 const PER_GROUP = 1
 const PER_CATEGORY = 1
+// For now only prompts whose answer list is complete get scheduled: official or countable sets (every class,
+// major, dorm, bus route, chapter, town...), not open or opinion lists ("something on the Main Quad", "a famous
+// alum", "a weed-out class") where a right answer can still miss. Empty this list to schedule every prompt again.
+const CLOSED = [
+  'classes', 'majors',
+  'res_halls', 'libraries', 'buildings', 'building_nicknames', 'campus_streets',
+  'dining', 'green_st_food', 'bars', 'pizza', 'boba', 'chinese_food', 'mexican_food',
+  'apartment_companies', 'campus_apartments',
+  'varsity_sports', 'intramurals', 'illini_coaches',
+  'mtd_routes', 'illinois_towns', 'chicago_suburbs',
+  'greek_life', 'nobel',
+]
+// Every day has one prompt from this category, even if that means repeating it sooner than MIN_GAP.
+const EVERY_DAY = 'academics'
 
 const dayOf = iso => Math.round(Date.parse(`${iso}T00:00:00Z`) / 864e5)
 const isoOf = day => new Date(day * 864e5).toISOString().slice(0, 10)
 const TODAY = dayOf(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()))
 const LOCKED_THROUGH = TODAY + 1   // tomorrow too, so a deploy just after midnight can't swap a day mid-play
 
-const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'prompts', 'manifest.json'), 'utf8')).prompts
+const allPrompts = JSON.parse(fs.readFileSync(path.join(ROOT, 'prompts', 'manifest.json'), 'utf8')).prompts
+const manifest = CLOSED.length ? allPrompts.filter(k => CLOSED.includes(k)) : allPrompts
 const config = fs.readFileSync(path.join(ROOT, 'config.js'), 'utf8')
 const launchIso = (config.match(/launch:\s*'(\d{4}-\d{2}-\d{2})'/) || [])[1]
 const LAUNCH = launchIso ? dayOf(launchIso) : TODAY
@@ -59,6 +74,8 @@ function planDay(day) {
     (!CATEGORY[k] || picks.filter(p => CATEGORY[p] === CATEGORY[k]).length < PER_CATEGORY)
   const take = list => { for (const k of list) if (picks.length < ROUNDS && fits(k)) picks.push(k) }
   const shuffled = list => list.map(k => [Math.random(), k]).sort((a, b) => a[0] - b[0]).map(x => x[1])
+  // The every-day category goes first: its longest-rested prompt (a never-played one before any other).
+  take(shuffled(manifest.filter(k => CATEGORY[k] === EVERY_DAY && age(k) > 0)).sort((a, b) => age(b) - age(a)).slice(0, 1))
   take(shuffled(manifest.filter(k => age(k) === Infinity)))
   take(manifest.filter(k => age(k) >= OVERDUE && age(k) !== Infinity).sort((a, b) => age(b) - age(a)))
   // Weighted pick without replacement: key = rand^(1/weight), largest first; weight grows with age.

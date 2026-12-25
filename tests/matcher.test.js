@@ -79,7 +79,7 @@ test('classes: numbers must match exactly, letters can have typos', () => {
   expectMatch(m, 'data structures', 'CS 225')
   expectMatch(m, 'ecno 102', 'ECON 102')
   expectMatch(m, 'chm 102', 'CHEM 102')
-  expectNoMatch(m, 'cs 125')   // a different number is a different class
+  expectNoMatch(m, 'cs 123')   // a number one off a real class (CS 124) is not a typo of it
   expectNoMatch(m, 'cs 1240')
 })
 

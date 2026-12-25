@@ -4,7 +4,7 @@
   "label": "Chicago suburb",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
-  "scope": "Incorporated suburbs of Chicago (municipalities in Cook, DuPage, Lake, Kane, McHenry, Will counties; use Wikipedia \"List of Chicago suburbs\" / county municipality lists). Any real Chicago suburb counts; tier by how many UIUC students come from there (larger, higher-income, closer suburbs and big feeder high schools are common: Naperville, Schaumburg). Chicago neighborhoods (Lincoln Park) are NOT suburbs; put them in rejected. Aliases: common short forms (\"Arlington Heights\" -> \"Arlington Hts\", \"AH\"), \"Naperville\" not \"Naper\".",
+  "scope": "Suburbs of Chicago: every incorporated municipality with land in Cook, DuPage, Lake, Kane, McHenry or Will county, and Kendall County (all of them as of the 2026-12-24 completeness pass), plus the unincorporated census-designated places there with 500+ people (Gages Lake, Frankfort Square, Medinah...); use Wikipedia \"List of Chicago suburbs\" / county municipality lists). Any real Chicago suburb counts; tier by how many UIUC students come from there (larger, higher-income, closer suburbs and big feeder high schools are common: Naperville, Schaumburg). Chicago neighborhoods (Lincoln Park) are NOT suburbs; put them in rejected. Aliases: common short forms (\"Arlington Heights\" -> \"Arlington Hts\", \"AH\"), \"Naperville\" not \"Naper\".",
   "gem": {
     "name": "Kenilworth",
     "why": "Illinois' tiny, famously wealthy North Shore village, wedged between Wilmette and Winnetka. A few New Trier kids will actually type it, and nearly everyone else forgets it exists. It's real, current and satisfying to say."
@@ -2162,6 +2162,1255 @@
         "https://en.wikipedia.org/wiki/Bellwood,_Illinois"
       ],
       "status": "open"
+    },
+    {
+      "name": "Bannockburn",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 1013)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Bedford Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 602)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Beecher",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (incorporated, 2020 pop. 4713)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Berkeley",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 5338)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Big Rock",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County (incorporated, 2020 pop. 1104)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Braidwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (incorporated, 2020 pop. 6194)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Broadview",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 7998)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Bull Valley",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 1128)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Burlington",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County (incorporated, 2020 pop. 535)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Burnham",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 4046)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Calumet Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 7025)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Campton Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County (incorporated, 2020 pop. 10885)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Crestwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 10826)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Diamond",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (incorporated, 2020 pop. 2640)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Dixmoor",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 2973)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "East Hazel Crest",
+      "aliases": [
+        "E Hazel Crest"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 1297)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Elwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (incorporated, 2020 pop. 2229)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Ford Heights",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 1813)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Forest View",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 792)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Glenwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 8662)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Godley",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (incorporated, 2020 pop. 566)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Golf",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 514)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Green Oaks",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 4128)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Greenwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 324)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Hainesville",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 3546)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Hebron",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 1368)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Hillside",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 8320)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Hodgkins",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 1500)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Holiday Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 618)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Hometown",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 4343)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Indian Creek",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 536)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Island Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake / McHenry County (incorporated, 2020 pop. 8051)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Johnsburg",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 6355)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Justice",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 12600)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Kaneville",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County (incorporated, 2020 pop. 452)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Lakemoor",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry / Lake County (incorporated, 2020 pop. 6182)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Lakewood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 4283)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Lily Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County (incorporated, 2020 pop. 1032)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Lynwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 9116)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Lyons",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 10817)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Marengo",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 7568)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Markham",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 11661)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "McCook",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 249)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "McCullom Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 988)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Merrionette Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 1969)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Mettawa",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 533)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Northlake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 12840)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "North Riverside",
+      "aliases": [
+        "N Riverside"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 7426)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Oakwood Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 2076)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Old Mill Creek",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 162)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Park City",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 7885)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Phoenix",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 1708)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Pingree Grove",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County (incorporated, 2020 pop. 10365)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Port Barrington",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry / Lake County (incorporated, 2020 pop. 1584)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Posen",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 5632)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Prairie Grove",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 1963)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Richmond",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 2089)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Ringwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 844)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Riverdale",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 10663)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Robbins",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 4629)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Rockdale",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (incorporated, 2020 pop. 2012)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Round Lake Heights",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 2622)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Round Lake Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 7680)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Sauk Village",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 9921)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Sleepy Hollow",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County (incorporated, 2020 pop. 3214)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "South Chicago Heights",
+      "aliases": [
+        "S Chicago Heights"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 4026)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Spring Grove",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 5487)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Stickney",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 7110)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Stone Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 4576)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Summit",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 11161)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Symerton",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (incorporated, 2020 pop. 128)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Third Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 1111)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Thornton",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (incorporated, 2020 pop. 2386)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Tower Lakes",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 1226)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Trout Valley",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 515)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Union",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 551)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Virgil",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County (incorporated, 2020 pop. 289)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Volo",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 6122)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Wayne",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "DuPage / Kane County (incorporated, 2020 pop. 2286)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Winthrop Harbor",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (incorporated, 2020 pop. 6705)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Wonder Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (incorporated, 2020 pop. 3973)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Arbury Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 1132)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Bonnie Brae",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 1287)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Channel Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (unincorporated CDP, 2020 pop. 1581)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Crystal Lawns",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 1830)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Fairmont",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 2389)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Forest Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (unincorporated CDP, 2020 pop. 1784)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Fox Lake Hills",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (unincorporated CDP, 2020 pop. 2684)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Frankfort Square",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 8968)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Gages Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (unincorporated CDP, 2020 pop. 10637)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Grandwood Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (unincorporated CDP, 2020 pop. 5297)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Ingalls Park",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 3460)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Knollwood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (unincorporated CDP, 2020 pop. 2121)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Lake Catherine",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (unincorporated CDP, 2020 pop. 1279)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Lakewood Shores",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 665)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Lockport Heights",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 749)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Long Lake",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (unincorporated CDP, 2020 pop. 3663)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Pistakee Highlands",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "McHenry County (unincorporated CDP, 2020 pop. 3237)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Plum Valley",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 632)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Prestbury",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kane County (unincorporated CDP, 2020 pop. 1657)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Preston Heights",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 2898)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Rest Haven",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 502)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Ridgewood",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 2956)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Sunnyland",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Will County (unincorporated CDP, 2020 pop. 822)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Venetian Village",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lake County (unincorporated CDP, 2020 pop. 2761)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "La Grange Highlands",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Cook County (unincorporated CDP, 2020 pop. 3650)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Lisbon",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 271",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Millbrook",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 277",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Millington",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 617",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Newark",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 973",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Plano",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 11847",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Plattville",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 220",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
+    },
+    {
+      "name": "Sandwich",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 7221",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
+      ],
+      "added": "2026-12-24 completeness pass"
     }
   ],
   "excluded": {

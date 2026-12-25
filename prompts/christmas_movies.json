@@ -1,0 +1,701 @@
+{
+  "prompt": "Name a Christmas movie set in Illinois",
+  "category": "fame_culture",
+  "label": "Illinois Christmas movie",
+  "status": "draft - needs team review",
+  "built": "research 2026-12-24: Wikipedia films set in Illinois x Christmas films categories, plus Chicago holiday-movie lists and TV-movie listings",
+  "scope": "Christmas movies (theatrical, streaming or TV movies) whose story takes place at least partly in Illinois: Chicago, its suburbs or any Illinois town. Films only shot in Illinois but set elsewhere do not count. TV series and episodes are out.",
+  "gem": {
+    "name": "In the Good Old Summertime",
+    "why": "The 1949 Judy Garland musical, a remake of The Shop Around the Corner, is set in a Chicago music store and builds to Christmas Eve. Nobody thinks of it as an Illinois Christmas movie, but it is one."
+  },
+  "too_clever": [
+    "Carol",
+    "Little Fockers",
+    "My Reputation",
+    "Vice Versa",
+    "Everybody's Fine"
+  ],
+  "match": {
+    "filler": [
+      "movie",
+      "film"
+    ]
+  },
+  "answers": [
+    {
+      "name": "Home Alone",
+      "aliases": [
+        "Home Alone 1"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "1990; the McCallisters live in Winnetka",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Home_Alone",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "National Lampoon's Christmas Vacation",
+      "aliases": [
+        "Christmas Vacation",
+        "National Lampoons Christmas Vacation",
+        "Xmas Vacation",
+        "Griswold Christmas"
+      ],
+      "tier": "plankton",
+      "status": "open",
+      "area": "1989; the Griswolds in a Chicago suburb",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Lampoon's_Christmas_Vacation",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "Home Alone 2: Lost in New York",
+      "aliases": [
+        "Home Alone 2",
+        "Home Alone Lost in New York",
+        "Lost in New York"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "1992; starts at the Winnetka house before Kevin ends up in New York",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York"
+      ]
+    },
+    {
+      "name": "Home Alone 3",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "1997; new kid, same idea, Chicago suburbs",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Home_Alone_3"
+      ]
+    },
+    {
+      "name": "Christmas with the Kranks",
+      "aliases": [
+        "The Kranks",
+        "Kranks",
+        "Skipping Christmas"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "2004; Luther and Nora skip Christmas in Riverside, Illinois",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Christmas_with_the_Kranks",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "The Santa Clause",
+      "aliases": [
+        "Santa Clause",
+        "Santa Clause 1",
+        "The Santa Claus"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "1994; Scott Calvin works for a toy company in Lakeside, Illinois",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Santa_Clause"
+      ]
+    },
+    {
+      "name": "While You Were Sleeping",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "1995; Sandra Bullock works a CTA token booth in Chicago",
+      "sources": [
+        "https://en.wikipedia.org/wiki/While_You_Were_Sleeping_(film)",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "Fred Claus",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "2007; Santa's brother is a Chicago repo man before the North Pole",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fred_Claus",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "The Christmas Chronicles",
+      "aliases": [
+        "Christmas Chronicles"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "2018 Netflix; Santa's sleigh crashes in Chicago",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Christmas_Chronicles",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "Office Christmas Party",
+      "aliases": [],
+      "tier": "schooler",
+      "status": "open",
+      "area": "2016; a downtown Chicago tech office party",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Office_Christmas_Party",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "A Bad Moms Christmas",
+      "aliases": [
+        "Bad Moms Christmas",
+        "Bad Moms 2"
+      ],
+      "tier": "schooler",
+      "status": "open",
+      "area": "2017; the Bad Moms in the Chicago suburbs",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Bad_Moms_Christmas",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "Surviving Christmas",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "2004; Ben Affleck rents his childhood family in suburban Chicago",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Surviving_Christmas",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "The Holidate",
+      "aliases": [
+        "Holidate"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "2020 Netflix; holiday dates around Chicago, starting at Christmas",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Holidate",
+        "https://www.thecaucusblog.com/2025/12/holiday-movies-filmed-or-set-in-illinois.html"
+      ]
+    },
+    {
+      "name": "The Princess Switch",
+      "aliases": [
+        "Princess Switch"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "2018 Netflix; Stacy runs a Chicago bakery before Belgravia",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Princess_Switch",
+        "https://www.thecaucusblog.com/2025/12/holiday-movies-filmed-or-set-in-illinois.html"
+      ]
+    },
+    {
+      "name": "Let It Snow",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "2019 Netflix; Christmas Eve in Laurel, Illinois",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Let_It_Snow_(2019_film)"
+      ]
+    },
+    {
+      "name": "8-Bit Christmas",
+      "aliases": [
+        "8 Bit Christmas",
+        "Eight Bit Christmas"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "2021; a kid wants a Nintendo in 1988 suburban Chicago",
+      "sources": [
+        "https://en.wikipedia.org/wiki/8-Bit_Christmas"
+      ]
+    },
+    {
+      "name": "Home Sweet Home Alone",
+      "aliases": [
+        "Home Alone 6"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "2021 Disney+ Home Alone reboot in the Chicago suburbs",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
+      ]
+    },
+    {
+      "name": "Home Alone 4",
+      "aliases": [
+        "Home Alone 4: Taking Back the House",
+        "Taking Back the House"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "2002 TV movie; Kevin spends Christmas at his dad's Chicago-area house",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Home_Alone_4"
+      ]
+    },
+    {
+      "name": "The Santa Clause 2",
+      "aliases": [
+        "Santa Clause 2"
+      ],
+      "tier": "rare",
+      "status": "open",
+      "area": "2002; Scott races back to Charlie's school in Lakeside",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Santa_Clause_2"
+      ]
+    },
+    {
+      "name": "Bad Santa 2",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "2016; Willie and Marcus pull a Christmas heist in Chicago",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bad_Santa_2"
+      ]
+    },
+    {
+      "name": "Nothing Like the Holidays",
+      "aliases": [],
+      "tier": "rare",
+      "status": "open",
+      "area": "2008; a Puerto Rican family Christmas in Humboldt Park",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nothing_Like_the_Holidays",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "Little Fockers",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2010; ends with Christmas at the Fockers' Chicago home",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Little_Fockers"
+      ]
+    },
+    {
+      "name": "Carol",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2015; Cate Blanchett's Christmas-season road trip reaches Chicago",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carol_(film)"
+      ]
+    },
+    {
+      "name": "Happy Christmas",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2014; Joe Swanberg's Chicago family Christmas, with Anna Kendrick",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Happy_Christmas_(film)",
+        "https://www.thecaucusblog.com/2025/12/holiday-movies-filmed-or-set-in-illinois.html"
+      ]
+    },
+    {
+      "name": "A Merry Friggin' Christmas",
+      "aliases": [
+        "Merry Friggin Christmas"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2014; Robin Williams's last released comedy, a Chicago family's Christmas",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Merry_Friggin'_Christmas"
+      ]
+    },
+    {
+      "name": "Christmas...Again?!",
+      "aliases": [
+        "Christmas Again"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2021 Disney Channel; a Chicago girl relives Christmas Day",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Christmas...Again%3F!",
+        "https://www.thecaucusblog.com/2025/12/holiday-movies-filmed-or-set-in-illinois.html"
+      ]
+    },
+    {
+      "name": "Everybody's Fine",
+      "aliases": [
+        "Everybodys Fine"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2009; Robert De Niro visits his daughter in Chicago on the way to Christmas",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Everybody's_Fine_(2009_film)"
+      ]
+    },
+    {
+      "name": "Holiday Heart",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2000; Ving Rhames as a Chicago drag performer at Christmas",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Holiday_Heart"
+      ]
+    },
+    {
+      "name": "Vice Versa",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "1988; a Chicago department-store executive swaps bodies with his son",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vice_Versa_(1988_film)"
+      ]
+    },
+    {
+      "name": "My Reputation",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "1946; Barbara Stanwyck as a widow in Lake Forest, through Christmas Eve",
+      "sources": [
+        "https://en.wikipedia.org/wiki/My_Reputation"
+      ]
+    },
+    {
+      "name": "Inside",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2016 horror; a pregnant widow in suburban Chicago on Christmas Eve",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inside_(2016_film)"
+      ]
+    },
+    {
+      "name": "The Boss Baby: Family Business",
+      "aliases": [
+        "Boss Baby 2",
+        "Boss Baby Family Business"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "2021; the Templetons' Christmas pageant (Wikipedia files it under films set in Illinois)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Boss_Baby:_Family_Business"
+      ]
+    },
+    {
+      "name": "Holiday Touchdown: A Bears Love Story",
+      "aliases": [
+        "Holiday Touchdown",
+        "A Bears Love Story",
+        "Bears Love Story"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Hallmark, 2025; a reporter home in Chicago profiles a Bears superfan",
+      "sources": [
+        "https://www.timeout.com/chicago/news/the-chicago-bears-are-getting-their-very-own-hallmark-christmas-movie-071426",
+        "https://chicagocritic.com/best-chicago-christmas-films/"
+      ]
+    },
+    {
+      "name": "On the 12th Date of Christmas",
+      "aliases": [
+        "12th Date of Christmas",
+        "On the Twelfth Date of Christmas"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Hallmark, 2020; rival game designers build a Chicago scavenger hunt",
+      "sources": [
+        "https://www.tvtango.com/movie/on_the_12th_date_of_christmas"
+      ]
+    },
+    {
+      "name": "Christmas Connection",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Hallmark, 2017; a flight attendant stuck in Chicago for the holidays",
+      "sources": [
+        "https://www.tvguide.com/movies/christmas-connection/2030370796/"
+      ]
+    },
+    {
+      "name": "Miss Christmas",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Hallmark, 2017; the woman who picks Chicago's Christmas tree",
+      "sources": [
+        "https://www.purewow.com/news/chicago-christmas-movies"
+      ]
+    },
+    {
+      "name": "Christmas Lost and Found",
+      "aliases": [
+        "Christmas Lost & Found"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lifetime, 2018; a New York executive comes home to Chicago",
+      "sources": [
+        "https://screenrant.com/best-holiday-christmas-films-chicago/"
+      ]
+    },
+    {
+      "name": "Once Upon a Christmas Wish",
+      "aliases": [
+        "My Grown-Up Christmas Wish"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Great American Family, 2024; Mario Lopez as mayor of Long Grove",
+      "sources": [
+        "https://chicago.suntimes.com/movies-and-tv/2024/12/03/holiday-movies-filmed-in-chicago-christmas-on-the-ranch-once-upon-a-christmas-wish-mario-lopez"
+      ]
+    },
+    {
+      "name": "Christmas in Chicago",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2025 indie rom-com; a scavenger hunt to save a North Side store",
+      "sources": [
+        "https://blockclubchicago.org/2025/12/02/lincoln-square-set-rom-com-christmas-in-chicago-to-host-local-screenings-ornament-scavenger-hunt/"
+      ]
+    },
+    {
+      "name": "An Unexpected Christmas",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2021; a family Christmas set in Illinois",
+      "sources": [
+        "https://www.thecaucusblog.com/2025/12/holiday-movies-filmed-or-set-in-illinois.html"
+      ]
+    },
+    {
+      "name": "Christmas at the Zoo",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2026; saving a penguin habitat at Brookfield Zoo",
+      "sources": [
+        "https://www.brookfieldzoo.org/christmas-at-the-zoo"
+      ]
+    },
+    {
+      "name": "Deck the Hallways",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Lifetime, 2025; a tech exec comes home to her grandmother in Chicago",
+      "sources": [
+        "https://www.thewrap.com/lifetime-christmas-movies-2025-schedule/"
+      ]
+    },
+    {
+      "name": "The Christmas Pitch",
+      "aliases": [
+        "Christmas Pitch",
+        "Love at Kringle Lake"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "2021; two Chicago marketers sent to a small town (aka Love at Kringle Lake)",
+      "sources": [
+        "https://screenmag.com/brand-new-chicago-made-christmas-movies-to-add-to-your-holiday-watchlist/"
+      ]
+    },
+    {
+      "name": "Cloudy with a Chance of Christmas",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Lifetime, 2022; a Chicago toy-company executive",
+      "sources": [
+        "https://www.thewrap.com/lifetime-christmas-movies-2025-schedule/"
+      ]
+    },
+    {
+      "name": "A Sweet Holiday Romance",
+      "aliases": [
+        "Sweet Holiday Romance"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Lifetime, 2025; a fudge maker in the Chicago Christmas Market contest",
+      "sources": [
+        "https://www.thetvdb.com/movies/sweet-holiday-romance/people"
+      ]
+    },
+    {
+      "name": "Christmas Under the Stars",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Hallmark, 2019; from a novel set at a Richton Park tree lot",
+      "sources": [
+        "https://www.onlyinyourstate.com/trip-ideas/illinois/hallmark-christmas-movie-il"
+      ]
+    },
+    {
+      "name": "Exes of Christmas Past",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "2025; a Chicago hotelier back in her hometown (shot in Woodstock)",
+      "sources": [
+        "https://abc7chicago.com/post/gurnee-couple-films-exes-christmas-past-movie-chicago-libertyville-woodstock-director-jake-jarvi-grew-north-shore/18236375/"
+      ]
+    },
+    {
+      "name": "Miles to Christmas",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Hallmark; strangers stranded at a Chicago airport road-trip home",
+      "sources": [
+        "https://wjla.com/news/entertainment/how-alison-sweeneys-new-hallmark-christmas-movie-reflected-real-life-travel-woes"
+      ]
+    },
+    {
+      "name": "In the Good Old Summertime",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "open",
+      "area": "1949; Judy Garland in a Chicago music store, building to Christmas Eve",
+      "sources": [
+        "https://en.wikipedia.org/wiki/In_the_Good_Old_Summertime"
+      ]
+    }
+  ],
+  "excluded": {
+    "out_of_scope": [
+      {
+        "name": "The Santa Clauses",
+        "reason": "TV series (Disney+), not a movie"
+      },
+      {
+        "name": "The Bear",
+        "reason": "TV series; its Christmas episode \"Fishes\" is an episode, not a movie"
+      },
+      {
+        "name": "A Christmas Witness",
+        "reason": "Filmed in Naperville, but set in an unnamed small town"
+      }
+    ],
+    "rejected": [
+      {
+        "name": "A Christmas Story",
+        "reason": "Set in Hohman, Indiana (a stand-in for Hammond), not Illinois"
+      },
+      {
+        "name": "Meet Me in St. Louis",
+        "reason": "Set in St. Louis, Missouri, across the river"
+      },
+      {
+        "name": "The Polar Express",
+        "reason": "The boy lives in Grand Rapids, Michigan"
+      },
+      {
+        "name": "Jingle All the Way",
+        "reason": "Set in Minneapolis"
+      },
+      {
+        "name": "Prancer",
+        "reason": "Set in Three Oaks, Michigan"
+      },
+      {
+        "name": "Elf",
+        "reason": "Set in New York City"
+      },
+      {
+        "name": "It's a Wonderful Life",
+        "reason": "Bedford Falls is in New York"
+      },
+      {
+        "name": "Bad Santa",
+        "reason": "Set in Phoenix; the sequel, Bad Santa 2, is the Chicago one"
+      },
+      {
+        "name": "The Santa Clause 3",
+        "reason": "The Escape Clause (2006) is almost all at the North Pole"
+      },
+      {
+        "name": "Home Alone: The Holiday Heist",
+        "reason": "Set in Maine"
+      },
+      {
+        "name": "Mean Girls",
+        "reason": "Set in the Chicago suburbs, but not a Christmas movie"
+      },
+      {
+        "name": "Planes, Trains and Automobiles",
+        "reason": "A Thanksgiving movie, not Christmas"
+      },
+      {
+        "name": "Groundhog Day",
+        "reason": "Filmed in Woodstock, Illinois, but set in Punxsutawney, Pennsylvania"
+      },
+      {
+        "name": "Christmas on the Ranch",
+        "reason": "Filmed in the Chicago suburbs, but set in Ohio"
+      },
+      {
+        "name": "Reporting for Christmas",
+        "reason": "Filmed in Long Grove, but set in Brunswick, Iowa"
+      },
+      {
+        "name": "Christmas with Felicity",
+        "reason": "Filmed in Long Grove, but set in a made-up Wisconsin town"
+      },
+      {
+        "name": "Christmas in Homestead",
+        "reason": "Set in Homestead, Iowa"
+      },
+      {
+        "name": "Four Christmases",
+        "reason": "Set in San Francisco"
+      },
+      {
+        "name": "The Family Stone",
+        "reason": "Set in Connecticut"
+      }
+    ]
+  },
+  "review": {
+    "alias_collisions": [],
+    "closed_or_uncertain": [
+      "The Boss Baby: Family Business [uncertain] tier=deep_cut",
+      "Cloudy with a Chance of Christmas [uncertain] tier=deep_cut",
+      "A Sweet Holiday Romance [uncertain] tier=deep_cut",
+      "Christmas Under the Stars [uncertain] tier=deep_cut",
+      "Exes of Christmas Past [uncertain] tier=deep_cut",
+      "Miles to Christmas [uncertain] tier=deep_cut"
+    ],
+    "untiered": []
+  }
+}
