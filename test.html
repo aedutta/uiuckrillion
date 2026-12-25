@@ -9,6 +9,7 @@
   <script>try { document.documentElement.classList.toggle('dark', localStorage.getItem('theme') === 'dark') } catch (e) {}</script>
   <script defer src="config.js"></script>
   <script defer src="matcher.js"></script>
+  <script defer src="results.js"></script>
   <style>
     main.tester { display: block; max-width: 760px; margin: 0 auto; padding: 16px; position: relative; z-index: 1; }
     .tester section { background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px; text-align: left; }
@@ -28,6 +29,14 @@
     .tester .chips { display: flex; flex-wrap: wrap; gap: 6px; }
     .tester .chips button { font-size: 12px; padding: 4px 8px; min-height: 0; }
     .tester .chips button.on { background: var(--orange); color: #142447; }
+    .tester .day { margin: 12px 0 0; }
+    .tester .day h3 { margin: 0 0 4px; font-size: 18px; }
+    .tester .day ol { margin: 0; padding-left: 24px; }
+    .tester .day li { padding: 2px 0; }
+    .tester .qlink { all: unset; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; font-size: 15px; }
+    .tester .qlink:hover, .tester .qlink:focus-visible { color: var(--orange); }
+    .tester .qlink span { color: var(--muted); text-decoration: none; }
+    .tester h3.list-head { margin: 16px 0 6px; }
   </style>
 </head>
 <body>
@@ -35,6 +44,14 @@
     <section>
       <h1>Prompt tester</h1>
       <p class="meta">Type answers with no timer and see right away what the game would do. Misses can be reported straight to the team sheet. <a href="index.html">Back to the game</a></p>
+    </section>
+    <section id="week" hidden>
+      <h2 style="margin:0">Next 7 days</h2>
+      <p class="meta">Each day's five questions in play order. Tap one to open its whole answer list below. A new Field opens at 9 am Central.</p>
+      <div id="days"></div>
+    </section>
+    <section>
+      <h2 style="margin:0 0 8px">Every question</h2>
       <div class="chips" id="chips" aria-label="Prompts"></div>
     </section>
     <section id="panel" hidden>
@@ -62,7 +79,7 @@
     const manifest = await (await fetch('prompts/manifest.json', { cache: 'no-cache' })).json()
     const prompts = (await Promise.all(manifest.prompts.map(k =>
       fetch(`prompts/${k}.json`, { cache: 'no-cache' }).then(r => r.json()).then(d => ({ key: k, ...d })).catch(() => null)))).filter(Boolean)
-    let p = null, m = null, last = null
+    let p = null, m = null, held = null, last = null
     const tried = {}
 
     prompts.forEach(q => {
@@ -72,13 +89,56 @@
       b.addEventListener('click', () => pick(q, b))
       $('chips').append(b)
     })
+    const chipOf = q => [...$('chips').children][prompts.indexOf(q)]
     const want = new URLSearchParams(location.search).get('prompt')
     const first = prompts.find(q => q.key === want) || prompts[0]
-    pick(first, [...$('chips').children][prompts.indexOf(first)])
+    pick(first, chipOf(first), false)   // no focus on load: the page opens at the top, with the week's questions
 
-    function pick(q, btn) {
+    // The next week of daily Fields from prompts/schedule.json, so reviewers can read each upcoming answer bank.
+    // "Today" is the game day (it turns over at 9 am Central, results.js), not the calendar date.
+    const days = await fetch('prompts/schedule.json', { cache: 'no-cache' }).then(r => r.json()).then(s => s.days || {}).catch(() => ({}))
+    const LAUNCH = CFG.daily === true ? CFG.launch || '' : ''
+    const today = window.KrillionResults ? KrillionResults.centralDay(new Date(), LAUNCH) : new Date().toISOString().slice(0, 10)
+    const addDays = (iso, n) => { const d = new Date(`${iso}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10) }
+    const dateText = iso => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' })
+    for (let n = 0; n < 8; n++) {   // today plus the next seven
+      const iso = addDays(today, n)
+      const qs = (days[iso] || []).map(k => prompts.find(q => q.key === k)).filter(Boolean)
+      if (!qs.length) continue
+      const field = LAUNCH ? Math.round((Date.parse(iso) - Date.parse(LAUNCH)) / 864e5) + 1 : 0
+      const box = document.createElement('div')
+      box.className = 'day'
+      const h = document.createElement('h3')
+      h.textContent = [n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : '', dateText(iso), field > 0 ? `Field #${field}` : ''].filter(Boolean).join(' · ')
+      const ol = document.createElement('ol')
+      qs.forEach(q => {
+        const li = document.createElement('li')
+        const b = document.createElement('button')
+        b.type = 'button'
+        b.className = 'qlink'
+        const count = document.createElement('span')
+        count.textContent = ` (${q.answers.length} answers)`
+        b.append(q.prompt, count)
+        b.addEventListener('click', () => {
+          pick(q, chipOf(q), false)
+          showList(true)
+          $('panel').scrollIntoView({ block: 'start' })
+        })
+        li.append(b)
+        ol.append(li)
+      })
+      box.append(h, ol)
+      $('days').append(box)
+    }
+    $('week').hidden = !$('days').children.length
+
+    function pick(q, btn, focus = true) {
       p = q
-      m = KrillionMatcher.createMatcher(q.answers)
+      // Same matcher settings and held-out names as the game, so the tester answers exactly like a round would.
+      m = KrillionMatcher.createMatcher(q.answers, q.match)
+      const ex = q.excluded || {}
+      q.held = [...(ex.out_of_scope || []), ...(ex.rejected || [])].filter(x => x && x.name)
+      held = q.held.length ? KrillionMatcher.createMatcher(q.held.map(x => ({ name: x.name, aliases: [] })), q.match) : null
       ;[...$('chips').children].forEach(x => x.classList.toggle('on', x === btn))
       history.replaceState(null, '', `?prompt=${q.key}`)
       $('panel').hidden = false
@@ -92,7 +152,7 @@
       $('spoil').textContent = 'Show answer list (spoilers)'
       paintTried()
       check()
-      $('guess').focus()
+      if (focus) $('guess').focus()
     }
 
     function check() {
@@ -108,9 +168,12 @@
         const a = r.answer
         res.innerHTML = ''
         const b = document.createElement('b'); b.textContent = a.name
-        res.append('✅ ', b, ` — ${TIER[tierOf(p, a)]}`, a.status === 'closed' ? ' · closed (still counts)' : '', ` · matched by ${r.method}${r.distance ? `, ${r.distance} typo${r.distance > 1 ? 's' : ''}` : ''}`)
+        res.append('✅ ', b, ` — ${TIER[tierOf(p, a)]}`, a.status === 'closed' ? ' · former (still counts)' : '', ` · matched by ${r.method}${r.distance ? `, ${r.distance} typo${r.distance > 1 ? 's' : ''}` : ''}`)
       } else if (r.status === 'ambiguous') {
         res.textContent = `🤔 Could be: ${r.options.map(o => o.name).join(' / ')} (the game asks the player to pick)`
+      } else if (held && held.match(text).status === 'match' && (held.match(text).method === 'exact' || held.match(text).distance <= 1)) {
+        const x = p.held.find(h => h.name === held.match(text).answer.name)
+        res.textContent = `🚫 Left off on purpose: ${x.name}. ${x.reason || ''}`
       } else {
         res.textContent = '❌ Not on the list. If it should count, report it.'
         $('report').hidden = !CFG.feedbackUrl || CFG.send === false
@@ -142,28 +205,46 @@
       $('report').hidden = true
       $('res').textContent = `📨 Reported “${last.text}”. Thanks!`
     })
-    $('spoil').addEventListener('click', () => {
+    $('spoil').addEventListener('click', () => showList($('list').hidden))
+    // The whole answer bank, rarest first, with each answer's note (where it is, years, why it counts), then the
+    // names the list turns away on purpose and why: what a reviewer needs to judge it.
+    function table(head, rows) {
+      const t = document.createElement('table')
+      const tr = document.createElement('tr')
+      head.forEach(h => { const th = document.createElement('th'); th.textContent = h; tr.append(th) })
+      const thead = document.createElement('thead'); thead.append(tr)
+      const body = document.createElement('tbody')
+      rows.forEach(({ cells, closed }) => {
+        const r = document.createElement('tr')
+        if (closed) r.className = 'closed'
+        cells.forEach(v => { const td = document.createElement('td'); td.textContent = v; r.append(td) })
+        body.append(r)
+      })
+      t.append(thead, body)
+      return t
+    }
+    function showList(show) {
       const list = $('list')
-      list.hidden = !list.hidden
-      $('spoil').textContent = list.hidden ? 'Show answer list (spoilers)' : 'Hide answer list'
-      if (list.hidden) return
+      list.hidden = !show
+      $('spoil').textContent = show ? 'Hide answer list' : 'Show answer list (spoilers)'
+      if (!show) return
       const order = ['krillion', 'deep_cut', 'rare', 'schooler', 'plankton']
       const rows = p.answers.slice().sort((a, b) => order.indexOf(tierOf(p, a)) - order.indexOf(tierOf(p, b)) || a.name.localeCompare(b.name))
-      const t = document.createElement('table')
-      t.innerHTML = '<thead><tr><th>Answer</th><th>Tier</th><th>Also accepts</th></tr></thead>'
-      const body = document.createElement('tbody')
-      rows.forEach(a => {
-        const tr = document.createElement('tr')
-        if (a.status === 'closed') tr.className = 'closed'
-        ;[a.name + (a.status === 'closed' ? ' (closed)' : ''), TIER[tierOf(p, a)], (a.aliases || []).slice(0, 8).join(', ')].forEach(v => {
-          const td = document.createElement('td'); td.textContent = v; tr.append(td)
-        })
-        body.append(tr)
-      })
-      t.append(body)
+      const h = document.createElement('h3')
+      h.className = 'list-head'
+      h.textContent = `All ${rows.length} answers`
       list.innerHTML = ''
-      list.append(t)
-    })
+      list.append(h, table(['Answer', 'Tier', 'Notes', 'Also accepts'], rows.map(a => ({
+        closed: a.status === 'closed',
+        cells: [a.name + (a.status === 'closed' ? ' (former)' : ''), TIER[tierOf(p, a)], a.area || a.title || '', (a.aliases || []).join(', ')],
+      }))))
+      if (p.held.length) {
+        const h2 = document.createElement('h3')
+        h2.className = 'list-head'
+        h2.textContent = `Not accepted on purpose (${p.held.length})`
+        list.append(h2, table(['Name', 'Why'], p.held.map(x => ({ cells: [x.name, x.reason || ''] }))))
+      }
+    }
   })
   </script>
 </body>
