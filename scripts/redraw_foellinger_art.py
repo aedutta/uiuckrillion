@@ -14,7 +14,10 @@ Where the old, taller dome covered the low sun behind it, the sun and its glow a
 rings, so the sun stays whole. The doorway glass and window panes use the color make_night_art.py lights at night
 inside its PORTICO box, so they glow after dark.
 
-Safe to rerun: it only repaints the building's own outline. Then rebuild the other backgrounds:
+Safe to rerun: it only repaints the building's own outline. To change its shape (say, the dome's height), run it
+on the art from before the redraw, so nothing of the old shape is left:
+  git show 9e479e2^:assets/quad.png > old.png && python scripts/redraw_foellinger_art.py old.png assets/quad.png
+Then rebuild the other backgrounds (and the share card: python scripts/make_share_card.py):
   python scripts/redraw_foellinger_art.py && python scripts/make_night_art.py && python scripts/make_snow_art.py
 """
 import math
@@ -92,7 +95,7 @@ def brick(x0, y0, x1, y1, base=BRICK, shade=BRICK_SHADE):
 
 
 # Dome: a low ellipse, ribbed, lit from the left; cut flat at the top for the ring.
-D_BASE, D_HW, D_H, D_TOP = 150, 30, 18, 134
+D_BASE, D_HW, D_H, D_TOP = 150, 30, 14, 138
 for y in range(D_TOP, D_BASE + 1):
     hw = D_HW * math.sqrt(max(0, 1 - ((D_BASE - y) / D_H) ** 2))
     for x in range(CX - int(hw), CX + int(hw) + 1):
@@ -117,21 +120,21 @@ for x in range(CX - 27, CX + 28):
         put(x, 147, DOME_SHADE)
         put(x, 148, DOME_SHADE if (x - CX) % 4 else OUTLINE)
 # Ring of ornaments at the top, a small lantern and a finial.
-rect(CX - 13, 131, CX + 13, 133, RING)
-rect(CX - 13, 131, CX + 13, 131, RING_HI)
-rect(CX - 14, 133, CX + 14, 133, OUTLINE)
-rect(CX - 14, 130, CX + 14, 130, OUTLINE)
+rect(CX - 13, 135, CX + 13, 137, RING)
+rect(CX - 13, 135, CX + 13, 135, RING_HI)
+rect(CX - 14, 137, CX + 14, 137, OUTLINE)
+rect(CX - 14, 134, CX + 14, 134, OUTLINE)
 for x in range(CX - 12, CX + 13, 4):
-    put(x, 130, RING_HI)
-    put(x, 129, OUTLINE)
-rect(CX - 14, 131, CX - 14, 132, OUTLINE)
-rect(CX + 14, 131, CX + 14, 132, OUTLINE)
-rect(CX - 3, 127, CX + 3, 129, RING)
-rect(CX - 2, 127, CX + 2, 127, RING_HI)
-rect(CX - 3, 126, CX + 3, 126, OUTLINE)
-rect(CX - 4, 127, CX - 4, 129, OUTLINE)
-rect(CX + 4, 127, CX + 4, 129, OUTLINE)
-rect(CX, 124, CX, 125, OUTLINE)
+    put(x, 134, RING_HI)
+    put(x, 133, OUTLINE)
+rect(CX - 14, 135, CX - 14, 136, OUTLINE)
+rect(CX + 14, 135, CX + 14, 136, OUTLINE)
+rect(CX - 3, 131, CX + 3, 133, RING)
+rect(CX - 2, 131, CX + 2, 131, RING_HI)
+rect(CX - 3, 130, CX + 3, 130, OUTLINE)
+rect(CX - 4, 131, CX - 4, 133, OUTLINE)
+rect(CX + 4, 131, CX + 4, 133, OUTLINE)
+rect(CX, 128, CX, 129, OUTLINE)
 
 # The block: outline, copper cornice with ornaments, attic, entablature.
 rect(L, 150, R, BASE, OUTLINE)

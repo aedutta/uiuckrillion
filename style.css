@@ -30,7 +30,7 @@ html.dark {
   --t-plankton: #7bd35f; --t-schooler: #6fcf86; --t-rare: #e6c25a; --t-deep: #8cc0ea;
 }
 html.dark body::before {   /* scripts/make_night_art.py */
-  --art: url("assets/quad-night.png?v=foellinger"); --skyart: url("assets/sky-night.png?v=1"); --top: #040616;
+  --art: url("assets/quad-night.png?v=foellinger2"); --skyart: url("assets/sky-night.png?v=1"); --top: #040616;
 }
 html.dark .field { background: linear-gradient(transparent calc(100% - 30px), #3f7f30 calc(100% - 30px), #3f7f30 calc(100% - 24px), #4f331c calc(100% - 24px)), linear-gradient(#141f45, #5c76ad 85%); }
 html.dark button:not(.primary):not(.link), html.dark a.btn { color: var(--text); }
@@ -57,7 +57,7 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -1;
-  --art: url("assets/quad.png?v=foellinger");
+  --art: url("assets/quad.png?v=foellinger2");
   --skyart: url("assets/sky.png?v=1");
   --top: #070b24;
   --w: max(100vw, min(166.667vh, 120vw));
@@ -251,8 +251,8 @@ html.dark .seg button[aria-checked="true"] { color: #fff; }
 #sound .mute { display: none; }
 
 /* Christmas edition: html.xmas (Dec 1 – Jan 6, see index.html). Art from scripts/make_snow_art.py */
-html.xmas body::before { --art: url("assets/quad-snow.png?v=foellinger"); }   /* same skies: snow is only on the ground */
-html.xmas.dark body::before { --art: url("assets/quad-night-snow.png?v=foellinger"); }
+html.xmas body::before { --art: url("assets/quad-snow.png?v=foellinger2"); }   /* same skies: snow is only on the ground */
+html.xmas.dark body::before { --art: url("assets/quad-night-snow.png?v=foellinger2"); }
 html.xmas header, html.xmas main { position: relative; z-index: 1; }
 html.xmas header { z-index: 20; }   /* above main, so the ☰ menu opens over the page */
 .snowfall { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
