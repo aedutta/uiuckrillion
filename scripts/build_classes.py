@@ -107,6 +107,36 @@ SUBJECT_WORDS = {
     "sociology": "soc", "geology": "geol", "music": "mus", "finance": "fin", "anthropology": "anth",
     "communication": "cmn", "comm": "cmn", "classics": "clcv", "spanish": "span",
 }
+# Added 2026-12-25 after a player-style check of the list (how students type these courses).
+RENUMBERED["CS 125"] = "CS 124"  # CS 124 replaced CS 125 in 2021
+for _code, _names in {
+    "ECON 102": ["Intro to Micro", "Intro Micro"],
+    "ECON 103": ["Intro to Macro", "Intro Macro"],
+    "ECON 303": ["Intermediate Macro", "Intermediate Macroeconomics"],
+    "CHEM 102": ["General Chem"],
+    "CHEM 103": ["Gen Chem Lab"],
+    "CHEM 233": ["Orgo Lab", "OChem Lab", "Organic Chem Lab"],
+    "CHEM 332": ["Organic Chem 2", "Organic Chemistry 2"],
+    "MATH 234": ["Business Calc", "Business Calculus", "Calc for Business"],
+    "MATH 285": ["Differential Equations"],
+    "CS 124": ["Intro to Computer Science"],
+    "CS 233": ["Comp Arch"],
+    "ACE 240": ["Personal Finance"],
+    "BADM 300": ["Legal Environment of Business", "Business Law"],
+    "PSYC 238": ["Abnormal Psych", "Abnormal Psychology"],
+    "PSYC 201": ["Social Psych", "Social Psychology"],
+    "PHYS 212": ["Electricity and Magnetism", "E&M"],
+    "MCB 244": ["A&P", "Human Anatomy"],
+    "CS 421": ["Programming Languages"],
+    "ANSC 100": ["Animal Science"],
+}.items():
+    NICKNAMES.setdefault(_code, [])
+    NICKNAMES[_code] += [n for n in _names if n not in NICKNAMES[_code]]
+SUBJECT_WORDS.update({
+    "ag econ": "ace", "agecon": "ace", "agricultural economics": "ace", "pol sci": "ps", "poli sci": "ps",
+    "political science": "ps", "geography": "geog", "business": "bus",
+})
+
 GENERIC_TITLES = re.compile(
     r"^(special topics|independent study|thesis|research|seminar|internship|topics in|undergraduate research|"
     r"senior thesis|honors|individual study|directed study|advanced topics|practicum|special problems|graduate research)",

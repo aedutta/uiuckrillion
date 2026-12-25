@@ -114,3 +114,15 @@ test('campus concerts recognize billed names and aliases without collisions', ()
   for (const name of ['Armani White', 'Ava Max', 'A Tribe Called Quest', 'Nayu']) expectMatch(m, name, name)
   for (const name of ['Pink Floyd', 'The Beatles', 'Theo Von']) expectNoMatch(m, name)
 })
+
+test('a course code followed by its nickname is that course', () => {
+  const m = createMatcher([
+    { name: 'ECON 102', aliases: ['Micro'] },
+    { name: 'CS 233', aliases: [] },
+    { name: 'ACE 100', aliases: [] },
+  ], { subjects: ['econ', 'cs', 'ace'], rewrite: { 'ag econ': 'ace' } })
+  expectMatch(m, 'econ 102 micro', 'ECON 102')
+  expectMatch(m, 'cs233 comp arch', 'CS 233')
+  expectMatch(m, 'ag econ 100 intro', 'ACE 100')
+  expectNoMatch(m, 'cs 999 comp arch')   // a real subject, but no such course on the list
+})

@@ -176,6 +176,13 @@
         if (ids.size) return exactResult(ids)
       }
 
+      // A course code followed by what students call it ("econ 102 micro", "cs 233 comp arch"): the code decides.
+      const coded = subjects && /^([a-z]+) ?(\d{3}) (.+)$/.exec(full)
+      if (coded && subjects.has(coded[1])) {
+        const ids = fullExact.get(`${coded[1]} ${coded[2]}`)
+        if (ids) return exactResult(ids)
+      }
+
       // A real course code that is not on this list is not a typo of another one.
       if (code && subjects.has(code[1])) return result('none', { reason: 'no such course here' })
 

@@ -98,7 +98,9 @@
     },
     {
       "name": "Buffalo Grove",
-      "aliases": [],
+      "aliases": [
+        "BG"
+      ],
       "tier": "schooler",
       "status": "open",
       "area": "Lake/Cook County - north suburbs | tier: very common",
@@ -132,7 +134,8 @@
     {
       "name": "Downers Grove",
       "aliases": [
-        "Downers"
+        "Downers",
+        "DG"
       ],
       "tier": "schooler",
       "status": "open",
@@ -471,7 +474,9 @@
     {
       "name": "Elk Grove Village",
       "aliases": [
-        "Elk Grove"
+        "Elk Grove",
+        "EGV",
+        "Elk Grove Vlg"
       ],
       "tier": "rare",
       "status": "open",
@@ -960,7 +965,10 @@
     },
     {
       "name": "Chicago Heights",
-      "aliases": [],
+      "aliases": [
+        "Chicago Hts",
+        "Chi Heights"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Cook County - south suburbs | tier: rare",
@@ -1405,7 +1413,10 @@
     },
     {
       "name": "North Aurora",
-      "aliases": [],
+      "aliases": [
+        "N Aurora",
+        "N. Aurora"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Kane County - Fox Valley | tier: rare",
@@ -1622,7 +1633,10 @@
     },
     {
       "name": "South Elgin",
-      "aliases": [],
+      "aliases": [
+        "S Elgin",
+        "S. Elgin"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Kane County - Fox Valley | tier: rare",
@@ -1632,7 +1646,10 @@
     },
     {
       "name": "South Holland",
-      "aliases": [],
+      "aliases": [
+        "S Holland",
+        "S. Holland"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Cook County - south suburbs | tier: rare",
@@ -1697,7 +1714,10 @@
     },
     {
       "name": "West Chicago",
-      "aliases": [],
+      "aliases": [
+        "W Chicago",
+        "W. Chicago"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "DuPage County - west suburbs | tier: rare",
@@ -1825,7 +1845,10 @@
     },
     {
       "name": "East Dundee",
-      "aliases": [],
+      "aliases": [
+        "E Dundee",
+        "E. Dundee"
+      ],
       "tier": "krillion",
       "status": "open",
       "area": "Kane/Cook County - NW suburbs | tier: rare",
@@ -2029,7 +2052,10 @@
     },
     {
       "name": "West Dundee",
-      "aliases": [],
+      "aliases": [
+        "W Dundee",
+        "W. Dundee"
+      ],
       "tier": "krillion",
       "status": "open",
       "area": "Kane County - NW suburbs | tier: rare",
@@ -3040,6 +3066,16 @@
         "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
       ],
       "added": "2026-12-24 completeness pass"
+    },
+    {
+      "status": "open",
+      "name": "Boulder Hill",
+      "aliases": [],
+      "tier": "krillion",
+      "area": "Kendall County - Fox Valley, between Oswego and Montgomery (CDP, 8,394 in 2020)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boulder_Hill,_Illinois"
+      ]
     }
   ],
   "excluded": {
@@ -3244,6 +3280,158 @@
       {
         "name": "Plattville",
         "reason": "Too far out to be a suburb: 46 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Mount Greenwood",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Mt Greenwood",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Morgan Park",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Sauganash",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Edgebrook",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Hegewisch",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Garfield Ridge",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Portage Park",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Logan Square",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Pilsen",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Bucktown",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Lincoln Square",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Forest Glen",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Brighton Park",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Washington Heights",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Galewood",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Lakeview",
+        "reason": "A Chicago neighborhood inside the city limits, not a suburb"
+      },
+      {
+        "name": "Munster",
+        "reason": "In Indiana; this list counts Illinois suburbs"
+      },
+      {
+        "name": "Crown Point",
+        "reason": "In Indiana; this list counts Illinois suburbs"
+      },
+      {
+        "name": "Schererville",
+        "reason": "In Indiana; this list counts Illinois suburbs"
+      },
+      {
+        "name": "Hammond",
+        "reason": "In Indiana; this list counts Illinois suburbs"
+      },
+      {
+        "name": "Valparaiso",
+        "reason": "In Indiana; this list counts Illinois suburbs"
+      },
+      {
+        "name": "Dyer",
+        "reason": "In Indiana; this list counts Illinois suburbs"
+      },
+      {
+        "name": "Highland IN",
+        "reason": "In Indiana; this list counts Illinois suburbs"
+      },
+      {
+        "name": "Indiana",
+        "reason": "In Indiana; this list counts Illinois suburbs"
+      },
+      {
+        "name": "Kenosha",
+        "reason": "In Wisconsin; this list counts Illinois suburbs"
+      },
+      {
+        "name": "DeKalb",
+        "reason": "A separate city outside the Chicago built-up area (like Rockford)"
+      },
+      {
+        "name": "Sycamore",
+        "reason": "A separate city outside the Chicago built-up area (like Rockford)"
+      },
+      {
+        "name": "Kankakee",
+        "reason": "A separate city outside the Chicago built-up area (like Rockford)"
+      },
+      {
+        "name": "Bourbonnais",
+        "reason": "A separate city outside the Chicago built-up area (like Rockford)"
+      },
+      {
+        "name": "Coal City",
+        "reason": "A separate city outside the Chicago built-up area (like Rockford)"
+      },
+      {
+        "name": "Morris",
+        "reason": "A separate city outside the Chicago built-up area (like Rockford)"
+      },
+      {
+        "name": "North Shore",
+        "reason": "A region, not a town"
+      },
+      {
+        "name": "The North Shore",
+        "reason": "A region, not a town"
+      },
+      {
+        "name": "Chicagoland",
+        "reason": "A region, not a town"
+      },
+      {
+        "name": "South Suburbs",
+        "reason": "A region, not a town"
+      },
+      {
+        "name": "Western Suburbs",
+        "reason": "A region, not a town"
+      },
+      {
+        "name": "Chi",
+        "reason": "The city itself, not a suburb"
       }
     ]
   },

@@ -39,7 +39,8 @@
    "aliases": [
     "Lovie",
     "Coach Lovie",
-    "Lovie Lee Smith"
+    "Lovie Lee Smith",
+    "Lovey"
    ],
    "tier": "schooler",
    "status": "closed",
@@ -264,7 +265,9 @@
   },
   {
    "name": "Justa Lindgren",
-   "aliases": [],
+   "aliases": [
+    "Lindgren"
+   ],
    "tier": "krillion",
    "status": "closed",
    "area": "Football, 1904 and 1906",
@@ -388,7 +391,8 @@
     "Underwood",
     "Coach Underwood",
     "Bradley Underwood",
-    "Brad Underwod"
+    "Brad Underwod",
+    "Brad"
    ],
    "tier": "plankton",
    "status": "open",
@@ -759,7 +763,8 @@
     "Richard Itch Jones",
     "Richard Jones",
     "Itchy",
-    "Itchy Jones"
+    "Itchy Jones",
+    "Itch"
    ],
    "tier": "krillion",
    "status": "closed",
@@ -819,7 +824,9 @@
   },
   {
    "name": "Carl Lundgren",
-   "aliases": [],
+   "aliases": [
+    "Lundgren"
+   ],
    "tier": "krillion",
    "status": "closed",
    "area": "Baseball, 1920-1934",
@@ -1189,6 +1196,26 @@
    {
     "name": "Wayne McClain",
     "reason": "Illinois basketball assistant"
+   },
+   {
+    "name": "Walters",
+    "reason": "Ryan Walters: Illinois defensive coordinator, never head coach"
+   },
+   {
+    "name": "Coach K",
+    "reason": "Mike Krzyzewski: Duke coach, never coached Illinois"
+   },
+   {
+    "name": "Bobby Knight",
+    "reason": "Indiana coach, never coached Illinois"
+   },
+   {
+    "name": "Barry Lunney",
+    "reason": "Illinois assistant, never head coach"
+   },
+   {
+    "name": "Ronnie Bradford",
+    "reason": "Illinois assistant, never head coach"
    }
   ]
  },
