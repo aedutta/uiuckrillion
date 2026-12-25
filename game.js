@@ -880,8 +880,11 @@
     })
   }
   let saidToken = 0
-  async function openSaid(day) {
+  const saidSeen = new Set()   // days whose open was already counted on this page
+  async function openSaid(day, src) {
     const token = ++saidToken, iso = isoOf(day), prompts = dailySet(all, day)
+    // Count the open (once per day shown per page load), to see whether players use this. Database only, no sheet.
+    if (!saidSeen.has(iso)) { saidSeen.add(iso); postApi({ type: 'view', what: 'said', src, day: iso, player: PLAYER, build: CFG.build || 'dev' }) }
     said.title.textContent = day === DAY - 1 ? 'Yesterday’s Field' : `The ${fmtDay(day)} Field`
     said.sub.textContent = `Field #${gameNo(day)} on ${fmtDay(day)}`
     said.list.innerHTML = '<p class="said-wait">Loading…</p>'
@@ -1016,7 +1019,8 @@
     }
     go(0)
   }
-  document.querySelectorAll('[data-said]').forEach(b => b.addEventListener('click', () => openSaid(+b.dataset.day)))
+  document.querySelectorAll('[data-said]').forEach(b =>
+    b.addEventListener('click', () => openSaid(+b.dataset.day, b.closest('#summary') ? 'results' : 'start')))
 
   // ---------- score curve: where the day's players landed (daily results only) ----------
   // Like Krillion's: a smooth curve of every score for the day's Field, a YOU marker, and "Better than X%".

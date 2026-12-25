@@ -4,6 +4,8 @@
 //   round    one round: final answer, tier, time, and up to 30 guesses
 //   name     a player saved a leaderboard name (shows on every board right away)
 //   missing_answer, wrong_match, prompt_idea, rating   reports for the team
+//   view     a panel was opened (what: 'said', src: 'start' or 'results', day: the Field shown). Counted in the
+//            views table only, never sent on to the sheet (scripts/views.sql)
 // The endpoint is public: everything is checked, trimmed and capped. Bad items get 400; nothing is echoed back.
 // After an item is saved and answered, it is passed on to the Google Sheet (the Apps Script in SHEET_URL) in the
 // background, so the sheet stays a full copy for the team without the player ever waiting on Google.
@@ -11,6 +13,7 @@ import { setup, centralDay, centralDate, addDays, isDay, isPlayer, str, int, cle
 
 const MODES = { daily: true, archive: true, practice: true }
 const REPORTS = { missing_answer: true, wrong_match: true, prompt_idea: true, rating: true }
+const VIEWS = { said: { start: true, results: true } }
 const GUESS_FIELDS = ['guess', 'result', 'matched', 'outcome', 'ms']
 const MAX_BODY = 32 * 1024
 
@@ -23,7 +26,7 @@ export async function onRequestPost(context) {
   if (!item || typeof item !== 'object' || !isPlayer(item.player)) return new Response('bad item', { status: 400 })
 
   const res = await save(env.DB, item)
-  if (res.status === 204 && forwards(env, request)) context.waitUntil(toSheet(env.SHEET_URL, text))
+  if (res.status === 204 && item.type !== 'view' && forwards(env, request)) context.waitUntil(toSheet(env.SHEET_URL, text))
   return res
 }
 
@@ -76,6 +79,14 @@ async function save(db, item) {
        VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12)`)
       .bind(now, player, str(item.mode, 20), str(item.day, 10), int(item.round), str(item.prompt_key, 60),
         str(item.final_answer, 200), str(item.tier, 20), int(item.pts), int(item.ms), JSON.stringify(guesses), build).run()
+    return new Response(null, { status: 204 })
+  }
+
+  if (item.type === 'view') {
+    const what = str(item.what, 20), src = str(item.src, 20), day = str(item.day, 10)
+    if (!VIEWS[what] || !VIEWS[what][src] || !isDay(day)) return new Response('bad view', { status: 400 })
+    await db.prepare('INSERT INTO views (received, player, what, src, day) VALUES (?1, ?2, ?3, ?4, ?5)')
+      .bind(now, player, what, src, day).run()
     return new Response(null, { status: 204 })
   }
 

@@ -6,6 +6,7 @@
 //   players     the latest leaderboard name each player saved
 //   rounds      every round: final answer, tier, time, and its guesses as JSON (for tuning the answer lists)
 //   reports     missing-answer and wrong-match reports, prompt ideas (JSON)
+//   views       panel opens worth counting, e.g. "What everyone said" (scripts/views.sql); not sent to the sheet
 import NameFilter from '../names.js'
 
 export const MAX_GAME_PTS = 500   // 5 rounds x 100
@@ -22,6 +23,7 @@ const SCHEMA = [
   // A day's answer counts (functions/api/answers.js) read only this index, not every round ever played.
   `CREATE INDEX IF NOT EXISTS rounds_day ON rounds (day, mode, prompt_key, final_answer, player)`,
   `CREATE TABLE IF NOT EXISTS reports (received INTEGER, type TEXT, player TEXT, prompt_key TEXT, data TEXT)`,
+  `CREATE TABLE IF NOT EXISTS views (received INTEGER, player TEXT, what TEXT, src TEXT, day TEXT)`,
 ]
 
 let ready = null
