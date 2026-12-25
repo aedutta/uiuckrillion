@@ -87,3 +87,12 @@ test('the game uses these for today, the countdown and the turnover watch', () =
   assert.match(js, /addEventListener\('visibilitychange'/)
   assert.doesNotMatch(js, /timeZone: 'America\/Chicago'/, 'one definition of the game day, in results.js')
 })
+
+test('centralDate is the plain Central calendar date: it turns at midnight, not 9 am (holiday greeting)', () => {
+  const R = require('../results.js')
+  assert.equal(R.centralDate(new Date('2026-12-25T05:59:00Z')), '2026-12-24')   // 11:59 pm Dec 24, CST
+  assert.equal(R.centralDate(new Date('2026-12-25T06:00:00Z')), '2026-12-25')   // midnight: Merry Christmas
+  assert.equal(R.centralDay(new Date('2026-12-25T06:00:00Z')), '2026-12-24')    // the game day waits for 9 am
+  assert.equal(R.centralDate(new Date('2027-07-04T04:59:00Z')), '2027-07-03')   // 11:59 pm CDT
+  assert.equal(R.centralDate(new Date('2027-07-04T05:00:00Z')), '2027-07-04')
+})

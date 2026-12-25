@@ -118,6 +118,13 @@
     d.setUTCDate(d.getUTCDate() - 1)
     return d.toISOString().slice(0, 10)
   }
+  // The plain calendar date in Central time, YYYY-MM-DD, with no 9 am turnover: for date-specific touches like
+  // the holiday greeting, where Merry Christmas should start at midnight.
+  function centralDate(at = new Date()) {
+    const p = {}
+    for (const x of central.formatToParts(at)) p[x.type] = x.value
+    return `${p.year}-${p.month}-${p.day}`
+  }
   // Milliseconds from an instant to the next turnover, 9 am Central (daylight saving included: it measures to
   // the real next change of game day). Pass the same `launch` as centralDay.
   function msToMidnight(at = new Date(), launch = '') {
@@ -141,7 +148,7 @@
   }
 
   const api = { MAX_PTS, TIER_ORDER, betterThan, betterThanText, streakOf, scoreCurve, bankEntries, tierCounts, searchWords, filterBank, mockLeaders,
-    centralDay, msToMidnight, midnightAction }
+    centralDay, centralDate, msToMidnight, midnightAction }
   if (typeof module === 'object' && module.exports) module.exports = api
   else root.KrillionResults = api
 })(typeof window !== 'undefined' ? window : globalThis)

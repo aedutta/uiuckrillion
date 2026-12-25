@@ -1193,12 +1193,22 @@
   const themePref = () => { const t = store.get('theme'); return t === 'light' || t === 'dark' ? t : 'auto' }
   const nightNow = () => { const h = new Date().getHours(); return h >= 19 || h < 7 }
   const themeBtns = document.querySelectorAll('[data-theme]')
+  const themeBtn = $('theme-btn')
   function applyTheme() {
     const pref = themePref()
-    document.documentElement.classList.toggle('dark', pref === 'dark' || (pref === 'auto' && nightNow()))
+    const dark = pref === 'dark' || (pref === 'auto' && nightNow())
+    document.documentElement.classList.toggle('dark', dark)
     themeBtns.forEach(b => b.setAttribute('aria-checked', String(b.dataset.theme === pref)))
+    themeBtn.setAttribute('aria-label', dark ? 'Switch to day' : 'Switch to night')
+    themeBtn.title = dark ? 'Switch to day' : 'Switch to night'
   }
   themeBtns.forEach(b => b.addEventListener('click', () => { store.set('theme', b.dataset.theme); applyTheme() }))
+  // The top-bar button flips straight between Day and Night (a fixed pick, like choosing it in the menu, which
+  // still has Auto) so more players find the night Quad.
+  themeBtn.addEventListener('click', () => {
+    store.set('theme', document.documentElement.classList.contains('dark') ? 'light' : 'dark')
+    applyTheme()
+  })
   // An open tab switches at 7 pm / 7 am too.
   setInterval(() => { if (themePref() === 'auto') applyTheme() }, 60000)
   document.addEventListener('visibilitychange', () => { if (!document.hidden) applyTheme() })
@@ -1304,8 +1314,19 @@
     }
     requestAnimationFrame(step)
   }
+  // Holiday greeting by the calendar date in Central time (not the 9 am game day, so Merry Christmas starts at
+  // midnight); ?day= on localhost previews another date. Rechecked every minute for a page left open overnight.
+  const GREETINGS = { '12-25': 'Merry Christmas', '12-31': 'Happy New Year’s Eve', '01-01': 'Happy New Year' }
+  const TAGLINE = document.querySelector('.tagline').textContent   // the everyday line from index.html
+  function paintGreeting() {
+    const md = (fakeDay && /^\d{4}-\d{2}-\d{2}$/.test(fakeDay) ? fakeDay : Results.centralDate()).slice(5)
+    // From Jan 2 the snow and lights stay until Jan 6, but the greeting goes back to the usual line.
+    const hello = GREETINGS[md] || (md >= '12-01' ? 'Happy holidays' : '')
+    document.querySelector('.tagline').textContent = hello ? `${hello}, Illini! Pick what others miss.` : TAGLINE
+  }
   if (XMAS) {
-    document.querySelector('.tagline').textContent = 'Happy holidays, Illini! Pick what others miss.'
+    paintGreeting()
+    setInterval(paintGreeting, 60000)
     const sq = document.querySelector('main > img')
     sq.src = 'assets/squirrel-xmas.png'
     sq.alt = 'Pixel squirrel in a Santa hat and an Illini scarf'
