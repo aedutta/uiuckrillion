@@ -16,8 +16,8 @@
   "Enrollment is a proxy for how many players think of a course; tune with real play data."
  ],
  "gem": {
-  "name": "ARTJ 209",
-  "why": "Chado (The Way of Tea): a real class in the Japanese tea ceremony, taught inside Japan House by the Arboretum. Lots of students have walked past Japan House; almost nobody knows you can take a for-credit class there."
+  "name": "CPSC 117",
+  "why": "Agriculture and Science of Coffee: a real crop sciences class on growing, roasting and tasting coffee, taught only every other spring to about 35 students. It replaced Chado (ARTJ 209) on 2026-12-25, which the team felt was better known (Sky High)."
  },
  "match": {
   "subjects": [
@@ -1540,7 +1540,7 @@
   {"name": "ACE 306", "title": "Food Law", "aliases": ["Food Law"], "tier": "rare", "tier_source": "enrollment", "students_since_2022": 218, "enrollment_rank": 1105, "terms_taught": 5},
   {"name": "HDFS 420", "title": "Inequality Public Pol & US Fam", "aliases": ["Inequality Public Pol & US Fam"], "tier": "rare", "tier_source": "enrollment", "students_since_2022": 218, "enrollment_rank": 1106, "terms_taught": 5},
   {"name": "LLS 240", "title": "Latina/o Popular Culture", "aliases": ["ENGL 224", "SPAN 240", "Latina/o Popular Culture"], "tier": "rare", "tier_source": "enrollment", "students_since_2022": 218, "enrollment_rank": 1107, "terms_taught": 7},
-  {"name": "ARTJ 209", "title": "Chado (The Way of Tea)", "aliases": ["ARTD 209", "Chado (The Way of Tea)", "Chado", "The Way of Tea", "Way of Tea", "Tea Ceremony", "Japanese Tea Ceremony"], "tier": "krillion", "tier_source": "enrollment", "students_since_2022": 217, "enrollment_rank": 1108, "terms_taught": 6},
+  {"name": "ARTJ 209", "title": "Chado (The Way of Tea)", "aliases": ["ARTD 209", "Chado (The Way of Tea)", "Chado", "The Way of Tea", "Way of Tea", "Tea Ceremony", "Japanese Tea Ceremony"], "tier": "rare", "tier_source": "enrollment", "students_since_2022": 217, "enrollment_rank": 1108, "terms_taught": 6},
   {"name": "NPRE 455", "title": "Neutron Diffusion & Transport", "aliases": ["Neutron Diffusion & Transport"], "tier": "rare", "tier_source": "enrollment", "students_since_2022": 217, "enrollment_rank": 1109, "terms_taught": 5},
   {"name": "ASTR 414", "title": "Astronomical Techniques", "aliases": ["Astronomical Techniques"], "tier": "rare", "tier_source": "enrollment", "students_since_2022": 216, "enrollment_rank": 1110, "terms_taught": 5},
   {"name": "BCS 115", "title": "South Slavic Cultures", "aliases": ["South Slavic Cultures"], "tier": "rare", "tier_source": "enrollment", "students_since_2022": 216, "enrollment_rank": 1111, "terms_taught": 4},
@@ -2568,7 +2568,7 @@
   {"name": "SCAN 225", "title": "Vikings to Volvos: Scandinavia", "aliases": ["Vikings to Volvos: Scandinavia"], "tier": "deep_cut", "tier_source": "enrollment", "students_since_2022": 71, "enrollment_rank": 1912, "terms_taught": 3},
   {"name": "SE 402", "title": "Comp-Aided Product Realization", "aliases": ["Comp-Aided Product Realization"], "tier": "deep_cut", "tier_source": "enrollment", "students_since_2022": 71, "enrollment_rank": 1913, "terms_taught": 3},
   {"name": "CI 445", "title": "Science and Social Studies Inq", "aliases": ["Science and Social Studies Inq"], "tier": "deep_cut", "tier_source": "enrollment", "students_since_2022": 70, "enrollment_rank": 1914, "terms_taught": 3},
-  {"name": "CPSC 117", "title": "Agric. & Science of Coffee", "aliases": ["Agric. & Science of Coffee"], "tier": "deep_cut", "tier_source": "enrollment", "students_since_2022": 70, "enrollment_rank": 1915, "terms_taught": 2},
+  {"name": "CPSC 117", "title": "Agric. & Science of Coffee", "aliases": ["Agric. & Science of Coffee", "Agriculture and Science of Coffee", "Science of Coffee", "Coffee Science", "Coffee", "Coffee Class"], "tier": "krillion", "tier_source": "enrollment", "students_since_2022": 70, "enrollment_rank": 1915, "terms_taught": 2},
   {"name": "CS 467", "title": "Social Visualization", "aliases": ["Social Visualization"], "tier": "deep_cut", "tier_source": "enrollment", "students_since_2022": 70, "enrollment_rank": 1916, "terms_taught": 1},
   {"name": "EALC 130", "title": "The Chinese Language", "aliases": ["The Chinese Language"], "tier": "deep_cut", "tier_source": "enrollment", "students_since_2022": 70, "enrollment_rank": 1917, "terms_taught": 2},
   {"name": "ECE 543", "title": "Statistical Learning Theory", "aliases": ["Statistical Learning Theory"], "tier": "deep_cut", "tier_source": "enrollment", "students_since_2022": 70, "grad_rank": 344, "terms_taught": 2},

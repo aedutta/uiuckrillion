@@ -61,7 +61,7 @@ OVERRIDES = {
 }
 
 # The one class worth Cornillion (100); every other answer tops out at Bell Tower.
-GEM = {"name": "ARTJ 209", "why": "Chado (The Way of Tea): a real class in the Japanese tea ceremony, taught inside Japan House by the Arboretum. Lots of students have walked past Japan House; almost nobody knows you can take a for-credit class there."}
+GEM = {"name": "CPSC 117", "why": "Agriculture and Science of Coffee: a real crop sciences class on growing, roasting and tasting coffee, taught only every other spring to about 35 students. It replaced Chado (ARTJ 209) on 2026-12-25, which the team felt was better known (Sky High)."}
 
 # Old code -> the course that replaced it (checked in the 2026-12-23 list review: last/first terms and
 # credit exclusions line up). The old code becomes an alias and its students count toward the new one.
@@ -73,7 +73,8 @@ RENUMBERED = {
 
 # What students call a course. "Calc 1" is on both MATH 220 and MATH 221 on purpose (the guess offers both).
 NICKNAMES = {
-    "ARTJ 209": ["Chado", "The Way of Tea", "Way of Tea", "Tea Ceremony", "Japanese Tea Ceremony"],  # the gem
+    "ARTJ 209": ["Chado", "The Way of Tea", "Way of Tea", "Tea Ceremony", "Japanese Tea Ceremony"],
+    "CPSC 117": ["Agriculture and Science of Coffee", "Science of Coffee", "Coffee Science", "Coffee", "Coffee Class"],  # the gem
     "MATH 220": ["Calc 1", "Calc I", "Calculus 1"],
     "MATH 221": ["Calc 1", "Calc I", "Calculus 1"],
     "MATH 231": ["Calc 2", "Calc II", "Calculus 2"],
