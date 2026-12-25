@@ -103,9 +103,10 @@
   // ---------- What everyone said: one question's answer counts from a finished day (/api/answers) ----------
   // answers: the question's answer list; tierOf(answer): the tier it scores; tally: { players, answers: { name: n,
   // '': missed } }; gem: the Cornillion's name. Only names on the list count, so nothing made up is ever shown.
-  // common: the 3 most said. rare: up to 3 Bell Tower / Sky High finds not already in common, rarest tier first,
-  // then fewest players. gem: the Cornillion and how many found it (0 if no one did).
-  function answerStats(answers, tierOf, tally, gem) {
+  // common: the 5 most said. rare: up to 4 Bell Tower / Sky High finds not already in common, rarest tier first,
+  // then fewest players. gem: the Cornillion and how many found it (0 if no one did). rank(name): 1 for the most
+  // said answer (ties share a rank), 0 for a name no one said.
+  function answerStats(answers, tierOf, tally, gem, { top = 5, rareCount = 4 } = {}) {
     const byName = new Map((answers || []).map(a => [a.name, a]))
     const counts = (tally && tally.answers) || {}
     const rows = []
@@ -115,12 +116,14 @@
     }
     const players = Math.max(Math.floor(Number(tally && tally.players)) || 0, rows.reduce((m, r) => Math.max(m, r.n), 0))
     const missed = Math.max(0, Math.floor(Number(counts[''])) || 0)
-    const common = rows.slice().sort((x, y) => y.n - x.n || x.name.localeCompare(y.name)).slice(0, 3)
+    const common = rows.slice().sort((x, y) => y.n - x.n || x.name.localeCompare(y.name)).slice(0, top)
     const rare = rows.filter(r => (r.tier === 'deep_cut' || r.tier === 'rare') && !common.includes(r))
       .sort((x, y) => TIER_ORDER.indexOf(x.tier) - TIER_ORDER.indexOf(y.tier) || x.n - y.n || x.name.localeCompare(y.name))
-      .slice(0, 3)
+      .slice(0, rareCount)
     const gemRow = gem && byName.has(gem) ? rows.find(r => r.name === gem) || { name: gem, n: 0, tier: 'krillion' } : null
-    return { players, missed, common, rare, gem: gemRow, count: name => (rows.find(r => r.name === name) || { n: 0 }).n }
+    const count = name => (rows.find(r => r.name === name) || { n: 0 }).n
+    const rank = name => { const n = count(name); return n ? 1 + rows.filter(r => r.n > n).length : 0 }
+    return { players, missed, common, rare, gem: gemRow, count, rank }
   }
   // "41%", "<1%" for a sliver, '' when there's nothing to divide by.
   function sharePct(n, players) {

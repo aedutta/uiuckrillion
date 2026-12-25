@@ -882,17 +882,17 @@
   let saidToken = 0
   async function openSaid(day) {
     const token = ++saidToken, iso = isoOf(day), prompts = dailySet(all, day)
-    said.title.textContent = day === DAY - 1 ? 'What everyone said yesterday' : `What everyone said on ${fmtDay(day)}`
-    said.sub.textContent = `Field #${gameNo(day)} · ${fmtDay(day)}`
+    said.title.textContent = day === DAY - 1 ? 'Yesterday’s Field' : `The ${fmtDay(day)} Field`
+    said.sub.textContent = `Field #${gameNo(day)} on ${fmtDay(day)}`
     said.list.innerHTML = '<p class="said-wait">Loading…</p>'
     // Not played: these are its answers, so offer to play it first (Past Fields).
     const mine = savedDay(day)
     said.note.hidden = !!history()[iso]
-    said.note.textContent = 'You haven’t played this Field, so these are spoilers. '
+    said.note.textContent = 'You haven’t played this one yet. '
     const play = document.createElement('button')
     play.type = 'button'
     play.className = 'link'
-    play.textContent = `Play Field #${gameNo(day)} first`
+    play.textContent = 'Play it first'
     play.addEventListener('click', () => { said.dialog.close(); playArchive(day) })
     said.note.append(play)
     if (!said.dialog.open) said.dialog.showModal()
@@ -904,77 +904,116 @@
     said.list.innerHTML = ''
     const wait = text => { const p = document.createElement('p'); p.className = 'said-wait'; p.textContent = text; said.list.append(p) }
     if (!d || !d.prompts) return wait('Couldn’t load the answers right now. Try again in a bit.')
-    const stats = prompts.map(p => ({ p, st: Results.answerStats(p.answers, a => tierOf(p, a), d.prompts[p.key], p.gem && p.gem.name) }))
-    const players = Math.max(0, ...stats.map(x => x.st.players))
+    const qs = prompts.map(p => ({
+      p, st: Results.answerStats(p.answers, a => tierOf(p, a), d.prompts[p.key], p.gem && p.gem.name),
+      you: mine ? mine.rounds.find(x => x.key === p.key) || null : null,
+    }))
+    const players = Math.max(0, ...qs.map(x => x.st.players))
     if (!players) return wait('No answers are in for this day yet.')
-    const corns = stats.reduce((sum, x) => sum + (x.st.gem ? x.st.gem.n : 0), 0)
-    said.sub.textContent += ` · ${players.toLocaleString()} ${players === 1 ? 'player' : 'players'}` +
-      ` · ${corns.toLocaleString()} ${corns === 1 ? 'Cornillion' : 'Cornillions'} found`
-    const people = n => `${n.toLocaleString()} ${n === 1 ? 'player' : 'players'}`
-    const row = (tier, name, right) => {
-      const li = document.createElement('li')
-      li.dataset.tier = tier
-      li.innerHTML = '<span class="said-icon"></span><span class="said-name"></span><b></b>'
-      li.querySelector('.said-icon').innerHTML = PixelIcons.svg(TIERS[tier].icon)
-      li.querySelector('.said-name').textContent = name
-      li.title = name
-      li.querySelector('b').textContent = right
-      return li
+    said.sub.textContent = `Field #${gameNo(day)} on ${fmtDay(day)}, played by ${players.toLocaleString()}`
+
+    // One question at a time: tabs 1-5 (each with your result's icon when you played), then that question.
+    const tabs = document.createElement('div'), page = document.createElement('div')
+    tabs.className = 'said-tabs'
+    tabs.setAttribute('role', 'tablist')
+    page.className = 'said-page'
+    page.setAttribute('role', 'tabpanel')
+    let at = 0
+    qs.forEach((q, k) => {
+      const t = document.createElement('button')
+      t.type = 'button'
+      t.setAttribute('role', 'tab')
+      t.setAttribute('aria-label', `Question ${k + 1}: ${q.p.prompt}`)
+      t.innerHTML = `<b>${k + 1}</b>` + (q.you ? PixelIcons.svg(q.you.tier ? TIERS[q.you.tier].icon : 'miss') : '')
+      t.addEventListener('click', () => go(k))
+      tabs.append(t)
+    })
+    said.list.append(tabs, page)
+    said.list.onkeydown = e => {
+      if (e.key === 'ArrowRight' && at < qs.length - 1) go(at + 1)
+      else if (e.key === 'ArrowLeft' && at > 0) go(at - 1)
     }
-    for (const { p, st } of stats) {
-      const box = document.createElement('div')
-      box.className = 'said-q'
-      const h = document.createElement('h3')
-      h.textContent = p.prompt
-      box.append(h)
+    function go(k) {
+      at = k
+      tabs.querySelectorAll('button').forEach((t, j) => t.setAttribute('aria-selected', String(j === k)))
+      drawQuestion(qs[k])
+    }
+    function drawQuestion({ p, st, you }) {
+      page.innerHTML = ''
+      const add = (tag, cls, text) => { const x = document.createElement(tag); if (cls) x.className = cls; if (text) x.textContent = text; return x }
+      page.append(add('h3', 'said-prompt', p.prompt))
+
+      // The Cornillion, in the spotlight: the number players come back for.
       if (st.gem) {
-        // "only 3 players found it": the line players come back for.
-        const g = document.createElement('p')
-        g.className = 'said-gem'
-        g.innerHTML = PixelIcons.svg('corn') + ' <span>Cornillion: </span>'
-        const b = document.createElement('b')
-        b.textContent = st.gem.name
-        const few = st.gem.n && st.gem.n / st.players < 0.1 ? 'only ' : ''
-        g.append(b, st.gem.n ? ` · ${few}${people(st.gem.n)} found it` : ' · nobody found it')
-        box.append(g)
+        const g = add('div', 'said-gem')
+        const icon = add('span', 'said-gem-icon')
+        icon.innerHTML = PixelIcons.svg('corn')
+        const text = add('div', 'said-gem-text')
+        text.append(add('small', '', 'The Cornillion'), add('strong', '', st.gem.name),
+          add('span', '', st.gem.n ? `${st.gem.n.toLocaleString()} of ${st.players.toLocaleString()} found it` : 'Nobody found it'))
+        g.append(icon, text)
+        page.append(g)
       }
+
+      // The most said, as bars: each scaled to the top answer, so the gaps between them show.
       if (st.common.length) {
-        const ol = document.createElement('ol')
-        ol.className = 'said-top'
-        ol.setAttribute('aria-label', 'Most said')
+        page.append(add('h4', 'said-head', 'Most said'))
+        const ol = add('ol', 'said-bars')
+        const top = st.common[0].n
         for (const r of st.common) {
-          const li = row(r.tier, r.name, Results.sharePct(r.n, st.players))
-          li.style.setProperty('--w', `${Math.min(100, 100 * r.n / st.players).toFixed(1)}%`)
+          const li = add('li')
+          li.dataset.tier = r.tier
+          li.title = `${r.name}: ${r.n.toLocaleString()} ${r.n === 1 ? 'player' : 'players'}`
+          const line = add('div', 'said-line')
+          const name = add('span', 'said-name')
+          name.innerHTML = PixelIcons.svg(TIERS[r.tier].icon)
+          name.append(add('span', 'said-text', r.name))
+          if (you && you.answer === r.name) name.append(add('em', 'said-me', 'you'))
+          line.append(name, add('b', '', Results.sharePct(r.n, st.players)))
+          const bar = add('div', 'said-bar')
+          bar.style.setProperty('--w', `${Math.max(2, 100 * r.n / top).toFixed(1)}%`)
+          li.append(line, bar)
           ol.append(li)
         }
-        box.append(ol)
+        page.append(ol)
       }
+
+      // A few answers almost no one gave.
       if (st.rare.length) {
-        const cap = document.createElement('p')
-        cap.className = 'said-cap'
-        cap.textContent = 'Rare finds'
-        const ul = document.createElement('ul')
-        ul.className = 'said-rare'
-        for (const r of st.rare) ul.append(row(r.tier, r.name, people(r.n)))
-        box.append(cap, ul)
-      }
-      // How your own answer stacked up (a day played on this device).
-      const r = mine && mine.rounds.find(x => x.key === p.key)
-      if (r) {
-        const you = document.createElement('p')
-        you.className = 'said-you'
-        you.innerHTML = PixelIcons.svg(r.tier ? TIERS[r.tier].icon : 'miss') + ' '
-        if (r.answer) {
-          const n = st.count(r.answer), b = document.createElement('b')
-          b.textContent = r.answer
-          you.append('You said ', b, n > 1 ? ` · ${Results.sharePct(n, st.players)} of players did too` : ' · nobody else did!')
-        } else {
-          you.append(st.missed > 1 ? `You missed this one · so did ${Results.sharePct(st.missed, st.players)} of players` : 'You missed this one')
+        page.append(add('h4', 'said-head', 'Hardly anyone said'))
+        const ul = add('ul', 'said-chips')
+        for (const r of st.rare) {
+          const li = add('li')
+          li.title = `${r.name}: ${r.n.toLocaleString()} ${r.n === 1 ? 'player' : 'players'}`
+          li.innerHTML = PixelIcons.svg(TIERS[r.tier].icon)
+          li.append(add('span', '', r.name), add('small', '', `${r.n.toLocaleString()} ${r.n === 1 ? 'player' : 'players'}`))
+          if (you && you.answer === r.name) li.classList.add('me')
+          ul.append(li)
         }
-        box.append(you)
+        page.append(ul)
       }
-      said.list.append(box)
+
+      // How your own answer stacked up, in a sentence.
+      if (you) {
+        const line = add('p', 'said-you')
+        line.innerHTML = PixelIcons.svg(you.tier ? TIERS[you.tier].icon : 'miss')
+        const text = add('span')
+        if (you.answer) {
+          const n = st.count(you.answer), rank = st.rank(you.answer), b = add('b', '', you.answer)
+          const others = Math.max(0, n - 1)
+          text.append('You said ', b, rank === 1 && others ? ', the most common answer.'
+            : others ? `. ${others.toLocaleString()} ${others === 1 ? 'other player' : 'others'} did too.`
+              : ', and nobody else did.')
+        } else {
+          text.append(st.missed > 1 ? `You didn’t land one, like ${Results.sharePct(st.missed, st.players)} of players.` : 'You didn’t land one this time.')
+        }
+        line.append(text)
+        page.append(line)
+      } else if (st.missed) {
+        page.append(add('p', 'said-miss', `${Results.sharePct(st.missed, st.players)} of players didn’t land an answer.`))
+      }
     }
+    go(0)
   }
   document.querySelectorAll('[data-said]').forEach(b => b.addEventListener('click', () => openSaid(+b.dataset.day)))
 

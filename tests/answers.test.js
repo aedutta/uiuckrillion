@@ -15,7 +15,7 @@ test('a question\'s tally: the most said, rare finds, the Cornillion, misses', (
   const st = R.answerStats(answers, tierOf, {
     players: 100,
     answers: { Grainger: 41, 'Main Library': 30, Undergrad: 12, 'Funk ACES': 4, 'Math Library': 1, Mortenson: 2, Ricker: 3, '': 7 },
-  }, 'Ricker')
+  }, 'Ricker', { top: 3, rareCount: 3 })
   assert.strictEqual(st.players, 100)
   assert.strictEqual(st.missed, 7)
   assert.deepStrictEqual(st.common.map(r => r.name), ['Grainger', 'Main Library', 'Undergrad'])
@@ -24,6 +24,20 @@ test('a question\'s tally: the most said, rare finds, the Cornillion, misses', (
   assert.deepStrictEqual(st.gem, { name: 'Ricker', n: 3, tier: 'krillion' })
   assert.strictEqual(st.count('Undergrad'), 12)
   assert.strictEqual(st.count('Nope'), 0)
+  assert.strictEqual(st.rank('Grainger'), 1)
+  assert.strictEqual(st.rank('Undergrad'), 3)
+  assert.strictEqual(st.rank('Nope'), 0)
+})
+
+test('by default: the top 5 and up to 4 rare finds', () => {
+  const st = R.answerStats(answers, tierOf, {
+    players: 100,
+    answers: { Grainger: 41, 'Main Library': 30, Undergrad: 12, 'Funk ACES': 4, 'Math Library': 1, Mortenson: 2, Ricker: 3 },
+  }, 'Ricker')
+  assert.deepStrictEqual(st.common.map(r => r.name), ['Grainger', 'Main Library', 'Undergrad', 'Funk ACES', 'Ricker'])
+  assert.deepStrictEqual(st.rare.map(r => r.name), ['Math Library', 'Mortenson'])
+  const tie = R.answerStats(answers, tierOf, { players: 9, answers: { Grainger: 4, Undergrad: 4, Ricker: 1 } }, 'Ricker')
+  assert.deepStrictEqual([tie.rank('Grainger'), tie.rank('Undergrad'), tie.rank('Ricker')], [1, 1, 3])
 })
 
 test('names that aren\'t on the answer list are never shown', () => {
