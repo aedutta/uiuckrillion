@@ -5,9 +5,9 @@
   "status": "draft - needs team review",
   "built": "2026-12-22 by pipeline run; raw evidence in prompts/runs/2026-12-22-bars-coffee.json; widened from campus to all of Champaign-Urbana 2026-12-25",
   "gem": {
-    "name": "Tumble Inn Tavern",
-    "why": "Judge's fallback pick: The Canopy Club looks closed (Wanderlog says temporarily closed, no shows since May 2026). Tumble Inn's punch won Daily Illini Best Off-Campus Drink 2024, so real students know it, but few will type it first.",
-    "replaced": "The Canopy Club"
+    "name": "Bunny's Tavern",
+    "why": "A small, long-running neighborhood tavern in downtown Urbana. Locals know it, but almost no student types it first. Picked by the team on 2026-12-25.",
+    "replaced": "Tumble Inn Tavern"
   },
   "too_clever": [
     "Murphy's Pub",
@@ -349,10 +349,13 @@
     {
       "name": "Bunny's Tavern",
       "aliases": [
+        "Bunny",
         "Bunny's",
-        "Bunnys"
+        "Bunny's Bar",
+        "Bunnys",
+        "Bunnys Tavern"
       ],
-      "tier": "deep_cut",
+      "tier": "krillion",
       "status": "open",
       "area": "downtown Urbana",
       "sources": [
@@ -858,6 +861,21 @@
       "sources": [
         "https://www.yelp.com/search?cflt=divebars&find_loc=Urbana+Champaign%2C+IL"
       ]
+    },
+    {
+      "name": "The Hideout",
+      "aliases": [
+        "Hideout"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (51 E. Green St., opened August 2025)",
+      "sources": [
+        "https://www.c-uphd.org/new-restaurants/champaign-new-opening/hideout.html",
+        "https://ilcc.illinois.gov/content/dam/soi/en/web/ilcc/news/uc-press-releases/fy-2026/2026-03-06%20Champaign.pdf",
+        "https://dailyillini.com/opinions-stories/columns-opinions/local-opinions/2025/12/05/champaigns-liquor-license-cap/"
+      ],
+      "added": "2026-12-25 at the team's request"
     }
   ],
   "excluded": {

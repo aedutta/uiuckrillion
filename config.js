@@ -9,7 +9,7 @@ window.GAME_CONFIG = {
   // Sent with every report so we know which answer lists a player was looking at.
   // The sheet's leaderboard counts only builds starting with "beta", so playtest rows
   // from before launch are kept but ignored.
-  build: 'beta-2026-12-25',
+  build: 'beta-2026-12-25b',
   // true: everyone gets the same 5 prompts each day, with a #number, share text and a calendar of past days.
   // false: every game draws 5 random prompts from the whole bank.
   daily: true,

@@ -39,10 +39,11 @@ FIRST_YEAR = 2022  # enrollment window for rarity: 2022 through the newest term 
 LEVELS = range(1, 1000)
 
 # Tier cut points by enrollment rank (1 = biggest course).
-TIER_RANKS = [("plankton", 12), ("schooler", 60), ("rare", 250), ("deep_cut", 900)]  # rest: krillion
+# Set on 2026-12-25 so about 80% of all answers are Bell Tower (user request); the rest rank by students.
+TIER_RANKS = [("plankton", 12), ("schooler", 120), ("rare", 1400)]  # rest: deep_cut
 # Grad courses (500+) are ranked among themselves and top out at Sky High: the online MBA courses have
 # thousands of students, but few players will name them.
-GRAD_TIER_RANKS = [("rare", 40), ("deep_cut", 250)]  # rest: krillion
+GRAD_TIER_RANKS = [("rare", 150)]  # rest: deep_cut
 
 # Editorial fixes where enrollment and "what a student types first" disagree. These are guesses
 # to check in playtests, marked tier_source="editorial" in the output.
@@ -59,15 +60,20 @@ OVERRIDES = {
     "RST 242": "schooler", "ANTH 246": "schooler",
 }
 
+# The one class worth Cornillion (100); every other answer tops out at Bell Tower.
+GEM = {"name": "ARTJ 209", "why": "Chado (The Way of Tea): a real class in the Japanese tea ceremony, taught inside Japan House by the Arboretum. Lots of students have walked past Japan House; almost nobody knows you can take a for-credit class there."}
+
 # Old code -> the course that replaced it (checked in the 2026-12-23 list review: last/first terms and
 # credit exclusions line up). The old code becomes an alias and its students count toward the new one.
 RENUMBERED = {
     "CS 241": "CS 341", "CS 240": "CS 340", "KIN 249": "HK 243", "IHLT 232": "HK 271",
     "KIN 102": "HK 102", "KIN 104": "HK 104", "GEOG 101": "GGIS 101", "CLCV 111": "CLCV 115",
+    "ARTD 209": "ARTJ 209",  # Chado: ARTD in the 2021-sp catalog, ARTJ from 2021-fa on
 }
 
 # What students call a course. "Calc 1" is on both MATH 220 and MATH 221 on purpose (the guess offers both).
 NICKNAMES = {
+    "ARTJ 209": ["Chado", "The Way of Tea", "Way of Tea", "Tea Ceremony", "Japanese Tea Ceremony"],  # the gem
     "MATH 220": ["Calc 1", "Calc I", "Calculus 1"],
     "MATH 221": ["Calc 1", "Calc I", "Calculus 1"],
     "MATH 231": ["Calc 2", "Calc II", "Calculus 2"],
@@ -247,7 +253,7 @@ def main():
         if total:
             ranks[band] += 1
         rank = ranks[band]
-        tier = OVERRIDES.get(name) or (next((t for t, cut in cuts if rank <= cut), "krillion") if total else "krillion")
+        tier = "krillion" if name == GEM["name"] else OVERRIDES.get(name) or (next((t for t, cut in cuts if rank <= cut), "deep_cut") if total else "deep_cut")
         aliases = list(others)  # "CS 241", "ECE 374": the matcher already reads "cs241" / "cs-241" as the same
         # A title is a usable alias only if exactly one course has it and it is not generic.
         if title and name not in topics and title_unique((name, others, title, total)) and not GENERIC_TITLES.match(title):
@@ -278,7 +284,7 @@ def main():
             "Courses with no letter grades since 2022 (retired, S/U graded, new) sit in the rarest tier.",
             "Enrollment is a proxy for how many players think of a course; tune with real play data.",
         ],
-        "gem": old.get("gem"),
+        "gem": old.get("gem") or GEM,
         # Course codes: a guess like "ECE 449" must keep its subject (no typo jump to ACE 449);
         # subject words students use are rewritten to catalog codes ("psych 100" -> PSYC 100).
         "match": {"subjects": subjects, "rewrite": SUBJECT_WORDS},

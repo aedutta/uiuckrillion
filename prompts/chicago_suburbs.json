@@ -6,8 +6,9 @@
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
   "scope": "Chicago suburbs: incorporated municipalities and census-designated places in Cook, DuPage, Lake, Kane, McHenry, Will and Kendall counties that are part of the built-up Chicago area. Rule (2026-12-25): at least a quarter of the town's land is in the 2020 Census Chicago or Round Lake Beach--McHenry--Grayslake urban area, or its center is within 35 miles of the Loop (estate suburbs like Barrington Hills). Farm towns and separate small cities farther out (Woodstock, Harvard, Peotone, Wilmington) are rejected. Chicago neighborhoods are not suburbs. Tier by how many UIUC students come from there.",
   "gem": {
-    "name": "Kenilworth",
-    "why": "Illinois' tiny, famously wealthy North Shore village, wedged between Wilmette and Winnetka. A few New Trier kids will actually type it, and nearly everyone else forgets it exists. It's real, current and satisfying to say."
+    "name": "Sandwich",
+    "why": "A real Chicago-area town with a name nobody expects: Sandwich, out on the Kendall-DeKalb line. Picked by the team on 2026-12-25.",
+    "replaced": "Kenilworth"
   },
   "too_clever": [
     "Winnetka",
@@ -1888,9 +1889,9 @@
     {
       "name": "Kenilworth",
       "aliases": [],
-      "tier": "krillion",
+      "tier": "deep_cut",
       "status": "open",
-      "area": "Cook County - North Shore | tier: rare",
+      "area": "Cook County - North Shore",
       "sources": [
         "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
         "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
@@ -3032,7 +3033,7 @@
     {
       "name": "Sandwich",
       "aliases": [],
-      "tier": "deep_cut",
+      "tier": "krillion",
       "status": "open",
       "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 7221",
       "sources": [
