@@ -1489,7 +1489,13 @@
     setTimeout(() => { lb.form.querySelector('button').textContent = 'Save' }, 2500)
   })
   document.querySelectorAll('[data-dialog]').forEach(b =>
-    b.addEventListener('click', () => document.getElementById(b.dataset.dialog).showModal()))
+    b.addEventListener('click', () => {
+      const d = document.getElementById(b.dataset.dialog)
+      d.showModal()
+      // showModal puts the cursor in the first box, the leaderboard's name field. With a name already saved that
+      // is just a stray outline and, on phones, a keyboard popping up, so focus the panel itself instead.
+      if (d.id === 'leaders' && store.get('name')) d.focus()
+    }))
   // Past Fields, How to play and the leaderboard also close on a click outside the panel (the dimmed backdrop).
   // A backdrop click lands on the <dialog> itself, but so does a click on its own padding, so check the point
   // against its box. The press must start outside too: dragging a text selection out of the panel doesn't close it.

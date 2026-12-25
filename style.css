@@ -581,6 +581,7 @@ body:not(.playing) main { flex: 1; }
 #rules .lede { text-align: center; margin: 2px 0 10px; font: 22px/1.15 Jersey, monospace; letter-spacing: .02em; }
 #rules .lede b { color: var(--accent-text); }
 #guide:focus { outline: none; }
+#leaders:focus { outline: none; }  /* focused on open when a name is saved (game.js); the panel needs no ring */
 
 /* Desktop start screen: a slim bar (info left, Begin right) so the Union stays fully in view. */
 @media (min-width: 761px) {
