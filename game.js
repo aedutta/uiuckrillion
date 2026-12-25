@@ -137,9 +137,14 @@
     if (view === 'answers') return CFG.apiUrl && READ_API ? get(`${CFG.apiUrl}/answers?${params.replace(/^&/, '')}`) : Promise.resolve(null)
     const sheet = () => (CFG.feedbackUrl ? get(`${CFG.feedbackUrl}?view=${view}${params}`) : null)
     // The leaderboard comes from the game's database (functions/api/leaders.js); the sheet is the fallback.
+    // A board without the day's scores is no board: the deployed Apps Script still answers with the old beta
+    // ranking (avg/best per player, no pts, no scores), which drew 7 "#1 ... undefined pts" rows. Treat it as
+    // "couldn't load" instead.
+    const board = d => (d && Array.isArray(d.scores) ? d : null)
     if (view === 'leaders' && CFG.apiUrl && READ_API) {
-      return get(`${CFG.apiUrl}/leaders?${params.replace(/^&/, '')}`).then(d => (d && Array.isArray(d.scores) ? d : sheet()))
+      return get(`${CFG.apiUrl}/leaders?${params.replace(/^&/, '')}`).then(d => board(d) || Promise.resolve(sheet()).then(board))
     }
+    if (view === 'leaders') return Promise.resolve(sheet()).then(board)
     return Promise.resolve(sheet())
   }
   // Localhost only: ?mock=1 makes the daily leaderboard and score curve use made-up players instead of the sheet,
@@ -1553,7 +1558,9 @@
     const rows = d && d.top ? d.top : []
     const scores = d && d.scores ? d.scores : rows.map(p => p.pts)
     const mine = dailyDone()
-    if (mine) {
+    // No board loaded: no place to claim either (an empty list would make everyone "#1 of 1").
+    if (mine && !d) lb.me.textContent = `You played today’s Field: ${mine.pts} pts.`
+    else if (mine) {
       // Your row can take a minute to reach the board (cache); count it either way.
       const place = placeOf(mine.pts, scores)
       lb.me.textContent = `You’re #${place} of ${Math.max(scores.length, place)} today with ${mine.pts} pts.`
