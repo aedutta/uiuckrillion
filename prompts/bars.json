@@ -228,7 +228,9 @@
       "aliases": [
         "Jupiter's",
         "Jupiters",
-        "Jupiter's Pizza"
+        "Jupiter's Pizza",
+        "Jupiter's at the Crossing",
+        "Jupiters at the Crossing"
       ],
       "tier": "rare",
       "status": "open",
@@ -876,6 +878,60 @@
         "https://dailyillini.com/opinions-stories/columns-opinions/local-opinions/2025/12/05/champaigns-liquor-license-cap/"
       ],
       "added": "2026-12-25 at the team's request"
+    },
+    {
+      "status": "open",
+      "name": "Guido's Bar & Grill",
+      "aliases": [
+        "Guido's",
+        "Guidos"
+      ],
+      "tier": "deep_cut",
+      "area": "downtown Champaign (2 E. Main St.)",
+      "sources": [
+        "https://www.allmenus.com/il/champaign/405493-guidos-bar-grill/menu/",
+        "https://vgrid101.blogspot.com/2008/06/bar-review-2-downtown-champaign-bars.html"
+      ]
+    },
+    {
+      "status": "open",
+      "name": "Boomerang's Bar & Grill",
+      "aliases": [
+        "Boomerangs",
+        "Boomerang"
+      ],
+      "tier": "krillion",
+      "area": "Urbana (1309 E. Washington St.)",
+      "sources": [
+        "https://experiencecu.org/things-to-do/food-and-drink?id=524330"
+      ]
+    },
+    {
+      "status": "closed",
+      "name": "The Clark Bar",
+      "aliases": [
+        "Clark Bar"
+      ],
+      "tier": "krillion",
+      "area": "downtown Champaign (207 W. Clark St.), closed",
+      "sources": [
+        "https://dailyillini.com/?p=182882",
+        "https://localwiki.org/cu/The_Clark_Bar"
+      ]
+    },
+    {
+      "status": "closed",
+      "name": "Dublin O'Neil's",
+      "aliases": [
+        "Dublin's",
+        "Dublin O'Neils",
+        "Dublin Pub"
+      ],
+      "tier": "krillion",
+      "area": "downtown Champaign (301 N. Neil St.), closed",
+      "sources": [
+        "https://maps.roadtrippers.com/us/champaign-il/food-drink/dublin-oneils"
+      ]
     }
   ],
   "excluded": {

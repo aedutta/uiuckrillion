@@ -683,6 +683,34 @@
       {
         "name": "The Family Stone",
         "reason": "Set in Connecticut"
+      },
+      {
+        "name": "The Holiday",
+        "reason": "Set in Surrey and Los Angeles, not Illinois"
+      },
+      {
+        "name": "The Holidays",
+        "reason": "Set in Surrey and Los Angeles, not Illinois"
+      },
+      {
+        "name": "Christmas in Connecticut",
+        "reason": "Set in Connecticut, not Illinois"
+      },
+      {
+        "name": "A Christmas Prince",
+        "reason": "Set in the made-up kingdom of Aldovia, not Illinois"
+      },
+      {
+        "name": "Unaccompanied Minors",
+        "reason": "Set at a made-up Midwest airport, not in Illinois"
+      },
+      {
+        "name": "Bad Moms",
+        "reason": "Not a Christmas movie (A Bad Moms Christmas counts)"
+      },
+      {
+        "name": "Boss Baby",
+        "reason": "Not a Christmas movie (Boss Baby: Family Business counts)"
       }
     ]
   },
