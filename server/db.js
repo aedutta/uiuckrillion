@@ -19,6 +19,8 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS players (id TEXT PRIMARY KEY, name TEXT, updated INTEGER) WITHOUT ROWID`,
   `CREATE TABLE IF NOT EXISTS rounds (received INTEGER, player TEXT, mode TEXT, day TEXT, round INTEGER, prompt_key TEXT,
      final_answer TEXT, tier TEXT, pts INTEGER, ms INTEGER, guesses TEXT, build TEXT)`,
+  // A day's answer counts (functions/api/answers.js) read only this index, not every round ever played.
+  `CREATE INDEX IF NOT EXISTS rounds_day ON rounds (day, mode, prompt_key, final_answer, player)`,
   `CREATE TABLE IF NOT EXISTS reports (received INTEGER, type TEXT, player TEXT, prompt_key TEXT, data TEXT)`,
 ]
 

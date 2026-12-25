@@ -795,3 +795,41 @@ svg.px { stroke: none; stroke-width: 0; width: 1.15em; height: 1.15em; vertical-
 .site-foot a svg { width: 15px; vertical-align: -3px; margin-right: 4px; }
 body.playing:not([data-panel~="summary"]) .site-foot { display: none; }
 @media (max-width: 560px) { .site-foot { font-size: 12.5px; gap: 1px 10px; padding-bottom: 6px; } }
+
+/* What everyone said: a finished day's answers (game.js openSaid). The start screen's button, the results link, the panel. */
+#start .said-btn { display: flex; align-items: center; justify-content: center; gap: 7px; width: auto; margin: 0 auto 10px; padding: 7px 14px; font-size: 14px; }
+#start .said-btn svg.px { width: 18px; height: 18px; }
+[data-said][hidden] { display: none !important; }
+#summary .said-link { display: block; margin: 10px auto 0; font-size: 14px; }
+@media (min-width: 761px) {
+  body:not(.playing) #start .said-btn { grid-column: 1 / -1; margin: 12px auto 0; font-size: 16px; }
+}
+#said { width: min(100%, 540px); }
+#said:focus { outline: none; }
+#said h2 { margin-bottom: 2px; }
+.said-sub { margin: 0 auto 10px; font-size: 14px; color: var(--muted); }
+.said-note { margin: 0 auto 10px; padding: 6px 10px; border: 2px dashed var(--rule); border-radius: 8px; font-size: 14px; }
+.said-note .link { padding: 0 2px; font-size: 14px; }
+.said-list { max-height: 60vh; overflow: auto; text-align: left; padding-right: 4px; }
+.said-wait { text-align: center; color: var(--muted); }
+.said-q { padding: 10px 0 12px; border-bottom: 2px dashed var(--rule); }
+.said-q:last-child { border-bottom: 0; }
+.said-q h3 { margin: 0 0 6px; font: 22px/1.1 Jersey, monospace; letter-spacing: .02em; }
+.said-q p { margin: 4px 0; font-size: 15px; line-height: 1.35; }
+.said-q svg.px { width: 16px; height: 16px; }
+.said-gem b { color: var(--accent-text); }
+.said-top, .said-rare { margin: 4px 0; padding: 0; list-style: none; }
+.said-q li { display: flex; align-items: center; gap: 8px; padding: 4px 8px; font-size: 15px; }
+.said-q li b { float: none; margin-left: auto; white-space: nowrap; }
+.said-q .said-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.said-q .said-icon { flex: none; display: flex; }
+/* the most said, each with a bar for its share of players */
+.said-top li {
+  margin: 3px 0; border: 2px solid var(--rule); border-radius: 6px;
+  background: linear-gradient(to right, color-mix(in srgb, var(--orange) 24%, var(--field-bg)) var(--w, 0%), var(--field-bg) var(--w, 0%));
+}
+.said-cap { margin: 8px 0 0 !important; font-size: 13px !important; font-weight: bold; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.said-rare li { padding: 2px 8px; border-bottom: 1px dashed var(--rule); }
+.said-rare li:last-child { border-bottom: 0; }
+.said-rare li b { font-weight: normal; color: var(--muted); font-size: 14px; }
+.said-you { padding: 5px 8px; border-radius: 6px; background: color-mix(in srgb, var(--orange) 14%, transparent); }

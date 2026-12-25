@@ -254,7 +254,7 @@ test('the streak uses the pixel flame, not the emoji', () => {
   assert.doesNotMatch(js, /🔥/)
 })
 
-test('Past Fields, How to play and the leaderboard close on a click outside the panel', () => {
-  assert.match(js, /for \(const d of \['rules', 'calendar', 'leaders'\]\.map\(id => document\.getElementById\(id\)\)\)/)
+test('Past Fields, How to play, What everyone said and the leaderboard close on a click outside the panel', () => {
+  assert.match(js, /for \(const d of \['rules', 'calendar', 'leaders', 'said'\]\.map\(id => document\.getElementById\(id\)\)\)/)
   assert.match(js, /if \(pressedOutside && e\.target === d && outside\(e\)\) d\.close\(\)/)
 })

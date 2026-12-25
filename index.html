@@ -111,6 +111,7 @@
           <p id="tt-line" class="tt-line"></p>
           <button type="button" class="tt-more" data-dialog="leaders"><span class="tt-wide">See the full board</span><span class="tt-narrow">Full board</span></button>
         </aside>
+        <button type="button" class="said-btn daily-only" data-said hidden></button>
         <button class="link" type="button" data-suggest>Got a question idea? Suggest one</button>
       </div>
       <form id="entry" hidden>
@@ -149,6 +150,7 @@
           <h3>The Harvest</h3>
           <p class="harvest-hint">Tap a round to see every answer.</p>
           <ol id="log" class="harvest-list"></ol>
+          <button type="button" class="link said-link daily-only" data-said hidden></button>
         </div>
         <div class="row">
           <button type="button" data-calendar>Past Fields</button>
@@ -206,6 +208,13 @@
         <button type="submit" class="primary">Save</button>
       </div>
     </form>
+  </dialog>
+  <dialog id="said" aria-labelledby="said-title" tabindex="-1">
+    <h2 id="said-title">What everyone said</h2>
+    <p id="said-sub" class="said-sub"></p>
+    <p id="said-note" class="said-note" hidden></p>
+    <div id="said-list" class="said-list"></div>
+    <form method="dialog"><button class="primary">Close</button></form>
   </dialog>
   <dialog id="leaders" aria-labelledby="ranking" tabindex="-1">
     <h2 id="ranking">Leaderboard</h2>

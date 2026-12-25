@@ -133,6 +133,8 @@
       return fetch(url, { signal: ctl.signal })
         .then(r => (r.ok ? r.json() : null)).catch(() => null).finally(() => clearTimeout(t))
     }
+    // A finished day's answer counts (functions/api/answers.js): the database only; the sheet has no such view.
+    if (view === 'answers') return CFG.apiUrl && READ_API ? get(`${CFG.apiUrl}/answers?${params.replace(/^&/, '')}`) : Promise.resolve(null)
     const sheet = () => (CFG.feedbackUrl ? get(`${CFG.feedbackUrl}?view=${view}${params}`) : null)
     // The leaderboard comes from the game's database (functions/api/leaders.js); the sheet is the fallback.
     if (view === 'leaders' && CFG.apiUrl && READ_API) {
@@ -361,6 +363,7 @@
       el.count.append(line)
     }
     el.begin.firstChild.textContent = done ? 'See you tomorrow ' : 'Begin '
+    paintSaidButtons()
     el.begin.disabled = !bank.length || !!done
     el.round.textContent = mode === 'single' ? 'ONE PROMPT' : mode === 'archive' ? 'PAST FIELD' : DAILY ? 'TODAY’S FIELD' : 'NEW FIELD'
   }
@@ -848,11 +851,132 @@
       el.field.appendChild(col)
     })
     paintHarvest()
+    paintSaidButtons()
     paintCurve()
     paintNext()
     show(el.summary)
     requestAnimationFrame(fitCaptions)
   }
+
+  // ---------- What everyone said: a finished day's most common answers, rare finds and Cornillions ----------
+  // Opened from the start screen (yesterday) and the results screen (yesterday, or the past day just shown). Only
+  // days before today: today's answers stay hidden until the next Field opens. The counts come from
+  // /api/answers; names, tiers and the Cornillion come from the answer lists, so only real answers are shown.
+  const said = { dialog: $('said'), title: $('said-title'), sub: $('said-sub'), note: $('said-note'), list: $('said-list') }
+  const saidOpen = day => DAILY && mode !== 'single' && day >= LAUNCH_DAY && day < DAY
+  function paintSaidButtons() {
+    document.querySelectorAll('[data-said]').forEach(b => {
+      const inSummary = !!b.closest('#summary')
+      // The start screen offers yesterday (not on a Past Field's start screen: that would spoil it). Results offer
+      // yesterday after today's Field, or the day itself after a Past Field.
+      const day = inSummary && mode === 'archive' ? playDay : DAY - 1
+      const ok = saidOpen(day) && (inSummary ? mode === 'daily' || mode === 'archive' : mode === 'daily')
+      b.hidden = !ok
+      if (!ok) return
+      b.dataset.day = day
+      const when = day === DAY - 1 ? 'yesterday' : `on ${fmtDay(day)}`
+      b.innerHTML = inSummary ? '' : PixelIcons.svg('corn')
+      b.append(inSummary ? `See what everyone said ${when}` : 'What everyone said yesterday')
+    })
+  }
+  let saidToken = 0
+  async function openSaid(day) {
+    const token = ++saidToken, iso = isoOf(day), prompts = dailySet(all, day)
+    said.title.textContent = day === DAY - 1 ? 'What everyone said yesterday' : `What everyone said on ${fmtDay(day)}`
+    said.sub.textContent = `Field #${gameNo(day)} · ${fmtDay(day)}`
+    said.list.innerHTML = '<p class="said-wait">Loading…</p>'
+    // Not played: these are its answers, so offer to play it first (Past Fields).
+    const mine = savedDay(day)
+    said.note.hidden = !!history()[iso]
+    said.note.textContent = 'You haven’t played this Field, so these are spoilers. '
+    const play = document.createElement('button')
+    play.type = 'button'
+    play.className = 'link'
+    play.textContent = `Play Field #${gameNo(day)} first`
+    play.addEventListener('click', () => { said.dialog.close(); playArchive(day) })
+    said.note.append(play)
+    if (!said.dialog.open) said.dialog.showModal()
+    said.dialog.focus()
+    const d = MOCK
+      ? Results.mockAnswers(iso, prompts.map(p => ({ key: p.key, answers: p.answers.map(a => ({ name: a.name, tier: tierOf(p, a) })) })))
+      : await fetchJSON('answers', `&day=${iso}`)
+    if (token !== saidToken) return
+    said.list.innerHTML = ''
+    const wait = text => { const p = document.createElement('p'); p.className = 'said-wait'; p.textContent = text; said.list.append(p) }
+    if (!d || !d.prompts) return wait('Couldn’t load the answers right now. Try again in a bit.')
+    const stats = prompts.map(p => ({ p, st: Results.answerStats(p.answers, a => tierOf(p, a), d.prompts[p.key], p.gem && p.gem.name) }))
+    const players = Math.max(0, ...stats.map(x => x.st.players))
+    if (!players) return wait('No answers are in for this day yet.')
+    const corns = stats.reduce((sum, x) => sum + (x.st.gem ? x.st.gem.n : 0), 0)
+    said.sub.textContent += ` · ${players.toLocaleString()} ${players === 1 ? 'player' : 'players'}` +
+      ` · ${corns.toLocaleString()} ${corns === 1 ? 'Cornillion' : 'Cornillions'} found`
+    const people = n => `${n.toLocaleString()} ${n === 1 ? 'player' : 'players'}`
+    const row = (tier, name, right) => {
+      const li = document.createElement('li')
+      li.dataset.tier = tier
+      li.innerHTML = '<span class="said-icon"></span><span class="said-name"></span><b></b>'
+      li.querySelector('.said-icon').innerHTML = PixelIcons.svg(TIERS[tier].icon)
+      li.querySelector('.said-name').textContent = name
+      li.title = name
+      li.querySelector('b').textContent = right
+      return li
+    }
+    for (const { p, st } of stats) {
+      const box = document.createElement('div')
+      box.className = 'said-q'
+      const h = document.createElement('h3')
+      h.textContent = p.prompt
+      box.append(h)
+      if (st.gem) {
+        // "only 3 players found it": the line players come back for.
+        const g = document.createElement('p')
+        g.className = 'said-gem'
+        g.innerHTML = PixelIcons.svg('corn') + ' <span>Cornillion: </span>'
+        const b = document.createElement('b')
+        b.textContent = st.gem.name
+        const few = st.gem.n && st.gem.n / st.players < 0.1 ? 'only ' : ''
+        g.append(b, st.gem.n ? ` · ${few}${people(st.gem.n)} found it` : ' · nobody found it')
+        box.append(g)
+      }
+      if (st.common.length) {
+        const ol = document.createElement('ol')
+        ol.className = 'said-top'
+        ol.setAttribute('aria-label', 'Most said')
+        for (const r of st.common) {
+          const li = row(r.tier, r.name, Results.sharePct(r.n, st.players))
+          li.style.setProperty('--w', `${Math.min(100, 100 * r.n / st.players).toFixed(1)}%`)
+          ol.append(li)
+        }
+        box.append(ol)
+      }
+      if (st.rare.length) {
+        const cap = document.createElement('p')
+        cap.className = 'said-cap'
+        cap.textContent = 'Rare finds'
+        const ul = document.createElement('ul')
+        ul.className = 'said-rare'
+        for (const r of st.rare) ul.append(row(r.tier, r.name, people(r.n)))
+        box.append(cap, ul)
+      }
+      // How your own answer stacked up (a day played on this device).
+      const r = mine && mine.rounds.find(x => x.key === p.key)
+      if (r) {
+        const you = document.createElement('p')
+        you.className = 'said-you'
+        you.innerHTML = PixelIcons.svg(r.tier ? TIERS[r.tier].icon : 'miss') + ' '
+        if (r.answer) {
+          const n = st.count(r.answer), b = document.createElement('b')
+          b.textContent = r.answer
+          you.append('You said ', b, n > 1 ? ` · ${Results.sharePct(n, st.players)} of players did too` : ' · nobody else did!')
+        } else {
+          you.append(st.missed > 1 ? `You missed this one · so did ${Results.sharePct(st.missed, st.players)} of players` : 'You missed this one')
+        }
+        box.append(you)
+      }
+      said.list.append(box)
+    }
+  }
+  document.querySelectorAll('[data-said]').forEach(b => b.addEventListener('click', () => openSaid(+b.dataset.day)))
 
   // ---------- score curve: where the day's players landed (daily results only) ----------
   // Like Krillion's: a smooth curve of every score for the day's Field, a YOU marker, and "Better than X%".
@@ -1518,11 +1642,11 @@
       // is just a stray outline and, on phones, a keyboard popping up, so focus the panel itself instead.
       if (d.id === 'leaders' && store.get('name')) d.focus()
     }))
-  // Past Fields, How to play and the leaderboard also close on a click outside the panel (the dimmed backdrop).
+  // Past Fields, How to play, What everyone said and the leaderboard also close on a click outside the panel (the dimmed backdrop).
   // A backdrop click lands on the <dialog> itself, but so does a click on its own padding, so check the point
   // against its box. The press must start outside too: dragging a text selection out of the panel doesn't close it.
   // Not the name or suggestion forms, where a stray click would throw away what was typed.
-  for (const d of ['rules', 'calendar', 'leaders'].map(id => document.getElementById(id))) {
+  for (const d of ['rules', 'calendar', 'leaders', 'said'].map(id => document.getElementById(id))) {
     const outside = e => {
       const r = d.getBoundingClientRect()
       return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom

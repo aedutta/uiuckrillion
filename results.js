@@ -100,6 +100,58 @@
     return { updated: new Date().toISOString(), day, players: players.length, top: players, scores: players.map(p => p.pts) }
   }
 
+  // ---------- What everyone said: one question's answer counts from a finished day (/api/answers) ----------
+  // answers: the question's answer list; tierOf(answer): the tier it scores; tally: { players, answers: { name: n,
+  // '': missed } }; gem: the Cornillion's name. Only names on the list count, so nothing made up is ever shown.
+  // common: the 3 most said. rare: up to 3 Bell Tower / Sky High finds not already in common, rarest tier first,
+  // then fewest players. gem: the Cornillion and how many found it (0 if no one did).
+  function answerStats(answers, tierOf, tally, gem) {
+    const byName = new Map((answers || []).map(a => [a.name, a]))
+    const counts = (tally && tally.answers) || {}
+    const rows = []
+    for (const [name, raw] of Object.entries(counts)) {
+      const a = name && byName.get(name), n = Math.floor(Number(raw))
+      if (a && n > 0) rows.push({ name, n, tier: tierOf(a) })
+    }
+    const players = Math.max(Math.floor(Number(tally && tally.players)) || 0, rows.reduce((m, r) => Math.max(m, r.n), 0))
+    const missed = Math.max(0, Math.floor(Number(counts[''])) || 0)
+    const common = rows.slice().sort((x, y) => y.n - x.n || x.name.localeCompare(y.name)).slice(0, 3)
+    const rare = rows.filter(r => (r.tier === 'deep_cut' || r.tier === 'rare') && !common.includes(r))
+      .sort((x, y) => TIER_ORDER.indexOf(x.tier) - TIER_ORDER.indexOf(y.tier) || x.n - y.n || x.name.localeCompare(y.name))
+      .slice(0, 3)
+    const gemRow = gem && byName.has(gem) ? rows.find(r => r.name === gem) || { name: gem, n: 0, tier: 'krillion' } : null
+    return { players, missed, common, rare, gem: gemRow, count: name => (rows.find(r => r.name === name) || { n: 0 }).n }
+  }
+  // "41%", "<1%" for a sliver, '' when there's nothing to divide by.
+  function sharePct(n, players) {
+    if (!players || !(n > 0)) return ''
+    const pct = 100 * n / players
+    return pct < 1 ? '<1%' : `${Math.round(pct)}%`
+  }
+  // Localhost ?mock=1: made-up answer counts for a day, in /api/answers' shape. prompts: [{ key, answers: [{ name,
+  // tier }] }], tiers already worked out. Same odds as mockLeaders; the same day always gets the same counts.
+  function mockAnswers(day, prompts, count = 240) {
+    let seed = [...String(day) + 'answers'].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7)
+    const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32)
+    const TIERS = [[0.15, null], [0.45, 'plankton'], [0.70, 'schooler'], [0.88, 'rare'], [0.985, 'deep_cut'], [1, 'krillion']]
+    const out = {}
+    for (const p of prompts) {
+      const byTier = {}
+      for (const a of p.answers) (byTier[a.tier] = byTier[a.tier] || []).push(a.name)
+      // Popular answers are popular: within a tier, the first few names take most of the picks.
+      for (const t in byTier) byTier[t] = byTier[t].slice(0, t === 'plankton' || t === 'schooler' ? 6 : 40)
+      const answers = {}
+      for (let k = 0; k < count; k++) {
+        const x = rnd(), tier = TIERS.find(o => x < o[0])[1]
+        const names = tier && byTier[tier]
+        const name = names && names.length ? names[Math.floor(Math.pow(rnd(), 2) * names.length)] : ''
+        answers[name] = (answers[name] || 0) + 1
+      }
+      out[p.key] = { players: count, answers }
+    }
+    return { updated: new Date().toISOString(), day, prompts: out }
+  }
+
   // ---------- the game day: it turns over at 9 am Central time, for every player wherever they are ----------
   // Day D's Field runs from 9 am Central on D to 9 am the next day, so a late night still counts as that day.
   // (The names say "midnight" from when the day turned at 12 am; they mean the turnover.)
@@ -148,7 +200,7 @@
   }
 
   const api = { MAX_PTS, TIER_ORDER, betterThan, betterThanText, streakOf, scoreCurve, bankEntries, tierCounts, searchWords, filterBank, mockLeaders,
-    centralDay, centralDate, msToMidnight, midnightAction }
+    answerStats, sharePct, mockAnswers, centralDay, centralDate, msToMidnight, midnightAction }
   if (typeof module === 'object' && module.exports) module.exports = api
   else root.KrillionResults = api
 })(typeof window !== 'undefined' ? window : globalThis)
