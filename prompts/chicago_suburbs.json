@@ -4,7 +4,7 @@
   "label": "Chicago suburb",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank-3.json",
-  "scope": "Suburbs of Chicago: every incorporated municipality with land in Cook, DuPage, Lake, Kane, McHenry or Will county, and Kendall County (all of them as of the 2026-12-24 completeness pass), plus the unincorporated census-designated places there with 500+ people (Gages Lake, Frankfort Square, Medinah...); use Wikipedia \"List of Chicago suburbs\" / county municipality lists). Any real Chicago suburb counts; tier by how many UIUC students come from there (larger, higher-income, closer suburbs and big feeder high schools are common: Naperville, Schaumburg). Chicago neighborhoods (Lincoln Park) are NOT suburbs; put them in rejected. Aliases: common short forms (\"Arlington Heights\" -> \"Arlington Hts\", \"AH\"), \"Naperville\" not \"Naper\".",
+  "scope": "Chicago suburbs: incorporated municipalities and census-designated places in Cook, DuPage, Lake, Kane, McHenry, Will and Kendall counties that are part of the built-up Chicago area. Rule (2026-12-25): at least a quarter of the town's land is in the 2020 Census Chicago or Round Lake Beach--McHenry--Grayslake urban area, or its center is within 35 miles of the Loop (estate suburbs like Barrington Hills). Farm towns and separate small cities farther out (Woodstock, Harvard, Peotone, Wilmington) are rejected. Chicago neighborhoods are not suburbs. Tier by how many UIUC students come from there.",
   "gem": {
     "name": "Kenilworth",
     "why": "Illinois' tiny, famously wealthy North Shore village, wedged between Wilmette and Winnetka. A few New Trier kids will actually type it, and nearly everyone else forgets it exists. It's real, current and satisfying to say."
@@ -1119,17 +1119,6 @@
       ]
     },
     {
-      "name": "Harvard",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County - exurb | tier: rare",
-      "sources": [
-        "https://dailyillini.com/special-sections/international-student-guide/2019/08/20/what-im-from-chicago-really-means/",
-        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
-      ]
-    },
-    {
       "name": "Harvey",
       "aliases": [],
       "tier": "deep_cut",
@@ -1770,17 +1759,6 @@
       ]
     },
     {
-      "name": "Woodstock",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County - far NW suburbs | tier: rare",
-      "sources": [
-        "https://news.illinois.edu/view/6367/208033",
-        "https://en.wikipedia.org/wiki/McHenry_County,_Illinois"
-      ]
-    },
-    {
       "name": "Yorkville",
       "aliases": [],
       "tier": "deep_cut",
@@ -1855,16 +1833,6 @@
       ]
     },
     {
-      "name": "Elburn",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Kane County - Fox Valley exurb | tier: rare",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
-      ]
-    },
-    {
       "name": "Fox River Grove",
       "aliases": [],
       "tier": "krillion",
@@ -1882,17 +1850,6 @@
       "status": "open",
       "area": "Kane County - NW suburbs | tier: rare",
       "sources": [
-        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
-      ]
-    },
-    {
-      "name": "Hampshire",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Kane County - exurb | tier: rare",
-      "sources": [
-        "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-13/",
         "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
       ]
     },
@@ -1962,28 +1919,6 @@
       ]
     },
     {
-      "name": "Manhattan",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Will County - south exurb | tier: rare",
-      "sources": [
-        "https://news.illinois.edu/139-freshmen-sophomores-at-illinois-named-chancellors-scholars/",
-        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
-      ]
-    },
-    {
-      "name": "Maple Park",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Kane County - exurb | tier: rare",
-      "sources": [
-        "https://news.illinois.edu/view/6367/208033",
-        "https://en.wikipedia.org/wiki/Kane_County,_Illinois"
-      ]
-    },
-    {
       "name": "Medinah",
       "aliases": [],
       "tier": "krillion",
@@ -2035,17 +1970,6 @@
       "sources": [
         "https://news.illinois.edu/chancellors-scholars-named-to-campus-honors-program-12/",
         "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
-      ]
-    },
-    {
-      "name": "Peotone",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Will County - south exurb | tier: rare",
-      "sources": [
-        "https://news.illinois.edu/view/6367/208033",
-        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
       ]
     },
     {
@@ -2123,16 +2047,6 @@
       ]
     },
     {
-      "name": "Wilmington",
-      "aliases": [],
-      "tier": "krillion",
-      "status": "open",
-      "area": "Will County - SW exurb | tier: rare",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Will_County,_Illinois"
-      ]
-    },
-    {
       "name": "Worth",
       "aliases": [],
       "tier": "krillion",
@@ -2186,17 +2100,6 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Beecher",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Will County (incorporated, 2020 pop. 4713)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Berkeley",
       "aliases": [],
       "tier": "deep_cut",
@@ -2208,55 +2111,11 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Big Rock",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Kane County (incorporated, 2020 pop. 1104)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Braidwood",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Will County (incorporated, 2020 pop. 6194)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Broadview",
       "aliases": [],
       "tier": "deep_cut",
       "status": "open",
       "area": "Cook County (incorporated, 2020 pop. 7998)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Bull Valley",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County (incorporated, 2020 pop. 1128)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Burlington",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Kane County (incorporated, 2020 pop. 535)",
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
       ],
@@ -2301,17 +2160,6 @@
       "tier": "deep_cut",
       "status": "open",
       "area": "Cook County (incorporated, 2020 pop. 10826)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Diamond",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Will County (incorporated, 2020 pop. 2640)",
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
       ],
@@ -2386,17 +2234,6 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Godley",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Will County (incorporated, 2020 pop. 566)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Golf",
       "aliases": [],
       "tier": "deep_cut",
@@ -2419,33 +2256,11 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Greenwood",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County (incorporated, 2020 pop. 324)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Hainesville",
       "aliases": [],
       "tier": "deep_cut",
       "status": "open",
       "area": "Lake County (incorporated, 2020 pop. 3546)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Hebron",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County (incorporated, 2020 pop. 1368)",
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
       ],
@@ -2468,17 +2283,6 @@
       "tier": "deep_cut",
       "status": "open",
       "area": "Cook County (incorporated, 2020 pop. 1500)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Holiday Hills",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County (incorporated, 2020 pop. 618)",
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
       ],
@@ -2540,17 +2344,6 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Kaneville",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Kane County (incorporated, 2020 pop. 452)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Lakemoor",
       "aliases": [],
       "tier": "deep_cut",
@@ -2600,17 +2393,6 @@
       "tier": "deep_cut",
       "status": "open",
       "area": "Cook County (incorporated, 2020 pop. 10817)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Marengo",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County (incorporated, 2020 pop. 7568)",
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
       ],
@@ -2707,17 +2489,6 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Old Mill Creek",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Lake County (incorporated, 2020 pop. 162)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Park City",
       "aliases": [],
       "tier": "deep_cut",
@@ -2778,28 +2549,6 @@
       "tier": "deep_cut",
       "status": "open",
       "area": "McHenry County (incorporated, 2020 pop. 1963)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Richmond",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County (incorporated, 2020 pop. 2089)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Ringwood",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County (incorporated, 2020 pop. 844)",
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
       ],
@@ -2940,17 +2689,6 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Symerton",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Will County (incorporated, 2020 pop. 128)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Third Lake",
       "aliases": [],
       "tier": "deep_cut",
@@ -2995,28 +2733,6 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Union",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County (incorporated, 2020 pop. 551)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Virgil",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Kane County (incorporated, 2020 pop. 289)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Volo",
       "aliases": [],
       "tier": "deep_cut",
@@ -3044,17 +2760,6 @@
       "tier": "deep_cut",
       "status": "open",
       "area": "Lake County (incorporated, 2020 pop. 6705)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Wonder Lake",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "McHenry County (incorporated, 2020 pop. 3973)",
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
       ],
@@ -3204,17 +2909,6 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Lakewood Shores",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Will County (unincorporated CDP, 2020 pop. 665)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Lockport Heights",
       "aliases": [],
       "tier": "deep_cut",
@@ -3281,17 +2975,6 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Rest Haven",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Will County (unincorporated CDP, 2020 pop. 502)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_census-designated_places_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Ridgewood",
       "aliases": [],
       "tier": "deep_cut",
@@ -3336,66 +3019,11 @@
       "added": "2026-12-24 completeness pass"
     },
     {
-      "name": "Lisbon",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 271",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Millbrook",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 277",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Millington",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 617",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Newark",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 973",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
       "name": "Plano",
       "aliases": [],
       "tier": "deep_cut",
       "status": "open",
       "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 11847",
-      "sources": [
-        "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-      ],
-      "added": "2026-12-24 completeness pass"
-    },
-    {
-      "name": "Plattville",
-      "aliases": [],
-      "tier": "deep_cut",
-      "status": "open",
-      "area": "Kendall County (outer suburb, also on illinois_towns), 2020 pop. 220",
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
       ],
@@ -3479,6 +3107,142 @@
       {
         "name": "Normal",
         "reason": "Bloomington-Normal is in central Illinois, about an hour from C-U, not a Chicago suburb."
+      },
+      {
+        "name": "Harvard",
+        "reason": "Too far out to be a suburb: 63 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Woodstock",
+        "reason": "Too far out to be a suburb: 51 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Elburn",
+        "reason": "Too far out to be a suburb: 43 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Hampshire",
+        "reason": "Too far out to be a suburb: 48 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Manhattan",
+        "reason": "Too far out to be a suburb: 36 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Maple Park",
+        "reason": "Too far out to be a suburb: 51 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Peotone",
+        "reason": "Too far out to be a suburb: 39 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Wilmington",
+        "reason": "Too far out to be a suburb: 47 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Beecher",
+        "reason": "Too far out to be a suburb: 36 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Big Rock",
+        "reason": "Too far out to be a suburb: 47 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Braidwood",
+        "reason": "Too far out to be a suburb: 52 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Bull Valley",
+        "reason": "Too far out to be a suburb: 48 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Burlington",
+        "reason": "Too far out to be a suburb: 50 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Diamond",
+        "reason": "Too far out to be a suburb: 52 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Godley",
+        "reason": "Too far out to be a suburb: 54 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Greenwood",
+        "reason": "Too far out to be a suburb: 53 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Hebron",
+        "reason": "Too far out to be a suburb: 58 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Holiday Hills",
+        "reason": "Too far out to be a suburb: 42 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Kaneville",
+        "reason": "Too far out to be a suburb: 46 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Marengo",
+        "reason": "Too far out to be a suburb: 56 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Old Mill Creek",
+        "reason": "Too far out to be a suburb: 42 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Richmond",
+        "reason": "Too far out to be a suburb: 53 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Ringwood",
+        "reason": "Too far out to be a suburb: 50 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Symerton",
+        "reason": "Too far out to be a suburb: 44 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Union",
+        "reason": "Too far out to be a suburb: 53 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Virgil",
+        "reason": "Too far out to be a suburb: 47 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Wonder Lake",
+        "reason": "Too far out to be a suburb: 51 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Lakewood Shores",
+        "reason": "Too far out to be a suburb: 49 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Rest Haven",
+        "reason": "Too far out to be a suburb: 50 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Lisbon",
+        "reason": "Too far out to be a suburb: 51 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Millbrook",
+        "reason": "Too far out to be a suburb: 51 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Millington",
+        "reason": "Too far out to be a suburb: 55 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Newark",
+        "reason": "Too far out to be a suburb: 54 miles from the Loop and outside the Census Chicago urban area"
+      },
+      {
+        "name": "Plattville",
+        "reason": "Too far out to be a suburb: 46 miles from the Loop and outside the Census Chicago urban area"
       }
     ]
   },

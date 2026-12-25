@@ -1,13 +1,13 @@
 {
- "prompt": "Name an Illini head coach (any sport, any era)",
+ "prompt": "Name an Illini football, basketball or baseball head coach",
  "category": "illini_sports",
  "label": "Illini coach",
  "status": "draft - needs team review",
- "built": "research agent 2026-12-23",
- "scope": "Head coaches of University of Illinois Urbana-Champaign varsity teams, current or past, in any sport, including interim head coaches and the head of the track and cross country program. Assistant coaches, coordinators, athletic directors who never coached, and famous players who never coached here do not count. Football, men's and women's basketball and volleyball are complete; other sports cover current coaches and notable past ones.",
+ "built": "research agent 2026-12-23; narrowed to football, basketball and baseball 2026-12-25",
+ "scope": "Head coaches, including interim head coaches, of Illinois football, men's and women's basketball and baseball, current or past. Every head coach in those four programs' histories is listed. Coaches who only led other sports are held out, as are assistants and coordinators.",
  "gem": {
-  "name": "Jill Ellis",
-  "why": "The coach who won two Women's World Cups with the USWNT (2015, 2019) started the Illinois soccer program and coached it in 1997-98."
+  "name": "Augie Garrido",
+  "why": "Coached Illinois baseball for just three seasons (1988-90), then won two national titles at Texas and retired as the winningest coach in college baseball history. Almost nobody remembers he was an Illini."
  },
  "too_clever": [
   "Lou Henson",
@@ -736,100 +736,6 @@
    ]
   },
   {
-   "name": "Chris Tamas",
-   "aliases": [
-    "Tamas",
-    "Coach Tamas"
-   ],
-   "tier": "rare",
-   "status": "open",
-   "area": "Volleyball, 2017-present (2018 Final Four)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball",
-    "https://fightingillini.com/sports/womens-volleyball/coaches"
-   ]
-  },
-  {
-   "name": "Kevin Hambly",
-   "aliases": [
-    "Hambly"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Volleyball, 2009-2016 (2011 national runner-up)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
-   ]
-  },
-  {
-   "name": "Don Hardin",
-   "aliases": [
-    "Hardin"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Volleyball, 1996-2008",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
-   ]
-  },
-  {
-   "name": "Mike Hebert",
-   "aliases": [
-    "Hebert"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Volleyball, 1983-1995 (1987 and 1989 Final Fours)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
-   ]
-  },
-  {
-   "name": "John Blair",
-   "aliases": [],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Volleyball, 1980-1983",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
-   ]
-  },
-  {
-   "name": "Chris Accornero",
-   "aliases": [
-    "Accornero"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Volleyball, 1977-1979",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
-   ]
-  },
-  {
-   "name": "Terry Hite",
-   "aliases": [
-    "Terri Hite"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Volleyball, 1975-1976",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
-   ]
-  },
-  {
-   "name": "Kathleen Haywood",
-   "aliases": [],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Volleyball, 1974 (the first coach)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_women%27s_volleyball"
-   ]
-  },
-  {
    "name": "Dan Hartleb",
    "aliases": [
     "Hartleb",
@@ -861,7 +767,7 @@
    "aliases": [
     "Garrido"
    ],
-   "tier": "deep_cut",
+   "tier": "krillion",
    "status": "closed",
    "area": "Baseball, 1988-1990 (later won two national titles at Texas)",
    "sources": [
@@ -924,627 +830,6 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_baseball"
    ]
-  },
-  {
-   "name": "Jenna Hall",
-   "aliases": [],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Softball, 2026-present (third coach in program history, a former Illini player)",
-   "sources": [
-    "https://fightingillini.com/sports/softball/coaches",
-    "https://fightingillini.com/news/2026/6/2/fighting-illini-great-jenna-hall-hired-as-head-softball-coach"
-   ]
-  },
-  {
-   "name": "Tyra Perry",
-   "aliases": [
-    "Perry"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Softball, 2016-2026",
-   "sources": [
-    "https://fightingillini.com/news/2026/5/4/illinois-announces-softball-coaching-change",
-    "https://fightingillini.com/news/2015/6/26/SB_0626152443"
-   ]
-  },
-  {
-   "name": "Terri Sullivan",
-   "aliases": [
-    "Sullivan"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Softball, 2000-2015 (the first coach)",
-   "sources": [
-    "https://fightingillini.com/news/2015/6/26/SB_0626152443"
-   ]
-  },
-  {
-   "name": "Katie Hultin",
-   "aliases": [
-    "Hultin"
-   ],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Women's soccer, 2025-present",
-   "sources": [
-    "https://fightingillini.com/sports/womens-soccer/coaches",
-    "https://fightingillini.com/news/2024/12/10/katie-hultin-named-illinois-soccer-head-coach"
-   ]
-  },
-  {
-   "name": "Janet Rayfield",
-   "aliases": [
-    "Rayfield"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Women's soccer, 2002-2024",
-   "sources": [
-    "https://www.soccerwire.com/news/illinois-soccer-head-coach-janet-rayfield-retires-after-23-seasons-at-the-helm/"
-   ]
-  },
-  {
-   "name": "Tricia Taliaferro",
-   "aliases": [
-    "Taliaferro"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's soccer, 1999-2001",
-   "sources": [
-    "https://fightingillini.com/news/1999/8/2/Taliaferro_Names_Assistants.aspx",
-    "https://www.soccerwire.com/news/illinois-soccer-head-coach-janet-rayfield-retires-after-23-seasons-at-the-helm/"
-   ]
-  },
-  {
-   "name": "Jill Ellis",
-   "aliases": [
-    "Ellis",
-    "Jillian Ellis"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's soccer, 1997-1998 (the first coach; later won two World Cups with the USWNT)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Jill_Ellis"
-   ]
-  },
-  {
-   "name": "Jeremy Hunter",
-   "aliases": [
-    "Hunter"
-   ],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Wrestling, 2026-present",
-   "sources": [
-    "https://fightingillini.com/sports/wrestling/coaches",
-    "https://fightingillini.com/news/2026/2/26/jeremy-hunter-named-fighting-illini-wrestling-head-coach"
-   ]
-  },
-  {
-   "name": "Mike Poeta",
-   "aliases": [
-    "Poeta"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Wrestling, 2021-2025",
-   "sources": [
-    "https://fightingillini.com/news/2026/2/26/jeremy-hunter-named-fighting-illini-wrestling-head-coach"
-   ]
-  },
-  {
-   "name": "Jim Heffernan",
-   "aliases": [
-    "Heffernan",
-    "Jim Heffernen"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Wrestling, 2009-2021",
-   "sources": [
-    "https://fightingillini.com/news/2021/4/8/illini-wrestling-coach-jim-heffernan-announces-retirement",
-    "https://fightingillini.com/sports/2016/5/3/wrestling-history"
-   ]
-  },
-  {
-   "name": "Mark Johnson",
-   "aliases": [],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Wrestling, 1992-2009 (2005 Big Ten title)",
-   "sources": [
-    "https://fightingillini.com/sports/2016/5/3/wrestling-history",
-    "https://fightingillini.com/news/2026/2/26/jeremy-hunter-named-fighting-illini-wrestling-head-coach"
-   ]
-  },
-  {
-   "name": "Hek Kenney",
-   "aliases": [
-    "Harold Kenney",
-    "Harold Hek Kenney"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Wrestling, 1929-1943 and 1946-1947",
-   "sources": [
-    "https://fightingillini.com/honors/hall-of-fame/harold-hek-kenney/101"
-   ]
-  },
-  {
-   "name": "Paul Prehn",
-   "aliases": [
-    "Prehn"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Wrestling, 1920s (seven Big Ten titles)",
-   "sources": [
-    "https://fightingillini.com/honors/hall-of-fame/paul-prehn/95"
-   ]
-  },
-  {
-   "name": "Daniel Ribeiro",
-   "aliases": [
-    "Ribeiro",
-    "Dan Ribeiro"
-   ],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Men's gymnastics, 2022-present",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics",
-    "https://fightingillini.com/sports/mens-gymnastics/coaches"
-   ]
-  },
-  {
-   "name": "Justin Spring",
-   "aliases": [],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Men's gymnastics, 2010-2022 (2012 NCAA title; Olympic bronze medalist as a gymnast)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
-   ]
-  },
-  {
-   "name": "Yoshi Hayasaki",
-   "aliases": [
-    "Hayasaki",
-    "Yoshi"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Men's gymnastics, 1974-1993 and 1996-2009",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
-   ]
-  },
-  {
-   "name": "Don Osborne",
-   "aliases": [
-    "Osborne"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Men's gymnastics, 1994-1996",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
-   ]
-  },
-  {
-   "name": "Charlie Pond",
-   "aliases": [
-    "Charles Pond",
-    "Pond"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Men's gymnastics, 1949-1973",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
-   ]
-  },
-  {
-   "name": "Hartley Price",
-   "aliases": [],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Men's gymnastics, 1930-1948",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Illinois_Fighting_Illini_men%27s_gymnastics"
-   ]
-  },
-  {
-   "name": "Josh Nilson",
-   "aliases": [
-    "Nilson",
-    "Josh Nelson"
-   ],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Women's gymnastics, 2025-present",
-   "sources": [
-    "https://fightingillini.com/sports/womens-gymnastics/coaches",
-    "https://fightingillini.com/news/2025/5/20/womens-gymnastics-nilson-named-head-coach-of-illinois-womens-gymnastics"
-   ]
-  },
-  {
-   "name": "Nadalie Walsh",
-   "aliases": [
-    "Walsh",
-    "Natalie Walsh"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Women's gymnastics, 2017-2025",
-   "sources": [
-    "https://fightingillini.com/news/2017/6/12/walsh-named-fighting-illini-womens-gymnastics-coach",
-    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
-   ]
-  },
-  {
-   "name": "Kim Landrus",
-   "aliases": [
-    "Landrus"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's gymnastics, 2010-2017",
-   "sources": [
-    "https://fightingillini.com/news/2011/5/6/Landrus_Named_Head_Coach_of_Illinois_Women_s_Gymnastics.aspx",
-    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
-   ]
-  },
-  {
-   "name": "Bob Starkell",
-   "aliases": [
-    "Starkell"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's gymnastics, 2000-2010 seasons",
-   "sources": [
-    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
-   ]
-  },
-  {
-   "name": "Lynn Brueckman",
-   "aliases": [
-    "Brueckman"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's gymnastics, 1994-1999 seasons",
-   "sources": [
-    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
-   ]
-  },
-  {
-   "name": "Bev Mackes",
-   "aliases": [
-    "Mackes",
-    "Beverly Mackes"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's gymnastics, 1978-1993 seasons",
-   "sources": [
-    "https://fightingillini.com/sports/2016/7/12/wgym-coachinghistory"
-   ]
-  },
-  {
-   "name": "Mike Small",
-   "aliases": [
-    "Small"
-   ],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Men's golf, 2000-present",
-   "sources": [
-    "https://fightingillini.com/sports/mens-golf/coaches"
-   ]
-  },
-  {
-   "name": "Renee Slone",
-   "aliases": [
-    "Slone",
-    "Renee Heiken Slone"
-   ],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Women's golf, 2006-present",
-   "sources": [
-    "https://fightingillini.com/sports/2016/7/12/wgolf-coaching-history",
-    "https://fightingillini.com/sports/womens-golf/coaches"
-   ]
-  },
-  {
-   "name": "Paula Smith",
-   "aliases": [],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's golf, 1978-2006",
-   "sources": [
-    "https://fightingillini.com/sports/2016/7/12/wgolf-coaching-history"
-   ]
-  },
-  {
-   "name": "Betsy Kimpel",
-   "aliases": [
-    "Kimpel"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's golf, 1974-1978 (UI's first-ever women's varsity coach)",
-   "sources": [
-    "https://fightingillini.com/sports/2016/7/12/wgolf-coaching-history"
-   ]
-  },
-  {
-   "name": "Brad Dancer",
-   "aliases": [
-    "Dancer"
-   ],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Men's tennis, 2005-present",
-   "sources": [
-    "https://fightingillini.com/sports/mens-tennis/coaches",
-    "https://fightingillini.com/documents/download/2022/9/15/09-10_MTN_Guide.pdf"
-   ]
-  },
-  {
-   "name": "Craig Tiley",
-   "aliases": [
-    "Tiley"
-   ],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Men's tennis, 1992-2005 (2003 national title; later ran the Australian Open)",
-   "sources": [
-    "https://fightingillini.com/honors/hall-of-fame/craig-tiley/73",
-    "https://en.wikipedia.org/wiki/Craig_Tiley"
-   ]
-  },
-  {
-   "name": "Neil Adams",
-   "aliases": [],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Men's tennis, 1986-1992",
-   "sources": [
-    "https://fightingillini.com/documents/download/2022/9/15/09-10_MTN_Guide.pdf",
-    "https://en.wikipedia.org/wiki/Craig_Tiley"
-   ]
-  },
-  {
-   "name": "Howard Braun",
-   "aliases": [
-    "Braun"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Men's tennis, 1938-1942 and 1946-1964",
-   "sources": [
-    "https://fightingillini.com/documents/download/2022/9/15/09-10_MTN_Guide.pdf"
-   ]
-  },
-  {
-   "name": "Elizabeth Lumpkin Robinson",
-   "aliases": [
-    "Elizabeth Lumpkin",
-    "Lumpkin Robinson",
-    "Lumpkin"
-   ],
-   "tier": "krillion",
-   "status": "open",
-   "area": "Women's tennis, 2026-present",
-   "sources": [
-    "https://fightingillini.com/sports/womens-tennis/coaches",
-    "https://fightingillini.com/news/2026/6/17/general-elizabeth-lumpkin-robinson-named-illinois-womens-tennis-head-coach"
-   ]
-  },
-  {
-   "name": "Evan Clark",
-   "aliases": [],
-   "tier": "deep_cut",
-   "status": "closed",
-   "area": "Women's tennis, 2015-2026 (winningest coach in program history)",
-   "sources": [
-    "https://fightingillini.com/news/2026/4/28/womens-tennis-evan-clark-announces-retirement"
-   ]
-  },
-  {
-   "name": "Michelle Dasso",
-   "aliases": [
-    "Dasso"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's tennis, until 2015",
-   "sources": [
-    "https://dailyillini.com/sports-stories/2015/08/17/new-leadership-looking-to-break-illinois-womens-tennis-out-of-tourney-drought"
-   ]
-  },
-  {
-   "name": "Jeana Kempe",
-   "aliases": [
-    "Kempe",
-    "Jeana Fuccillo Kempe",
-    "Jeana Fuccillo"
-   ],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Swimming and diving, 2022-present",
-   "sources": [
-    "https://fightingillini.com/sports/womens-swimming-and-diving/coaches",
-    "https://fightingillini.com/news/2022/4/27/illinois-native-jeana-fuccillo-kempe-named-fighting-illini-swimming-diving-coach"
-   ]
-  },
-  {
-   "name": "Sue Novitsky",
-   "aliases": [
-    "Novitsky"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Swimming and diving, 2000-2022",
-   "sources": [
-    "https://fightingillini.com/news/2022/3/17/swimming-diving-longtime-illinois-swimming-and-diving-head-coach-sue-novitsky-retires-after-22-seasons-at-the-helm.aspx"
-   ]
-  },
-  {
-   "name": "Petros Kyprianou",
-   "aliases": [
-    "Kyprianou",
-    "Petros"
-   ],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "Track and field and cross country director, 2022-present",
-   "sources": [
-    "https://fightingillini.com/sports/mens-track-and-field/coaches",
-    "https://fightingillini.com/news/2022/7/26/mens-track-field-kyprianou-named-director-of-illinois-track-field-and-cross-country"
-   ]
-  },
-  {
-   "name": "Eric Johannigmeier",
-   "aliases": [
-    "Johannigmeier"
-   ],
-   "tier": "krillion",
-   "status": "open",
-   "area": "Head cross country and distance coach (current)",
-   "sources": [
-    "https://fightingillini.com/sports/mens-track-and-field/coaches"
-   ]
-  },
-  {
-   "name": "Mike Turk",
-   "aliases": [
-    "Turk"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Track and field and cross country, 2010s to 2022 (men's coach, then director)",
-   "sources": [
-    "https://fightingillini.com/coaches.aspx?rc=1352",
-    "https://fightingillini.com/news/2022/7/26/mens-track-field-kyprianou-named-director-of-illinois-track-field-and-cross-country"
-   ]
-  },
-  {
-   "name": "Ron Garner",
-   "aliases": [
-    "Garner"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's track and field, 2013-2010s",
-   "sources": [
-    "https://dailyillini.com/uncategorized/2013/07/29/new-era-for-womens-track-and-field-with-return-of-ron-garner"
-   ]
-  },
-  {
-   "name": "Tonja Buford-Bailey",
-   "aliases": [
-    "Tonja Buford Bailey",
-    "Tonja Buford",
-    "Buford-Bailey"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's track and field, 2008-2013 (Olympic hurdles medalist and Illini alum)",
-   "sources": [
-    "https://gec150.web.illinois.edu/1990s/tonja-buford-bailey/"
-   ]
-  },
-  {
-   "name": "Wayne Angel",
-   "aliases": [
-    "Angel"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Men's track and field and cross country, 2003-2009",
-   "sources": [
-    "https://fightingillini.com/news/2003/6/5/Wayne_Angel_Named_Illinois_Men_s_Track_And_Field_Coach"
-   ]
-  },
-  {
-   "name": "Gary Winckler",
-   "aliases": [
-    "Winckler",
-    "Gary Winkler"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Women's track and field, 1985-2008",
-   "sources": [
-    "https://fightingillini.com/honors/hall-of-fame/gary-winckler/147"
-   ]
-  },
-  {
-   "name": "Gary Wieneke",
-   "aliases": [
-    "Wieneke"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Men's track and field 1974-2003, cross country for 36 years",
-   "sources": [
-    "https://fightingillini.com/honors/hall-of-fame/gary-wieneke/76"
-   ]
-  },
-  {
-   "name": "Leo Johnson",
-   "aliases": [],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Track and field, 1938-1965 (three NCAA titles)",
-   "sources": [
-    "https://www.ustfccca.org/?p=1649"
-   ]
-  },
-  {
-   "name": "Harry Gill",
-   "aliases": [],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Track and field, 1904-1929 and 1931-1933",
-   "sources": [
-    "https://usatf.org/athlete-bios/harry-gill"
-   ]
-  },
-  {
-   "name": "Vic Heyliger",
-   "aliases": [
-    "Heyliger"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Ice hockey, 1939-1943 (Illinois had a varsity hockey team then)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Vic_Heyliger"
-   ]
-  },
-  {
-   "name": "Maxwell Garret",
-   "aliases": [
-    "Max Garret",
-    "Mac Garret",
-    "Maxwell Garrett"
-   ],
-   "tier": "krillion",
-   "status": "closed",
-   "area": "Fencing, 1941-1972 (two NCAA titles; fencing was varsity until 1993)",
-   "sources": [
-    "https://fightingillini.com/honors/hall-of-fame/maxwell-garret/28"
-   ]
   }
  ],
  "excluded": {
@@ -1552,6 +837,238 @@
    {
     "name": "Ann Pollock",
     "reason": "Coached Illinois women's swimming to a 1977 state title, but her title and years as head coach could not be confirmed; left out."
+   },
+   {
+    "name": "Jeremy Hunter",
+    "reason": "Wrestling, 2026-present: not one of the sports in this question"
+   },
+   {
+    "name": "Mike Poeta",
+    "reason": "Wrestling, 2021-2025: not one of the sports in this question"
+   },
+   {
+    "name": "Jim Heffernan",
+    "reason": "Wrestling, 2009-2021: not one of the sports in this question"
+   },
+   {
+    "name": "Mark Johnson",
+    "reason": "Wrestling, 1992-2009 (2005 Big Ten title): not one of the sports in this question"
+   },
+   {
+    "name": "Hek Kenney",
+    "reason": "Wrestling, 1929-1943 and 1946-1947: not one of the sports in this question"
+   },
+   {
+    "name": "Paul Prehn",
+    "reason": "Wrestling, 1920s (seven Big Ten titles): not one of the sports in this question"
+   },
+   {
+    "name": "Daniel Ribeiro",
+    "reason": "Men's gymnastics, 2022-present: not one of the sports in this question"
+   },
+   {
+    "name": "Justin Spring",
+    "reason": "Men's gymnastics, 2010-2022 (2012 NCAA title; Olympic bronze medalist as a gymnast): not one of the sports in this question"
+   },
+   {
+    "name": "Yoshi Hayasaki",
+    "reason": "Men's gymnastics, 1974-1993 and 1996-2009: not one of the sports in this question"
+   },
+   {
+    "name": "Don Osborne",
+    "reason": "Men's gymnastics, 1994-1996: not one of the sports in this question"
+   },
+   {
+    "name": "Charlie Pond",
+    "reason": "Men's gymnastics, 1949-1973: not one of the sports in this question"
+   },
+   {
+    "name": "Hartley Price",
+    "reason": "Men's gymnastics, 1930-1948: not one of the sports in this question"
+   },
+   {
+    "name": "Josh Nilson",
+    "reason": "Women's gymnastics, 2025-present: not one of the sports in this question"
+   },
+   {
+    "name": "Nadalie Walsh",
+    "reason": "Women's gymnastics, 2017-2025: not one of the sports in this question"
+   },
+   {
+    "name": "Kim Landrus",
+    "reason": "Women's gymnastics, 2010-2017: not one of the sports in this question"
+   },
+   {
+    "name": "Bob Starkell",
+    "reason": "Women's gymnastics, 2000-2010 seasons: not one of the sports in this question"
+   },
+   {
+    "name": "Lynn Brueckman",
+    "reason": "Women's gymnastics, 1994-1999 seasons: not one of the sports in this question"
+   },
+   {
+    "name": "Bev Mackes",
+    "reason": "Women's gymnastics, 1978-1993 seasons: not one of the sports in this question"
+   },
+   {
+    "name": "Mike Small",
+    "reason": "Men's golf, 2000-present: not one of the sports in this question"
+   },
+   {
+    "name": "Renee Slone",
+    "reason": "Women's golf, 2006-present: not one of the sports in this question"
+   },
+   {
+    "name": "Paula Smith",
+    "reason": "Women's golf, 1978-2006: not one of the sports in this question"
+   },
+   {
+    "name": "Betsy Kimpel",
+    "reason": "Women's golf, 1974-1978 (UI's first-ever women's varsity coach): not one of the sports in this question"
+   },
+   {
+    "name": "Brad Dancer",
+    "reason": "Men's tennis, 2005-present: not one of the sports in this question"
+   },
+   {
+    "name": "Craig Tiley",
+    "reason": "Men's tennis, 1992-2005 (2003 national title; later ran the Australian Open): not one of the sports in this question"
+   },
+   {
+    "name": "Neil Adams",
+    "reason": "Men's tennis, 1986-1992: not one of the sports in this question"
+   },
+   {
+    "name": "Howard Braun",
+    "reason": "Men's tennis, 1938-1942 and 1946-1964: not one of the sports in this question"
+   },
+   {
+    "name": "Elizabeth Lumpkin Robinson",
+    "reason": "Women's tennis, 2026-present: not one of the sports in this question"
+   },
+   {
+    "name": "Evan Clark",
+    "reason": "Women's tennis, 2015-2026 (winningest coach in program history): not one of the sports in this question"
+   },
+   {
+    "name": "Michelle Dasso",
+    "reason": "Women's tennis, until 2015: not one of the sports in this question"
+   },
+   {
+    "name": "Jeana Kempe",
+    "reason": "Swimming and diving, 2022-present: not one of the sports in this question"
+   },
+   {
+    "name": "Sue Novitsky",
+    "reason": "Swimming and diving, 2000-2022: not one of the sports in this question"
+   },
+   {
+    "name": "Petros Kyprianou",
+    "reason": "Track and field and cross country director, 2022-present: not one of the sports in this question"
+   },
+   {
+    "name": "Eric Johannigmeier",
+    "reason": "Head cross country and distance coach (current): not one of the sports in this question"
+   },
+   {
+    "name": "Mike Turk",
+    "reason": "Track and field and cross country, 2010s to 2022 (men's coach, then director): not one of the sports in this question"
+   },
+   {
+    "name": "Ron Garner",
+    "reason": "Women's track and field, 2013-2010s: not one of the sports in this question"
+   },
+   {
+    "name": "Tonja Buford-Bailey",
+    "reason": "Women's track and field, 2008-2013 (Olympic hurdles medalist and Illini alum): not one of the sports in this question"
+   },
+   {
+    "name": "Wayne Angel",
+    "reason": "Men's track and field and cross country, 2003-2009: not one of the sports in this question"
+   },
+   {
+    "name": "Gary Winckler",
+    "reason": "Women's track and field, 1985-2008: not one of the sports in this question"
+   },
+   {
+    "name": "Gary Wieneke",
+    "reason": "Men's track and field 1974-2003, cross country for 36 years: not one of the sports in this question"
+   },
+   {
+    "name": "Leo Johnson",
+    "reason": "Track and field, 1938-1965 (three NCAA titles): not one of the sports in this question"
+   },
+   {
+    "name": "Harry Gill",
+    "reason": "Track and field, 1904-1929 and 1931-1933: not one of the sports in this question"
+   },
+   {
+    "name": "Vic Heyliger",
+    "reason": "Ice hockey, 1939-1943 (Illinois had a varsity hockey team then): not one of the sports in this question"
+   },
+   {
+    "name": "Maxwell Garret",
+    "reason": "Fencing, 1941-1972 (two NCAA titles; fencing was varsity until 1993): not one of the sports in this question"
+   },
+   {
+    "name": "Chris Tamas",
+    "reason": "Volleyball, 2017-present (2018 Final Four): not one of the sports in this question"
+   },
+   {
+    "name": "Kevin Hambly",
+    "reason": "Volleyball, 2009-2016 (2011 national runner-up): not one of the sports in this question"
+   },
+   {
+    "name": "Don Hardin",
+    "reason": "Volleyball, 1996-2008: not one of the sports in this question"
+   },
+   {
+    "name": "Mike Hebert",
+    "reason": "Volleyball, 1983-1995 (1987 and 1989 Final Fours): not one of the sports in this question"
+   },
+   {
+    "name": "John Blair",
+    "reason": "Volleyball, 1980-1983: not one of the sports in this question"
+   },
+   {
+    "name": "Chris Accornero",
+    "reason": "Volleyball, 1977-1979: not one of the sports in this question"
+   },
+   {
+    "name": "Terry Hite",
+    "reason": "Volleyball, 1975-1976: not one of the sports in this question"
+   },
+   {
+    "name": "Kathleen Haywood",
+    "reason": "Volleyball, 1974 (the first coach): not one of the sports in this question"
+   },
+   {
+    "name": "Jenna Hall",
+    "reason": "Softball, 2026-present (third coach in program history, a former Illini player): not one of the sports in this question"
+   },
+   {
+    "name": "Tyra Perry",
+    "reason": "Softball, 2016-2026: not one of the sports in this question"
+   },
+   {
+    "name": "Terri Sullivan",
+    "reason": "Softball, 2000-2015 (the first coach): not one of the sports in this question"
+   },
+   {
+    "name": "Katie Hultin",
+    "reason": "Women's soccer, 2025-present: not one of the sports in this question"
+   },
+   {
+    "name": "Janet Rayfield",
+    "reason": "Women's soccer, 2002-2024: not one of the sports in this question"
+   },
+   {
+    "name": "Tricia Taliaferro",
+    "reason": "Women's soccer, 1999-2001: not one of the sports in this question"
+   },
+   {
+    "name": "Jill Ellis",
+    "reason": "Women's soccer, 1997-1998 (the first coach; later won two World Cups with the USWNT): not one of the sports in this question"
    }
   ],
   "rejected": [
@@ -1653,14 +1170,7 @@
    "Maxwell Garret and Ron Garner: \"Garret\" and \"Garner\" are two letters apart.",
    "Douglas Mills (men's basketball) and Steven Douglas (women's basketball) both contain \"Douglas\"."
   ],
-  "closed_or_uncertain": [
-   "Mike Turk: exact start and end years not confirmed (fightingillini lists him as Director of Track & Field and Cross Country; Kyprianou replaced him in July 2022).",
-   "Ron Garner: start (2013) confirmed, end year not confirmed.",
-   "Michelle Dasso: start year not confirmed; she was not retained in 2015.",
-   "Mike Poeta: placed on administrative leave Dec. 19, 2025; Jeremy Hunter named head coach Feb. 26, 2026.",
-   "Craig Tiley start year: Illinois says 1992, Wikipedia says 1993.",
-   "Eric Johannigmeier: title is \"Head Cross Country and Distance Coach\" under director Petros Kyprianou; included because cross country is a varsity sport, but the team may want to drop him."
-  ],
+  "closed_or_uncertain": [],
   "untiered": []
  }
 }

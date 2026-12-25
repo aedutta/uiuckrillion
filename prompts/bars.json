@@ -1,9 +1,9 @@
 {
-  "prompt": "Name a bar on campus",
+  "prompt": "Name a bar in Champaign-Urbana",
   "category": "eat_drink",
   "label": "Bar",
   "status": "draft - needs team review",
-  "built": "2026-12-22 by pipeline run; raw evidence in prompts/runs/2026-12-22-bars-coffee.json",
+  "built": "2026-12-22 by pipeline run; raw evidence in prompts/runs/2026-12-22-bars-coffee.json; widened from campus to all of Champaign-Urbana 2026-12-25",
   "gem": {
     "name": "Tumble Inn Tavern",
     "why": "Judge's fallback pick: The Canopy Club looks closed (Wanderlog says temporarily closed, no shows since May 2026). Tumble Inn's punch won Daily Illini Best Off-Campus Drink 2024, so real students know it, but few will type it first.",
@@ -718,6 +718,146 @@
         "https://wanderlog.com/list/geoCategory/252112/bars",
         "https://dailyillini.com/news/2010/02/25/white-horse-inn-will-close-its-doors"
       ]
+    },
+    {
+      "name": "Huber's",
+      "aliases": [
+        "Hubers",
+        "Huber's West End Store",
+        "Hubers West End"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "west Champaign (neighborhood tavern)",
+      "sources": [
+        "https://www.yelp.com/search?cflt=divebars&find_loc=Urbana+Champaign%2C+IL"
+      ]
+    },
+    {
+      "name": "Pia's Sports Bar & Grill",
+      "aliases": [
+        "Pias",
+        "Pia's",
+        "Pias Sports Bar"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "west Champaign (1609 W. Springfield Ave.)",
+      "sources": [
+        "https://www.yelp.com/search?cflt=divebars&find_loc=Urbana+Champaign%2C+IL"
+      ]
+    },
+    {
+      "name": "Riggs Beer Company",
+      "aliases": [
+        "Riggs",
+        "Riggs Beer",
+        "Riggs Brewery"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "east Urbana (1901 S. High Cross Rd.)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/252112/os-melhores-bares-e-bebidas-em-urbana"
+      ]
+    },
+    {
+      "name": "Aspen Tap House",
+      "aliases": [
+        "Aspen Tap",
+        "Aspen Taphouse"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "south Champaign (2001 S. Neil St.)",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/252112/os-melhores-bares-e-bebidas-em-urbana"
+      ]
+    },
+    {
+      "name": "It'll Do II",
+      "aliases": [
+        "It'll Do",
+        "Itll Do",
+        "It'll Do 2"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Champaign (dive bar)",
+      "sources": [
+        "https://www.yelp.com/search?cflt=divebars&find_loc=Urbana+Champaign%2C+IL"
+      ]
+    },
+    {
+      "name": "Yellow Rabbit",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Urbana (cocktail bar)",
+      "sources": [
+        "https://www.yelp.com/search?cflt=bars&find_loc=Champaign%2C+IL"
+      ]
+    },
+    {
+      "name": "Neil St. Blues",
+      "aliases": [
+        "Neil Street Blues",
+        "Neil St Blues"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "downtown Champaign (live music)",
+      "sources": [
+        "https://www.yelp.com/search?cflt=bars&find_loc=Champaign%2C+IL"
+      ]
+    },
+    {
+      "name": "Styx",
+      "aliases": [],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "downtown Champaign (116 S. Walnut St.); closed",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/252111/best-bars-and-drinks-in-champaign"
+      ]
+    },
+    {
+      "name": "Sipyard",
+      "aliases": [
+        "The Sipyard"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "downtown Urbana (204 W. Main St.); closed",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/252112/os-melhores-bares-e-bebidas-em-urbana"
+      ]
+    },
+    {
+      "name": "DESTIHL",
+      "aliases": [
+        "Destihl Brewery",
+        "Destihl Restaurant & Brew Works"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "downtown Champaign (301 N. Neil St.); closed",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/252112/os-melhores-bares-e-bebidas-em-urbana"
+      ]
+    },
+    {
+      "name": "The Park Bar & Grill",
+      "aliases": [
+        "Park Bar & Grill",
+        "Park Bar"
+      ],
+      "tier": "krillion",
+      "status": "closed",
+      "area": "Champaign; ordered closed by the city in May 2026",
+      "sources": [
+        "https://www.yelp.com/search?cflt=divebars&find_loc=Urbana+Champaign%2C+IL"
+      ]
     }
   ],
   "excluded": {
@@ -751,24 +891,8 @@
         "reason": "The only evidence is the 2026 map line '214 W. Main St.' I could not confirm what kind of place it is or any student use, so it should be excluded unless more evidence turns up."
       },
       {
-        "name": "Riggs Beer Company",
-        "reason": "Address confirmed at 1901 S. High Cross Rd., Urbana. A brewery taproom far from campus, so outside the core scope."
-      },
-      {
-        "name": "Pia's Sports Bar & Grill",
-        "reason": "Address is 1609 W. Springfield Ave., not 1605 as the harvester said. A neighborhood sports bar, not a student bar. I dropped 'Pia's Business Office'."
-      },
-      {
-        "name": "Huber's",
-        "reason": "Real neighborhood tavern, but I found no dated 2026 evidence that it is open. Not a student bar."
-      },
-      {
         "name": "The City Center / Fat City Bar & Grill",
         "reason": "Listings share the address with an event venue. I found no current status, and it is not a student bar."
-      },
-      {
-        "name": "The Park Bar & Grill",
-        "reason": "The city ordered it closed on May 3 over safety concerns, and I found no reopening report. Not a student bar. I dropped 'The Park', a generic word."
       },
       {
         "name": "DeLuxe Lunch & Billiards",
@@ -811,7 +935,12 @@
       "Mike 'N' Molly's [closed] tier=krillion",
       "Soma Ultralounge [closed] tier=krillion",
       "The High Dive [closed] tier=krillion",
-      "White Horse Inn [closed] tier=krillion"
+      "White Horse Inn [closed] tier=krillion",
+      "Styx [closed] tier=krillion",
+      "Sipyard [closed] tier=krillion",
+      "DESTIHL [closed] tier=krillion",
+      "The Park Bar & Grill [closed] tier=krillion"
     ]
-  }
+  },
+  "scope": "Bars, pubs, taverns, taprooms, cocktail lounges and nightclubs anywhere in Champaign or Urbana, open or closed: Campustown, both downtowns and the neighborhood bars beyond them. Restaurants that just serve drinks don't count."
 }
