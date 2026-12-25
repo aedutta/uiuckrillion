@@ -910,7 +910,8 @@
     }))
     const players = Math.max(0, ...qs.map(x => x.st.players))
     if (!players) return wait('No answers are in for this day yet.')
-    said.sub.textContent = `Field #${gameNo(day)} on ${fmtDay(day)}, played by ${players.toLocaleString()}`
+    said.sub.textContent = `Field #${gameNo(day)} on ${fmtDay(day)}, played by `
+    said.sub.append(Object.assign(document.createElement('b'), { textContent: players.toLocaleString() }))
 
     // One question at a time: tabs 1-5 (each with your result's icon when you played), then that question.
     const tabs = document.createElement('div'), page = document.createElement('div')

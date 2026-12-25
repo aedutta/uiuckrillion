@@ -808,6 +808,7 @@ body.playing:not([data-panel~="summary"]) .site-foot { display: none; }
 #said:focus { outline: none; }
 #said h2 { margin-bottom: 0; }
 .said-sub { margin: 0 auto 12px; font-size: 14px; color: var(--muted); }
+.said-sub b { color: var(--text); }
 .said-note { margin: 0 auto 12px; font-size: 14px; color: var(--muted); }
 .said-note .link { padding: 0 2px; font-size: 14px; }
 .said-list { text-align: left; }
