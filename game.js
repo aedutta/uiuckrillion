@@ -864,7 +864,7 @@
     box.hidden = !daily
     if (!daily) return
     const token = ++curveToken, day = playDay, mine = totalPts
-    const who = day === DAY ? 'today’s players' : `players on ${fmtDay(day)}`
+    const who = day === DAY ? 'players today' : `players on ${fmtDay(day)}`
     const note = text => { box.innerHTML = ''; const p = document.createElement('p'); p.className = 'curve-note'; p.textContent = text; box.append(p) }
     note('Loading scores…')
     const d = await fetchJSON('leaders', `&day=${isoOf(day)}`)
@@ -883,6 +883,7 @@
       return box.append(head, sub)
     }
     const pct = Results.betterThanText(mine, scores)   // a tenth from 99% up: "99.6"
+    const many = Math.max(Number(d.players) || 0, scores.length).toLocaleString()
     const W = 320, BASE = 74, TOPY = 18
     const pts = Results.scoreCurve(scores, MAX_PTS, 64)
     const px = x => (x / MAX_PTS * W).toFixed(1), py = y => (BASE - y * (BASE - TOPY)).toFixed(1)
@@ -894,7 +895,7 @@
       `<line class="curve-you" x1="${you.toFixed(1)}" y1="12" x2="${you.toFixed(1)}" y2="${BASE}"/>` +
       `<text class="curve-you-label" x="${you.toFixed(1)}" y="9" text-anchor="middle">YOU</text>` +
       `<text class="curve-axis" x="0" y="89">0</text><text class="curve-axis" x="${W}" y="89" text-anchor="end">${MAX_PTS}</text></svg>` +
-      `<p class="curve-pct">Better than <b>${pct}%</b> of ${who}</p>`
+      `<p class="curve-pct">Better than <b>${pct}%</b> of ${many} ${who}</p>`
   }
 
   // ---------- The Harvest: your rounds; tap one to browse every answer it had ----------
@@ -1406,6 +1407,7 @@
   // A look at the board before playing, so there's someone to beat: one line in the card on phones, a small card
   // beside the title on wide screens (style.css). Read on load and when the tab comes back, at most once a minute.
   const top = { box: $('top-today'), list: $('tt-list'), line: $('tt-line') }
+  const playedLine = $('live-count')
   let topRead = 0
   async function paintTop() {
     if (!DAILY || mode === 'single' || !top.box || Date.now() - topRead < 60e3) return
@@ -1433,22 +1435,22 @@
       li.textContent = 'No one yet. Be the first!'
       top.list.append(li)
     }
-    const lead = document.createElement('span'), count = document.createElement('span')
+    const lead = document.createElement('span')
     lead.className = 'tt-lead'
-    count.className = 'tt-count'
     if (rows.length) {
       const name = document.createElement('b')
       name.textContent = rows[0].name || ANON
-      lead.append(name, ` leads with ${rows[0].pts} · `)
-      count.textContent = `${n} played`
-      const today = document.createElement('span')
-      today.className = 'tt-wide'
-      today.textContent = ' today'
-      count.append(today)
+      lead.append(name, ` leads with ${rows[0].pts}`)
     } else lead.textContent = 'No one on today’s board yet. Be the first!'
     top.line.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 3v5m-5 1h10"/></svg>'
-    top.line.append(lead, count)
+    top.line.append(lead)
     top.box.hidden = false
+    // How many have played today: its own line in the start card, so it's seen before Begin on every screen.
+    playedLine.innerHTML = '<i class="live-dot" aria-hidden="true"></i>'
+    const b = document.createElement('b')
+    b.textContent = n.toLocaleString()
+    playedLine.append(b, n === 1 ? ' person has played today' : ' people have played today')
+    playedLine.hidden = !n
   }
   document.addEventListener('visibilitychange', () => { if (!document.hidden && !document.body.classList.contains('playing')) paintTop() })
   lb.form.addEventListener('submit', e => {

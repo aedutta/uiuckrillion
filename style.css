@@ -721,8 +721,18 @@ svg.px { stroke: none; stroke-width: 0; width: 1.15em; height: 1.15em; vertical-
 @media (prefers-reduced-motion: reduce) { #world .call, #world .rays, #world .tip.legend .ear, #world .tip.tease .ear { animation: none; } #world .rays { display: none; } }
 
 /* Today's top 5 on the start screen (game.js paintTop). Phones and narrow windows: one line in the start card
-   ("Alma leads with 470 · 23 played today", then a link to the full board). Wide screens: a small card in the
+   ("Alma leads with 470", then a link to the full board; the count of players is its own line above Begin). Wide screens: a small card in the
    sky under the top-right buttons, clear of the title. Only on the start screen: it lives inside #start. */
+/* How many have played today (game.js paintTop): a line of its own under "Field #N", with a blinking live dot. */
+.live-count[hidden] { display: none; }
+.live-count { display: flex; align-items: center; justify-content: center; gap: 7px; margin: 4px auto 0; font: bold 16px VT323, Arial, sans-serif; color: var(--text); }
+.live-count b { color: var(--accent-text); font-size: 1.2em; }
+.live-dot { flex: none; width: 8px; height: 8px; background: #3fb950; box-shadow: 0 0 0 2px #3fb95044; animation: live-blink 1.6s steps(1) infinite; }
+@keyframes live-blink { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }
+@media (min-width: 761px) {
+  body:not(.playing) #live-count { grid-column: 1; grid-row: 2; justify-content: flex-start; margin: 10px 0 0; font-size: 19px; }
+}
 .top-today[hidden] { display: none; }
 .top-today { margin: 0 auto 8px; font-size: 14px; line-height: 1.25; color: var(--text); }
 .top-today h3, .top-today ol { display: none; }
@@ -753,9 +763,8 @@ svg.px { stroke: none; stroke-width: 0; width: 1.15em; height: 1.15em; vertical-
   .top-today li span:nth-child(2) { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .top-today li.me { font-weight: bold; background: color-mix(in srgb, var(--orange) 18%, transparent); }
   .top-today li.empty { display: block; border: 0; color: var(--muted); }
-  .top-today .tt-line { display: block; margin-top: 6px; color: var(--muted); font-size: 15px; }
-  .top-today .tt-line .tt-lead, .top-today .tt-line svg { display: none; }
-  #start .top-today .tt-more { display: block; margin: 2px 0 0; font-size: 15px; }
+  .top-today .tt-line { display: none; }   /* the leader is already row #1 here */
+  #start .top-today .tt-more { display: block; margin: 6px 0 0; font-size: 15px; }
   .top-today .tt-wide { display: inline; }
   .top-today .tt-narrow { display: none; }
 }
