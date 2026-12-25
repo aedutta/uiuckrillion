@@ -283,6 +283,11 @@ html.xmas.dark .field { background: linear-gradient(transparent calc(100% - 30px
 /* A player's Cornillions after their name (game.js cornBadge): the pixel corn, ×2 for two. */
 .cn-badge, .lb li .cn-badge { flex: none; display: inline-flex; align-items: center; gap: 1px; font-weight: bold; color: var(--accent-text); white-space: nowrap; }
 .cn-badge svg.px { width: 1.1em; height: 1.1em; }
+/* The Cornillion corn glows orange wherever it shows, like the ear in the game (.tip.gold); on the board it breathes gently. */
+svg.px-corn { filter: drop-shadow(0 0 1.5px #ff8a4d) drop-shadow(0 0 3px #ff8a4d99); overflow: visible; }
+.cn-badge svg.px-corn { animation: corn-glow 2.4s ease-in-out infinite alternate; }
+@keyframes corn-glow { to { filter: drop-shadow(0 0 2.5px #ff8a4d) drop-shadow(0 0 6px #ff8a4dcc); } }
+@media (prefers-reduced-motion: reduce) { .cn-badge svg.px-corn { animation: none; } }
 /* Right after the name, not out by the points: the name only takes its own width, the badge takes the rest. */
 .lb li span:has(+ .cn-badge), .top-today li span:nth-child(2):has(+ .cn-badge) { flex: 0 1 auto; }
 .cn-badge { margin-right: auto; }

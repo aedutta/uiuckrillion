@@ -17,6 +17,8 @@
     d: '#f2b632', // bell gold
     D: '#b8801a', // bell shadow
     O: '#ff6728', // Illini orange
+    p: '#ffd0a8', // orange-ear kernel shine
+    r: '#c9470f', // orange-ear shadow
     n: '#142447', // Illini navy
     s: '#c4cbd8', // steel
   }
@@ -105,17 +107,18 @@
       '.....kyk....',
       '......k.....',
     ],
+    // Cornillion: the glowing orange ear from the game (style.css #world .tip.gold), not a plain yellow cob.
     corn: [
       '....kkkk....',
-      '...kyyoyk...',
-      '..kyoyyoyk..',
-      '..koyyoyyk..',
-      '..kyyoyyok..',
-      '..koyyoyyk..',
-      'kkkyoyyoykkk',
-      'kgkoyyoyykgk',
-      'kggkyoyykggk',
-      '.kggkyykggk.',
+      '...kpOOrk...',
+      '..kpOpOOrk..',
+      '..kOOOpOrk..',
+      '..kpOpOOrk..',
+      '..kOOOpOrk..',
+      'kkkpOpOOrkkk',
+      'kgkOOOpOrkgk',
+      'kggkpOOrkggk',
+      '.kggkOrkggk.',
       '..kGggggGk..',
       '...kkkkkk...',
     ],
@@ -210,7 +213,7 @@
       cache[name] = rects
     }
     const a11y = label ? `role="img" aria-label="${label}"` : 'aria-hidden="true"'
-    return `<svg class="px" viewBox="0 0 12 12" shape-rendering="crispEdges" ${a11y}>${cache[name]}</svg>`
+    return `<svg class="px px-${name}" viewBox="0 0 12 12" shape-rendering="crispEdges" ${a11y}>${cache[name]}</svg>`
   }
   function fill(root) {
     for (const node of (root || document).querySelectorAll('[data-px]')) node.innerHTML = svg(node.dataset.px)
