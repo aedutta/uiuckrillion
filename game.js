@@ -216,21 +216,10 @@
     return picks
   }
   // Everyone gets the same prompts each day: the day's entry in prompts/schedule.json (scripts/schedule.js),
-  // so adding or removing prompts never changes a day players have already seen.
+  // so adding or removing prompts never changes a day players have already seen. A prompt is played once,
+  // ever, so there is no made-up fallback: past the end of the schedule there is no Field (see paintStart).
   function dailySet(list, day = DAY) {
-    const planned = ((schedule && schedule[isoOf(day)]) || []).map(k => list.find(p => p.key === k)).filter(Boolean)
-    if (planned.length >= Math.min(ROUNDS, list.length)) return planned.slice(0, ROUNDS)
-    // Past the end of the schedule, or a scheduled prompt was removed: fill from the computed deck.
-    return planned.concat(computedSet(list, day).filter(p => !planned.includes(p))).slice(0, ROUNDS)
-  }
-  // Fallback: a shuffled deck, so no prompt repeats until the deck runs out. It depends on the whole
-  // prompt list, so adding a prompt reshuffles every day it covers; keep the schedule ahead of today.
-  function computedSet(list, day) {
-    const sorted = list.slice().sort((a, b) => (a.key < b.key ? -1 : 1))
-    const days = Math.max(1, Math.floor(sorted.length / ROUNDS))
-    const deck = shuffle(sorted, seeded(Math.floor(day / days) * 7919 + 13))
-    const start = (day % days) * ROUNDS
-    return deck.slice(start, start + ROUNDS)
+    return ((schedule && schedule[isoOf(day)]) || []).map(k => list.find(p => p.key === k)).filter(Boolean).slice(0, ROUNDS)
   }
   function dailyDone() { return history()[TODAY] || null }
 
@@ -346,7 +335,10 @@
     const n = Math.min(ROUNDS, bank.length)
     $('rule-count').textContent = n + (n === 1 ? ' question' : ' questions') + ', 25 seconds each.'
     // Headline plus a smaller line under it, so the big pixel text stays on one line.
-    const [head, subText] = done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New Field at 9 am Central!']
+    // Daily play past the end of the schedule: no Field rather than a repeat.
+    const none = DAILY && !PREVIEW && (mode === 'daily' || mode === 'archive') && !done && !dailySet(bank, mode === 'daily' ? DAY : playDay).length
+    const [head, subText] = none ? ['No Field today', 'New questions are on the way. Check back soon!']
+      : done ? [`You played #${gameNo(DAY)}: ${done.pts} pts`, 'New Field at 9 am Central!']
       : mode === 'single' ? [`1 prompt · ${SECONDS} seconds`, '']
       : mode === 'archive' ? [`Field #${gameNo(playDay)}`, `${fmtDay(playDay)} · ${n} prompts · ${SECONDS}s each`]
       : DAILY ? [`Field #${gameNo(DAY)}`, `${n} prompts · ${SECONDS} seconds each`]
@@ -367,9 +359,9 @@
       line.innerHTML = `${PixelIcons.svg('fire')} ${streak.current}-day streak: keep it going`   // numbers only, safe as HTML
       el.count.append(line)
     }
-    el.begin.firstChild.textContent = done ? 'See you tomorrow ' : 'Begin '
+    el.begin.firstChild.textContent = done ? 'See you tomorrow ' : none ? 'Check back soon ' : 'Begin '
     paintSaidButtons()
-    el.begin.disabled = !bank.length || !!done
+    el.begin.disabled = !bank.length || !!done || none
     el.round.textContent = mode === 'single' ? 'ONE PROMPT' : mode === 'archive' ? 'PAST FIELD' : DAILY ? 'TODAY’S FIELD' : 'NEW FIELD'
   }
 
@@ -381,6 +373,7 @@
     if (!fakeDay && CFG.daily && centralDay() !== TODAY) return location.reload()
     rounds = PREVIEW && mode !== 'single' ? dailySet(bank, LAUNCH)
       : mode === 'daily' || mode === 'archive' ? dailySet(bank, playDay) : drawPrompts(bank, ROUNDS)
+    if (!rounds.length) return paintStart()   // no Field for this day (past the end of the schedule)
     results = []; misses = []; i = 0; totalPts = 0
     el.score.textContent = '0 pts'
     document.body.classList.add('playing')
