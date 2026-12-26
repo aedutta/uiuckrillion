@@ -22,7 +22,8 @@
       "name": "Activities & Recreation Center",
       "aliases": [
         "ARC",
-        "Activities and Recreation Center"
+        "Activities and Recreation Center",
+        "Campus Rec"
       ],
       "tier": "plankton",
       "status": "open",
@@ -36,7 +37,9 @@
     {
       "name": "Altgeld Hall",
       "aliases": [
-        "Altgeld"
+        "Altgeld",
+        "Math Building",
+        "Mathematics Building"
       ],
       "tier": "plankton",
       "status": "open",
@@ -49,7 +52,9 @@
     {
       "name": "Foellinger Auditorium",
       "aliases": [
-        "Foellinger"
+        "Foellinger",
+        "Foellinger Hall",
+        "Foellinger Aud"
       ],
       "tier": "plankton",
       "status": "open",
@@ -81,7 +86,8 @@
         "Union",
         "the Union",
         "IU",
-        "Illini Union Building"
+        "Illini Union Building",
+        "Student Union"
       ],
       "tier": "plankton",
       "status": "open",
@@ -155,7 +161,11 @@
     {
       "name": "Business Instructional Facility",
       "aliases": [
-        "BIF"
+        "BIF",
+        "Gies",
+        "Gies College of Business",
+        "Business Building",
+        "Gies Building"
       ],
       "tier": "schooler",
       "status": "open",
@@ -185,7 +195,8 @@
         "Townsend Hall",
         "Townsend",
         "ISR",
-        "Illinois Street Residence Halls"
+        "Illinois Street Residence Halls",
+        "ISR Dining"
       ],
       "tier": "schooler",
       "status": "open",
@@ -228,7 +239,8 @@
       "name": "Krannert Center for Performing Arts",
       "aliases": [
         "Krannert Center",
-        "KCPA"
+        "KCPA",
+        "Krannert"
       ],
       "tier": "schooler",
       "status": "open",
@@ -246,7 +258,8 @@
         "Leonard Hall",
         "Shelden Hall",
         "Leonard",
-        "Shelden"
+        "Shelden",
+        "LAR Dining"
       ],
       "tier": "schooler",
       "status": "open",
@@ -306,7 +319,9 @@
       "aliases": [
         "Noyes",
         "Noyes Lab",
-        "Noyes Laboratory"
+        "Noyes Laboratory",
+        "Chemistry Building",
+        "Chem Building"
       ],
       "tier": "schooler",
       "status": "open",
@@ -335,7 +350,10 @@
         "Siebel",
         "Siebel Center",
         "Siebel Center for Computer Science",
-        "Siebel Center for Comp Sci"
+        "Siebel Center for Comp Sci",
+        "CS Building",
+        "Computer Science Building",
+        "Thomas Siebel Center"
       ],
       "tier": "schooler",
       "status": "open",
@@ -471,7 +489,9 @@
       "name": "Campus Recreation Center – East",
       "aliases": [
         "CRCE",
-        "Campus Recreation Center East"
+        "Campus Recreation Center East",
+        "IMPE",
+        "Intramural Physical Education Building"
       ],
       "tier": "rare",
       "status": "open",
@@ -555,7 +575,10 @@
       "name": "David Dodds Henry Administration Building",
       "aliases": [
         "Henry Administration Building",
-        "HAB"
+        "HAB",
+        "Henry Admin Building",
+        "Henry",
+        "Henry Admin"
       ],
       "tier": "rare",
       "status": "open",
@@ -651,7 +674,8 @@
       "name": "George Huff Hall",
       "aliases": [
         "Huff Hall",
-        "Huff"
+        "Huff",
+        "Huff Gym"
       ],
       "tier": "rare",
       "status": "open",
@@ -702,7 +726,11 @@
     },
     {
       "name": "Ice Arena",
-      "aliases": [],
+      "aliases": [
+        "Ice Rink",
+        "Illinois Ice Arena",
+        "UI Ice Arena"
+      ],
       "tier": "rare",
       "status": "open",
       "area": "Champaign (F&S 0014)",
@@ -714,7 +742,11 @@
     },
     {
       "name": "Illini Union Bookstore",
-      "aliases": [],
+      "aliases": [
+        "Illini Bookstore",
+        "Union Bookstore",
+        "IUB"
+      ],
       "tier": "rare",
       "status": "open",
       "area": "Champaign (F&S 0106)",
@@ -821,7 +853,8 @@
       "name": "Louise Freer Hall",
       "aliases": [
         "Freer Hall",
-        "Freer"
+        "Freer",
+        "Freer Gym"
       ],
       "tier": "rare",
       "status": "open",
@@ -849,7 +882,8 @@
       "name": "Materials Science and Engineering Building",
       "aliases": [
         "MSEB",
-        "Materials Science & Engineering Building"
+        "Materials Science & Engineering Building",
+        "Materials Science Building"
       ],
       "tier": "rare",
       "status": "open",
@@ -1049,7 +1083,9 @@
     {
       "name": "Psychology Laboratory",
       "aliases": [
-        "Psychology Building"
+        "Psychology Building",
+        "Psych Building",
+        "Psych Lab"
       ],
       "tier": "rare",
       "status": "open",
@@ -1065,7 +1101,8 @@
         "Oglesby Hall",
         "Oglesby",
         "FAR",
-        "Florida Avenue Residence Halls"
+        "Florida Avenue Residence Halls",
+        "FAR Dining"
       ],
       "tier": "rare",
       "status": "open",
@@ -1109,7 +1146,8 @@
       "aliases": [
         "Saunders",
         "PAR",
-        "Pennsylvania Avenue Residence Halls"
+        "Pennsylvania Avenue Residence Halls",
+        "PAR Dining"
       ],
       "tier": "rare",
       "status": "open",
@@ -1168,7 +1206,9 @@
     {
       "name": "Smith Memorial Hall",
       "aliases": [
-        "Smith Hall"
+        "Smith Hall",
+        "Smith Music Hall",
+        "Smith Memorial"
       ],
       "tier": "rare",
       "status": "open",
@@ -1352,7 +1392,9 @@
       "aliases": [
         "Everitt",
         "Everitt Lab",
-        "Everitt Laboratory"
+        "Everitt Laboratory",
+        "EE Building",
+        "Electrical Engineering Building"
       ],
       "tier": "rare",
       "status": "open",
@@ -1420,7 +1462,10 @@
       "name": "Agricultural Engineering Sciences Building",
       "aliases": [
         "AESB",
-        "Ag Engineering Sciences Building"
+        "Ag Engineering Sciences Building",
+        "Ag Engineering",
+        "Ag Engineering Building",
+        "Agricultural Engineering Building"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1624,7 +1669,9 @@
     },
     {
       "name": "Chemistry Annex",
-      "aliases": [],
+      "aliases": [
+        "Chem Annex"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Urbana (F&S 0010)",
@@ -1705,7 +1752,10 @@
     },
     {
       "name": "Demirjian Park Stadium",
-      "aliases": [],
+      "aliases": [
+        "Demirjian",
+        "Demirjian Park"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Champaign (F&S 1548)",
@@ -1716,7 +1766,8 @@
     {
       "name": "Doris Kelley Christopher Hall",
       "aliases": [
-        "Christopher Hall"
+        "Christopher Hall",
+        "Doris Christopher Hall"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1744,7 +1795,10 @@
     },
     {
       "name": "Eichelberger Field and Press Box",
-      "aliases": [],
+      "aliases": [
+        "Eichelberger",
+        "Eichelberger Field"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Urbana (F&S 0560)",
@@ -1764,7 +1818,9 @@
     },
     {
       "name": "Engineering Student Project Laboratory",
-      "aliases": [],
+      "aliases": [
+        "ESPL"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Urbana (F&S 1209)",
@@ -1807,7 +1863,10 @@
     },
     {
       "name": "Forbes Natural History Building",
-      "aliases": [],
+      "aliases": [
+        "INHS",
+        "Illinois Natural History Survey"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Champaign (F&S 1073)",
@@ -1821,7 +1880,8 @@
         "Turner Student Services Building",
         "Fred Turner Student Services Building",
         "FTSSB",
-        "Student Services Building"
+        "Student Services Building",
+        "SSB"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1864,7 +1924,8 @@
     {
       "name": "Henry Dale and Betty Smith Football Center",
       "aliases": [
-        "Smith Football Center"
+        "Smith Football Center",
+        "Smith Center"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1936,7 +1997,9 @@
     {
       "name": "Irwin Indoor Football Facility, Division of Intercollegiate Athletics",
       "aliases": [
-        "Irwin Indoor Football Facility"
+        "Irwin Indoor Football Facility",
+        "Irwin Football",
+        "Irwin Indoor"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -1991,7 +2054,9 @@
     {
       "name": "Margaret H. and William E. Levis Faculty Center",
       "aliases": [
-        "Levis Faculty Center"
+        "Levis Faculty Center",
+        "Levis Center",
+        "Levis"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -2027,7 +2092,10 @@
     },
     {
       "name": "National Petascale Computing Facility",
-      "aliases": [],
+      "aliases": [
+        "Blue Waters",
+        "NPCF"
+      ],
       "tier": "deep_cut",
       "status": "open",
       "area": "Champaign (F&S 1244)",
@@ -2061,7 +2129,9 @@
     {
       "name": "Natural Resources Building",
       "aliases": [
-        "NRB"
+        "NRB",
+        "ISGS",
+        "Illinois State Geological Survey"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -2201,7 +2271,9 @@
     {
       "name": "School of Information Sciences Building",
       "aliases": [
-        "SISB"
+        "SISB",
+        "iSchool",
+        "iSchool Building"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -2214,7 +2286,9 @@
     {
       "name": "School of Labor and Employment Relations",
       "aliases": [
-        "Labor and Employment Relations Building"
+        "Labor and Employment Relations Building",
+        "LER",
+        "Labor and Employment Relations"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -2305,7 +2379,9 @@
     {
       "name": "The Richard T. Ubben Basketball Complex",
       "aliases": [
-        "Ubben Basketball Complex"
+        "Ubben Basketball Complex",
+        "Ubben Complex",
+        "Ubben"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -2342,7 +2418,9 @@
       "name": "Veterinary Medicine Basic Sciences Building",
       "aliases": [
         "VMBSB",
-        "Vet Med Basic Sciences Building"
+        "Vet Med Basic Sciences Building",
+        "Vet Med",
+        "Vet Med Building"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -2355,7 +2433,9 @@
     {
       "name": "Veterinary Teaching Hospital",
       "aliases": [
-        "Vet Med Teaching Hospital"
+        "Vet Med Teaching Hospital",
+        "Vet Med Hospital",
+        "Vet Hospital"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -2378,7 +2458,9 @@
     {
       "name": "William Lamont Abbott Power Plant",
       "aliases": [
-        "Abbott Power Plant"
+        "Abbott Power Plant",
+        "Abbott",
+        "Power Plant"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -5983,7 +6065,11 @@
     },
     {
       "name": "Student-Staff Apartments #2 – Green and Goodwin",
-      "aliases": [],
+      "aliases": [
+        "Goodwin-Green",
+        "Goodwin-Green Apartments",
+        "Goodwin Green"
+      ],
       "tier": "krillion",
       "status": "open",
       "area": "Urbana (F&S 0137)",
@@ -6772,6 +6858,42 @@
       {
         "name": "309 E Green",
         "reason": "309 Green is a private apartment tower, not a university building. It's on the campus_apartments list."
+      },
+      {
+        "name": "Illini Hall",
+        "reason": "The old Illini Hall was torn down in 2023; the new one is still being built (opens about 2027)"
+      },
+      {
+        "name": "Illini Tower",
+        "reason": "A private residence hall, not a university building"
+      },
+      {
+        "name": "Hendrick House",
+        "reason": "A private residence hall, not a university building"
+      },
+      {
+        "name": "Bromley Hall",
+        "reason": "A private residence hall, not a university building"
+      },
+      {
+        "name": "Presby Hall",
+        "reason": "A private residence hall, not a university building"
+      },
+      {
+        "name": "Newman Hall",
+        "reason": "A private residence hall, not a university building"
+      },
+      {
+        "name": "Alma Mater",
+        "reason": "A statue, not a building"
+      },
+      {
+        "name": "Morrow Plots",
+        "reason": "A research field, not a building"
+      },
+      {
+        "name": "Main Quad",
+        "reason": "An open quad, not a building"
       }
     ]
   },

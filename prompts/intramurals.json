@@ -26,7 +26,9 @@
         "bball",
         "5v5 basketball",
         "IM basketball",
-        "intramural basketball"
+        "intramural basketball",
+        "5 on 5 basketball",
+        "5-on-5 basketball"
       ],
       "tier": "plankton",
       "status": "open",
@@ -66,7 +68,10 @@
         "volleyball",
         "vball",
         "volley",
-        "intramural volleyball"
+        "intramural volleyball",
+        "IM volleyball",
+        "indoor vball",
+        "co-rec volleyball"
       ],
       "tier": "plankton",
       "status": "open",
@@ -101,7 +106,10 @@
       "aliases": [
         "sand volleyball",
         "beach volley",
-        "sand volley"
+        "sand volley",
+        "sand vball",
+        "beach vball",
+        "IM sand volleyball"
       ],
       "tier": "schooler",
       "status": "open",
@@ -116,7 +124,8 @@
     {
       "name": "Dodgeball",
       "aliases": [
-        "dodge ball"
+        "dodge ball",
+        "IM dodgeball"
       ],
       "tier": "schooler",
       "status": "open",
@@ -132,7 +141,7 @@
       "name": "Indoor Soccer",
       "aliases": [
         "futsal",
-        "indoor football"
+        "IM indoor soccer"
       ],
       "tier": "schooler",
       "status": "open",
@@ -145,7 +154,8 @@
     {
       "name": "Pickleball",
       "aliases": [
-        "pickle ball"
+        "pickle ball",
+        "IM pickleball"
       ],
       "tier": "schooler",
       "status": "open",
@@ -249,7 +259,7 @@
         "intramural broomball"
       ],
       "tier": "rare",
-      "status": "uncertain",
+      "status": "open",
       "area": "Campus Rec intramural, probably winter or spring at the Ice Arena; not on the Fall 2026 schedule",
       "sources": [
         "https://campusrec.illinois.edu/activities/intramurals/handbook",
@@ -292,7 +302,8 @@
     {
       "name": "Floor Hockey",
       "aliases": [
-        "IM floor hockey"
+        "IM floor hockey",
+        "hockey"
       ],
       "tier": "rare",
       "status": "open",
@@ -305,13 +316,12 @@
     {
       "name": "Ice Hockey",
       "aliases": [
-        "hockey",
         "intramural hockey",
         "IM hockey",
         "intramural ice hockey"
       ],
       "tier": "rare",
-      "status": "open",
+      "status": "uncertain",
       "area": "Campus Rec intramural Ice Hockey League, current (separate $25 Hockey Membership)",
       "sources": [
         "https://campusrec.illinois.edu/activities/intramurals/membership",
@@ -322,10 +332,11 @@
       "name": "Spikeball",
       "aliases": [
         "roundnet",
-        "spike ball"
+        "spike ball",
+        "round net"
       ],
       "tier": "rare",
-      "status": "uncertain",
+      "status": "open",
       "area": "Campus Rec special event or individual activity (Blue membership); not on the Fall 2026 schedule",
       "sources": [
         "https://campusrec.illinois.edu/activities/intramurals/handbook",
@@ -336,7 +347,9 @@
       "name": "Table Tennis",
       "aliases": [
         "ping pong",
-        "ping-pong"
+        "ping-pong",
+        "pingpong",
+        "IM ping pong"
       ],
       "tier": "rare",
       "status": "open",
@@ -353,7 +366,9 @@
         "pool",
         "8-ball",
         "8 ball",
-        "eight ball"
+        "eight ball",
+        "IM pool",
+        "8-ball pool"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -378,7 +393,9 @@
       "name": "FIFA",
       "aliases": [
         "EA FC",
-        "EA Sports FC"
+        "EA Sports FC",
+        "EA FC 26",
+        "FC 26"
       ],
       "tier": "deep_cut",
       "status": "open",
@@ -507,7 +524,9 @@
     },
     {
       "name": "Clash Royale",
-      "aliases": [],
+      "aliases": [
+        "clash"
+      ],
       "tier": "krillion",
       "status": "open",
       "area": "Campus Rec virtual esports tournament, current",
@@ -585,7 +604,8 @@
     {
       "name": "Mortal Kombat",
       "aliases": [
-        "mortal combat"
+        "mortal combat",
+        "MK"
       ],
       "tier": "krillion",
       "status": "open",

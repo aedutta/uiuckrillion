@@ -312,7 +312,7 @@
   {
    "name": "Rockford",
    "aliases": [],
-   "tier": "schooler",
+   "tier": "plankton",
    "status": "open",
    "area": "Winnebago County seat, pop. 148,655",
    "sources": [
@@ -411,7 +411,10 @@
   {
    "name": "Cahokia Heights",
    "aliases": [
-    "Cahokia Hts"
+    "Cahokia Hts",
+    "Cahokia",
+    "Alorton",
+    "Centreville"
    ],
    "tier": "rare",
    "status": "open",
@@ -599,7 +602,9 @@
   },
   {
    "name": "East Moline",
-   "aliases": [],
+   "aliases": [
+    "E. Moline"
+   ],
    "tier": "rare",
    "status": "open",
    "area": "Rock Island County, pop. 21,374",
@@ -610,7 +615,9 @@
   },
   {
    "name": "East Peoria",
-   "aliases": [],
+   "aliases": [
+    "E. Peoria"
+   ],
    "tier": "rare",
    "status": "open",
    "area": "Tazewell County, pop. 22,484",
@@ -1048,7 +1055,8 @@
   {
    "name": "North Utica",
    "aliases": [
-    "Utica"
+    "Utica",
+    "N. Utica"
    ],
    "tier": "rare",
    "status": "open",
@@ -1169,17 +1177,6 @@
    ]
   },
   {
-   "name": "Plano",
-   "aliases": [],
-   "tier": "rare",
-   "status": "open",
-   "area": "Kendall County, pop. 11,847",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Plano,_Illinois",
-    "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-   ]
-  },
-  {
    "name": "Pontiac",
    "aliases": [],
    "tier": "rare",
@@ -1270,7 +1267,9 @@
   {
    "name": "St. Joseph",
    "aliases": [
-    "Saint Joseph"
+    "Saint Joseph",
+    "St Joe",
+    "St. Joe"
    ],
    "tier": "schooler",
    "status": "open",
@@ -1854,7 +1853,9 @@
   },
   {
    "name": "East Alton",
-   "aliases": [],
+   "aliases": [
+    "E. Alton"
+   ],
    "tier": "deep_cut",
    "status": "open",
    "area": "Madison County, pop. 5,786",
@@ -2866,17 +2867,6 @@
    ]
   },
   {
-   "name": "Sandwich",
-   "aliases": [],
-   "tier": "deep_cut",
-   "status": "open",
-   "area": "DeKalb/Kendall counties, pop. 7,221",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Sandwich,_Illinois",
-    "https://en.wikipedia.org/wiki/List_of_municipalities_in_Illinois"
-   ]
-  },
-  {
    "name": "Savanna",
    "aliases": [],
    "tier": "deep_cut",
@@ -2966,7 +2956,9 @@
   },
   {
    "name": "South Beloit",
-   "aliases": [],
+   "aliases": [
+    "S. Beloit"
+   ],
    "tier": "deep_cut",
    "status": "open",
    "area": "Winnebago County, pop. 7,989",
@@ -2977,7 +2969,9 @@
   },
   {
    "name": "South Jacksonville",
-   "aliases": [],
+   "aliases": [
+    "S. Jacksonville"
+   ],
    "tier": "deep_cut",
    "status": "open",
    "area": "Morgan County, pop. 3,302",
@@ -3153,7 +3147,9 @@
   },
   {
    "name": "West Frankfort",
-   "aliases": [],
+   "aliases": [
+    "W. Frankfort"
+   ],
    "tier": "deep_cut",
    "status": "open",
    "area": "Franklin County, pop. 7,275",
@@ -3164,7 +3160,9 @@
   },
   {
    "name": "West Peoria",
-   "aliases": [],
+   "aliases": [
+    "W. Peoria"
+   ],
    "tier": "deep_cut",
    "status": "open",
    "area": "Peoria County, pop. 4,263",
@@ -5386,7 +5384,9 @@
   },
   {
    "name": "East Brooklyn",
-   "aliases": [],
+   "aliases": [
+    "E. Brooklyn"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Grundy County, pop. 80",
@@ -5397,7 +5397,9 @@
   },
   {
    "name": "East Cape Girardeau",
-   "aliases": [],
+   "aliases": [
+    "E. Cape Girardeau"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Alexander County, pop. 289",
@@ -5408,7 +5410,9 @@
   },
   {
    "name": "East Carondelet",
-   "aliases": [],
+   "aliases": [
+    "E. Carondelet"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "St. Clair County, pop. 390",
@@ -5419,7 +5423,9 @@
   },
   {
    "name": "East Dubuque",
-   "aliases": [],
+   "aliases": [
+    "E. Dubuque"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Jo Daviess County, pop. 1,505",
@@ -5430,7 +5436,9 @@
   },
   {
    "name": "East Galesburg",
-   "aliases": [],
+   "aliases": [
+    "E. Galesburg"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Knox County, pop. 763",
@@ -5441,7 +5449,9 @@
   },
   {
    "name": "East Gillespie",
-   "aliases": [],
+   "aliases": [
+    "E. Gillespie"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Macoupin County, pop. 269",
@@ -8529,7 +8539,9 @@
   },
   {
    "name": "North City",
-   "aliases": [],
+   "aliases": [
+    "N. City"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Franklin County, pop. 509",
@@ -8540,7 +8552,9 @@
   },
   {
    "name": "North Henderson",
-   "aliases": [],
+   "aliases": [
+    "N. Henderson"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Mercer County, pop. 162",
@@ -8551,7 +8565,9 @@
   },
   {
    "name": "North Pekin",
-   "aliases": [],
+   "aliases": [
+    "N. Pekin"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Tazewell County, pop. 1,478",
@@ -9894,7 +9910,9 @@
   },
   {
    "name": "South Pekin",
-   "aliases": [],
+   "aliases": [
+    "S. Pekin"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Tazewell County, pop. 996",
@@ -9905,7 +9923,9 @@
   },
   {
    "name": "South Roxana",
-   "aliases": [],
+   "aliases": [
+    "S. Roxana"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Madison County, pop. 1,891",
@@ -9916,7 +9936,9 @@
   },
   {
    "name": "South Wilmington",
-   "aliases": [],
+   "aliases": [
+    "S. Wilmington"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Grundy County, pop. 710",
@@ -10156,7 +10178,10 @@
   },
   {
    "name": "Ste. Marie",
-   "aliases": [],
+   "aliases": [
+    "Sainte Marie",
+    "Ste Marie"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Jasper County, pop. 238",
@@ -11003,7 +11028,9 @@
   },
   {
    "name": "West Brooklyn",
-   "aliases": [],
+   "aliases": [
+    "W. Brooklyn"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Lee County, pop. 131",
@@ -11014,7 +11041,9 @@
   },
   {
    "name": "West City",
-   "aliases": [],
+   "aliases": [
+    "W. City"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Franklin County, pop. 656",
@@ -11025,7 +11054,9 @@
   },
   {
    "name": "West Point",
-   "aliases": [],
+   "aliases": [
+    "W. Point"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Hancock County, pop. 140",
@@ -11036,7 +11067,9 @@
   },
   {
    "name": "West Salem",
-   "aliases": [],
+   "aliases": [
+    "W. Salem"
+   ],
    "tier": "krillion",
    "status": "open",
    "area": "Edwards County, pop. 786",
@@ -12412,6 +12445,14 @@
    {
     "name": "Wonder Lake",
     "reason": "In Chicagoland (Cook/DuPage/Lake/Kane/McHenry/Will)"
+   },
+   {
+    "name": "Plano",
+    "reason": "On the Chicago suburbs list (Kendall County, in the built-up Chicago area), like Oswego and Yorkville"
+   },
+   {
+    "name": "Sandwich",
+    "reason": "On the Chicago suburbs list (Kendall County, in the built-up Chicago area), like Oswego and Yorkville"
    }
   ],
   "rejected": [
@@ -12582,6 +12623,14 @@
    {
     "name": "Lake Bloomington",
     "reason": "A reservoir near Hudson, not a town. Source: https://en.wikipedia.org/wiki/Lake_Bloomington"
+   },
+   {
+    "name": "Chambana",
+    "reason": "Champaign-Urbana is two towns: say Champaign or Urbana"
+   },
+   {
+    "name": "Quad Cities",
+    "reason": "A region (Moline, Rock Island, East Moline and the Iowa side), not one town: name one of them"
    }
   ]
  },
@@ -12597,7 +12646,7 @@
    "Evansville is a real village in Randolph County, so it is an answer and NOT rejected as Evansville, Indiana."
   ],
   "closed_or_uncertain": [
-   "Oswego and Yorkville (Kendall County) are outside the six counties but already on the Chicago suburbs list, so they are out_of_scope here. Plano, Sandwich, Newark, Millington, Lisbon, Plattville, Millbrook (Kendall) stay as answers.",
+   "Oswego and Yorkville (Kendall County) are outside the six counties but already on the Chicago suburbs list, so they are out_of_scope here. Plano and Sandwich joined them on 2026-12-25 when the suburbs list was widened to the built-up Chicago area; Newark, Millington, Lisbon, Plattville, Millbrook (Kendall) stay as answers.",
    "Towns partly in the six counties are out_of_scope: Minooka (Grundy/Will, on suburbs list), Diamond (Grundy/Will), Godley (Will/Grundy), Channahon, Aurora, Joliet, Montgomery, Maple Park.",
    "New Salem: the answer is the tiny Pike County village; Lincoln's New Salem (historic site near Petersburg) is not a municipality. Guessing 'New Salem' still scores.",
    "Populations are 2020 census figures from the Wikipedia table; St. Rose (incorporated 2016) had no 2010 figure."

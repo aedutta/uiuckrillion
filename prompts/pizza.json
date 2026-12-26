@@ -1,10 +1,10 @@
 {
-  "prompt": "Name a pizza place in Champaign-Urbana",
+  "prompt": "Name a place to get pizza in Champaign-Urbana, current or former",
   "category": "eat_drink",
   "label": "Pizza",
   "status": "draft - needs team review",
   "built": "prompt pipeline; evidence in prompts/runs/2026-12-22-prompt-bank.json",
-  "scope": "Restaurants in Champaign-Urbana where pizza is a main menu item, including chains (count once) and campus spots. Tag area.",
+  "scope": "Places in Champaign-Urbana, current or former (closed spots count too), to get pizza: pizzerias and chains (count once), plus bars, restaurants and other spots known for their pizza. Tag area.",
   "gem": {
     "name": "Esquire Lounge",
     "why": "It's open, and it's a well-loved downtown dive bar whose pizza ranks #6 on the Stacker list and is on the Chambana Moms favorites list. Grad students, locals and seniors who go downtown will type it, so it's real and gets typed but isn't obvious. Saying a bar has some of the best pizza in town is a satisfying insider pick."
@@ -22,7 +22,8 @@
       "name": "Domino's",
       "aliases": [
         "Domino's Pizza",
-        "Dominos"
+        "Dominos",
+        "Dominoes"
       ],
       "tier": "plankton",
       "status": "open",
@@ -38,9 +39,13 @@
         "Papa Del's",
         "Papa Dels",
         "Papa Del's Pizza Factory",
-        "Papa Del's Pizza"
+        "Papa Del's Pizza",
+        "Papa D's",
+        "Papa Ds",
+        "Papadels",
+        "Papa Del"
       ],
-      "tier": "plankton",
+      "tier": "rare",
       "status": "open",
       "area": "Champaign - S Neil St near campus (1201 S Neil St, former Coca-Cola bottling plant); formerly 206 E Green St",
       "sources": [
@@ -106,7 +111,9 @@
       "name": "Little Caesars",
       "aliases": [
         "Little Caesar's",
-        "Little Caesars Pizza"
+        "Little Caesars Pizza",
+        "Little Caesar",
+        "Caesars"
       ],
       "tier": "schooler",
       "status": "open",
@@ -155,7 +162,9 @@
     },
     {
       "name": "Pizza Hut",
-      "aliases": [],
+      "aliases": [
+        "Pizzahut"
+      ],
       "tier": "schooler",
       "status": "open",
       "area": "Chain - Champaign, 409 N Mattis Ave; Campustown dine-in at 411 E Green St closed March 31, 2020",
@@ -200,7 +209,9 @@
       "aliases": [
         "Garcia's",
         "Garcias",
-        "Garcia's Pizza"
+        "Garcia's Pizza",
+        "Garcia's Flying Tomato",
+        "Flying Tomato Brothers"
       ],
       "tier": "rare",
       "status": "open",
@@ -300,9 +311,11 @@
         "Vinnys",
         "Vinny's Pizza",
         "Vinny's by the Slice",
-        "Vinny's East Coast Pizzeria"
+        "Vinny's East Coast Pizzeria",
+        "Vinnie's",
+        "Vinnies"
       ],
-      "tier": "rare",
+      "tier": "plankton",
       "status": "open",
       "area": "Champaign - Campustown, 50 E Green St; former 401 W Kirby Ave shop (next to Jarling's) became Niro's Gyros in 2019",
       "sources": [
@@ -411,7 +424,8 @@
     {
       "name": "Old Chicago Pasta & Pizza",
       "aliases": [
-        "Old Chicago"
+        "Old Chicago",
+        "Old Chicago Pizza & Taproom"
       ],
       "tier": "deep_cut",
       "status": "closed",
@@ -428,7 +442,7 @@
         "Old Orchard Lanes & Links",
         "Old Orchard Lanes and Links"
       ],
-      "tier": "rare",
+      "tier": "deep_cut",
       "status": "open",
       "area": "Savoy - bowling and mini golf (adjacent to Champaign)",
       "sources": [
@@ -463,7 +477,7 @@
       "name": "Pizza M",
       "aliases": [],
       "tier": "deep_cut",
-      "status": "uncertain",
+      "status": "closed",
       "area": "Urbana - Downtown, 208 W Main St",
       "sources": [
         "https://www.uhsecho.com/?p=6763",
@@ -610,6 +624,146 @@
       "sources": [
         "https://uiaa.org/2024/09/19/hangouts/",
         "r/UIUC"
+      ]
+    },
+    {
+      "name": "Za's Italian Cafe",
+      "aliases": [
+        "Za's",
+        "Zas",
+        "Zas Italian",
+        "Za's Italian"
+      ],
+      "tier": "rare",
+      "status": "closed",
+      "area": "Champaign (two locations), closed January 2018 after 13 years; separate from Mia Za's",
+      "sources": [
+        "https://www.news-gazette.com/news/zas-italian-cafe-closes-both-of-its-locations/article_7b592838-ceba-52ec-9852-5b9d26b5472c.html"
+      ]
+    },
+    {
+      "name": "Village Inn Pizza",
+      "aliases": [
+        "Village Inn",
+        "Village Inn Pizza Parlor"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Urbana, 1901 S High Cross Rd; closed 2013 after 47 years",
+      "sources": [
+        "https://www.news-gazette.com/business/banking/business-roundup-village-inn-pizza-closes-family-business-for-sale/article_61b3247a-aa1f-555d-bf8b-b6c4cf641712.html"
+      ]
+    },
+    {
+      "name": "Godfather's Pizza",
+      "aliases": [
+        "Godfather's",
+        "Godfathers"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign, 1201 N Mattis Ave (closed)",
+      "sources": [
+        "https://www.mapquest.com/us/illinois/godfathers-pizza-7891066"
+      ]
+    },
+    {
+      "name": "Slice Factory",
+      "aliases": [
+        "The Slice Factory"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Campustown, Green St (opened fall 2017)",
+      "sources": [
+        "https://dailyillini.com/news/2017/09/06/slice-factory-comes-long-way-campus"
+      ]
+    },
+    {
+      "name": "Timpone's",
+      "aliases": [
+        "Timpones",
+        "Timpone's Urbana"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Urbana, 710 S Goodwin Ave; Italian restaurant known for its pizza (family says it brought pizza to U of I in 1947)",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Bub's Pizza and Pub",
+      "aliases": [
+        "Bub's",
+        "Bubs",
+        "Bub's Pizza"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Campus area, about 1990-2001",
+      "sources": [
+        "https://uiaa.org/2024/09/19/hangouts/"
+      ]
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "aliases": [
+        "Chuck E. Cheese's",
+        "Chuck E Cheese",
+        "Chuck E Cheese's"
+      ],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign, 1036 Bloomington Rd, 1984-1990",
+      "sources": [
+        "https://cheeseepedia.org/wiki/champaign-il-1036-bloomington-rd"
+      ]
+    },
+    {
+      "name": "Black Rock Pizza Co.",
+      "aliases": [
+        "Black Rock",
+        "Black Rock Pizza"
+      ],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Urbana, Lincoln Square (bar with thin-crust pizza)",
+      "sources": [
+        "https://localwiki.org/cu/Black_Rock_Pizza_Co."
+      ]
+    },
+    {
+      "name": "Prime Time Pizza",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "closed",
+      "area": "Champaign, 505 E University Ave (listed closed)",
+      "sources": [
+        "https://www.yellowpages.com/champaign-il/pizza"
+      ]
+    },
+    {
+      "name": "Palace Pizza",
+      "aliases": [],
+      "tier": "deep_cut",
+      "status": "uncertain",
+      "area": "Champaign, 55 E Main St",
+      "sources": [
+        "https://city-data.com/local/Pizza/Champaign-IL.html"
+      ]
+    },
+    {
+      "name": "Hunt Brothers Pizza",
+      "aliases": [
+        "Hunt Brothers",
+        "Hunt Bros"
+      ],
+      "tier": "deep_cut",
+      "status": "open",
+      "area": "Pizza counters in C-U gas stations (e.g. 2108 E University Ave, Urbana)",
+      "sources": [
+        "https://www.restaurantji.com/il/savoy/pizza/"
       ]
     }
   ],
